@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "chiba-sghr-lolly-wine-red-glass-ring-13",
-  "nextAction": "Revise the framing using the original portrait to leave visible space on the right of the entire raised hand, including the thumb side, throughout the take. Check hand and ring continuity, speech and lip sync on the revised take.",
+  "currentEpisodeId": "osaka-fujimura-tombodama-ruri-blue-earrings",
+  "nextAction": "Generate Osaka episode 1 in Ingredients with the exact site WebP as the sole reference. Check both eyes, the whole mouth, the complete blue earring and headroom at 0, 0.5 and 1 second. Compare jewelry, skin, pronunciation, additional speech and lip sync during and after the line.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -703,6 +703,25 @@
         "postUrl": null
       },
       "captionDraft": "今日の差し色、この赤はどう？ 🍷\n\n千葉・九十九里で待ち合わせ。\n頬の横で、ワインレッドのガラスがきらり。水色のジャケットの差し色に。\n\nSghr｜ガラスリング ロリー ワインレッド（13号）\nあなたなら、水色のジャケットと黒のワンピース、どっちに合わせる？\n\nMeet me in Kujukuri, Chiba. Glossy wine-red glass adds a pop of color to a pale blue jacket in this look inspired by Sghr’s Lolly ring.\nWould you pair it with a pale blue jacket or a black dress?\n\n※映像はAIで制作した着用イメージです。\nAI-generated styling video.\n\n#SORA旅先で待ち合わせ #千葉 #九十九里 #ガラスリング #JapaneseJewelry"
+    },
+    {
+      "id": "osaka-fujimura-tombodama-ruri-blue-earrings",
+      "place": "Tennoji, Osaka, Japan",
+      "productIds": [
+        "fujimura-tombodama-ruri-blue-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared Osaka episode 1 for Fujimura Tombodama Workshop’s ruri-blue glass-bead earrings. The source is left aligned. Prompt v1 centers the face and the one visible earring together with clear margins.",
+      "femaleImageAssetId": "ai-styling-jp-fujimura-tombodama-ruri-blue-earrings-v44",
+      "femaleImagePath": "public/images/styling-jp-fujimura-tombodama-ruri-blue-earrings-v44.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/osaka-fujimura-tombodama-ruri-blue-earrings.md",
+      "startFrameStatus": "The central 576×1024 window at x=480 leaves the eyes and mouth outside while the earring remains visible. A subject-shifted window at x=170 fits both eyes, the whole mouth and the entire visible earring, with space above the hair and on both sides of the head. Actual Flow start preview is unverified. Use the original as the sole Ingredient.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "The current main and deployed v0.31.0 application commit contain the identical original WebP (Git blob 31784e56efe5277834fb257cf6fa04da33d0d0d9). Checked the product ID, asset ID and path against the production ledger, TikTok registry and Kyoto plan. Visually compared the Fujimura silver brooch, Chiba Kolmio and Tokyo Page Blue reference portraits. No duplicate was found. The original file first appears in the v0.31.0 change. The current TikTok profile grid remains unverified.",
+      "nextAction": "Generate Osaka episode 1 in Ingredients with the exact site WebP as the sole reference. Check both eyes, the whole mouth, the complete blue earring and headroom at 0, 0.5 and 1 second. Compare jewelry, skin, pronunciation, additional speech and lip sync during and after the line."
     }
   ],
   "observedLinks": [
@@ -1013,14 +1032,18 @@
     {
       "date": "2026-11-28",
       "summary": "Saved the bilingual TikTok caption draft for Chiba episode 7 Sghr Lolly. A check at 2.73 seconds confirmed part of the thumb clips the right edge during the line; the take remains revision_needed."
+    },
+    {
+      "date": "2026-11-28",
+      "summary": "Prepared one new episode in Osaka for Fujimura’s ruri-blue tombodama earrings. Verified the identical published original, checked centered and subject-shifted vertical framing and recorded Ingredients prompt v1."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
   "seriesFocus": {
-    "mode": "chiba-first",
-    "prefectureId": "chiba",
-    "scope": "Prepare Chiba episodes from published products and exact original styling images, checking prior production and publication records before each choice.",
-    "setAt": "2026-11-27"
+    "mode": "osaka-first",
+    "prefectureId": "osaka",
+    "scope": "Prepare the next episode from a published Osaka product and its exact original image. Select any further episode individually after checking the records.",
+    "setAt": "2026-11-28"
   },
   "nextPlannedEpisodeId": null,
   "imagePolicyDefault": "Show and use exact original image in src/data/editorial-images.json for site-published product; do not create any variant unless explicitly requested (2026-11-22 user directive).",
@@ -1043,14 +1066,14 @@
     "instructions": "Read GitHub NEW_CHAT_HANDOFF, SDD, production-status, TikTok registry, latest catalog/editorial images before any new video suggestion; update each after work."
   },
   "nextRegionProposal": {
-    "regionId": "chiba",
-    "regionName": "千葉県",
+    "regionId": "osaka",
+    "regionName": "大阪府",
     "userConfirmed": false,
     "status": "prompt_ready",
     "publishedSiteProducts": 7,
     "uniqueImageAssets": 7,
-    "firstSuggestedProductId": "ayano-rikka-antique-rose-hoop-earrings",
-    "explanation": "All ten currently published Tokyo products have generation records. Chiba has seven published products. The Ayano original fits the eyes, mouth and complete hoop in a 9:16 window and is unused in the available records."
+    "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
+    "explanation": "All seven current Chiba products are registered in the production ledger. The unused Osaka ruri-blue earring original fits the eyes, mouth and whole earring in a subject-shifted 9:16 window."
   },
-  "previousWorkCurrentEpisodeId": "chiba-arcos-cosmic-glass-bracelet"
+  "previousWorkCurrentEpisodeId": "chiba-sghr-lolly-wine-red-glass-ring-13"
 }
