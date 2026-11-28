@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "osaka-fujimura-tombodama-ruri-blue-earrings",
-  "nextAction": "Generate Osaka episode 1 in Ingredients with the exact site WebP as the sole reference. Check both eyes, the whole mouth, the complete blue earring and headroom at 0, 0.5 and 1 second. Compare jewelry, skin, pronunciation, additional speech and lip sync during and after the line.",
+  "currentEpisodeId": "osaka-fujimura-tombodama-silver-brooch",
+  "nextAction": "Generate Osaka episode 2 with the exact site original as the sole Ingredient. Check headroom, both eyes, the whole mouth and the entire brooch with margin at 0, 0.5 and 1 second. Compare the flower, glass color, silver rim, lapel position and skin during and after the line, and verify pronunciation, extra dialogue and lip sync.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -722,6 +722,25 @@
       "postUrl": null,
       "verification": "The current main and deployed v0.31.0 application commit contain the identical original WebP (Git blob 31784e56efe5277834fb257cf6fa04da33d0d0d9). Checked the product ID, asset ID and path against the production ledger, TikTok registry and Kyoto plan. Visually compared the Fujimura silver brooch, Chiba Kolmio and Tokyo Page Blue reference portraits. No duplicate was found. The original file first appears in the v0.31.0 change. The current TikTok profile grid remains unverified.",
       "nextAction": "Generate Osaka episode 1 in Ingredients with the exact site WebP as the sole reference. Check both eyes, the whole mouth, the complete blue earring and headroom at 0, 0.5 and 1 second. Compare jewelry, skin, pronunciation, additional speech and lip sync during and after the line."
+    },
+    {
+      "id": "osaka-fujimura-tombodama-silver-brooch",
+      "place": "Tennoji, Osaka, Japan",
+      "productIds": [
+        "fujimura-tombodama-silver-brooch"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared Osaka episode 2 for Fujimura Tombodama Workshop’s turquoise floral glass and silver brooch. The original fits the face and brooch in the center portrait crop.",
+      "femaleImageAssetId": "ai-styling-jp-fujimura-tombodama-silver-brooch-v43",
+      "femaleImagePath": "public/images/styling-jp-fujimura-tombodama-silver-brooch-v43.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/osaka-fujimura-tombodama-silver-brooch.md",
+      "startFrameStatus": "The central 576×1024 window at x=480 fits the entire head, both eyes, whole mouth and whole brooch with clearance above, on both sides and below the brooch. A right-shifted window at x=530 still fits face and brooch but leaves a narrow margin at the screen-left hair edge. The actual Flow start preview is unverified. Use the exact original as the sole Ingredient.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "Current main and deployed v0.31.0 contain the identical WebP (Git blob 37f5fcb1151dc34cf250beb835ac30b0688a6cbc). The file first appears in the v0.30.0 change. Checked product ID, female image asset ID and path against the production ledger, TikTok registry and Kyoto plan, and visually compared the prior Fujimura ruri-blue earring reference. No duplicate was found in the records. The current TikTok profile grid remains unverified.",
+      "nextAction": "Generate Osaka episode 2 with the exact site original as the sole Ingredient. Check headroom, both eyes, the whole mouth and the entire brooch with margin at 0, 0.5 and 1 second. Compare the flower, glass color, silver rim, lapel position and skin during and after the line, and verify pronunciation, extra dialogue and lip sync."
     }
   ],
   "observedLinks": [
@@ -1036,6 +1055,10 @@
     {
       "date": "2026-11-28",
       "summary": "Prepared one new episode in Osaka for Fujimura’s ruri-blue tombodama earrings. Verified the identical published original, checked centered and subject-shifted vertical framing and recorded Ingredients prompt v1."
+    },
+    {
+      "date": "2026-11-28",
+      "summary": "Prepared Osaka episode 2 for Fujimura’s turquoise floral glass and silver brooch. Checked the central 9:16 crop, verified the exact published image and recorded the Ingredients prompt."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1075,5 +1098,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "All seven current Chiba products are registered in the production ledger. The unused Osaka ruri-blue earring original fits the eyes, mouth and whole earring in a subject-shifted 9:16 window."
   },
-  "previousWorkCurrentEpisodeId": "chiba-sghr-lolly-wine-red-glass-ring-13"
+  "previousWorkCurrentEpisodeId": "osaka-fujimura-tombodama-ruri-blue-earrings"
 }
