@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
@@ -710,18 +710,23 @@
       "productIds": [
         "fujimura-tombodama-ruri-blue-earrings"
       ],
-      "status": "prompt_ready",
-      "summary": "Prepared Osaka episode 1 for Fujimura Tombodama Workshop’s ruri-blue glass-bead earrings. The source is left aligned. Prompt v1 centers the face and the one visible earring together with clear margins.",
+      "status": "generated_unreviewed",
+      "summary": "Matched the supplied 10-second Osaka episode 1 take to Fujimura Tombodama Workshop’s ruri-blue glass-bead earrings. The face and complete earring fit the sampled opening. The bilingual Instagram caption draft is saved.",
       "femaleImageAssetId": "ai-styling-jp-fujimura-tombodama-ruri-blue-earrings-v44",
       "femaleImagePath": "public/images/styling-jp-fujimura-tombodama-ruri-blue-earrings-v44.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/osaka-fujimura-tombodama-ruri-blue-earrings.md",
-      "startFrameStatus": "The central 576×1024 window at x=480 leaves the eyes and mouth outside while the earring remains visible. A subject-shifted window at x=170 fits both eyes, the whole mouth and the entire visible earring, with space above the hair and on both sides of the head. Actual Flow start preview is unverified. Use the original as the sole Ingredient.",
+      "startFrameStatus": "The supplied take has headroom and side clearance. Both eyes, the full mouth and the entire blue earring fit at 0, 0.5 and 1 second and in sampled later frames. Actual Flow settings are unverified.",
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "The current main and deployed v0.31.0 application commit contain the identical original WebP (Git blob 31784e56efe5277834fb257cf6fa04da33d0d0d9). Checked the product ID, asset ID and path against the production ledger, TikTok registry and Kyoto plan. Visually compared the Fujimura silver brooch, Chiba Kolmio and Tokyo Page Blue reference portraits. No duplicate was found. The original file first appears in the v0.31.0 change. The current TikTok profile grid remains unverified.",
-      "nextAction": "Generate Osaka episode 1 in Ingredients with the exact site WebP as the sole reference. Check both eyes, the whole mouth, the complete blue earring and headroom at 0, 0.5 and 1 second. Compare jewelry, skin, pronunciation, additional speech and lip sync during and after the line."
+      "verification": "The current main and deployed v0.31.0 application commit contain the identical original WebP (Git blob 31784e56efe5277834fb257cf6fa04da33d0d0d9). Checked the product ID, asset ID and path against the production ledger, TikTok registry and Kyoto plan. Visually compared the Fujimura silver brooch, Chiba Kolmio and Tokyo Page Blue reference portraits. No duplicate was found. The original file first appears in the v0.31.0 change. The current TikTok profile grid remains unverified. The supplied 10-second clip (512×910, 30 fps) matched the reference with the pale lavender top, low bun and single visible ruri-blue glass bead. At 0, 0.5, 1, 2, 3.5, 5, 7 and 9.5 seconds, the face and full earring fit, with the bead on the same visible ear. No conspicuous isolated dark marks were seen in the sampled cheek, mouth or chin regions. Full playback, exact speech, lip sync, Flow settings and publication were not verified.",
+      "nextAction": "Review full playback for earring continuity, the exact Japanese line, pronunciation, any extra speech and lip sync. Record the matching Instagram or TikTok URL after verifying publication.",
+      "statusReason": "Both eyes, the mouth and the complete ruri-blue earring fit in the sampled opening. Full playback and audio review are pending.",
+      "instagramCaption": {
+        "status": "draft",
+        "postUrl": null
+      }
     },
     {
       "id": "osaka-fujimura-tombodama-silver-brooch",
@@ -1082,6 +1087,10 @@
     {
       "date": "2026-11-29",
       "summary": "Prepared Osaka episode 3 for the Premium Pearl Eternal Harmony shell-pearl necklace. Verified the exact published asset and its central framing and saved an Ingredients prompt with added room above the hair and below the necklace."
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Matched the supplied Osaka episode 1 clip to the Fujimura ruri-blue earring reference, checked sampled framing and saved a bilingual Instagram caption draft."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
