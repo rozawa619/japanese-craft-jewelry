@@ -710,8 +710,8 @@
       "productIds": [
         "fujimura-tombodama-ruri-blue-earrings"
       ],
-      "status": "generated_unreviewed",
-      "summary": "Matched the supplied 10-second Osaka episode 1 take to Fujimura Tombodama Workshop’s ruri-blue glass-bead earrings. The face and complete earring fit the sampled opening. The bilingual Instagram caption draft is saved.",
+      "status": "revision_needed",
+      "summary": "Matched the Osaka episode 1 take to Fujimura’s ruri-blue glass-bead earrings. The sampled opening fits the face and earring. Close checks show a thicker pale border around the glass bead at 3.5 s and late in the take. Both social caption drafts are saved.",
       "femaleImageAssetId": "ai-styling-jp-fujimura-tombodama-ruri-blue-earrings-v44",
       "femaleImagePath": "public/images/styling-jp-fujimura-tombodama-ruri-blue-earrings-v44.webp",
       "femaleImageDimensions": "1536x1024",
@@ -720,13 +720,14 @@
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "The current main and deployed v0.31.0 application commit contain the identical original WebP (Git blob 31784e56efe5277834fb257cf6fa04da33d0d0d9). Checked the product ID, asset ID and path against the production ledger, TikTok registry and Kyoto plan. Visually compared the Fujimura silver brooch, Chiba Kolmio and Tokyo Page Blue reference portraits. No duplicate was found. The original file first appears in the v0.31.0 change. The current TikTok profile grid remains unverified. The supplied 10-second clip (512×910, 30 fps) matched the reference with the pale lavender top, low bun and single visible ruri-blue glass bead. At 0, 0.5, 1, 2, 3.5, 5, 7 and 9.5 seconds, the face and full earring fit, with the bead on the same visible ear. No conspicuous isolated dark marks were seen in the sampled cheek, mouth or chin regions. Full playback, exact speech, lip sync, Flow settings and publication were not verified.",
-      "nextAction": "Review full playback for earring continuity, the exact Japanese line, pronunciation, any extra speech and lip sync. Record the matching Instagram or TikTok URL after verifying publication.",
-      "statusReason": "Both eyes, the mouth and the complete ruri-blue earring fit in the sampled opening. Full playback and audio review are pending.",
+      "verification": "The current main and deployed v0.31.0 application commit contain the identical original WebP (Git blob 31784e56efe5277834fb257cf6fa04da33d0d0d9). Checked the product ID, asset ID and path against the production ledger, TikTok registry and Kyoto plan. Visually compared the Fujimura silver brooch, Chiba Kolmio and Tokyo Page Blue reference portraits. No duplicate was found. The original file first appears in the v0.31.0 change. The current TikTok profile grid remains unverified. The supplied 10-second clip (512×910, 30 fps) matched the reference with the pale lavender top, low bun and single visible ruri-blue glass bead. At 0, 0.5, 1, 2, 3.5, 5, 7 and 9.5 seconds, the face and full earring fit, with the bead on the same visible ear. No conspicuous isolated dark marks were seen in the sampled cheek, mouth or chin regions. Full playback, exact speech, lip sync, Flow settings and publication were not verified. TikTok review sampled 17 frames through 9.88 seconds and compared the earring detail against the original. A thicker pale ring is visible around the bead at 3.5 and 9.88 seconds. The copy is scene-based. Spoken words, pronunciation, additional speech and lip sync remain unverified.",
+      "nextAction": "Regenerate the Osaka episode 1 take with the same site image and preserve the round ruri-blue bead and its original edge and fitting through the line and final frame. Check opening framing, skin, pronunciation, extra dialogue and lip sync on the revised take.",
+      "statusReason": "The visual framing fits at 0, 0.5 and 1 second. At 3.5 and 9.88 seconds the bead shows a visibly thicker pale outer border than in the reference and opening. The same ear and one visible bead are preserved.",
       "instagramCaption": {
         "status": "draft",
         "postUrl": null
-      }
+      },
+      "captionDraft": "ねえ、耳元の青に気づいた？ 💙\n\n大阪・天王寺で待ち合わせ。\n淡いラベンダーの服に、小さなルリ色のガラスをひと粒。\n\n藤村トンボ玉工房｜トンボ玉ピアス ルリ色\nあなたなら、ラベンダーと白、どっちの服に合わせる？\n\nMeet me in Tennoji, Osaka. A tiny bead of deep blue glass adds a touch of color to this lavender look, inspired by Fujimura Tombodama Workshop’s ruri-blue earrings.\nWould you pair it with lavender or white?\n\n※映像はAIで制作した着用イメージです。\nAI-generated styling video.\n\n#SORA旅先で待ち合わせ #大阪 #天王寺 #とんぼ玉 #JapaneseJewelry"
     },
     {
       "id": "osaka-fujimura-tombodama-silver-brooch",
@@ -1091,6 +1092,10 @@
     {
       "date": "2026-11-30",
       "summary": "Matched the supplied Osaka episode 1 clip to the Fujimura ruri-blue earring reference, checked sampled framing and saved a bilingual Instagram caption draft."
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Saved the Osaka episode 1 TikTok caption and flagged a thicker pale border around the ruri-blue bead at 3.5 and 9.88 seconds in the attachment. The opening framing fits; the take needs jewelry continuity revision."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",

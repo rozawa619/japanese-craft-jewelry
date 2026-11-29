@@ -1,6 +1,6 @@
 # SORA 大阪編 第1話｜藤村トンボ玉工房 トンボ玉ピアス ルリ色
 
-2026-11-28（JST）。大阪・天王寺の藤村トンボ玉工房。着用原本では、淡いラベンダー色のトップスと低い位置にまとめた髪に、画面右の耳元の小さなルリ色のとんぼ玉が一つ見える。添付の冒頭は顔とピアスが収まり、制作状況は `generated_unreviewed`。
+2026-11-28（JST）。大阪・天王寺の藤村トンボ玉工房。着用原本では、淡いラベンダー色のトップスと低い位置にまとめた髪に、画面右の耳元の小さなルリ色のとんぼ玉が一つ見える。添付の冒頭は顔とピアスが収まる。後半でガラス玉の縁の見え方が変わるため、制作状況は `revision_needed`。
 
 - 商品IDは `fujimura-tombodama-ruri-blue-earrings`。女性画像IDは `ai-styling-jp-fujimura-tombodama-ruri-blue-earrings-v44`。元画像は `public/images/styling-jp-fujimura-tombodama-ruri-blue-earrings-v44.webp`（1536×1024）。
 - 確認時のmain `a0520a99706809e42eae735f9406bad7e97025ae` と配信コミット `933685df021fb142d4f2b77c4dd60caf738155e2` で同一のWebP。Git blobは `31784e56efe5277834fb257cf6fa04da33d0d0d9`。 [公開記録](../../deployment-results.json)
@@ -43,6 +43,7 @@ She settles into a soft closed-mouth smile. Quiet room tone. No captions, music 
 - 0・0.5・1秒で両目・口元・ピアス全体が画面内に入り、頭上と左右に余白がある。
 - 2・3.5・5・7・9.5秒でも、同じ耳に丸い瑠璃色のピアスが一つ見える。確認した範囲の頬・口周り・あごに目立つほくろや濃い点は見当たらなかった。
 - 通し再生、発話・発音・追加の台詞・リップシンク、実際のFlow設定と投稿照合は未確認。
+- 拡大で見比べると、3.5秒と9.88秒でガラス玉の周りに原本と冒頭より太い白っぽい縁が見える。玉の位置と見える数は同じ。原本のルリ色の丸玉と縁・金具の見え方を全編で保つよう要修正。
 
 ## Instagramリール紹介文
 
@@ -60,4 +61,26 @@ Inspired by Fujimura Tombodama Workshop’s ruri-blue earrings.
 AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #大阪 #とんぼ玉 #Osaka #JapaneseJewelry
+```
+
+## TikTok紹介文
+
+2026-11-30（JST）下書き。ラベンダー色のトップスと耳元のルリ色を手がかりに作成。実際のセリフと投稿URLは未確認。
+
+```text
+ねえ、耳元の青に気づいた？ 💙
+
+大阪・天王寺で待ち合わせ。
+淡いラベンダーの服に、小さなルリ色のガラスをひと粒。
+
+藤村トンボ玉工房｜トンボ玉ピアス ルリ色
+あなたなら、ラベンダーと白、どっちの服に合わせる？
+
+Meet me in Tennoji, Osaka. A tiny bead of deep blue glass adds a touch of color to this lavender look, inspired by Fujimura Tombodama Workshop’s ruri-blue earrings.
+Would you pair it with lavender or white?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #大阪 #天王寺 #とんぼ玉 #JapaneseJewelry
 ```
