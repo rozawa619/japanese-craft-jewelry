@@ -1,6 +1,6 @@
 # SORA 大阪編 第3話｜プレミアムパール 泉州の貝パール エターナルハーモニー ネックレス
 
-2026-11-29（JST）。大阪・泉州の貝パールを使ったネックレス。着用原本では、落ち着いた緑色のトップスに、白いパールが間隔を空けて並ぶ金色の細いチェーンが見える。制作状況は `prompt_ready`。
+2026-11-29（JST）。大阪・泉州の貝パールを使ったネックレス。着用原本では、落ち着いた緑色のトップスに、白いパールが間隔を空けて並ぶ金色の細いチェーンが見える。添付の確認フレームでは顔とネックレスが収まり、制作状況は `generated_unreviewed`。
 
 - 商品IDは `premium-pearl-senshu-eternal-harmony-station-necklace`。女性画像IDは `ai-styling-jp-premium-pearl-senshu-eternal-harmony-station-necklace-v37`。元画像は `public/images/styling-jp-premium-pearl-senshu-eternal-harmony-station-necklace-v37.webp`（1536×1024）。
 - 確認時のmain `51995a94c81cd8d5f57b7f2b519e367f41fe6bb9` と配信コミット `933685df021fb142d4f2b77c4dd60caf738155e2` で同一のWebP。Git blobは `6ed5b085581ee59b815bcf0d76dc54d57ed6aa32`。 [公開記録](../../deployment-results.json)
@@ -35,3 +35,28 @@ She settles into a gentle closed-mouth smile. Quiet room tone. No captions, musi
 - 0秒・0.5秒・1秒の頭上、両目、口元、見えている左右のチェーンと最下部のパールの下に余白があるか確認する。
 - 発話中と後半も、ネックレスが一連のまま、見えるパールの数、形と間隔、チェーンの位置が原本と一致するか確認する。頬・口元・あごのほくろや単独の濃い点の有無も見る。
 - 発音・追加のセリフ・口の動きを確認し、検品と投稿の照合状況を台帳に反映する。
+
+## 添付動画の画角確認
+
+2026-11-30（JST）。10秒の添付（512×910、30fps）を着用原本と照合した。落ち着いた緑色のトップスと、金色の細いチェーンに白い貝パールを配したネックレスが一致する。
+
+- 0・0.5・1・2・3.5・5・7・9.7秒で、顔とネックレスの見える左右から最下部の粒までが画面内に収まる。頭上にも余白がある。
+- 通し再生、粒数と配置の全編比較、台詞・発音・リップシンク、実際のFlow設定と公開は未確認。
+
+## Instagramリール紹介文
+
+2026-11-30（JST）。投稿用下書き。
+
+```text
+Meet me in Senshu, Osaka 🤍
+White shell pearls on a fine gold-tone chain, paired with a sage-green top.
+Inspired by PREMIUM PEARL’s Eternal Harmony necklace.
+
+大阪・泉州で待ち合わせ。
+セージグリーンの服に、白い貝パールをひと粒ずつ配したネックレス。細い金色のチェーンが、粒の間からのぞきます。
+プレミアムパールの「エターナルハーモニー ステーションネックレス」をモチーフにしました。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #大阪 #貝パール #Osaka #JapaneseJewelry
+```

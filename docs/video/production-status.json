@@ -7,7 +7,7 @@
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
   "currentEpisodeId": "osaka-premium-pearl-senshu-eternal-harmony-station-necklace",
-  "nextAction": "Generate Osaka episode 3 from the unchanged site WebP as the sole Ingredient. Review headroom, both eyes, the whole mouth and both sides of the necklace down to the lowest pearl at 0, 0.5 and 1 second. Compare pearl count, spacing and skin during and after the line and verify pronunciation, extra dialogue and lip sync.",
+  "nextAction": "Review full playback for pearl count and spacing, Japanese speech and lip sync. Match publication if a post URL becomes available.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -760,18 +760,23 @@
       "productIds": [
         "premium-pearl-senshu-eternal-harmony-station-necklace"
       ],
-      "status": "prompt_ready",
-      "summary": "Prepared Osaka episode 3 for the Premium Pearl Eternal Harmony Senshu shell-pearl station necklace. The source fits the face and visible necklace in a central crop; prompt v1 adds room above the hair and below the lowest pearl.",
+      "status": "generated_unreviewed",
+      "summary": "Matched the supplied Osaka episode 3 take to the PREMIUM PEARL Eternal Harmony shell-pearl necklace. The face and visible necklace fit the sampled frames. The bilingual Instagram caption draft is saved.",
       "femaleImageAssetId": "ai-styling-jp-premium-pearl-senshu-eternal-harmony-station-necklace-v37",
       "femaleImagePath": "public/images/styling-jp-premium-pearl-senshu-eternal-harmony-station-necklace-v37.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/osaka-premium-pearl-senshu-eternal-harmony-station-necklace.md",
-      "startFrameStatus": "The central 576×1024 window at x=480 fits both eyes, the whole mouth and the visible necklace on both sides down to the lowest pearl. A small right shift to x=510 still fits them and does not add headroom because the original meets the upper edge. Use a slightly wider chest-up portrait in Ingredients with clearance above the hair and below the necklace. Actual Flow start preview is unverified.",
+      "startFrameStatus": "The face and the visible necklace on both sides down to the lowest pearl fit at 0, 0.5 and 1 second, with headroom. Actual Flow settings remain unverified.",
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "Current main and deployed v0.31.0 contain the identical original WebP (Git blob 6ed5b085581ee59b815bcf0d76dc54d57ed6aa32). Product ID, asset ID and path were compared against the production ledger, TikTok registry and Kyoto plan. Visually compared the Osaka Fujimura brooch and Chiba Tomigin pendant portraits. No duplicate was found. The file history shows the v37 source first added in the Top10 expansion. The current TikTok profile grid remains unverified.",
-      "nextAction": "Generate Osaka episode 3 from the unchanged site WebP as the sole Ingredient. Review headroom, both eyes, the whole mouth and both sides of the necklace down to the lowest pearl at 0, 0.5 and 1 second. Compare pearl count, spacing and skin during and after the line and verify pronunciation, extra dialogue and lip sync."
+      "verification": "Current main and deployed v0.31.0 contain the identical original WebP (Git blob 6ed5b085581ee59b815bcf0d76dc54d57ed6aa32). Product ID, asset ID and path were compared against the production ledger, TikTok registry and Kyoto plan. Visually compared the Osaka Fujimura brooch and Chiba Tomigin pendant portraits. No duplicate was found. The file history shows the v37 source first added in the Top10 expansion. The current TikTok profile grid remains unverified. Matched the supplied 10-second, 512×910 clip to the original. At 0, 0.5, 1, 2, 3.5, 5, 7 and 9.7 seconds, the face and visible necklace down to the lowest pearl fit. Full playback, pearl continuity, Japanese speech, lip sync, Flow settings and publication remain unverified.",
+      "nextAction": "Review full playback for pearl count and spacing, Japanese speech and lip sync. Match publication if a post URL becomes available.",
+      "statusReason": "Face and visible necklace down to the lowest pearl fit in sampled frames. Full playback and audio are pending.",
+      "instagramCaption": {
+        "status": "draft",
+        "postUrl": null
+      }
     },
     {
       "id": "kanagawa-compilation",
@@ -1146,6 +1151,10 @@
     {
       "date": "2026-11-30",
       "summary": "Saved the Osaka episode 2 TikTok caption draft. Confirmed the face and brooch fit the sampled opening and later frames; speech and publication remain unverified."
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Matched the Osaka episode 3 shell-pearl necklace clip and saved the bilingual Instagram caption draft."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
