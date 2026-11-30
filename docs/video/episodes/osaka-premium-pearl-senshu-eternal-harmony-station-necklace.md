@@ -41,6 +41,7 @@ She settles into a gentle closed-mouth smile. Quiet room tone. No captions, musi
 2026-11-30（JST）。10秒の添付（512×910、30fps）を着用原本と照合した。落ち着いた緑色のトップスと、金色の細いチェーンに白い貝パールを配したネックレスが一致する。
 
 - 0・0.5・1・2・3.5・5・7・9.7秒で、顔とネックレスの見える左右から最下部の粒までが画面内に収まる。頭上にも余白がある。
+- TikTok向けに0秒から9.88秒までの17フレームを確認。0秒・4.5秒・9.88秒の拡大では、左右上部の小粒と一番下の粒を含め、見えているパールの並びが原本と一致した。確認した頬・口元・あごに目立つほくろや単独の濃い点は見当たらなかった。
 - 通し再生、粒数と配置の全編比較、台詞・発音・リップシンク、実際のFlow設定と公開は未確認。
 
 ## Instagramリール紹介文
@@ -59,4 +60,26 @@ Inspired by PREMIUM PEARL’s Eternal Harmony necklace.
 AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #大阪 #貝パール #Osaka #JapaneseJewelry
+```
+
+## TikTok紹介文
+
+2026-11-30（JST）下書き。木漏れ日とセージグリーンの服、大小の白い貝パールの場面をもとに作成。実際のセリフと投稿URLは未確認。
+
+```text
+ねえ、このパール、似合ってる？ 🤍
+
+大阪・泉州で待ち合わせ。
+木漏れ日の中、セージグリーンの胸元に大小の白い貝パール。
+
+プレミアムパール｜エターナルハーモニー ネックレス
+あなたなら、グリーンのブラウスと黒のワンピース、どっちに合わせる？
+
+Meet me in Senshu, Osaka. White shell pearls catch the light against a sage-green blouse in this look inspired by PREMIUM PEARL’s Eternal Harmony necklace.
+Would you pair it with a green blouse or a black dress?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #大阪 #泉州 #貝パール #JapaneseJewelry
 ```
