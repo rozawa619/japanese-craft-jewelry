@@ -41,6 +41,7 @@ She settles into a gentle closed-mouth smile. Quiet room tone. No captions, musi
 2026-11-30（JST）。10秒の動画（512×910、30fps）を着用原本と照合。青灰色のジャケットと白いトップス、画面右の襟の青緑のガラスに淡い花と銀色の縁が見える。
 
 - 0・0.5・1・2・3.5・5・7・9.7秒で、顔とブローチ全体が同じ画面内に収まり、ブローチは同じ襟に一つ見える。
+- TikTok向けに0秒から9.88秒までの16フレームを原本と見比べた。確認した場面では青緑のガラス、淡い花模様、銀色の縁が同じ襟の一つのブローチに見える。頬・口元・あごに目立つほくろや単独の濃い点は見当たらなかった。
 - 通し再生、台詞・発音・リップシンク、実際のFlow設定と公開は未確認。
 
 ## Instagramリール紹介文
@@ -59,4 +60,26 @@ Inspired by Fujimura Tombodama Workshop’s silver brooch.
 AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #大阪 #とんぼ玉 #Osaka #JapaneseJewelry
+```
+
+## TikTok紹介文
+
+2026-11-30（JST）下書き。襟元の青緑のガラスと花模様から始め、商品台帳で確認した帯留めとしての使い方を質問にした。実際のセリフと投稿URLは未確認。
+
+```text
+ねえ、ガラスの中の花、見える？ 🩵
+
+大阪・天王寺で待ち合わせ。
+ジャケットの襟に、淡い花模様が浮かぶ青緑のトンボ玉。
+
+藤村トンボ玉工房｜トンボ玉シルバーブローチ
+あなたなら、ジャケットの襟につける？ それとも帯留めにする？
+
+Meet me in Tennoji, Osaka. A pale flower seems to bloom inside turquoise glass in this look inspired by Fujimura Tombodama Workshop’s silver brooch.
+Would you wear it on a jacket lapel or as an obi ornament?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #大阪 #天王寺 #とんぼ玉 #JapaneseJewelry
 ```
