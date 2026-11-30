@@ -1,12 +1,12 @@
 # SORA｜旅先で待ち合わせ — 動画制作と投稿文の引継ぎ
 
-最終更新 2026-11-27。このページは**動画制作と投稿文の引継ぎ入口**です。サイト制作そのものの引継ぎは [START_HERE](../../START_HERE.md) を参照。別チャット・別AIでも、最初にここを開いて制作ルールと現在位置を確認する。
+最終更新 2026-11-30（JST）。このページは**動画制作と投稿文の引継ぎ入口**です。サイト制作そのものの引継ぎは [START_HERE](../../START_HERE.md) を参照。別チャット・別AIでも、最初にここを開いて制作ルールと現在位置を確認する。
 
 ## 新しいチャット・別のAIで再開する
 
 **まず最新mainの[新チャット完全引継ぎ書](NEW_CHAT_HANDOFF.md)を読む。** [コピペ用の引継ぎ文](NEW_CHAT_HANDOFF.md#6-新しいチャットや別のaiに渡す引継ぎ文)は、新しいチャットや別のAIで共通して使う。
 
-進行中の地域・回は[制作台帳](production-status.json)を参照する。過去の神奈川・京都の商品と画像は引き続き重複照合の対象。 [神奈川の制作記録](kanagawa-coverage-audit-2026-11-22.md) · [京都編の台帳](kyoto-series-plan.json) · [TikTok公開照合台帳](tiktok-publication-registry.json)
+進行中の地域・回は[制作台帳](production-status.json)、シリーズ別の確認事項は[再開メモ](NEW_CHAT_HANDOFF.md#再開メモ)を参照する。過去の各地域の商品と画像も重複照合に含める。 [神奈川の制作記録](kanagawa-coverage-audit-2026-11-22.md) · [京都編の台帳](kyoto-series-plan.json) · [TikTok公開照合台帳](tiktok-publication-registry.json)
 
 2026-11-22からの方針は、**サイト掲載の女性の元画像をそのまま表示する**。元画像の変更・新規生成・Canvaでの開始画像作りはユーザーが明示的に依頼した場合に限る。進行中の回は `production-status.json.currentEpisodeId` を参照する。TikTokの確認済み投稿は公開照合台帳を参照する。
 
@@ -21,8 +21,8 @@
 ## TikTok公開実績と重複防止
 
 - 公開アカウント：[TikTok @ayanosesora](https://www.tiktok.com/@ayanosesora)
-- 公開プロフィールの動画10本と7商品の照合結果、神奈川8商品の重複回避リスト、丸山の同一女性画像グループを記録。 [TikTok投稿照合台帳](tiktok-publication-registry.json)
-- 2026-11-22の確認は公開欄のキャプションとサムネイルが対象。公開動画の全編・音声や、確認できた一覧にない投稿は未確認。
+- 旧プロフィール @soracraftdiaryでは、神奈川7商品と京都4商品の公開カードを照合済み。現行 @ayanosesora の個別投稿URLとの照合は未確認。 [TikTok投稿照合台帳](tiktok-publication-registry.json)
+- 照合の根拠は公開欄のキャプションとサムネイル。公開動画の全編と音声は別に確認する。
 - 新作を選ぶ前に、サイトの `catalog.json` / `editorial-images.json` と照合。動画が生成済み/過去に登場した可能性がある商品、同じ女性原本画像の流用は、ユーザー明示指定なしに再提案しない。
 - 実投稿URLが得られたら、**TikTok上の投稿→サイトの商品ID→女性画像ID**を一致させて照合台帳とepisodeを更新する。
 - 台帳の `knownPostLinks` にある確認済みの投稿は、サイトを次に公開するとき `/sora/#video-jewelry` に反映されます。日英と媒体別のプロフィール向けURLは[サイト仕様033](../../specs/033-sora-video-jewelry/spec.md)にあります。
@@ -47,13 +47,13 @@
 
 - `idea`: 候補のみ
 - `prompt_ready`: 開始画像とプロンプトの準備まで
-- `generated_unreviewed`: 動画は生成されたとの報告があるが、完成チェック未確認
+- `generated_unreviewed` は生成記録があり、全編や音声の検品が残る状態
 - `revision_needed`: 修正が必要と確認済み
 - `approved`: 動画を確認して採用
 - `published` はTikTokの公開投稿URLとエピソードの対応を確認した状態。動画全編の品質とInstagramの公開は別途記録する。
 - `unknown`: 以前の会話に言及はあるが成果物・公開を検証できない
 
-**投稿文を作っただけで `approved` / `published` にしない。** 外部リンクや成果物がないときは `unknown` のまま。1本10秒のFlowクリップと、複数クリップをまとめた60秒作品を別成果物として管理する。
+**投稿文を作っただけで `approved` / `published` にしない。** 外部リンクや成果物がないときは `unknown` のまま。1本のFlowクリップと、複数クリップを編集した総集編は別作品として実際の尺を記録する。
 
 ## 更新時チェック
 

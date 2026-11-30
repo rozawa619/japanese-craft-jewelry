@@ -2,7 +2,7 @@
 
 **最終更新 2026-11-30（JST）｜アクセサリー副業プロジェクト**
 
-新しいチャットや別のAIは、このページを最初に開き、**毎回GitHubの最新 `main` を読む**。進行中の回は[制作台帳](production-status.json)の `currentEpisodeId`、使用する指示文はその回の `currentPromptVersion` で確認する。添付やTikTokを閲覧できない場合は該当項目を未確認として扱う。 [コピペ用の引継ぎ文](#6-新しいチャットや別のaiに渡す引継ぎ文)
+新しいチャットや別のAIは、このページを最初に開き、**毎回GitHubの最新 `main` を読む**。進行中の回と次の作業は[制作台帳](production-status.json)の `currentEpisodeId` と `nextAction` で確認する。回ごとの記録は `episodePath`、現行指示文は `currentPromptVersion` を参照する。添付やTikTokを閲覧できない場合は該当項目を未確認として扱う。 [コピペ用の引継ぎ文](#6-新しいチャットや別のaiに渡す引継ぎ文)
 
 ## 0. 初めに開くURL（動画とサイトは別ワークフロー）
 
@@ -12,29 +12,42 @@
 - **[動画SDD](spec.md)** と **[Flow共通テンプレート](flow-template.md)**
 - **動画制作進捗**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/production-status.json
 - **TikTok公開照合と重複防止**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/tiktok-publication-registry.json
-- **京都編の7商品と制作順**。 [京都編の台帳](kyoto-series-plan.json)
+- **京都編の7商品と制作順**。 [京都編の候補表](kyoto-series-plan.json)
+- **Instagram公開先**は [@soracraftdiary](https://www.instagram.com/soracraftdiary/)。紹介文は[Instagramリール紹介文テンプレート](instagram-caption-template.md)を参照。
 - **全体サイト作業の入口**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/START_HERE.md
 - **サイト側のAI向け規則**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/AGENTS.md
 - **日本語公開サイト**：https://rozawa619.github.io/japanese-craft-jewelry/ja/
 - **英語公開サイト**：https://rozawa619.github.io/japanese-craft-jewelry/en/
 - **現在のTikTok公開先**は [@ayanosesora](https://www.tiktok.com/@ayanosesora)。投稿ごとの照合状況は[TikTok公開台帳](tiktok-publication-registry.json)を参照。
-- **Instagram公開先**は [@soracraftdiary](https://www.instagram.com/soracraftdiary/)。紹介文は[Instagramリール紹介文テンプレート](instagram-caption-template.md)を参照。
 - **京都府の公開ページ**。 [日本語サイト](https://rozawa619.github.io/japanese-craft-jewelry/ja/places/kyoto/)
 
-### 2026年11月30日（JST）の再開地点
+### 再開メモ
 
-- 制作台帳の進行中は[大阪編第3話・泉州の貝パールネックレス](episodes/osaka-premium-pearl-senshu-eternal-harmony-station-necklace.md)。顔とネックレスは確認フレームに収まる。日英のInstagram・TikTok紹介文は下書き済み。全編での粒の数と配置、台詞・発音・追加発話・リップシンクの確認が残る。大阪編第4話は未選定。
-- [大阪編第1話・ルリ色ピアス](episodes/osaka-fujimura-tombodama-ruri-blue-earrings.md)は後半でガラス玉の淡い縁が太くなるため要修正。[第2話・トンボ玉シルバーブローチ](episodes/osaka-fujimura-tombodama-silver-brooch.md)は抜粋の画角確認済みで、通し再生・音声確認待ち。両話とも日英の紹介文は下書き済み。
-- 千葉編は第1〜7話の日英紹介文が下書き済み。[第4話](episodes/chiba-arcos-cosmic-spiral-pendant.md)は顔・首紐の右端、[第7話](episodes/chiba-sghr-lolly-wine-red-glass-ring-13.md)は発話中の手の親指側が見切れるため要修正。第5話は再生成で冒頭の見切れが改善。
-- [神奈川編総集編](episodes/kanagawa-compilation.md)は鎌倉と箱根の約1分50秒、11の場面をまとめた動画。日英の紹介文は下書き済み。冒頭0秒・0.5秒でブレスレットが見切れ、1秒で両手首にブレスレットが出るため要修正。
-- この時点の制作台帳ではInstagramの下書きが29件。公開リールURLは照合待ち。TikTokは過去の公開照合と現行プロフィールの個別URL確認を[TikTok公開台帳](tiktok-publication-registry.json)で確認する。
+**2026-11-30（JST）に確認。** 制作台帳の進行中は大阪編第3話「泉州の貝パール エターナルハーモニー ネックレス」。現在の指示文は `v1-ready`。次の新作は `nextPlannedEpisodeId` が空欄で、商品は未選定。
+
+| 大阪編 | 制作状況 |
+| --- | --- |
+| [第1話 藤村トンボ玉工房 ルリ色ピアス](episodes/osaka-fujimura-tombodama-ruri-blue-earrings.md) | **要修正**。冒頭の顔とピアスは収まる。3.5秒と9.88秒で丸玉の白っぽい縁が原本より太く見える。 |
+| [第2話 藤村トンボ玉工房 シルバーブローチ](episodes/osaka-fujimura-tombodama-silver-brooch.md) | 生成済み。冒頭と後半の抜粋で顔とブローチ全体を確認。全編と音声は確認前。 |
+| [第3話 プレミアムパール エターナルハーモニー](episodes/osaka-premium-pearl-senshu-eternal-harmony-station-necklace.md) | 生成済み。冒頭0秒・0.5秒・1秒で顔と左右のチェーン、最下部のパールが収まる。次は全編のパールの数・間隔、セリフ・発音・追加発話と口の動きを確認する。 |
+
+大阪第1〜3話のTikTok・Instagram紹介文は各話に下書き済み。大阪の掲載7商品のうち、制作台帳・公開台帳・京都候補表で未使用と照合できたのは、泉州の貝パールのスタッド耳飾りとスウィング耳飾り、山月工房の彩り和泉蜻蛉玉のピアスとネックレス。新作依頼時は最新の掲載状況と縦画角を確認して1件を選ぶ。
+
+- **千葉編**は掲載7商品すべてに生成記録と日英の投稿文下書きがある。第4話は顔と首紐が右端で見切れ、第7話は約2.73秒で親指の一部が右端で見切れるため要修正。第5話はv2の再生成で冒頭の見切れが改善。第1〜3・5・6話は生成済みで全編確認前。 [制作台帳](production-status.json)
+- **東京編**は10話すべてに生成記録とTikTok紹介文の下書きがある。第1・3・6〜8話は要修正、第2・4・5・9・10話は全編確認前。第10話の追加発話「いい色かな？」は自動文字起こしで検出した記録で、発音と口の動きは未確認。 [第10話の制作記録](episodes/tokyo-sirisiri-page-blue-enamel-pierced-earrings.md)
+- **京都編**は旧プロフィールで第1〜4話を照合済み。第5話は再生成で冒頭が改善、第6話は青い組紐の右端の見切れで要修正、第7話は生成済み。 [京都編](#4-京都府シリーズ)
+- **神奈川総集編**の1分50.1秒版は添付の抜粋で照合済み。冒頭のブレスレットに見切れと両手首への重複があり、要修正。日英のTikTok・Instagram紹介文は下書き済み。 [総集編の制作記録](episodes/kanagawa-compilation.md)
+
+現行のTikTok [@ayanosesora](https://www.tiktok.com/@ayanosesora) は個別の投稿URLと各話の照合待ち。神奈川・京都の確認済み記録は旧プロフィールでの公開カード照合に基づく。 [TikTok公開台帳](tiktok-publication-registry.json)
+
+Instagram紹介文は制作台帳に29件の下書きがある。各話の `instagramCaption` で下書きとリールの公開URLを確認する。掲載時点でリールの個別URLは照合待ち。 [制作台帳](production-status.json)
 
 ### 今後の全動画に共通する基準
 
 1. **商品を選ぶ前に、原本の縦の収まりを見る。** 未使用候補の原本で9:16相当の中央範囲を確認し、両目・口元・装身具全体に余白がある画像を優先する。人物が片側に寄る場合は、人物側に枠を寄せた画角も確かめ、収まりをepisodeに記録する。
-2. **Flowの開始プレビューを確認してからモードを選ぶ。** 実際の縦9:16プレビューに必要な範囲が収まればFrames。見切れが残るときや実プレビューを確認できないときは、同じサイト原本1枚をIngredientsに指定する。プロンプトで顔と装身具を0秒から同時に入れ、全編で画角を固定する。
-3. **自然な肌のキメを保ち、ほくろや濃い点が見えない状態を指示する。** 頬・口元まわり・あごのほくろや単独の濃い点の有無を元画像と見比べる。顔立ち・髪・服・装身具は原本を基準にする。
-4. **生成後の0秒・0.5秒・1秒と顔がよく見える後半を検品する。** 冒頭で両目・口元・装身具に見切れがある場合や、ほくろ・濃い点が見える場合は `revision_needed` として記録する。添付を確認できない場合は該当検査を未確認とし、次の作業を制作台帳とepisodeに残す。
+2. **Flowの開始プレビューを確認してからモードを選ぶ。** 実際の縦9:16プレビューに必要な範囲が収まればFrames。見切れが残るときや実プレビューを確認できないときは、同じサイト原本1枚をIngredientsに指定する。プロンプトで両目・口元・装身具全体を0秒から余白付きで収め、手元が主役なら着用側の指先まで入れる。全編で画角を固定する。
+3. **自然な肌のキメを保ち、ほくろや濃い点が見えない状態を指示する。** 頬・口元まわり・あごのほくろや単独の濃い点の有無を元画像と見比べる。顔立ち・髪・服・装身具を原本に合わせ、柔らかな光と自然な微笑みで可愛らしく上品に見せる。
+4. **生成後の0秒・0.5秒・1秒、発話中、後半を検品する。** 両目・口元・装身具や必要な手元の見切れ、ほくろや単独の濃い点、装身具の形・位置・見える数の変化があれば `revision_needed` として記録する。添付を確認できない場合は該当検査を未確認とし、次の作業を制作台帳と各話の記録に残す。
 
 詳細は最新版の[動画SDD](spec.md#冒頭の見切れを防ぐ手順)と[Flow共通テンプレート](flow-template.md)を参照。東京編第2話の[実例と再生成指示](episodes/tokyo-rinzen-leaf-glass-pendant.md)に、元画像の中央切り出しと頬の黒点を確認した経緯を保存している。
 
@@ -49,14 +62,14 @@
 
 ## 2. 新動画の標準ワークフロー（重要な最新ユーザー指示）
 
-1. ユーザーが「次の動画」「次の女性」と言ったら、**必ず最新GitHubで公開商品IDとその商品の女性画像原本を確認**する。
+1. ユーザーが「次の動画」「次の女性」と言ったら、最新の [商品台帳](../../src/data/catalog.json) と [女性画像台帳](../../src/data/editorial-images.json) を照合して**未使用商品を1件選ぶ**。ユーザーがFlowで生成するため、着用原本・商品ページ・元画像の直接URL・コピペ用の指示文を1本分提示する。公開サイトの変更はサイト制作の依頼を受けたときに行う。
 2. **新しい開始画像は作らない。** サイトの女性画像（public/images 配下の元WebP）を**そのまま画面に表示**し、画像の直接URLとサイト商品ページURLを渡す。画像編集、若返り、服の色変更、Canva、縦9:16の追加クロップはユーザーが明示的に依頼した場合のみ。過去には画像を再生成すると別人化、ブラウスの色やブレスレットの数が変わった。ユーザーはこの試行錯誤を繰り返したくない。
 3. **重複チェックを先に行う。** TikTok投稿照合台帳、制作台帳、過去エピソードを読み、**商品IDと女性元画像の assetId/path を両方確認**する。制作済み/投稿済み/投稿疑い/予約済みのいずれかと重なれば、ユーザーの再制作指示がない限り候補から外す。顔が同じに見える別ファイルも手で見比べる。
 4. [今後の全動画に共通する基準](#今後の全動画に共通する基準)を適用する。Google Flowは縦9:16、10秒を選べる場合は10秒。1ショットの一人称デート視点で手の動きを抑え、装身具の左右と数を保つ。
 5. **音声**：若い成人日本人女性の自然な標準日本語、短文で正しい抑揚。誤読しやすい外来語は避け、ひらがな中心のセリフ1行。過去の「ブレスレット」が「ブレスレ」になる問題があった。読みの英訳/ローマ字を大量に同じ生成プロンプトへ書かない。改善しない場合は映像無音＋後付け日本語音声（別途口パク要調整）。
 6. **Flow生成時に字幕・ロゴ・BGMを入れない**。字幕、説明文、音楽、URL誘導は後編集。完成動画が来たらその実ファイルを確認し、商品・女性との一致、装身具の重複、音声を可能な範囲で検査する。
-7. TikTok投稿文は動画とサイトの商品情報に基づき「問いかけ → 地域/アクセサリー → 視聴者への質問 → AI生成注記 → 少数タグ」。Instagram用は docs/video/instagram-caption-template.md の日英の構成を優先し、episodeへ全文保存。
-8. 各作業後に**同一チャットのうちに** GitHub の docs/video/production-status.json、当該 episode（必要時はTikTok公開照合台帳）を更新。動画生成・完成・公開の区別を守る。投稿URLを実確認するまで published としない。
+7. TikTokは添付を該当話の原本と照合し、セリフや場面から始まる日英の本文に、地域・商品・視聴者への質問・AI生成注記・5個前後のタグを入れる。Instagramは[共通テンプレート](instagram-caption-template.md)に沿い、各話の「Instagramリール紹介文」に全文、制作台帳の `instagramCaption` に下書きと公開URLの確認状況を記録する。
+8. 作業後は同じチャットのうちにGitHubの[制作台帳](production-status.json)と各話の制作記録を更新する。生成済み、全編確認前、要修正、公開照合済みを区別する。投稿を確認した場合は実投稿URLと商品・動画の対応を[TikTok公開台帳](tiktok-publication-registry.json)へ記録する。
 
 ### Flowの過去の失敗と改善
 
@@ -74,14 +87,15 @@
 - 丸山の「寄木イヤリング C」と「寄木ピアス C」は **同じ女性画像**。「イヤリング D」と「ピアス D」も **同じ女性画像**。とくに D はFlow指示文だけ準備済みで、実動画・TikTok投稿を確認していない。
 - 2026-11-22は当時の公開プロフィール（@soracraftdiary）で動画10本を確認し、キャプションとサムネイルを7商品に照合。以前共有された動画は浜松屋の寄木ペンダントを紹介する芦ノ湖のカフェ編。公開動画の全編・音声と、箱根60秒総集編の完成・公開は未確認。 [TikTok公開台帳](tiktok-publication-registry.json)
 - 以前ユーザーがTikTok/Instagram用に10秒動画を多数アップロードして投稿文を依頼。**チャット添付のMP4が次チャットへ移るとは限らない**。GitHubの記録はクリップの存在と検査内容を伝えるが、MP4本体や実投稿の完全コピーではない。未確認を「完了」にしない。
-- 制作・出版の状態（source of truth）は docs/video/production-status.json の各エピソードと docs/video/tiktok-publication-registry.json。
+- 箱根60秒総集編の計画と、鎌倉・箱根の11場面をまとめた1分50.1秒の神奈川総集編は、それぞれの制作記録を参照する。 [神奈川総集編](episodes/kanagawa-compilation.md)
+- 制作状況は[各話の制作台帳](production-status.json)、公開照合は[TikTok公開台帳](tiktok-publication-registry.json)で確認する。
 
 ## 4. 京都府シリーズ
 
 - 京都編の7商品は重複防止の対象。全都道府県の掲載商品は[商品台帳](../../src/data/catalog.json)を確認する。
 - **京都はサイト掲載7商品、対応する女性元画像7点**。進行中の回と着手状況は[制作台帳](production-status.json)を参照する。 [京都編の台帳](kyoto-series-plan.json)
 - 京都商品には工芸の種類が多い。**「七宝文様」の真鍮バングルは七宝焼と断定しない**。オリジナル画像を基準に毎回目視確認。
-- 表は京都編の制作順。最新の生成・公開の情報は[制作台帳](production-status.json)と[TikTok公開台帳](tiktok-publication-registry.json)を照合する。
+- 表は京都編の制作順。候補表の状態欄には初回選定時の記録が残るため、過去の登場作品は制作記録と公開台帳でも確認する。第1〜4話は2026-11-24に旧プロフィールでキャプションとサムネイルを照合した。第5〜7話の公開URLは未確認。
 
 | 仮順 | サイト商品 | 商品ID | URL | 動画 |
 | ---: | --- | --- | --- | --- |
@@ -89,9 +103,9 @@
 | 2 | 中嶋象嵌 ナシ型 桜・ラインドット ペンダント | nakajima-pear-sakura-pendant | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/nakajima-pear-sakura-pendant/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/nakajima-sakura-damascene-pendant-styling-v9.webp) | [制作状況と現行の指示文](episodes/kyoto-nakajima-pear-sakura-pendant.md) |
 | 3 | 錺之 はなびし 銅のピアス | kazarino-hanabishi-copper-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kazarino-hanabishi-copper-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-kazarino-hanabishi-copper-earrings-v23.webp) | TikTok公開カード照合済み |
 | 4 | 染工房正茂 × Sextile 孔雀 友禅イヤリング | somemasa-peacock-clip-on-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/somemasa-peacock-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-somemasa-peacock-clip-on-earrings-v23.webp) | TikTok公開カード照合済み |
-| 5 | こよりみ 玉結び 水引イヤリング | coyorimi-tamamusubi-clip-on-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/coyorimi-tamamusubi-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/coyorimi-tamamusubi-clip-on-earrings-styling-v13.webp) | 生成記録あり。公開URL未確認 |
-| 6 | 昇苑くみひも 正絹 江戸打ち 二重巻きブレスレット 青 | showen-edo-uchi-silk-bracelet | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/showen-edo-uchi-silk-bracelet/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-showen-edo-uchi-silk-bracelet-v23.webp) | 生成記録あり。冒頭の構図は要修正 |
-| 7 | 錺之 七宝文様 真鍮バングル S | kazarino-shippo-pattern-brass-bangle | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kazarino-shippo-pattern-brass-bangle/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/kazarino-shippo-pattern-brass-bangle-styling-v13.webp) | [制作記録](episodes/kyoto-kazarino-shippo-pattern-brass-bangle.md) |
+| 5 | こよりみ 玉結び 水引イヤリング | coyorimi-tamamusubi-clip-on-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/coyorimi-tamamusubi-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/coyorimi-tamamusubi-clip-on-earrings-styling-v13.webp) | 再生成で冒頭の見切れが改善。公開URLは未確認 |
+| 6 | 昇苑くみひも 正絹 江戸打ち 二重巻きブレスレット 青 | showen-edo-uchi-silk-bracelet | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/showen-edo-uchi-silk-bracelet/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-showen-edo-uchi-silk-bracelet-v23.webp) | 青い組紐が右端で見切れるため要修正 |
+| 7 | 錺之 七宝文様 真鍮バングル S | kazarino-shippo-pattern-brass-bangle | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kazarino-shippo-pattern-brass-bangle/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/kazarino-shippo-pattern-brass-bangle-styling-v13.webp) | 生成済み。冒頭の顔とバングルを抜粋で確認。 [制作記録](episodes/kyoto-kazarino-shippo-pattern-brass-bangle.md) |
 
 制作の再開時は[制作台帳](production-status.json)から進行中の回とその制作記録を開く。
 
@@ -107,18 +121,22 @@
 ## 6. 新しいチャットや別のAIに渡す引継ぎ文
 
 ~~~text
-「SORA｜旅先で待ち合わせ」の動画制作とInstagram・TikTok紹介文を引き継いでください。最初に以下のGitHub引継ぎ書を開いてください。
+「SORA｜旅先で待ち合わせ」の動画制作とTikTok・Instagram紹介文を引き継いでください。サイトの着用画像を使い、日本各地の工芸アクセサリーを一人称デート風の短いAI動画で紹介しています。
+
+最初にGitHubの引き継ぎ書を開いてください。
 https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/NEW_CHAT_HANDOFF.md
 
-最新mainのAGENTS.md、動画SDD（docs/video/spec.md）、Flow共通テンプレート（docs/video/flow-template.md）、制作台帳とTikTok公開台帳を読んでください。制作台帳のcurrentEpisodeIdで現在の回を特定し、該当するepisodePathとcurrentPromptVersionから指示文を開いてください。 添付動画と指定がある場合は、その回の記録を優先してください。
+そこから最新mainのAGENTS.md、動画SDD、Flow共通テンプレート、制作台帳、TikTok公開台帳、京都編候補表を確認してください。currentEpisodeId・nextActionで再開地点を、episodePath・currentPromptVersionで各話の現行指示文を確認してください。まず、現在の回・要修正の回・投稿照合の状況・次回候補の有無を短く教えてください。
 
-「インスタ紹介文作って」と言われたら、添付動画の装いと商品を該当episodeに照合し、英語「Meet me in …」、日本語「…で待ち合わせ。」、AI生成の注記、タグ5個を1つのコピー用ブロックにまとめます。紹介文は該当episodeの「Instagramリール紹介文」節に、下書きの管理は制作台帳のinstagramCaptionに残します。Instagram投稿の確認には、実投稿URLと動画・商品の照合が必要です。
+「次の動画作ろう」と言ったら、catalog.json・editorial-images.jsonと制作台帳・公開台帳・候補表で、商品ID、女性画像ID、画像パスを照合してください。過去に差し替えた画像も照合し、未使用商品を1件選びます。原本の縦9:16相当の中央を見て、人物が寄っていれば人物側に移した画角も確認してください。着用原本をそのままチャットに表示し、商品ページ・元画像の直接URL・コピペ用のFlow指示文を出してください。生成は私がFlowで行います。
 
-新作では公開商品ID・女性画像ID・画像パスの重複を照合し、サイト掲載の元画像をそのまま表示して、元画像と商品ページのURLを添えてください。提案前に元画像で9:16相当の縦の収まりを確認し、両目・口元・装身具全体に余白がある未使用候補を優先します。人物が寄っている場合は、人物側に縦枠を寄せた画角も確認します。
+Flowは縦9:16で、選べる場合は10秒。一人称デート視点の固定構図と、短い自然な日本語を一言。実際の縦開始プレビューで両目・口元・装身具全体が余白付きで収まればFrames、見切れやプレビュー未確認なら同じ原本1枚をIngredientsに使ってください。0秒から必要な余白を取り、手元が主役なら着用側の指先まで収めます。顔・髪・服と装身具の形・位置・見える数を保ち、柔らかな光と自然な微笑みで可愛らしく上品に見せてください。肌のキメを保ち、頬・口元・あごにほくろや単独の濃い点が出ないようにします。字幕とBGMは後編集です。
 
-Flowの実際の縦の開始プレビューに必要な範囲が収まればFramesを使います。見切れが残る場合、または開始プレビューを確認できない場合は、同じ原本1枚をIngredientsに指定します。縦9:16、選べる場合は10秒、冒頭から顔と装身具が収まる一人称デートの固定構図、自然な日本語を一言。元の顔立ち・髪・服・装身具を保ち、頬・口元・あごにほくろや単独の濃い点が見えないよう指定します。
+生成後は0秒・0.5秒・1秒、発話中、後半を原本と見比べて、見切れ・肌・装身具と、発音・追加セリフ・口の動きを確認してください。見切れ、ほくろや濃い点、装身具の形・位置・数の変化があれば要修正として記録します。「TikTok紹介文作って」には、添付動画を該当話に照合し、セリフか場面から始まる日英の本文、地域・商品、質問、AI生成注記、5個前後のタグをコピペ用にまとめてください。
 
-生成後は0秒・0.5秒・1秒の見切れと、顔がよく見える後半のほくろや濃い点を元画像と照合します。どちらかがあれば要修正（revision_needed）です。確認結果と次の作業を対象エピソードと制作台帳に記録し、未確認の生成・検品・SNS公開を区別してください。
+「インスタ紹介文作って」と言われたら、添付動画の装いと商品を該当episodeに照合し、英語「Meet me in …」と日本語「…で待ち合わせ。」、AI生成の注記、タグ5個を1つのコピー用ブロックにまとめます。紹介文は該当episodeの「Instagramリール紹介文」節に、下書きの管理は制作台帳のinstagramCaptionに残します。Instagram投稿の確認には、実投稿URLと動画・商品の照合が必要です。
+
+作業結果はGitHubの該当話と制作台帳に保存します。実ファイルを開けない場合は映像・音声を未確認とし、実投稿URLと商品・動画を照合できた場合に公開確認済みとしてください。
 ~~~
 
 ## 7. 引継ぎの完成判定
@@ -128,4 +146,4 @@ Flowの実際の縦の開始プレビューに必要な範囲が収まればFram
 - 確定事項と未確認事項を混同していないこと
 - サイト原本の9:16の収まりを提案前に確認し、生成後の見切れとほくろ・濃い点の採用基準を適用できること
 
-**限界**：過去ChatGPTの文脈を文字どおり100%複製したり、他のチャットでしか参照できない動画データや閲覧制限されたTikTok投稿まで自動取得したりすることは保証しない。だが、次に制作を開始するための**決定ルール・サイトデータ参照先・既知の進捗・注意点**をGitHubに永続化する。
+過去の添付動画が新しいチャットから開けない場合は、必要な動画を再添付して検品する。制作記録をもとに、確認済みの範囲と未確認事項を引き継ぐ。
