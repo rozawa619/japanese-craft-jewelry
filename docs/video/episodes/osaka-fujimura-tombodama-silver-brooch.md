@@ -1,6 +1,6 @@
 # SORA 大阪編 第2話｜藤村トンボ玉工房 トンボ玉シルバーブローチ
 
-2026-11-28（JST）。大阪・天王寺の藤村トンボ玉工房。サイトの着用原本では、青灰色のジャケットと白いトップスに、画面右の襟に青緑のガラスと銀色の縁のブローチが一つ見える。ガラスの中央には淡い花模様。制作状況は `prompt_ready`。
+2026-11-28（JST）。大阪・天王寺の藤村トンボ玉工房。サイトの着用原本では、青灰色のジャケットと白いトップスに、画面右の襟に青緑のガラスと銀色の縁のブローチが一つ見える。ガラスの中央には淡い花模様。添付の確認フレームでは顔とブローチが収まり、制作状況は `generated_unreviewed`。
 
 - 商品IDは `fujimura-tombodama-silver-brooch`。女性画像IDは `ai-styling-jp-fujimura-tombodama-silver-brooch-v43`。元画像は `public/images/styling-jp-fujimura-tombodama-silver-brooch-v43.webp`（1536×1024）。
 - 確認時のmain `d7d04e9cd1e9d0bef29c3a664e1d77d61771ac8e` と配信コミット `933685df021fb142d4f2b77c4dd60caf738155e2` で同一のWebP。Git blobは `37f5fcb1151dc34cf250beb835ac30b0688a6cbc`。 [公開記録](../../deployment-results.json)
@@ -35,3 +35,28 @@ She settles into a gentle closed-mouth smile. Quiet room tone. No captions, musi
 - 0秒・0.5秒・1秒で両目・口元・ブローチ全体と頭上、顔の両脇、ブローチの下の余白を確認する。
 - 発話中と後半も着用原本と比べ、青緑のガラスと花模様、銀色の縁、ジャケットの同じ襟に一つという条件を確認する。頬・口元・あごのほくろや濃い点の有無も見る。
 - 発音・追加のセリフ・口の動きを確認し、検品結果と投稿の照合状況を制作台帳に記録する。
+
+## 添付動画の画角確認
+
+2026-11-30（JST）。10秒の動画（512×910、30fps）を着用原本と照合。青灰色のジャケットと白いトップス、画面右の襟の青緑のガラスに淡い花と銀色の縁が見える。
+
+- 0・0.5・1・2・3.5・5・7・9.7秒で、顔とブローチ全体が同じ画面内に収まり、ブローチは同じ襟に一つ見える。
+- 通し再生、台詞・発音・リップシンク、実際のFlow設定と公開は未確認。
+
+## Instagramリール紹介文
+
+2026-11-30（JST）。投稿用下書き。
+
+```text
+Meet me in Tennoji, Osaka 🩵
+A tiny flower blooms inside turquoise glass, framed in silver.
+Inspired by Fujimura Tombodama Workshop’s silver brooch.
+
+大阪・天王寺で待ち合わせ。
+ジャケットの襟元で、青緑のガラスに小さな花が咲きます。
+藤村トンボ玉工房の「トンボ玉シルバーブローチ」をモチーフにしました。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #大阪 #とんぼ玉 #Osaka #JapaneseJewelry
+```
