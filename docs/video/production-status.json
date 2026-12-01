@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "osaka-senshu-pearl-stud-earrings",
-  "nextAction": "Review full Osaka episode 4 clip for earring continuity and Japanese speech, pronunciation, extra dialogue and lip sync; reconcile actual TikTok post URL if available. Prior episode 3 full review remains pending.",
+  "currentEpisodeId": "osaka-sangetsu-irodori-tombodama-earrings",
+  "nextAction": "Review the complete Osaka episode 5 clip for glass-bead shape, color, fitting and visibility/continuity; confirm Japanese speech, pronunciation, extra dialogue and lip sync. Reconcile publication only with actual post URL. Earlier pending episode reviews remain open.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -831,6 +831,27 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "osaka-sangetsu-irodori-tombodama-earrings",
+      "place": "Osaka, Japan",
+      "productIds": [
+        "sangetsu-irodori-tombodama-earrings"
+      ],
+      "status": "generated_unreviewed",
+      "summary": "Matched attached Osaka episode 5 clip to Sangetsu Irodori glass-bead earrings; sampled framing and TikTok caption recorded.",
+      "femaleImageAssetId": "ai-styling-jp-sangetsu-irodori-tombodama-earrings-v23",
+      "femaleImagePath": "public/images/styling-jp-sangetsu-irodori-tombodama-earrings-v23.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/osaka-sangetsu-irodori-tombodama-earrings.md",
+      "startFrameStatus": "Sampled opening and later frames show face and visible drops within frame, with headroom; hair partially obscures a drop during head tilt. Actual Flow preview/settings unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-01 JST: Inspected uploaded 38086322_1796089798928886.mp4, 10 seconds, 512×910, 30 fps; audio stream present. Compared 20 sampled frames at 0.5-second intervals and full-size details at 0, 3, 5.33 and 9.87 seconds with the main original WebP (blob 0015c40a6aca45788975e2263bbce828c1b4b0bb). Wavy dark bob, cream blouse and burgundy round glass drops on silver-colored hooks are consistent with the reference styling. The video shows both ears' drops at several points, while only one ear's drop is visible in the oblique reference; exact opposite-ear design and full continuity cannot be established. Both eyes (when open), mouth and visible earrings are within the frame in sampled images, with headroom; hair partially occludes a drop during a head tilt. No conspicuous isolated dark spots noticed in sampled images. Background is an outdoor street; walking itself not established. Audio content, pronunciation, additional speech, lip sync, full playback, actual Flow settings and publication remain unverified. Caption is editorial, not a transcript.",
+      "nextAction": "Review the complete Osaka episode 5 clip for glass-bead shape, color, fitting and visibility/continuity; confirm Japanese speech, pronunciation, extra dialogue and lip sync. Reconcile publication only with actual post URL. Earlier pending episode reviews remain open.",
+      "statusReason": "Generated and sampled; exact opposite-ear design and full continuity, audio and publication unverified.",
+      "captionDraft": "ねえ、今日の耳飾り、どうかな？ ❤️\n\n大阪で待ち合わせ。\n\n街を歩く彼女の耳元で、深紅の小さなガラス玉が揺れる。\n優しい色のブラウスに、さりげない彩りを。\n\n山月工房｜彩り和泉蜻蛉玉ピアス\n\nこんな笑顔で待っていたら、どこに連れていってくれる？\n\nMeet me in Osaka.\nA sweet smile and tiny burgundy glass beads that sway gently with every movement.\n\nInspired by Sangetsu Kobo’s Irodori Izumi glass-bead earrings.\n\nWhere would you take her on a date?\n\n※映像はAIで制作した着用イメージです。\nAI-generated styling video.\n\n#SORA旅先で待ち合わせ #大阪 #和泉蜻蛉玉 #Osaka #JapaneseJewelry"
     }
   ],
   "observedLinks": [
@@ -1201,6 +1222,10 @@
     {
       "date": "2026-12-01",
       "summary": "Saved Osaka episode 4 Instagram caption and reviewed 20 sampled frames of the reattached video; audio, exact earring continuity and post URL remain unverified."
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "Recorded Osaka episode 5 Sangetsu glass-bead earrings, matched uploaded clip and saved TikTok draft; full review and publication pending."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1240,5 +1265,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "osaka-premium-pearl-senshu-eternal-harmony-station-necklace"
+  "previousWorkCurrentEpisodeId": "osaka-senshu-pearl-stud-earrings"
 }
