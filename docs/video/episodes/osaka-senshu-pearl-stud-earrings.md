@@ -1,6 +1,6 @@
 # SORA 大阪編 第4話｜泉州の貝パール スタッド耳飾り
 
-2026-12-01 JST。指示文準備済み。生成・公開は未確認。
+2026-12-01 JST。生成済み・抜粋確認済み。全編・音声・公開は未確認。
 
 - 商品ID: `senshu-pearl-stud-earrings`
 - 画像ID: `ai-senshu-white-pearl-stud-styling-v9`
@@ -33,3 +33,33 @@ She finishes with a gentle smile. Quiet ambience. No captions, logo, music or ex
 ## 生成後
 
 0、0.5、1秒、発話中、後半の顔・耳飾り・肌・発音・口の動きを確認。公開は実投稿URL照合後に記録する。
+
+## 添付動画確認（2026-12-01）
+
+2026-12-01 JST: Inspected attached 158063104_1796089796336143.mp4, 10 s, 512×910, 30 fps, audio stream present. The dusty-pink blouse, low bun and white round studs match episode 4 styling; background has greenery. At 0, 0.5, 1, 2, 3.5, 5, 7 and 9.7 s both eyes, mouth, head and visible earrings fit with margins. No conspicuous isolated dark spots noticed in sampled frames. Unlike the oblique original with one visible stud, the front-facing video shows a stud on each ear; the opposite side was not visible in the source, and exact continuity is not established. Full playback, audio content, pronunciation, extra speech, lip sync, actual Flow settings and publication are unverified. Caption opening is editorial, not a transcript.
+
+## TikTok紹介文
+
+2026-12-01 下書き（冒頭は場面から考えたコピーで、実際のセリフとは未照合）。
+
+```text
+今日は、ふたりでゆっくりお散歩しよ？ 🤍
+
+大阪・泉州で待ち合わせ。
+
+淡いピンクのブラウスに、耳元で優しく輝く白い貝パール。
+シンプルだけど、ちょっと特別な日の装い。
+
+あなたは、こんな上品なアクセサリーが好き？
+
+Meet me in Senshu, Osaka.
+Soft pink, luminous shell pearls, and a gentle smile.
+Inspired by PREMIUM PEARL’s shell-pearl stud earrings.
+
+Would you wear this elegant style on a special date?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #大阪 #貝パール #JapanTravel #JapaneseJewelry
+```
