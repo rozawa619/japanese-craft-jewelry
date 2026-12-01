@@ -63,3 +63,24 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #大阪 #貝パール #JapanTravel #JapaneseJewelry
 ```
+
+2026-12-01 JST Instagram caption review: inspected the reattached 158063104_1796089796336143(1).mp4 (10 s, 512×910, 30 fps, audio stream present). 20 sampled frames at 0.5-second intervals match the pink blouse, low bun, white studs and green background; face and visible earrings remain within frame. Speech and exact opposite-ear continuity remain unverified.
+
+## Instagramリール紹介文
+
+2026-12-01 下書き。公開URL未照合。
+
+```text
+Meet me in Senshu, Osaka. 🤍
+Soft pink, delicate white pearls, and a gentle smile. A little elegance for our date, inspired by Senshu’s shell-pearl earrings.
+
+大阪・泉州で待ち合わせ。
+
+淡いピンクのブラウスに、耳元で優しく輝く白いパール。
+泉州の貝パールをモチーフにした、上品で可愛らしい装い。
+今日はふたりで、のんびりお散歩しよう。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #大阪 #貝パール #Osaka #JapaneseJewelry
+```
