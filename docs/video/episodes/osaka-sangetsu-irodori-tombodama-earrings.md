@@ -64,3 +64,25 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #大阪 #和泉蜻蛉玉 #Osaka #JapaneseJewelry
 ```
+
+2026-12-01 JST Instagram caption review: opened reattached 38086322_1796089798928886(1).mp4 (10 seconds, 512×910, 30 fps, audio stream present). Ten sampled frames at 0, 0.5, 1, 2, 3, 4, 5, 6, 8 and 9.8 s show the wavy dark bob, ivory blouse, burgundy drops and street background consistent with the recorded episode; face and visible drops fit in the frame. Hair partly hides the opposite earring; full continuity, audio and publication remain unverified.
+
+## Instagramリール紹介文
+
+2026-12-01 下書き。公開URL未照合。
+
+```text
+Meet me in Osaka. ❤️
+A gentle smile, a soft ivory blouse, and tiny burgundy glass beads inspired by traditional Izumi craftsmanship.
+
+大阪で待ち合わせ。
+
+優しい笑顔と、耳元で揺れる深紅のガラス玉。
+山月工房の「彩り和泉蜻蛉玉」をモチーフにした、可愛らしく上品な装い。
+
+今日はふたりで、どこへ行こうか？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #大阪 #和泉蜻蛉玉 #Osaka #JapaneseJewelry
+```
