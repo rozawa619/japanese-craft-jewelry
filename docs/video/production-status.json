@@ -7,7 +7,7 @@
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
   "currentEpisodeId": "osaka-senshu-pearl-stud-earrings",
-  "nextAction": "Generate Osaka episode 4 in Flow using the exact original image as Ingredients; inspect opening and later frames for clearance, skin, pearl-stud continuity, speech and lip sync. Episode 3 full review remains pending.",
+  "nextAction": "Review full Osaka episode 4 clip for earring continuity and Japanese speech, pronunciation, extra dialogue and lip sync; reconcile actual TikTok post URL if available. Prior episode 3 full review remains pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -813,19 +813,20 @@
       "productIds": [
         "senshu-pearl-stud-earrings"
       ],
-      "status": "prompt_ready",
-      "summary": "Exact dusty-pink blouse and white pearl stud original selected; Flow prompt prepared.",
+      "status": "generated_unreviewed",
+      "summary": "Matched attached video to Osaka episode 4 white shell-pearl studs; sampled framing reviewed and TikTok caption drafted.",
       "femaleImageAssetId": "ai-senshu-white-pearl-stud-styling-v9",
       "femaleImagePath": "public/images/senshu-white-pearl-stud-styling-v9.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/osaka-senshu-pearl-stud-earrings.md",
-      "startFrameStatus": "Original 1536×1024, subject on right. Center 576×1024 crop (x=480–1056) clips the visible stud and face; a right-shifted window around x=780–1356 includes both eyes, mouth and visible stud, but clips hair/right side and original crown is already at top edge. Use Ingredients and reframe slightly wider with headroom from 0 s. Actual Flow preview unverified.",
+      "startFrameStatus": "At 0, 0.5 and 1 seconds and sampled later frames, face, head and both visible studs fit with margins. Actual Flow settings unverified.",
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "Product is published in main catalog; exact asset ID and path in editorial-images.json. Original WebP fetched and visually inspected (blob 61031273b52f4d4854bbad91375d1a147c890c14). Product ID and image path/asset stem not found in current production ledger, TikTok registry or Kyoto plan. Compared visually with Osaka episode 1; distinct styling image. Current TikTok grid, historical image variants and complete visual identity comparison remain unverified.",
-      "nextAction": "Generate Osaka episode 4 in Flow using the exact original image as Ingredients; inspect opening and later frames for clearance, skin, pearl-stud continuity, speech and lip sync. Episode 3 full review remains pending.",
-      "statusReason": "Prompt and original image prepared; no generated clip or post verified."
+      "verification": "Product is published in main catalog; exact asset ID and path in editorial-images.json. Original WebP fetched and visually inspected (blob 61031273b52f4d4854bbad91375d1a147c890c14). Product ID and image path/asset stem not found in current production ledger, TikTok registry or Kyoto plan. Compared visually with Osaka episode 1; distinct styling image. Current TikTok grid, historical image variants and complete visual identity comparison remain unverified. 2026-12-01 JST: Inspected attached 158063104_1796089796336143.mp4, 10 s, 512×910, 30 fps, audio stream present. The dusty-pink blouse, low bun and white round studs match episode 4 styling; background has greenery. At 0, 0.5, 1, 2, 3.5, 5, 7 and 9.7 s both eyes, mouth, head and visible earrings fit with margins. No conspicuous isolated dark spots noticed in sampled frames. Unlike the oblique original with one visible stud, the front-facing video shows a stud on each ear; the opposite side was not visible in the source, and exact continuity is not established. Full playback, audio content, pronunciation, extra speech, lip sync, actual Flow settings and publication are unverified. Caption opening is editorial, not a transcript.",
+      "nextAction": "Review full Osaka episode 4 clip for earring continuity and Japanese speech, pronunciation, extra dialogue and lip sync; reconcile actual TikTok post URL if available. Prior episode 3 full review remains pending.",
+      "statusReason": "Sampled framing fits; full playback, opposite-ear detail, speech and publication unverified.",
+      "captionDraft": "今日は、ふたりでゆっくりお散歩しよ？ 🤍\n\n大阪・泉州で待ち合わせ。\n\n淡いピンクのブラウスに、耳元で優しく輝く白い貝パール。\nシンプルだけど、ちょっと特別な日の装い。\n\nあなたは、こんな上品なアクセサリーが好き？\n\nMeet me in Senshu, Osaka.\nSoft pink, luminous shell pearls, and a gentle smile.\nInspired by PREMIUM PEARL’s shell-pearl stud earrings.\n\nWould you wear this elegant style on a special date?\n\n※映像はAIで制作した着用イメージです。\nAI-generated styling video.\n\n#SORA旅先で待ち合わせ #大阪 #貝パール #JapanTravel #JapaneseJewelry"
     }
   ],
   "observedLinks": [
@@ -1188,6 +1189,10 @@
     {
       "date": "2026-12-01",
       "summary": "Selected Osaka episode 4 shell-pearl studs and fetched original; recorded right-shifted framing and Ingredients prompt. Prior episode 3 full review remains pending."
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "Reviewed Osaka episode 4 sample frames and saved bilingual TikTok caption; full review and publication pending."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
