@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-toytoy-sirokani-pe-silver-necklace",
-  "nextAction": "Generate Hokkaido episode 1 using the exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, chain, pendant pattern, skin and Japanese speech/lip sync. Osaka full reviews and publication reconciliation remain pending.",
+  "currentEpisodeId": "hokkaido-kitaichi-otaru-canal-sea-glass-earrings",
+  "nextAction": "Generate Hokkaido episode 2 from exact site original in Ingredients (or Frames only if actual vertical preview has adequate margins). Inspect 0, 0.5, 1 s, speech and later frames for face, hook, three bead colors/order/shape, skin, pronunciation and lip sync. Hokkaido episode 1 remains prompt-ready and unverified; earlier reviews remain pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -926,6 +926,26 @@
       "verification": "Published product, original asset ID and path matched against current catalog, editorial image ledger, production ledger, TikTok registry and Kyoto plan. No registered duplicate. Original WebP fetched and visually inspected (blob f47444d80670d3eb240f53022ad9132df80f87a4); compared with Chiba Tomigin and Osaka Eternal Harmony portraits, no obvious duplicate. Current social profile grids, exhaustive previous portrait identity comparison and historical retired image versions remain unverified.",
       "nextAction": "Generate Hokkaido episode 1 using the exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, chain, pendant pattern, skin and Japanese speech/lip sync. Osaka full reviews and publication reconciliation remain pending.",
       "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
+    },
+    {
+      "id": "hokkaido-kitaichi-otaru-canal-sea-glass-earrings",
+      "place": "Otaru, Hokkaido, Japan",
+      "productIds": [
+        "kitaichi-otaru-canal-sea-glass-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Selected Hokkaido episode 2 Kitaichi Canal Lights Sea earrings and prepared original-image Flow prompt after framing inspection.",
+      "femaleImageAssetId": "ai-styling-jp-kitaichi-otaru-canal-sea-glass-earrings-v44",
+      "femaleImagePath": "public/images/styling-jp-kitaichi-otaru-canal-sea-glass-earrings-v44.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-kitaichi-otaru-canal-sea-glass-earrings.md",
+      "startFrameStatus": "Original 1536×1024. Visual estimate: central 576×1024 window x=480–1056 includes both eyes, mouth and complete visible hook and three beads, but crops left hair. A window x≈360–936 includes the head outline, face, visible earring and approximately 130px of headroom; right head margin is modest. Use Ingredients unless actual Flow 9:16 preview confirms sufficient margins; no edited start image. Actual Flow preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "Current catalog confirms published product and Otaru maker; image registry identifies exact original asset and path. Product ID, asset ID and path absent from prior production, TikTok registry and Kyoto plan records. Fetched and visually inspected three candidate originals; selected Kitaichi for framing (blob e1720afc393217a954aa221658a1c112611c3755). Compared previous ToyToy silver necklace and Osaka Fujimura blue earrings visually; no obvious duplicate. Current social profile grids, retired image variants and exhaustive past portrait comparison unverified.",
+      "nextAction": "Generate Hokkaido episode 2 from exact site original in Ingredients (or Frames only if actual vertical preview has adequate margins). Inspect 0, 0.5, 1 s, speech and later frames for face, hook, three bead colors/order/shape, skin, pronunciation and lip sync. Hokkaido episode 1 remains prompt-ready and unverified; earlier reviews remain pending.",
+      "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1324,6 +1344,10 @@
     {
       "date": "2026-12-02",
       "summary": "Started Hokkaido series after Osaka seven-product coverage; selected ToyToy silver pendant and recorded original image, framing and prompt."
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "Selected Hokkaido episode 2 Kitaichi Canal Lights Sea earrings after comparing candidate originals and checking framing. Episode 1 remains prompt-ready."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1363,5 +1387,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "osaka-senshu-pearl-swing-earrings"
+  "previousWorkCurrentEpisodeId": "hokkaido-toytoy-sirokani-pe-silver-necklace"
 }
