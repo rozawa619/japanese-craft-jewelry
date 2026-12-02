@@ -21,6 +21,7 @@ active.push('docs/research/three-per-prefecture-2026-11-24.md','specs/039-three-
 active.push('docs/research/tokyo-craft-jewelry-2026-11-24.md','specs/040-tokyo-craft-jewelry/spec.md','specs/040-tokyo-craft-jewelry/validation.md');
 active.push('specs/041-image-quality-corrections/spec.md','specs/041-image-quality-corrections/validation.md');
 active.push('docs/research/shimane-craft-jewelry-2026-12-02.md','specs/045-shimane-third-pick/spec.md','specs/045-shimane-third-pick/validation.md');
+active.push('docs/research/four-per-prefecture-2026-12-02.md','specs/046-four-per-prefecture/spec.md','specs/046-four-per-prefecture/validation.md');
 const pkg=JSON.parse(await readFile(resolve(root,'package.json'),'utf8'));
 const builtins=new Set(['install','exec','audit','run','help','add','remove','update','list','why']);
 const contentCache=new Map();

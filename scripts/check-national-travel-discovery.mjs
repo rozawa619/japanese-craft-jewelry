@@ -30,7 +30,7 @@ const expectedProduct = (locale,slug) => base+locale+'/objects/'+slug+'/';
 const url = (locale,route='') => origin+base+locale+'/'+route;
 const pathname = (href,current) => new URL(href,current).pathname;
 const evidenceStarts = '2026-11-24';
-const minimumPieces = 3;
+const minimumPieces = 4;
 const report = {checkedAt:new Date().toISOString(), origin, base, prefectures:prefectures.length,
  introducedPrefectures:introduced.length, checkedProductIds:[...new Set(newProducts.map(product=>product.id))],
  viewports:widths, checks:[], failures:[], screenshots:[]};
