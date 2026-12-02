@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "osaka-senshu-pearl-swing-earrings",
-  "nextAction": "Review full Osaka episode 7 for earring fitting, shape, visibility and continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual post URLs. Osaka seven products now have production records; earlier reviews remain pending.",
+  "currentEpisodeId": "hokkaido-toytoy-sirokani-pe-silver-necklace",
+  "nextAction": "Generate Hokkaido episode 1 using the exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, chain, pendant pattern, skin and Japanese speech/lip sync. Osaka full reviews and publication reconciliation remain pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -906,6 +906,26 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "hokkaido-toytoy-sirokani-pe-silver-necklace",
+      "place": "Hokkaido, Japan",
+      "productIds": [
+        "toytoy-sirokani-pe-silver-necklace"
+      ],
+      "status": "prompt_ready",
+      "summary": "Selected Hokkaido episode 1 ToyToy silver pendant, verified site original and prepared Flow prompt.",
+      "femaleImageAssetId": "ai-styling-jp-toytoy-sirokani-pe-silver-necklace-v23",
+      "femaleImagePath": "public/images/styling-jp-toytoy-sirokani-pe-silver-necklace-v23.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-toytoy-sirokani-pe-silver-necklace.md",
+      "startFrameStatus": "Original 1536×1024. Visual inspection of central 576×1024 window (x=480–1056) shows the right face edge and right visible chain run extend beyond it. A window shifted approximately 160px right (x=640–1216) contains both eyes, mouth, visible chain runs and pendant, with approximately 79px below pendant; original crown touches top edge and hair edges may be cropped. Use Ingredients to reframe wider from 0s, not an edited start image. Actual Flow vertical preview remains unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "Published product, original asset ID and path matched against current catalog, editorial image ledger, production ledger, TikTok registry and Kyoto plan. No registered duplicate. Original WebP fetched and visually inspected (blob f47444d80670d3eb240f53022ad9132df80f87a4); compared with Chiba Tomigin and Osaka Eternal Harmony portraits, no obvious duplicate. Current social profile grids, exhaustive previous portrait identity comparison and historical retired image versions remain unverified.",
+      "nextAction": "Generate Hokkaido episode 1 using the exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, chain, pendant pattern, skin and Japanese speech/lip sync. Osaka full reviews and publication reconciliation remain pending.",
+      "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1300,14 +1320,18 @@
     {
       "date": "2026-12-02",
       "summary": "Saved Osaka episode 7 Instagram caption and sampled reattached clip; audio, full continuity and publication unverified."
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "Started Hokkaido series after Osaka seven-product coverage; selected ToyToy silver pendant and recorded original image, framing and prompt."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
   "seriesFocus": {
-    "mode": "osaka-first",
-    "prefectureId": "osaka",
-    "scope": "Prepare the next episode from a published Osaka product and its exact original image. Select any further episode individually after checking the records.",
-    "setAt": "2026-11-28"
+    "mode": "hokkaido-first",
+    "prefectureId": "hokkaido",
+    "scope": "Prepare one episode at a time from published unused Hokkaido products and exact original styling images. Previous Osaka reviews remain open.",
+    "setAt": "2026-12-02"
   },
   "nextPlannedEpisodeId": null,
   "imagePolicyDefault": "Show and use exact original image in src/data/editorial-images.json for site-published product; do not create any variant unless explicitly requested (2026-11-22 user directive).",
@@ -1339,5 +1363,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "osaka-sangetsu-irodori-tombodama-necklace"
+  "previousWorkCurrentEpisodeId": "osaka-senshu-pearl-swing-earrings"
 }
