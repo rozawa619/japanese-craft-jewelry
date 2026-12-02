@@ -1,11 +1,15 @@
 import type {Locale} from './i18n.ts';
 import {reviewedMapEmbedUrl} from './map-embed-url.ts';
 
+// The maker’s own address pin from its Izumo Taisha shop page, reviewed 2026-12-02.
+const ungyokuMapEmbed = 'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3252.3625146285412!2d132.6862367!3d35.3962639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35575c983a0668eb%3A0xf8485dad3ecd8cfd!2z44CSNjk5LTA3MTEg5bO25qC555yM5Ye66Zuy5biC5aSn56S-55S65p2156-J5Y2X77yY77yU77yQ4oiS77yR!5e0!3m2!1sja!2sjp!4v1430121625961';
+
 /** Public Share > Embed URLs reviewed on 2026-11-17. Hamamatsuya uses the
  * maker-published Google embed. No Google map images or reviews are stored.
  * Acquisition and venue choices: docs/research/inline-maps-v14.json.
  * The Hakuza and Kanoa stores use maker-published embeds checked on 2026-11-24. */
 export const reviewedStoreMapEmbeds:Readonly<Record<string,Readonly<Record<Locale,string>>>>={
+  "ungyoku-izumo-taisha": {ja:ungyokuMapEmbed,en:ungyokuMapEmbed},
   "hamamatsuya-hatajuku-main": {
     "ja": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9219.37629412932!2d139.0585010798904!3d35.217881830033974!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019a2f35ae637e7%3A0xfcbb25f508ffef70!2z5rWc5p2-5bGL!5e0!3m2!1sja!2sjp!4v1538099601467",
     "en": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9219.37629412932!2d139.0585010798904!3d35.217881830033974!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019a2f35ae637e7%3A0xfcbb25f508ffef70!2z5rWc5p2-5bGL!5e0!3m2!1sja!2sjp!4v1538099601467"
