@@ -9,15 +9,15 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.32.0**、アプリSHA `53cf8f7e53e4fe01f4d8e67d946ee69aa52682af`。2026-12-02 14:44 JSTに配信完了。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.33.0**、アプリSHA `16373e900b427b77722606c9d6482d0ee9447c5f`。2026-12-02 15:27 JSTに配信完了。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
-| 内容 | 公開190／登録197商品。47都道府県が各3点以上。Top10は全県7点以上、島根は3点。公開に紐づく技法115／全117件、出典835件、83店舗。店舗案内付き128商品 |
-| 画像 | AI画像378枚（着用188・商品単体190）。人物は架空の日本人成人女性 |
+| 内容 | 公開227／登録234商品。47都道府県すべてが各4点以上になりました。Top10の各県は7点以上。店舗案内付き165商品 |
+| 画像 | AI画像452枚（着用225・商品単体227）。人物は架空の日本人成人女性 |
 | AI画像の確認案内 | v0.22.1で日英の商品詳細と着用AI画像付きのカードに表示。実物の色・模様・形・金具は販売元の商品情報へ案内する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 販売元の選択名と販売単位 | v0.22.2で10商品の日英購入導線に選択名・カタログ掲載名を表示。凛然 星華 琥珀の国内・海外価格に1組の販売単位を表示。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | 動画で紹介した商品 | v0.23.1の日英 `/sora/` で、公開14投稿に対応する京都4・神奈川7商品へ案内。神奈川7商品の購入案内を公式情報と再照合。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 全国掲載と旅先検索 | v0.24.0から47都道府県・88商品。注文受付を確認した19県の19商品を追加し、日英で地方・県・訪問エリアから商品に案内。v0.24.1でスマートフォンの初期画面に検索への通常リンクを追加し、選択後の商品プレビューのリンクの高さを44px以上に修正。 [仕様035](../specs/035-national-travel-discovery/spec.md) · [一次情報](research/national-listings-2026-11-24.md) |
-| 直近の産地別商品追加 | 島根に雲玉の勾玉ピアスを追加。出雲大社店の案内と地図を掲載。 [仕様045](../specs/045-shimane-third-pick/spec.md) · [一次情報](research/shimane-craft-jewelry-2026-12-02.md) |
+| 直近の産地別商品追加 | 掲載3点の県に37点を追加。 [仕様046](../specs/046-four-per-prefecture/spec.md) · [一次情報](research/four-per-prefecture-2026-12-02.md) |
 | 完了した023の変更 | 22人物を新生成・採用・公開、既存36人物と単体60を保持。新22枚は25〜30歳、かわいい系11/綺麗な系統11 |
 | 退役画像 | 48画像を配信対象から外した。京都の動画原本3枚を既存URLで参照できる |
 | 収益化 | AdSense off、実提携未申請、商品リンクは通常URL。広告resolverとPrivacyの土台は実装済み |
@@ -47,6 +47,8 @@
 - 店舗Mapsは初回明示許可後30日自動表示、オフで全停止。未選択/拒否/期限切れはGoogle通信0。Google帰属・外部fallback・最小Storageを保ちます。地図設定maps-v17と広告Privacy v14/広告CMPは別です。
 
 ## 公開版の検証記録
+
+v0.33.0は2026-12-02 15:27 JSTに公開しました。日英の新商品の詳細、産地一覧、公式通販、訪問案内とスマートフォン幅の表示を確認しました。 [仕様046の検証](../specs/046-four-per-prefecture/validation.md)
 
 v0.32.0は2026-12-02 14:44 JSTに公開しました。日英の島根一覧3点、旅先検索の出雲エリアから商品詳細への遷移、公式購入案内、AI画像、出典と地図の表示設定を確認しました。 [仕様045の検証](../specs/045-shimane-third-pick/validation.md)
 

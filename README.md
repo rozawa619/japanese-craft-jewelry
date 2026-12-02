@@ -24,11 +24,11 @@ SORAのSNSプロフィール用ページから、特集商品と旅先ごとの�
 
 [仕様044](specs/044-top10-seven-craft-jewelry/spec.md)で、観光Top10の10都道府県すべてが各7点以上になりました。大阪1点、福岡・奈良・山梨・北海道・愛知は各2点の計11点を追加しています。 [選定した11点の一次情報](docs/research/top10-seven-craft-jewelry-2026-11-28.md)
 
-まがたまや雲玉の勾玉ピアスを追加し、島根は3点、全国47都道府県で各3点以上（計190点）になりました。観光Top10の都道府県は各7点以上です。 [仕様045](specs/045-shimane-third-pick/spec.md) · [追加商品の一次情報](docs/research/shimane-craft-jewelry-2026-12-02.md)
+掲載3点だった県を優先し、37点を追加しました。47都道府県すべてが各4点以上になりました。全国で227点を紹介しています。観光Top10の都道府県は各7点以上です。 [追加商品の一次情報](docs/research/four-per-prefecture-2026-12-02.md)
 
-公開190／登録197商品、下書き7商品。公開に紐づく技法115／全117件、出典835件。83店舗を登録し、128商品に訪問案内があります。購入根拠は通販180点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ378枚（着用188・商品単体190）。
+公開227／登録234商品、下書き7商品。公開に紐づく技法122／全124件、出典999件。92店舗を登録し、165商品に訪問案内があります。購入根拠は通販217点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ452枚（着用225・商品単体227）。
 
-公開版は **v0.32.0**、アプリSHAは `53cf8f7e53e4fe01f4d8e67d946ee69aa52682af` です。2026-12-02 14:44 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46819186938) · [公開記録](docs/deployment-results.json) · [公開検証](specs/045-shimane-third-pick/validation.md)
+公開版は **v0.33.0**、アプリSHAは `16373e900b427b77722606c9d6482d0ee9447c5f` です。2026-12-02 15:27 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46824580636) · [公開記録](docs/deployment-results.json) · [公開検証](specs/046-four-per-prefecture/validation.md)
 
 AdSenseはoff、実アフィリエイトは未申請/通常リンクです。実ID/CMP/本人情報/契約/商用ホスト等は[運営上の残条件](docs/remaining-task-audit-v17.md)。申請や契約を資料だけで済んだことにしません。
 
