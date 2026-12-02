@@ -6,7 +6,9 @@
 
 ### 最近のサイト変更
 
-公開版は **v0.33.0** です。掲載3点だった県を優先し、37点を追加しました。47都道府県すべてが各4点以上になりました。全国で227点を紹介しています。観光Top10の都道府県は各7点以上です。2026-12-02 15:27 JSTに配信が完了しました。 [仕様046](specs/046-four-per-prefecture/spec.md) · [公開検証](specs/046-four-per-prefecture/validation.md)
+公開版は **v0.34.0** です。掲載4点だった県を優先して111点を追加しました。47都道府県すべてが各7点以上です。全国で338点を紹介しています。2026-12-02 17:51 JSTに配信が完了しました。 [仕様047](specs/047-seven-per-prefecture/spec.md) · [公開検証](specs/047-seven-per-prefecture/validation.md)
+
+v0.33.0では37県に各1点を加え、全国各4点以上、計227点にしました。 [仕様046](specs/046-four-per-prefecture/spec.md)
 
 v0.32.0では島根に雲玉の勾玉ピアスを追加し、島根を3点に戻しました。 [仕様045](specs/045-shimane-third-pick/spec.md)
 
@@ -71,7 +73,7 @@ pnpm dev
 
 ## 画像原本・過去の納品物
 
-[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。原本が必要な画像編集時だけダウンロードしてください。公開中のAI画像452枚（着用225・商品単体227）は`public/images/`にあります。
+[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。原本が必要な画像編集時だけダウンロードしてください。公開中のAI画像674枚（着用336・商品単体338）は`public/images/`にあります。
 
 023の`apply-japanese-model-styling.mjs`は完了済み22枚の移行専用、`check-japanese-model-preservation.mjs`は旧画像を残した当時のcheckout専用です。fresh cloneの起動や通常編集の必須手順にはしません。新しい画像変更は新しい仕様/manifestで記録し、023の固定集合・過去の証拠を書き換えて通しません。
 

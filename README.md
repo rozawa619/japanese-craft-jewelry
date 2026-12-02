@@ -24,11 +24,11 @@ SORAのSNSプロフィール用ページから、特集商品と旅先ごとの�
 
 [仕様044](specs/044-top10-seven-craft-jewelry/spec.md)で、観光Top10の10都道府県すべてが各7点以上になりました。大阪1点、福岡・奈良・山梨・北海道・愛知は各2点の計11点を追加しています。 [選定した11点の一次情報](docs/research/top10-seven-craft-jewelry-2026-11-28.md)
 
-掲載3点だった県を優先し、37点を追加しました。47都道府県すべてが各4点以上になりました。全国で227点を紹介しています。観光Top10の都道府県は各7点以上です。 [追加商品の一次情報](docs/research/four-per-prefecture-2026-12-02.md)
+掲載4点だった県を優先して111点を追加しました。47都道府県すべてが各7点以上です。全国で338点を紹介しています。 [追加商品の一次情報](docs/research/seven-per-prefecture-2026-12-02.md)
 
-公開227／登録234商品、下書き7商品。公開に紐づく技法122／全124件、出典999件。92店舗を登録し、165商品に訪問案内があります。購入根拠は通販217点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ452枚（着用225・商品単体227）。
+公開338／登録345商品、下書き7商品。公開に紐づく技法129／全131件、出典1478件。101店舗を登録し、276商品に訪問案内があります。購入根拠は通販328点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ674枚（着用336・商品単体338）。
 
-公開版は **v0.33.0**、アプリSHAは `16373e900b427b77722606c9d6482d0ee9447c5f` です。2026-12-02 15:27 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46824580636) · [公開記録](docs/deployment-results.json) · [公開検証](specs/046-four-per-prefecture/validation.md)
+公開版は **v0.34.0**、アプリSHAは `f14da7652f7c17eddced022ec1b832d16d0c544b` です。2026-12-02 17:51 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46845039688) · [公開記録](docs/deployment-results.json) · [公開検証](specs/047-seven-per-prefecture/validation.md)
 
 AdSenseはoff、実アフィリエイトは未申請/通常リンクです。実ID/CMP/本人情報/契約/商用ホスト等は[運営上の残条件](docs/remaining-task-audit-v17.md)。申請や契約を資料だけで済んだことにしません。
 

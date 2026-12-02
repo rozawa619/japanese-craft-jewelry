@@ -2,7 +2,7 @@
 
 プログラムを書かない運営者と、引継ぎ先のAIのための手引きです。まず[README](../README.md)で起動し、詳しい判断は[引継ぎ](handoff.md)・[共通原則](constitution.md)・[運用](operations.md)へ戻ってください。
 
-現在の公開件数とバージョンは[引継ぎ台帳](handoff-status.json)で確認できます。県単位で直すときは、`catalog.json` の `prefectureIds` で絞って商品IDを取得し、そのIDで下の表にある正本を検索します。046で追加した商品の購入先・店頭取扱いは[県別の一次情報](research/four-per-prefecture-2026-12-02.md)、生成画像は[着用台帳](image-generation-styling-v46.json)と[単体台帳](image-generation-solo-v46.json)を参照してください。
+現在の公開件数とバージョンは[引継ぎ台帳](handoff-status.json)で確認できます。県単位で直すときは、`catalog.json` の `prefectureIds` で絞って商品IDを取得し、そのIDで下の表にある正本を検索します。047で追加した商品の購入先・店頭取扱いは[県別の一次情報](research/seven-per-prefecture-2026-12-02.md)、生成画像は[着用台帳](image-generation-styling-v47.json)と[単体台帳](image-generation-solo-v47.json)を参照してください。
 
 ## 旧版の記録
 

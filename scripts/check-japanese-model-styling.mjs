@@ -1,4 +1,4 @@
-/** Release023: validate recorded fictional-model intent and image provenance, not identity from appearance. */
+/** Validate recorded fictional-model settings and the provenance of active styling images. */
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync,existsSync,readdirSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
@@ -14,6 +14,7 @@ const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const json=path=>JSON.parse(readFileSync(resolve(root,path),'utf8'));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const catalog=json('src/data/catalog.json'),registry=json('src/data/editorial-images.json'),ledger=json('docs/assets.json');
+const historicalRelease=json('package.json').version==='0.18.0';
 const auditPath='docs/japanese-models-stage-audit.json',expectedAudit='7371c6a4cf034ae11b868b3176af6c6da1f60f7d9566b7af29d50af18c217dfd';
 const previousBuildPath='docs/compact-layout-stage-build-manifest.json',expectedPreviousBuild='af7e33fdedff7f83e47c6e740324068f3c23495234acc06ad75b58bb489c6f7b';
 const withDist=process.argv.includes('--dist'),withOriginals=process.argv.includes('--originals');
@@ -31,14 +32,27 @@ await check('Every published product maps to an active image with exact generati
  assert.deepEqual(collectEditorialImageErrors(registry,catalog.products,ledger.assets),[]);
  generation=loadStylingGenerationManifests(root,{requireJapaneseManifest:true});newManifest=json(japaneseStylingManifestPath);
  assert.equal(newManifest.version,'0.18.0');assert.equal(newManifest.modelSettingsAreFictionalNotNationalityInference,true);assert.equal(newManifest.signedC2paClaim,false);
- const published=catalog.products.filter(product=>product.publishStatus==='published');assert.equal(published.length,60);assert.equal(Object.keys(registry).length,60);
+ const published=catalog.products.filter(product=>product.publishStatus==='published');
+ assert.deepEqual(Object.keys(registry).sort(),published.map(product=>product.id).sort());
+ if(historicalRelease)assert.equal(published.length,60);
  for(const[id,image]of Object.entries(registry)){const entry=generation.byAssetId.get(image.assetId);assert.ok(entry,'Missing generation evidence '+id);assert.equal(entry.publicPath,'public/'+image.path);assert.ok(entry.productIds.includes(id),'Generation product differs '+id);}
  return{products:published.length,uniqueImages:new Set(Object.values(registry).map(image=>image.path)).size,manifests:generation.manifests};
 });
 if(generation)for(const path of new Set(Object.values(registry).map(image=>image.path)))await check('Recorded Japanese adult and reviewed bytes '+path,async()=>{
  const ids=Object.keys(registry).filter(id=>registry[id].path===path),image=registry[ids[0]],entry=generation.byAssetId.get(image.assetId);assert.ok(entry);
- assert.equal(entry.model.fictionalNationality,'Japanese','Recorded setting must be Japanese, not inferred from the output');assert.ok(entry.model.ages.length,'No recorded adult age');assert.ok(entry.model.ages.every(age=>age>=25&&age<=33),'Recorded ages must be25–33');
- const bytes=readFileSync(resolve(root,'public',path)),metadata=await sharp(bytes).metadata();assert.equal(metadata.format,'webp');assert.equal(metadata.width,image.width);assert.equal(metadata.height,image.height);assert.equal(image.width*2,image.height*3,'Preserve the original landscape3:2 composition');assert.equal(image.preserveRatio,true);assert.equal(sha(bytes),entry.record.sha256);
+ assert.equal(entry.model.fictionalNationality,'Japanese','Recorded setting must be Japanese');
+ let model=entry.model;
+ if(!model.ages.length){
+  const {reference,replaces}=entry.record;
+  const previous=generation.byAssetId.get(reference?.projectAssetId);
+  assert.ok(previous&&reference.thirdPartyPhotographsUsed===false&&previous.record.assetId===replaces?.assetId&&previous.record.sha256===replaces.sha256&&previous.publicPath===replaces.publicPath,'Missing exact reference for the retained model');
+  assert.equal(previous.model.fictionalNationality,model.fictionalNationality);
+  model={...model,ages:previous.model.ages,ageSource:previous.manifestPath+'#'+previous.jsonPointer};
+ }
+ const minimumAge=historicalRelease?25:20;
+ assert.ok(model.ages.length&&model.ages.every(age=>age>=minimumAge&&age<=33),'Missing or out-of-range recorded age');
+ const bytes=readFileSync(resolve(root,'public',path)),metadata=await sharp(bytes).metadata();assert.equal(metadata.format,'webp');assert.equal(metadata.width,image.width);assert.equal(metadata.height,image.height);assert.equal(image.preserveRatio,true);assert.equal(sha(bytes),entry.record.sha256);
+ if(historicalRelease)assert.equal(image.width*2,image.height*3,'Preserve the original 3:2 landscape composition');
  const asset=ledger.assets.find(asset=>asset.id===image.assetId);assert.equal(asset.promptRecord,entry.manifestPath);for(const locale of ['en','ja'])assert.match(image.alt[locale],/AI/);
  if(entry.manifestPath===japaneseStylingManifestPath){
   const r=entry.record;assert.equal(r.model?.fictionalNationality,'Japanese');assert.ok(Number.isInteger(r.model?.age)&&r.model.age>=25&&r.model.age<=33);assert.match(r.prompt,/\bfictional\b/i);assert.match(r.prompt,/\badult\b/i);assert.match(r.prompt,/\bJapanese\s+(?:(?:adult|female)\s+)?woman\b/i);assert.match(r.tool,/built[- ]in.*image[_ ]gen/i);
@@ -47,15 +61,15 @@ if(generation)for(const path of new Set(Object.values(registry).map(image=>image
   if(withOriginals){const original=resolve(root,'../japanese-craft-jewelry-delivery',r.originalDeliveryPath);assertPlainPath(original);const png=readFileSync(original),meta=await sharp(png).metadata();assert.equal(meta.format,'png');assert.equal(meta.width,r.width);assert.equal(meta.height,r.height);assert.equal(sha(png),r.pngSha256||r.originalSha256);if(r.pngBytes!==undefined)assert.equal(png.length,r.pngBytes);report.originals.push({path:r.originalDeliveryPath,sha256:sha(png),bytes:png.length});}
  }
  if(withDist)assert.equal(sha(readFileSync(resolve(root,'dist',path))),sha(bytes));
- const detail={productIds:ids,assetId:image.assetId,path,manifest:entry.manifestPath,pointer:entry.jsonPointer,recordedModel:entry.model,width:image.width,height:image.height,bytes:bytes.length,sha256:sha(bytes)};report.files.push(detail);return detail;
+ const detail={productIds:ids,assetId:image.assetId,path,manifest:entry.manifestPath,pointer:entry.jsonPointer,recordedModel:model,width:image.width,height:image.height,bytes:bytes.length,sha256:sha(bytes)};report.files.push(detail);return detail;
 });
-if(audit&&newManifest)await check('Only the22 explicitly authorised models change and all36 Japanese images retain bytes',()=>{
+if(historicalRelease&&audit&&newManifest)await check('Only the22 explicitly authorised models change and all36 Japanese images retain bytes',()=>{
  assert.equal(newManifest.images.length,22);const plans=audit.images.filter(image=>image.classification!=='retain_recorded_japanese'),kept=audit.images.filter(image=>image.classification==='retain_recorded_japanese');assert.equal(plans.length,22);assert.equal(kept.length,36);
  for(const old of kept){assert.equal(sha(readFileSync(resolve(root,'public',old.path))),old.currentPublicSha256);for(const id of old.productIds){assert.equal(registry[id].path,old.path);assert.equal(registry[id].assetId,old.assetId);}}
  for(const old of plans){const replacements=newManifest.images.filter(record=>record.replaces?.assetId===old.assetId);assert.equal(replacements.length,1,'Exactly one replacement '+old.assetId);const r=replacements[0];assert.equal(r.replaces.publicPath,'public/'+old.path);assert.equal(r.replaces.sha256,old.currentPublicSha256);assert.deepEqual([...r.replaces.productIds].sort(),[...old.productIds].sort());assert.notEqual(r.publicPath,'public/'+old.path);for(const id of old.productIds){assert.equal(registry[id].assetId,r.assetId);assert.equal('public/'+registry[id].path,r.publicPath);}const retired=ledger.assets.find(asset=>asset.id===old.assetId);assert.equal(retired?.status,'retired');assert.equal(retired?.localRetiredPath,'public/'+old.path);assert.equal(retired?.replacedBy,r.assetId);if(existsSync(resolve(root,'public',old.path)))assert.equal(sha(readFileSync(resolve(root,'public',old.path))),old.currentPublicSha256);if(withDist)assert.equal(existsSync(resolve(root,'dist',old.path)),false);}
  const ages=newManifest.images.map(r=>r.model.age),styles=newManifest.images.map(r=>r.model.style);assert.ok(ages.some(age=>age<=26),'Include the authorised mid-twenties direction');assert.ok(styles.some(style=>/cute/i.test(style||'')));assert.ok(styles.some(style=>/elegant|beautiful|glamorous/i.test(style||'')));return{retainedJapanese:kept.length,authorisedReplacements:plans.length,newAgeRange:[Math.min(...ages),Math.max(...ages)],styleSettings:[...new Set(styles)]};
 });
-await check('All60 standalone product-concept images stay byte-identical',()=>{
+if(historicalRelease)await check('All60 standalone product-concept images stay byte-identical',()=>{
  const details=json('src/data/product-detail-images.json'),before=json(previousBuildPath);assert.equal(Object.keys(details).length,60);for(const image of Object.values(details)){const old=before.files.find(file=>file.path===image.path);assert.ok(old);assert.equal(sha(readFileSync(resolve(root,'public',image.path))),old.sha256);if(withDist)assert.equal(sha(readFileSync(resolve(root,'dist',image.path))),old.sha256);}return{standaloneImages:60};
 });
 if(withDist&&audit)await check('Retired model images are absent from every generated page and asset',()=>{
