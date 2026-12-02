@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T07:30:27.648115+00:00",
+  "updatedAt": "2026-12-02T05:45:49.189Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,15 +12,15 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "043-osaka-chiba-craft-jewelry",
+    "specification": "045-shimane-third-pick",
     "status": "ready",
-    "basedOnDocumentationCommit": "b6402048d28bfc0d07fc88a47b65fca291e4044c",
+    "basedOnDocumentationCommit": "53cf8f7e53e4fe01f4d8e67d946ee69aa52682af",
     "activeSiteImplementationTask": null,
-    "nextAction": "Continue from the verified site release and the user’s next request. Review anatomy, fastening, framing and standalone-image borders before accepting new or revised illustrations.",
+    "nextAction": "Reconfirm the exact listing, stone and fitting in the source ledger when updating the Shimane selection. Use the user’s next request to choose further work.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/043-osaka-chiba-craft-jewelry/validation.md",
-    "validatedSourceCommit": "b6402048d28bfc0d07fc88a47b65fca291e4044c",
-    "cleanRunnerVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/45926470043",
+    "verificationReport": "specs/045-shimane-third-pick/validation.md",
+    "validatedSourceCommit": "53cf8f7e53e4fe01f4d8e67d946ee69aa52682af",
+    "cleanRunnerVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46819186938",
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -30,16 +30,16 @@
     "siteGuide": "docs/SITE_NEW_CHAT_HANDOFF.md"
   },
   "production": {
-    "version": "0.31.0",
-    "applicationCommit": "933685df021fb142d4f2b77c4dd60caf738155e2",
+    "version": "0.32.0",
+    "applicationCommit": "53cf8f7e53e4fe01f4d8e67d946ee69aa52682af",
     "actions": {
-      "id": 46121103414,
-      "headSha": "933685df021fb142d4f2b77c4dd60caf738155e2",
+      "id": 46819186938,
+      "headSha": "53cf8f7e53e4fe01f4d8e67d946ee69aa52682af",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46121103414",
-      "deploymentCompletedAt": "2026-11-28T07:25:48Z",
-      "observedAt": "2026-11-28T07:30:27.648115+00:00"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46819186938",
+      "deploymentCompletedAt": "2026-12-02T05:44:33Z",
+      "observedAt": "2026-12-02T05:45:49.189Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -229,46 +229,48 @@
       "en/objects/kitaichi-otaru-canal-sea-glass-earrings/index.html": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kitaichi-otaru-canal-sea-glass-earrings/",
       "en/objects/hokkaido-mizuhiki-pea-green-pine-ear-cuff/index.html": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hokkaido-mizuhiki-pea-green-pine-ear-cuff/",
       "en/objects/aya-irodori-arimatsu-kanoko-blue-brooch/index.html": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/aya-irodori-arimatsu-kanoko-blue-brooch/",
-      "en/objects/omin-tokoname-amber-glaze-004-earrings/index.html": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/omin-tokoname-amber-glaze-004-earrings/"
+      "en/objects/omin-tokoname-amber-glaze-004-earrings/index.html": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/omin-tokoname-amber-glaze-004-earrings/",
+      "ungyoku-izumo-magatama-h843d-earringsJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/ungyoku-izumo-magatama-h843d-earrings/",
+      "ungyoku-izumo-magatama-h843d-earringsEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/ungyoku-izumo-magatama-h843d-earrings/"
     },
     "report": "docs/deployment-results.json",
-    "verification": "specs/044-top10-seven-craft-jewelry/validation.md",
-    "outputManifest": "docs/top10-seven-v44-build-manifest.json",
+    "verification": "specs/045-shimane-third-pick/validation.md",
+    "outputManifest": "docs/shimane-v45-build-manifest.json",
     "outputManifestStatus": "verified_build_and_public_sample",
-    "previousFullOutputManifest": "docs/osaka-chiba-v43-build-manifest.json",
+    "previousFullOutputManifest": "docs/top10-seven-v44-build-manifest.json",
     "buildArtifact": {
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/15254001959/zip",
-      "bytes": 37757941,
-      "digest": "sha256:de04adf7e14ba29df342b7c0d16ef0d087e3cfc4d5a3be69fc2cd70781e64f51",
-      "expiresAt": "2026-11-29T07:25:31Z",
-      "headSha": "933685df021fb142d4f2b77c4dd60caf738155e2",
-      "id": 15254001959,
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/15575565623/zip",
+      "bytes": 37930967,
+      "digest": "sha256:8001a6ec6c973e99d2898331ce6d65a6e4618436b1424e5c6fe2ef5bd46d212a",
+      "expiresAt": "2026-12-03T05:44:08Z",
+      "headSha": "53cf8f7e53e4fe01f4d8e67d946ee69aa52682af",
+      "id": 15575565623,
       "name": "github-pages"
     }
   },
   "snapshot": {
-    "publishedProducts": 189,
-    "catalogProducts": 196,
+    "publishedProducts": 190,
+    "catalogProducts": 197,
     "draftProducts": 7,
     "regions": 47,
-    "activeCrafts": 114,
-    "catalogCrafts": 116,
-    "sources": 828,
-    "stores": 82,
-    "productsWithStores": 127,
-    "onlineEvidence": 179,
+    "activeCrafts": 115,
+    "catalogCrafts": 117,
+    "sources": 835,
+    "stores": 83,
+    "productsWithStores": 128,
+    "onlineEvidence": 180,
     "retailCatalogEvidence": 9,
-    "publicImages": 376,
-    "stylingImages": 187,
-    "soloImages": 189,
-    "newProducts": 11,
+    "publicImages": 378,
+    "stylingImages": 188,
+    "soloImages": 190,
+    "newProducts": 1,
     "newRegions": 0,
-    "newImageFiles": 22,
-    "existingImageBytesRetained": 354,
+    "newImageFiles": 2,
+    "existingImageBytesRetained": 376,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
-    "productsWithVerifiedListingSelections": 131,
+    "productsWithVerifiedListingSelections": 132,
     "productsInVideoShowcase": 11,
     "matchedPublicVideoPosts": 14,
     "videoShowcaseByPrefecture": {
@@ -329,9 +331,11 @@
       }
     ],
     "singleItemPrefectures": 0,
-    "twoItemPrefectures": 1,
-    "minimumProductsPerPrefecture": 2,
-    "newProductTypes": {},
+    "twoItemPrefectures": 0,
+    "minimumProductsPerPrefecture": 3,
+    "newProductTypes": {
+      "pierced-earrings": 1
+    },
     "newProductsWithStores": 1,
     "tokyoPublishedProducts": 10,
     "revisedStylingImages": 0,
@@ -340,7 +344,8 @@
     "reservationInquiryEvidence": 1,
     "retiredProductImages": 0,
     "osakaPublishedProducts": 7,
-    "chibaPublishedProducts": 7
+    "chibaPublishedProducts": 7,
+    "shimanePublishedProducts": 3
   },
   "currentImagePolicy": {
     "fictionalNationalitySetting": "Japanese",
@@ -413,7 +418,7 @@
     "profileVideoJewelry": "src/lib/video-jewelry.ts",
     "travelFinder": "src/config/travel-areas.ts",
     "nationalPurchaseResearch": "docs/research/national-listings-2026-11-24.md",
-    "latestRegionalPurchaseResearch": "docs/research/osaka-chiba-craft-jewelry-2026-11-27.md"
+    "latestRegionalPurchaseResearch": "docs/research/shimane-craft-jewelry-2026-12-02.md"
   },
   "completedSpecifications": [
     "018-national-jewelry-expansion",
@@ -441,7 +446,8 @@
     "041-image-quality-corrections",
     "042-site-visual-review",
     "043-osaka-chiba-craft-jewelry",
-    "044-top10-seven-craft-jewelry"
+    "044-top10-seven-craft-jewelry",
+    "045-shimane-third-pick"
   ],
   "historicalOnlyScripts": [
     {
@@ -471,12 +477,12 @@
     }
   ],
   "verification": {
-    "ci": "docs/git-handoff-stage-ci-results.json",
-    "local": "specs/044-top10-seven-craft-jewelry/validation.md",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46819186938",
+    "local": "specs/045-shimane-third-pick/validation.md",
     "assets": "docs/git-handoff-stage-download-results.json",
-    "documentation": "docs/git-handoff-stage-docs-results.json",
-    "summary": "specs/044-top10-seven-craft-jewelry/validation.md",
-    "publicResponses": "docs/top10-seven-v44-build-manifest.json"
+    "documentation": "specs/045-shimane-third-pick/validation.md",
+    "summary": "specs/045-shimane-third-pick/validation.md",
+    "publicResponses": "docs/shimane-v45-build-manifest.json"
   },
-  "snapshotVersion": "0.31.0"
+  "snapshotVersion": "0.32.0"
 }

@@ -9,6 +9,7 @@
 | 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
+| 直近の更新と一次情報 | [仕様045](../specs/045-shimane-third-pick/spec.md)・[島根の購入・訪問調査](research/shimane-craft-jewelry-2026-12-02.md)・[公開検証](../specs/045-shimane-third-pick/validation.md) |
 | 起動/build/env/公開/復旧/ZIP | [setup](setup.md) |
 | 編集箇所と更新単位 | [editing-guide](editing-guide.md)・[src/data](../src/data/README.md) |
 | 構造・データの流れ | [architecture](architecture.md)・[src](../src/README.md) |
@@ -30,7 +31,7 @@
 
 ## 検証と未完了条件
 
-- 現在の公開サイト：[verification](verification.md)・[公開検証集約](japanese-models-stage-hosted-summary.json)。対象SHA/条件を確認します。
+- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)・[045の検証](../specs/045-shimane-third-pick/validation.md)を参照します。過去の結果は[検証履歴](verification.md)にあります。
 - サイト保守と運営の残条件：[残タスク](remaining-task-audit-v17.md)・[申請前](pre-application-checklist.md)・[提携準備](affiliate-readiness.md)・[提携設定](affiliate-operations.md)。
 - 法務/hosting：[法務再確認](legal-review-v17.md)・[商用ホスト移行準備](commercial-host-migration-v17.md)。実契約/本人情報/アカウント設定は未確認のまま完了にしません。
 
