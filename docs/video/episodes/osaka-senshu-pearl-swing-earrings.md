@@ -44,3 +44,25 @@ AI-generated styling video.
 ## 次の作業
 
 Review full Osaka episode 7 for earring fitting, shape, visibility and continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual post URLs. Osaka seven products now have production records; earlier reviews remain pending.
+
+2026-12-02 JST Instagram caption review: opened reattached 331335071_1796215210035122(1).mp4 (10 s, 512×910, 30 fps, audio stream present). Compared ten sampled frames at 0, 0.5, 1, 2, 3, 4, 5, 6, 8 and 9.8 s to current site original (blob 73b0d03f5eb88ac72d5e3ee44f11e93dda63f144). Ivory blouse, tied brown hair with loose fringe and visible white pearl drop match reference styling. Head, mouth, eyes when open and visible drop fit; far ear is obscured. Full fitting/continuity, audio and publication remain unverified. Afternoon is poetic framing, not verified time.
+
+## Instagramリール紹介文
+
+2026-12-02 下書き。公開URL未照合。
+
+```text
+Meet me in Senshu, Osaka. 🤍
+A gentle smile, a soft ivory blouse, and delicate white pearls swaying in the afternoon light. A little elegance for our date.
+
+大阪・泉州で待ち合わせ。
+
+優しい光に包まれた街並みと、耳元で揺れる白いパール。
+泉州の貝パールをモチーフにした、清楚で上品な装い。
+
+あなたと過ごす、何気ない時間が好き。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #大阪 #貝パール #Osaka #JapaneseJewelry
+```
