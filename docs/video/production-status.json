@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "osaka-sangetsu-irodori-tombodama-earrings",
-  "nextAction": "Review the complete Osaka episode 5 clip for glass-bead shape, color, fitting and visibility/continuity; confirm Japanese speech, pronunciation, extra dialogue and lip sync. Reconcile publication only with actual post URL. Earlier pending episode reviews remain open.",
+  "currentEpisodeId": "osaka-sangetsu-irodori-tombodama-necklace",
+  "nextAction": "Review the complete Osaka episode 6 video for bead pattern, shape, cord and hand continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok post URLs when available. Earlier reviews remain pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -856,6 +856,30 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "osaka-sangetsu-irodori-tombodama-necklace",
+      "place": "Osaka, Japan",
+      "productIds": [
+        "sangetsu-irodori-tombodama-necklace"
+      ],
+      "status": "generated_unreviewed",
+      "summary": "Matched attached Osaka episode 6 clip to Sangetsu Irodori glass-bead necklace; sampled framing reviewed and Instagram caption drafted.",
+      "femaleImageAssetId": "ai-styling-jp-sangetsu-irodori-tombodama-necklace-v23",
+      "femaleImagePath": "public/images/styling-jp-sangetsu-irodori-tombodama-necklace-v23.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/osaka-sangetsu-irodori-tombodama-necklace.md",
+      "startFrameStatus": "Face, head, cord and pendant fit in sampled opening and later frames; raised fingers fit at 2–3 s. Actual Flow settings unverified.",
+      "currentPromptVersion": null,
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-02 JST: Opened uploaded 746964628_1796215207737398.mp4 (10 s, 512×910, 30 fps, audio stream present). Compared ten sampled frames (0, 0.5, 1, 2, 3, 4, 5, 6, 8, 9.8 s) against the exact current site original WebP (blob 035bb5755c7821b4fa7d83ff4049a855c09667b6). The wavy dark hair, gray V-neck knit, black cord and single dark-red round floral glass pendant match the reference styling. Outdoor street background differs from the original. Head, eyes, mouth and visible cord and bead fit in sampled frames; raised fingers at 2–3 s fit. Fine floral pattern and bead geometry throughout, audio, pronunciation, extra speech, lip sync, actual Flow settings and publication remain unverified. Caption is editorial. Published catalog, image registry, production ledger, TikTok registry and Kyoto plan checked; no earlier record for this product/episode was found, but current social profile grid not checked. Episode 6 assigned from sequence after episode 5; original generation prompt is not available.",
+      "nextAction": "Review the complete Osaka episode 6 video for bead pattern, shape, cord and hand continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok post URLs when available. Earlier reviews remain pending.",
+      "statusReason": "Generated and sampled; fine bead continuity, full playback, speech and publication pending.",
+      "instagramCaption": {
+        "status": "draft",
+        "postUrl": null
+      }
     }
   ],
   "observedLinks": [
@@ -1234,6 +1258,10 @@
     {
       "date": "2026-12-01",
       "summary": "Saved Osaka episode 5 Instagram caption and reviewed ten sampled frames of the reattached video; full continuity, speech and publication remain unverified."
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "Created Osaka episode 6 record from attached Sangetsu necklace video, compared ten sampled frames against the current site original, saved Instagram caption; full review, prompt and publication unverified."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1273,5 +1301,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "osaka-senshu-pearl-stud-earrings"
+  "previousWorkCurrentEpisodeId": "osaka-sangetsu-irodori-tombodama-earrings"
 }
