@@ -35,3 +35,32 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業
 
 Review the complete Osaka episode 6 video for bead pattern, shape, cord and hand continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok post URLs when available. Earlier reviews remain pending.
+
+## TikTok紹介文
+
+2026-12-02 下書き。冒頭は映像に合わせたコピーで実際の発話は未確認。公開URL未照合。
+
+```text
+ねえ、このネックレス、かわいいかな？ ❤️
+
+大阪で待ち合わせ。
+
+グレーのニットに、深紅のガラス玉をひと粒。
+胸元に咲く小さな花模様が、いつもの装いをちょっと特別に。
+
+山月工房｜彩り和泉蜻蛉玉ネックレス
+
+今日は、ふたりでどこに行こうか？
+
+Meet me in Osaka.
+A tiny floral-patterned glass bead, a soft gray knit, and a sweet smile.
+
+Inspired by Sangetsu Kobo’s Irodori Izumi glass-bead necklace.
+
+Where shall we go together today?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #大阪 #和泉蜻蛉玉 #Osaka #JapaneseJewelry
+```
