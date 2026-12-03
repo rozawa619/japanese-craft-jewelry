@@ -1,7 +1,5 @@
 ---
-import TypeChoiceImage from './TypeChoiceImage.astro';
-import {pagePath} from '../config/site';
-import {productDetailImageFor} from '../lib/product-detail-images';
+import AreaProductLinks from './AreaProductLinks.astro';
 import {travelAreaAnchor,travelAreasFor,productsForTravelPlace} from '../lib/travel-areas';
 import {t,type Locale} from '../lib/i18n';
 interface Props {
@@ -15,7 +13,7 @@ const count=(n:number)=>t(locale,`${n} ${n===1?'piece':'pieces'}`,`${n}点`);
 ---
 {areas.length>0&&<section class="area-jewelry" id="local-areas" aria-labelledby="local-areas-title" data-travel-area-list>
  <header>
-  <h2 id="local-areas-title">{t(locale,'Choose an area to visit','訪ねたいエリアから選ぶ')}</h2>
+  <h2 id="local-areas-title">{t(locale,'Shops and workshops by destination','街や町から訪問先を探す')}</h2>
   <p>{t(locale,'Grouped by the locations of workshops and shops in our listings. See each jewelry page for visiting details.','掲載している工房・販売店の所在地でまとめています。訪問先の詳細は商品ページで確認できます。')}</p>
  </header>
  {areas.length>1&&<nav class="area-menu" aria-label={t(locale,'Local areas','県内のエリア')}>
@@ -24,13 +22,10 @@ const count=(n:number)=>t(locale,`${n} ${n===1?'piece':'pieces'}`,`${n}点`);
  <div class="area-groups">
   {areas.map(area=><section class="area-group" id={travelAreaAnchor(area.id)} data-travel-area-group={area.id} aria-labelledby={travelAreaAnchor(area.id)+'-title'}>
    <h3 id={travelAreaAnchor(area.id)+'-title'}>{area.name[locale]} <small>{count(area.local.length+area.retailer.length)}</small></h3>
-   <ul class="area-products">
-    {[...area.local,...area.retailer].map(product=><li><a href={pagePath(`objects/${product.slug}/`,locale)} data-travel-area-product={product.id}>
-     <TypeChoiceImage locale={locale} productId={product.id} image={productDetailImageFor(product.id)}/>
-     <span>{product.title}{area.retailer.includes(product)&&<small>{t(locale,'Regional retailer','地域の販売店')}</small>}</span>
-     <span class="area-product-arrow" aria-hidden="true">↗</span>
-    </a></li>)}
-   </ul>
+   <AreaProductLinks locale={locale} items={[
+    ...area.local.map(product=>({product})),
+    ...area.retailer.map(product=>({product,note:t(locale,'Regional retailer','地域の販売店')})),
+   ]}/>
   </section>)}
  </div>
 </section>}
@@ -48,10 +43,5 @@ const count=(n:number)=>t(locale,`${n} ${n===1?'piece':'pieces'}`,`${n}点`);
  .area-group:target{border-color:var(--forest);box-shadow:inset 3px 0 var(--forest)}
  .area-group h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:9px;margin:0 0 10px;font-size:23px}
  .area-group h3 small{font:12px/1.5 var(--sans);color:var(--muted)}
- .area-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;list-style:none;padding:0;margin:0}
- .area-products a{--type-choice-image-size:52px;display:grid;grid-template-columns:52px minmax(0,1fr) 12px;align-items:center;gap:10px;min-height:44px;padding:5px 8px;background:var(--paper);border:1px solid var(--line);font-size:13px;line-height:1.5;text-decoration:none;overflow-wrap:anywhere}
- .area-products a:hover{border-color:var(--forest);text-decoration:underline}
- .area-products small{display:block;margin-top:3px;color:var(--muted);font-size:11px}
- .area-product-arrow{justify-self:end}
- @media(max-width:680px){.area-jewelry{margin:12px 0 31px}.area-products{grid-template-columns:1fr}.area-group h3{font-size:22px}}
+ @media(max-width:680px){.area-jewelry{margin:12px 0 31px}.area-group h3{font-size:22px}}
 </style>

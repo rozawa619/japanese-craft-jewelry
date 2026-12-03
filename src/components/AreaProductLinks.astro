@@ -1,0 +1,33 @@
+---
+import TypeChoiceImage from './TypeChoiceImage.astro';
+import {pagePath} from '../config/site';
+import {productDetailImageFor} from '../lib/product-detail-images';
+import type {Locale} from '../lib/i18n';
+import type {Product} from '../lib/schema';
+
+interface Props {
+ items:{product:Product;note?:string}[];
+ locale:Locale;
+ forMap?:boolean;
+}
+const {items,locale,forMap=false}=Astro.props;
+---
+<ul class="area-products">
+ {items.map(({product,note})=><li><a
+  href={pagePath(`objects/${product.slug}/`,locale)}
+  data-prefecture-region-product={forMap?product.id:undefined}
+  data-travel-area-product={forMap?undefined:product.id}>
+  <TypeChoiceImage locale={locale} productId={product.id} image={productDetailImageFor(product.id)}/>
+  <span>{product.title}{note&&<small>{note}</small>}</span>
+  <span class="area-product-arrow" aria-hidden="true">↗</span>
+ </a></li>)}
+</ul>
+
+<style>
+ .area-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;list-style:none;padding:0;margin:0}
+ .area-products a{--type-choice-image-size:52px;display:grid;grid-template-columns:52px minmax(0,1fr) 12px;align-items:center;gap:10px;min-height:44px;padding:5px 8px;background:var(--paper);border:1px solid var(--line);font-size:13px;line-height:1.5;text-decoration:none;overflow-wrap:anywhere}
+ .area-products a:hover{border-color:var(--forest);text-decoration:underline}
+ .area-products small{display:block;margin-top:3px;color:var(--muted);font-size:11px}
+ .area-product-arrow{justify-self:end}
+ @media(max-width:680px){.area-products{grid-template-columns:1fr}}
+</style>

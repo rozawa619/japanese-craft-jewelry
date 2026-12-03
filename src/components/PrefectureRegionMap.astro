@@ -1,0 +1,161 @@
+---
+import AreaProductLinks from './AreaProductLinks.astro';
+import {prefectureMapCredit,prefectureMapFor,regionMapAnchor} from '../lib/prefecture-regions';
+import type {productsForTravelPlace} from '../lib/travel-areas';
+import {t,type Locale} from '../lib/i18n';
+
+interface Props {
+ prefectureId:string;
+ prefectureName:string;
+ locale:Locale;
+ products:ReturnType<typeof productsForTravelPlace>;
+}
+const {prefectureId,prefectureName,locale,products}=Astro.props;
+const data=prefectureMapFor(prefectureId,products);
+const insets=data?data.map.panels.flatMap(({id,box,label})=>{
+ if(!box)return [];
+ const owners=data.regions.filter(region=>region.shape.paths.some(path=>path.panelId===id));
+ const owner=owners.length===1?owners[0]:undefined;
+ const [x,y,width,height]=box;
+ const [mx,my]=owner?.shape.label??[];
+ const markerInBox=mx>=x&&mx<=x+width&&my>=y&&my<=y+height;
+ return [{id,label,owner:owner?.id,x,y,width,height,number:owner&&!markerInBox?data.regions.indexOf(owner)+1:0}];
+}):[];
+const empty=t(locale,'No listings yet','未掲載');
+const count=(n:number)=>n?t(locale,`${n} ${n===1?'piece':'pieces'}`,`${n}点`):empty;
+const label=(maker:boolean,visit:boolean)=>maker&&visit
+ ?t(locale,'Maker and place to visit','作り手・訪問先')
+ :maker?t(locale,'Maker based here','作り手の所在地'):t(locale,'Place to visit','訪問先');
+---
+{data&&<section class="prefecture-browser" id="prefecture-map" aria-labelledby="prefecture-map-title" data-prefecture-map={prefectureId}>
+ <header class="map-header">
+  <h2 id="prefecture-map-title">{t(locale,'Explore by area','県内のエリアを地図で選ぶ')}</h2>
+  <p>{t(locale,'Choose a part of the map to see pieces linked to makers or places you can visit there.','地図を押すと、そのエリアに作り手や訪問先があるジュエリーを見られます。')}</p>
+ </header>
+ <div class="map-layout">
+  <figure class="map-figure">
+   <svg class="area-map" viewBox={`0 0 ${data.map.width} ${data.map.height}`} role="group" aria-label={t(locale,`Area map of ${prefectureName}`,`${prefectureName}のエリア地図`)}>
+    <desc>{t(locale,'Map numbers match the area list. Each area is a link.','地図の番号はエリア一覧と対応しています。地図から各エリアへ移動できます。')}</desc>
+    {insets.map(({x,y,width,height})=><rect class="map-inset" x={x} y={y} width={width} height={height} aria-hidden="true"/>)}
+    {data.regions.map(({id,shape,products,name},index)=><a
+     href={'#'+regionMapAnchor(id)} class:list={['map-zone',{listed:products.length>0}]}
+     data-prefecture-map-shape={id} tabindex="0"
+     aria-label={`${name[locale]} · ${count(products.length)}`}>
+     <title>{name[locale]} · {count(products.length)}</title>
+     {insets.filter(inset=>inset.owner===id).map(inset=><rect class="inset-touch" x={inset.x} y={inset.y} width={inset.width} height={inset.height} data-prefecture-inset-link={inset.id} aria-hidden="true"/>)}
+     {shape.paths.map(path=><path class="zone-path" d={path.d} fill-rule="evenodd" vector-effect="non-scaling-stroke"/>)}
+     <circle class="zone-marker" cx={shape.label[0]} cy={shape.label[1]} r="14" vector-effect="non-scaling-stroke" aria-hidden="true"/>
+     <text class="zone-number" x={shape.label[0]} y={shape.label[1]} dy=".35em" text-anchor="middle" aria-hidden="true">{index+1}</text>
+    </a>)}
+    {insets.map(inset=>inset.label&&<text class="inset-label" x={inset.x+7} y={inset.y+14} aria-hidden="true">{inset.number?inset.number+' · ':''}{inset.label[locale]}</text>)}
+   </svg>
+   <figcaption>
+    <span class="map-key"><span class="swatch swatch-listed" aria-hidden="true"></span>{t(locale,'Listed','掲載あり')}</span>
+    <span class="map-key"><span class="swatch swatch-empty" aria-hidden="true"></span>{empty}</span>
+   </figcaption>
+  </figure>
+  <nav class="map-directory" aria-label={t(locale,'Areas in this prefecture','県内のエリア一覧')}>
+   <ul>
+    {data.regions.map(({id,name,hub,products},index)=><li><a
+     href={'#'+regionMapAnchor(id)} class:list={{listed:products.length>0}}
+     data-prefecture-region-link={id} data-piece-count={products.length}>
+     <span class="list-number" aria-hidden="true">{index+1}</span>
+     <span class="place-name"><strong>{name[locale]}</strong><small>{hub[locale]}</small></span>
+     <span class="map-count">{count(products.length)}</span>
+    </a></li>)}
+   </ul>
+  </nav>
+ </div>
+ <div class="map-results">
+  {data.regions.map(({id,name,hub,products})=>{
+   const anchor=regionMapAnchor(id);
+   return <section class="map-result" id={anchor} tabindex="-1" aria-labelledby={anchor+'-title'} data-prefecture-region-result={id}>
+    <div class="result-heading">
+     <div><h3 id={anchor+'-title'}>{name[locale]} <small>{count(products.length)}</small></h3><p>{hub[locale]}</p></div>
+     <a href="#prefecture-map" class="map-back">{t(locale,'Back to map','地図に戻る')} <span aria-hidden="true">↑</span></a>
+    </div>
+    {products.length?<AreaProductLinks locale={locale} forMap items={products.map(({product,hasMaker,hasVisit})=>({product,note:label(hasMaker,hasVisit)}))}/>
+    :<p class="empty-message">{t(locale,'We haven’t listed pieces with a confirmed maker location or a place to visit in this area yet.','このエリアに作り手や訪問先がある商品は、まだ掲載していません。')} <a href="#prefecture-jewelry">{t(locale,'See all jewelry in this prefecture','県内の掲載商品をすべて見る')}</a></p>}
+   </section>;
+  })}
+ </div>
+ {data.withoutRegion.length>0&&<p class="map-note">
+  {t(locale,`${data.withoutRegion.length} ${data.withoutRegion.length===1?'piece has':'pieces have'} a prefecture-level connection. `,`県内エリアまで特定できていない${data.withoutRegion.length}点も、`)}
+  <a href="#prefecture-jewelry">{t(locale,'See the full prefecture selection','県全体の商品一覧')}</a>{locale==='ja'&&'で見られます。'}
+ </p>}
+ <p class="map-credit">
+  <a href={prefectureMapCredit.source}>{t(locale,'MLIT National Land Numerical Information (N03)','国土交通省「国土数値情報 行政区域データ」')}</a>
+  {t(locale,` · ${prefectureMapCredit.asOf}, simplified · `,`（${prefectureMapCredit.asOf}）を加工 · `)}
+  <a class="map-license" href={prefectureMapCredit.license}>CC BY 4.0</a> · <a href={data.source}>{t(locale,'Area definitions','エリア区分の参照元')}</a>
+ </p>
+</section>}
+
+<script>
+ const regionLinks=document.querySelectorAll<SVGAElement|HTMLAnchorElement>('[data-prefecture-map-shape],[data-prefecture-region-link]');
+ if(regionLinks.length){
+  const markSelection=()=>{
+   for(const link of regionLinks){
+    if(link.getAttribute('href')===location.hash)link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+   }
+  };
+  markSelection();
+  window.addEventListener('hashchange',markSelection);
+ }
+</script>
+
+<style>
+ .prefecture-browser{margin:12px 0 36px;scroll-margin-top:18px}
+ .map-header{margin-bottom:16px}
+ .map-header h2{font-size:clamp(24px,3.4vw,35px);line-height:1.35;margin:0 0 8px}
+ .map-header p,.map-note{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+ .map-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start;gap:20px}
+ .map-figure{min-width:0;padding:10px 13px 8px;border:1px solid #b9c8c0;background:#eaf0ec}
+ .area-map{display:block;width:100%;height:clamp(230px,30vw,340px)}
+ .map-inset{fill:#f3f6f1;stroke:#9cafa5;stroke-width:1;stroke-dasharray:3 3}
+ .inset-touch{fill:transparent}
+ .map-zone{cursor:pointer}
+ .zone-path{fill:#c7d3ca;stroke:#526b61;stroke-width:1;stroke-linejoin:round}
+ .listed .zone-path{fill:#537266;stroke:#f0f6ee}
+ .zone-marker{fill:var(--paper);stroke:#395546;stroke-width:1.2}
+ .zone-number{fill:#243d31;font:700 15px var(--sans);pointer-events:none}
+ .inset-label{fill:#395546;font:600 11px var(--sans);pointer-events:none}
+ .map-zone:is(:hover,:focus-visible,[aria-current]) .zone-path{fill:#8a4535;stroke:#fff;stroke-width:1.5}
+ .map-zone:is(:hover,:focus-visible,[aria-current]) .zone-marker{fill:#8a4535;stroke:#fff;stroke-width:1.5}
+ .map-zone:is(:hover,:focus-visible,[aria-current]) .zone-number{fill:#fff}
+ figcaption{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px 18px;font-size:12px;color:#3a5045}
+ .map-key{display:inline-flex;align-items:center;gap:6px}
+ .swatch{width:12px;height:12px;border:1px solid #526b61}
+ .swatch-listed{background:#537266}
+ .swatch-empty{background:#c7d3ca}
+ .map-directory ul{display:grid;gap:7px;list-style:none;margin:0;padding:0}
+ .map-directory a{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:center;gap:8px;min-height:49px;padding:7px 10px;background:#f8f7f1;border:1px solid #c9d0c6;text-decoration:none}
+ .map-directory a:is(:hover,:focus-visible,[aria-current]){border-color:var(--forest);background:#eaf0ec}
+ .list-number{display:grid;place-items:center;width:22px;height:22px;border:1px solid #71867a;color:#3b5649;border-radius:50%;font-size:11px;line-height:1;font-weight:700}
+ .listed .list-number{background:var(--forest);color:#fff;border-color:var(--forest)}
+ .place-name{display:grid;gap:1px;min-width:0;line-height:1.32;overflow-wrap:anywhere}
+ .place-name strong{font-size:14px}
+ .place-name small{font-size:11px;color:var(--muted)}
+ .map-count{color:var(--muted);font-size:11px;line-height:1.28;text-align:right}
+ .listed .map-count{color:var(--forest);font-weight:700}
+ .map-result{display:none;margin-top:16px;padding:clamp(12px,2vw,19px);border:1px solid #829688;background:#eeeee5;scroll-margin-top:16px}
+ .map-result:target{display:block}
+ .result-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
+ .result-heading h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;font-size:24px;line-height:1.35}
+ .result-heading small,.result-heading p{color:var(--muted);font:12px/1.5 var(--sans);margin:0}
+ .map-back{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding-inline:3px;font-size:12px}
+ .empty-message{font-size:13px;margin:0}
+ .empty-message a{display:inline-flex;align-items:center;min-height:44px}
+ .map-note{margin-top:12px}
+ .map-credit{color:var(--muted);margin:9px 0 0;font-size:11px;line-height:1.65;overflow-wrap:anywhere}
+ .map-license{white-space:nowrap}
+ @media(min-width:1050px){
+  .map-directory ul:has(li:nth-child(7)){grid-template-columns:repeat(2,minmax(0,1fr))}
+ }
+ @media(max-width:680px){
+  .prefecture-browser{margin:10px 0 30px}
+  .map-layout{grid-template-columns:1fr;gap:10px}
+  .area-map{height:clamp(215px,65vw,310px)}
+  .map-figure{padding:7px 8px}
+ }
+</style>

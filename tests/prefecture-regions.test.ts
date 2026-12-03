@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import locations from '../src/data/prefecture-map-locations.json' with {type:'json'};
+import {catalog,productsFor} from '../src/lib/catalog.ts';
+import {prefectureMapCredit,prefectureMapFor,prefectureRegionMaps,prefectureRegions} from '../src/lib/prefecture-regions.ts';
+import {productsForTravelPlace} from '../src/lib/travel-areas.ts';
+import {visits} from '../src/lib/visits.ts';
+
+test('every prefecture has distinct municipal areas and matching, selectable map geometry',()=>{
+ const prefectures=catalog.prefectures.map(prefecture=>prefecture.id).sort();
+ assert.equal(prefectures.length,47);
+ assert.deepEqual(Object.keys(prefectureRegions).sort(),prefectures);
+ assert.deepEqual(Object.keys(prefectureRegionMaps).sort(),prefectures);
+ assert.equal(new URL(prefectureMapCredit.source).hostname,'nlftp.mlit.go.jp');
+ assert.equal(new URL(prefectureMapCredit.license).origin,'https://creativecommons.org');
+ const municipalities=new Set<string>();
+ for(const prefecture of prefectures){
+  const group=prefectureRegions[prefecture],map=prefectureRegionMaps[prefecture];
+  assert.equal(new URL(group.source).protocol,'https:');
+  assert.ok(group.regions.length>=2,prefecture);
+  assert.deepEqual(Object.keys(map.regions).sort(),group.regions.map(region=>region.id).sort(),prefecture);
+  const panels=new Set(map.panels.map(panel=>panel.id));
+  for(const region of group.regions){
+   assert.match(region.id,/^[a-z0-9-]+$/);
+   assert.ok(region.name.en&&region.name.ja&&region.hub.en&&region.hub.ja,prefecture+' / '+region.id);
+   assert.ok(region.municipalityCodes.length);
+   for(const code of region.municipalityCodes){
+    assert.match(code,/^\d{5}$/);
+    assert.ok(!municipalities.has(code),'Municipality counted twice: '+code);
+    municipalities.add(code);
+   }
+   const shape=map.regions[region.id];
+   assert.ok(shape.paths.length,prefecture+' / '+region.id);
+   for(const path of shape.paths){
+    assert.ok(panels.has(path.panelId));
+    assert.match(path.d,/^M[0-9.,\sLMZlmzHhVv-]+$/);
+   }
+   assert.equal(shape.label.length,2);
+   assert.ok(shape.label[0]>0&&shape.label[0]<map.width&&shape.label[1]>0&&shape.label[1]<map.height,prefecture+' / '+region.id+' marker');
+  }
+ }
+ assert.deepEqual(Object.keys(locations.stores).sort(),visits.stores.map(store=>store.id).sort());
+ const makers=new Set(catalog.makers.map(maker=>maker.id));
+ for(const [id,code] of Object.entries(locations.makers)){
+  assert.ok(makers.has(id),'Unknown maker '+id);
+  assert.ok(municipalities.has(code),'Unknown maker municipality '+code);
+ }
+ for(const code of Object.values(locations.stores))assert.ok(municipalities.has(code),'Unknown shop municipality '+code);
+});
+
+test('Oriori is linked to Shonai by maker base and Okitama by its visit address',()=>{
+ const selection=productsForTravelPlace(productsFor('ja'),'yamagata',[]);
+ const yamagata=prefectureMapFor('yamagata',selection);
+ assert.ok(yamagata);
+ assert.deepEqual(yamagata.regions.map(region=>region.id).sort(),['mogami','murayama','okitama','shonai']);
+ const id='oriori-benibana-crimson-silk-pierced-earrings';
+ const shonai=yamagata.regions.find(region=>region.id==='shonai')?.products.find(item=>item.product.id===id);
+ const okitama=yamagata.regions.find(region=>region.id==='okitama')?.products.find(item=>item.product.id===id);
+ assert.ok(shonai?.hasMaker&&!shonai.hasVisit);
+ assert.ok(okitama?.hasVisit&&!okitama.hasMaker);
+ assert.ok(yamagata.regions.every(region=>new Set(region.products.map(item=>item.product.id)).size===region.products.length));
+});

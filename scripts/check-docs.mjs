@@ -23,6 +23,7 @@ active.push('specs/041-image-quality-corrections/spec.md','specs/041-image-quali
 active.push('docs/research/shimane-craft-jewelry-2026-12-02.md','specs/045-shimane-third-pick/spec.md','specs/045-shimane-third-pick/validation.md');
 active.push('docs/research/four-per-prefecture-2026-12-02.md','specs/046-four-per-prefecture/spec.md','specs/046-four-per-prefecture/validation.md');
 active.push('docs/research/seven-per-prefecture-2026-12-02.md','specs/047-seven-per-prefecture/spec.md','specs/047-seven-per-prefecture/validation.md');
+active.push('docs/research/prefecture-map-boundaries-2026-12-03.md','specs/048-prefecture-region-maps/spec.md','specs/048-prefecture-region-maps/validation.md');
 const pkg=JSON.parse(await readFile(resolve(root,'package.json'),'utf8'));
 const builtins=new Set(['install','exec','audit','run','help','add','remove','update','list','why']);
 const contentCache=new Map();

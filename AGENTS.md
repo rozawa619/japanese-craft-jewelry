@@ -6,7 +6,7 @@
 
 1. [START_HERE.md](START_HERE.md)を読む。次に[引継ぎ状態](docs/handoff-status.json)と[公開アプリの記録](docs/deployment-results.json)を確認する。
 2. `git status --short`と`git rev-parse HEAD`で作業対象・未保存変更を確認する。公開appのSHA、現在のGit HEAD、過去の納品ZIPを区別する。他者の変更を上書きしない。
-3. 最新のサイト更新は[仕様047](specs/047-seven-per-prefecture/spec.md)。Git引継ぎの仕組みは[024](specs/024-git-ai-handoff/spec.md)、購入導線は[028](specs/028-purchase-routes/spec.md)。[023](specs/023-japanese-model-styling/spec.md)の画像差し替えは完了済み。次の実装対象はユーザーの今回の依頼から決める。
+3. 最新のサイト更新は県内エリア地図の[仕様048](specs/048-prefecture-region-maps/spec.md)。商品追加は[047](specs/047-seven-per-prefecture/spec.md)、Git引継ぎの仕組みは[024](specs/024-git-ai-handoff/spec.md)、購入導線は[028](specs/028-purchase-routes/spec.md)。次の実装対象はユーザーの今回の依頼から決める。
 4. [setup](docs/setup.md)でNode・pnpm・env・base・Chromeを揃え、[architecture](docs/architecture.md)と[editing-guide](docs/editing-guide.md)で変更する正本を特定する。`docs/`のJSONもbuild入力なので削除しない。
 5. [verification-guide](docs/verification-guide.md)から影響に合う検査を選び、仕様・実装・検証・引継ぎを対応させる。全旧版を通読したり過去の検査を全再実行したりすることは開始条件ではない。
 
@@ -37,6 +37,7 @@
 - Heroは左の人物画像/右の日本地図。明示的な県選択で画像・商品・国内参考価格を切り替え、region query・他query/hash・履歴・言語を保持する。写真は自然比率・上下人工帯なし。沖縄別枠はPC200px/スマホ80pxを継承する。
 - 産地一覧はTOP10→コンパクトな日本地図→DISCOVER3県。47県の原形を主図46＋沖縄別枠1へ分け、実商品がある掲載県のみ通常hrefにする。島・枠・labelの直接click/tap/Enter、preview、zoom/内部scroll、地方一覧、keyboard/noJSを保つ。詳細は[022](docs/compact-layout-v20.md)。
 - 旅先検索の地方・県、県内エリアは `src/config/travel-areas.ts`。工房・販売店の所在地を訪問エリアとして使い、産地の事実はcatalogの根拠を確認して管理する。[仕様035](specs/035-national-travel-discovery/spec.md)
+- 県ページの地図は[仕様048](specs/048-prefecture-region-maps/spec.md)に従う。エリアの市町村コードと、作り手・店舗のコードを編集する。作り手の所在地、訪問先、素材産地の根拠を区別し、未掲載を保つ。街・町の既存 `#area-*` は旅先検索用に維持する。
 - TOP10/DISCOVER共通写真はPC最大300×200px、スマホ最大222×148px。種類の小画像は同じ地域・種類の実公開商品から選び、人気順位としない。
 - Sourcesは初期closedのnative details。出典/dateは保持し、希望時に一覧表示する。公式CTA・在庫注意・AI/広告開示まで一緒に隠さない。
 - 購入経路とその確認日は商品詳細の主CTA付近に表示する。通販や店舗の文言は購入根拠の種類と確認済みlink IDから導く。市場ごとの価格・販売先と、出典欄の確認日を保つ。

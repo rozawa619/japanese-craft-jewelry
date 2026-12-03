@@ -6,6 +6,7 @@ import Sources from '../../../components/Sources.astro';
 import Disclosure from '../../../components/Disclosure.astro';
 import RegionalChoiceGuide from '../../../components/RegionalChoiceGuide.astro';
 import AreaJewelryLinks from '../../../components/AreaJewelryLinks.astro';
+import PrefectureRegionMap from '../../../components/PrefectureRegionMap.astro';
 import {travelRegions} from '../../../config/travel-areas';
 import {productsFor,catalogFor,byId} from '../../../lib/catalog';
 import {contentFor,contentSlug} from '../../../lib/content';
@@ -33,9 +34,10 @@ const region=travelRegions.find(region=>region.prefectures.includes(prefecture.i
    <p class="eyebrow">{t(locale,'REGIONAL SELECTION','産地別セレクト')}</p>
    <h1>{note.data.title}</h1><p>{note.data.description}</p>
   </header>
+  <PrefectureRegionMap prefectureId={prefecture.id} prefectureName={prefecture.name} products={selection} locale={locale}/>
   <AreaJewelryLinks prefectureId={prefecture.id} products={selection} locale={locale}/>
   <RegionalChoiceGuide prefectureId={prefecture.id} products={local} locale={locale}/>
-  <div class="section-heading"><h2>{t(locale,'Jewelry connected to this region.','この産地のジュエリー。')}</h2></div>
+  <div class="section-heading" id="prefecture-jewelry"><h2>{t(locale,'Jewelry connected to this region.','この産地のジュエリー。')}</h2></div>
   <Disclosure productIds={[...local,...retailer].map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
   <div class="product-grid">{local.map((p,i)=><ProductCard product={p} index={i} locale={locale}/>)}</div>
   {retailer.length>0&&<section class="maker-block">
