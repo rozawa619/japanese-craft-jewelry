@@ -19,3 +19,7 @@
 - v0.36.0を2026-12-03 17:21 JSTに配信。アプリのコミットは `4bebd9acd1cde9e2427a59b6c599f408cb212a18`。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47065570105)
 - 公開サイトの日本語・英語の県内地図などをWebKitで109件検証し、追加エリアから各商品の詳細へのスマートフォン幅390pxの操作を56件確認しました。地図全体の検証では320px、390px、1440pxを使用しました。実機iPhoneは未検証です。
 - 日英の全県ページ、新商品の日英ページと画像、トップ、産地一覧、サイトマップとrobots.txtの公開応答212件がビルドのSHA-256と一致しました。 [公開記録](../../docs/deployment-results.json) · [ファイル照合](../../docs/empty-area-jewelry-v49-build-manifest.json)
+
+## Gitだけからの引継ぎ検証
+
+GitHub Actionsの新規チェックアウトで公開設定のビルドを行い、生成した2252ファイルが公開版の台帳にあるSHA-256と一致しました。Gitのソースと公開画像で再現できます。 [引継ぎ検証の結果](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47066198298)
