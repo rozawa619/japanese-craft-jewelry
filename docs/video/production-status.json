@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-yukieglass-opening-angel-red-heart-pendant",
-  "nextAction": "Generate Hokkaido episode 4 using exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, cord, open-heart shape, skin, pronunciation and lip sync. Hokkaido episodes 1–3 remain prompt-ready; earlier reviews and publication reconciliation remain pending.",
+  "currentEpisodeId": "hokkaido-kotan-ya-akan-ainu-moreu-necklace",
+  "nextAction": "Generate Hokkaido episode 5 from exact original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for clearance, spiral motif, three beads, cord, skin and natural Japanese/lip sync. Hokkaido episodes 1–4 remain prompt-ready unless clip evidence is supplied; earlier reviews and publication reconciliation remain pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -986,6 +986,26 @@
       "verification": "Current main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected all six eligible Hokkaido candidate originals. Selected the red heart original (blob c04b2d434882b86e0fb2ef5c90002c164b2aaf24) for its expression, centered visible necklace and distinctive motif. Exhaustive past portrait comparison, retired asset variants, current public social grids and deployed site image bytes not independently verified.",
       "nextAction": "Generate Hokkaido episode 4 using exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, cord, open-heart shape, skin, pronunciation and lip sync. Hokkaido episodes 1–3 remain prompt-ready; earlier reviews and publication reconciliation remain pending.",
       "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
+    },
+    {
+      "id": "hokkaido-kotan-ya-akan-ainu-moreu-necklace",
+      "place": "Lake Akan, Hokkaido, Japan",
+      "productIds": [
+        "kotan-ya-akan-ainu-moreu-necklace"
+      ],
+      "status": "prompt_ready",
+      "summary": "Selected Hokkaido episode 5 Moreu necklace after comparing five unused originals; prepared framing and prompt.",
+      "femaleImageAssetId": "ai-styling-jp-kotan-ya-akan-ainu-moreu-necklace-v49",
+      "femaleImagePath": "public/images/styling-jp-kotan-ya-akan-ainu-moreu-necklace-v49.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-kotan-ya-akan-ainu-moreu-necklace.md",
+      "startFrameStatus": "Original 1536×1024. Visual estimate: central 576×1024 window x=480–1056 includes both eyes, whole mouth, visible black cord, three brown beads and entire spiral pendant. The top of the hair is clipped by the source boundary and the pendant bottom is around y=964, leaving roughly 60px below. Use Ingredients and a wider centered portrait from frame zero, with adequate margins above hair and below pendant. Actual Flow preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "Latest main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Fetched and visually compared five unused Hokkaido originals; selected exact Moreu original (blob 962f210aa956488af15140f1a5e592da73647f79) for centered necklace, clear expression and no hand occlusion. Exhaustive visual identity comparison, deployed image bytes and current social profile grids not independently verified.",
+      "nextAction": "Generate Hokkaido episode 5 from exact original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for clearance, spiral motif, three beads, cord, skin and natural Japanese/lip sync. Hokkaido episodes 1–4 remain prompt-ready unless clip evidence is supplied; earlier reviews and publication reconciliation remain pending.",
+      "statusReason": "Original and prompt ready; generated clip and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1396,6 +1416,10 @@
     {
       "date": "2026-12-04",
       "summary": "Selected Hokkaido episode 4 Yukie Glass Opening Angel after comparing six unused original images and checking framing. Episodes 1–3 remain prompt-ready."
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Selected Hokkaido episode 5 Moreu necklace, compared five unused original images and recorded vertical framing and prompt. Episodes 1–4 remain prompt-ready."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1435,5 +1459,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "hokkaido-mizuhiki-pea-green-pine-ear-cuff"
+  "previousWorkCurrentEpisodeId": "hokkaido-yukieglass-opening-angel-red-heart-pendant"
 }
