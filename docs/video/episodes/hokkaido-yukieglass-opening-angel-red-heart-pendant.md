@@ -1,0 +1,39 @@
+# SORA 北海道編 第4話｜幸愛硝子 Opening Angel ハートモチーフペンダント
+
+2026-12-04 JST。指示文準備済み。生成・公開未確認。
+
+- 商品ID: `yukieglass-opening-angel-red-heart-pendant`
+- 画像ID: `ai-styling-jp-yukieglass-opening-angel-red-heart-pendant-v37`
+- 原本: `public/images/styling-jp-yukieglass-opening-angel-red-heart-pendant-v37.webp` (1536×1024)
+- [商品ページ](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/yukieglass-opening-angel-red-heart-pendant/)
+- [原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-yukieglass-opening-angel-red-heart-pendant-v37.webp)
+
+## 縦画角確認
+
+Original 1536×1024. Visual estimate: central 576×1024 window (x=480–1056) contains both eyes, mouth, both visible cord runs and entire open-heart pendant. Hair edges are slightly cropped and crown touches the upper source boundary; about 65px below the pendant. Use Ingredients with a wider centered chest-up portrait and generous headroom/bottom clearance. Actual Flow vertical preview remains unverified.
+
+Current main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected all six eligible Hokkaido candidate originals. Selected the red heart original (blob c04b2d434882b86e0fb2ef5c90002c164b2aaf24) for its expression, centered visible necklace and distinctive motif. Exhaustive past portrait comparison, retired asset variants, current public social grids and deployed site image bytes not independently verified.
+
+## Flow指示文 v1
+
+Ingredientsに原本1枚。縦9:16、可能なら10秒。
+
+```text
+Use the supplied site image as the sole visual reference. Vertical 9:16, 10 seconds if supported. One continuous, locked-off eye-level boyfriend-POV shot on a cozy indoor date in Otaru, Hokkaido.
+
+From 0.0 seconds, frame a slightly wider centered chest-up portrait. Keep her entire head, both eyes, whole mouth, both visible sides of the black necklace cord and the entire red heart pendant comfortably inside the frame. Leave generous headroom, side margins and space below the heart. Hold this framing throughout.
+
+Preserve her original adult face, black bob haircut, ivory knit top and single necklace. Keep the glossy red open-heart glass pendant, its hollow center, black cord, attachment, size and shape exactly as shown. Her shoulders remain relaxed and her hands stay out of frame.
+
+Soft diffused window light, beautiful clear luminous skin with realistic fine texture, bright expressive eyes and a sweet, refined natural smile. Her cheeks, mouth area and chin remain free of visible moles and isolated dark spots.
+
+She meets the viewer's gaze and says once in natural conversational Japanese:
+
+ねえ、このはーと、かわいいでしょ？
+
+She finishes with a warm, slightly shy smile. Quiet room ambience. No zoom, camera movement, extra jewelry, subtitles, logos or music.
+```
+
+## 次の作業
+
+Generate Hokkaido episode 4 using exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, cord, open-heart shape, skin, pronunciation and lip sync. Hokkaido episodes 1–3 remain prompt-ready; earlier reviews and publication reconciliation remain pending.
