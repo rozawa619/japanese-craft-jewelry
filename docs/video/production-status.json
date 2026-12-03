@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-kitaichi-otaru-canal-sea-glass-earrings",
-  "nextAction": "Generate Hokkaido episode 2 from exact site original in Ingredients (or Frames only if actual vertical preview has adequate margins). Inspect 0, 0.5, 1 s, speech and later frames for face, hook, three bead colors/order/shape, skin, pronunciation and lip sync. Hokkaido episode 1 remains prompt-ready and unverified; earlier reviews remain pending.",
+  "currentEpisodeId": "hokkaido-mizuhiki-pea-green-pine-ear-cuff",
+  "nextAction": "Generate Hokkaido episode 3 using exact site original; check 0, 0.5, 1 s, speech and later frames for face, cuff attachment, knot geometry and strand count, skin, pronunciation and lip sync. Hokkaido episodes 1 and 2 remain prompt-ready unless later clip evidence is provided; earlier reviews remain pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -946,6 +946,26 @@
       "verification": "Current catalog confirms published product and Otaru maker; image registry identifies exact original asset and path. Product ID, asset ID and path absent from prior production, TikTok registry and Kyoto plan records. Fetched and visually inspected three candidate originals; selected Kitaichi for framing (blob e1720afc393217a954aa221658a1c112611c3755). Compared previous ToyToy silver necklace and Osaka Fujimura blue earrings visually; no obvious duplicate. Current social profile grids, retired image variants and exhaustive past portrait comparison unverified.",
       "nextAction": "Generate Hokkaido episode 2 from exact site original in Ingredients (or Frames only if actual vertical preview has adequate margins). Inspect 0, 0.5, 1 s, speech and later frames for face, hook, three bead colors/order/shape, skin, pronunciation and lip sync. Hokkaido episode 1 remains prompt-ready and unverified; earlier reviews remain pending.",
       "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
+    },
+    {
+      "id": "hokkaido-mizuhiki-pea-green-pine-ear-cuff",
+      "place": "Asahikawa, Hokkaido, Japan",
+      "productIds": [
+        "hokkaido-mizuhiki-pea-green-pine-ear-cuff"
+      ],
+      "status": "prompt_ready",
+      "summary": "Selected Hokkaido episode 3 pine-knot ear cuff and prepared exact original image and Flow prompt.",
+      "femaleImageAssetId": "ai-styling-jp-hokkaido-mizuhiki-pea-green-pine-ear-cuff-v44",
+      "femaleImagePath": "public/images/styling-jp-hokkaido-mizuhiki-pea-green-pine-ear-cuff-v44.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-mizuhiki-pea-green-pine-ear-cuff.md",
+      "startFrameStatus": "Original 1536×1024. Visual estimate of central 576×1024 window x=480–1056: both eyes, whole mouth and entire visible green knot and cuff fit with margins, but right edge of short hair extends outside the window. Shift right about 30px (x≈510–1086) to include nearly all head outline, with limited side clearance. About 80–90px above main hair silhouette. Prefer Ingredients with slightly wider fixed portrait; Frames only if actual vertical preview has comfortable margins. Actual Flow preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "Current main published catalog, image registry, production ledger, TikTok registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected three candidate originals, selected mizuhiki image (blob 664198e9f18e9d756341ef2cf617578336af2e67) for headroom and cuff visibility. Compared ToyToy silver necklace and Osaka Sangetsu earrings portraits; no obvious reuse. Current social grids, exhaustive previous portrait comparison and retired variants not verified.",
+      "nextAction": "Generate Hokkaido episode 3 using exact site original; check 0, 0.5, 1 s, speech and later frames for face, cuff attachment, knot geometry and strand count, skin, pronunciation and lip sync. Hokkaido episodes 1 and 2 remain prompt-ready unless later clip evidence is provided; earlier reviews remain pending.",
+      "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1348,6 +1368,10 @@
     {
       "date": "2026-12-02",
       "summary": "Selected Hokkaido episode 2 Kitaichi Canal Lights Sea earrings after comparing candidate originals and checking framing. Episode 1 remains prompt-ready."
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "Selected Hokkaido episode 3 pine-knot mizuhiki ear cuff after original-image comparison and visual framing check. Episodes 1 and 2 remain prompt-ready."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1387,5 +1411,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "hokkaido-toytoy-sirokani-pe-silver-necklace"
+  "previousWorkCurrentEpisodeId": "hokkaido-kitaichi-otaru-canal-sea-glass-earrings"
 }
