@@ -4,6 +4,10 @@
 
 現在の公開件数とバージョンは[引継ぎ台帳](handoff-status.json)で確認できます。県単位で直すときは、`catalog.json` の `prefectureIds` で絞って商品IDを取得し、そのIDで下の表にある正本を検索します。047で追加した商品の購入先・店頭取扱いは[県別の一次情報](research/seven-per-prefecture-2026-12-02.md)、生成画像は[着用台帳](image-generation-styling-v47.json)と[単体台帳](image-generation-solo-v47.json)を参照してください。
 
+## 県内の地図とエリアを更新する
+
+該当県のエリアと市町村コードは[東日本の区分](../src/data/prefecture-regions-east.json)・[西日本の区分](../src/data/prefecture-regions-west.json)にあります。作品の作り手IDや店舗IDは[所在地データ](../src/data/prefecture-map-locations.json)に登録します。作り手の所在地と訪問先の情報を分け、県より細かい所在地を確認できない品は県全体の一覧で扱います。区分を変えた場合は[境界データの手順](research/prefecture-map-boundaries-2026-12-03.md)で地図を再生成し、地図のチェックを実行します。 [仕様048](../specs/048-prefecture-region-maps/spec.md)
+
 ## 旧版の記録
 
 2026-11-17の公開版0.18.0が継承する台帳は全66商品、公開60商品、下書き6商品、24県、33店舗（53商品に店舗案内）です。公開関連技法は34（全36）、一次出典293件、人物58＋単体60のAI画像118ファイル。今後の件数は台帳を数えて確かめます。

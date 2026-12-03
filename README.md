@@ -28,7 +28,7 @@ SORAのSNSプロフィール用ページから、特集商品と旅先ごとの�
 
 公開338／登録345商品、下書き7商品。公開に紐づく技法129／全131件、出典1478件。101店舗を登録し、276商品に訪問案内があります。購入根拠は通販328点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ674枚（着用336・商品単体338）。
 
-公開版は **v0.34.0**、アプリSHAは `f14da7652f7c17eddced022ec1b832d16d0c544b` です。2026-12-02 17:51 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46845039688) · [公開記録](docs/deployment-results.json) · [公開検証](specs/047-seven-per-prefecture/validation.md)
+公開版は **v0.35.0**、アプリSHAは `14b7c26f0509bf9bfcc97229945c2a06a9b57720` です。2026-12-03 15:36 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47051104847) · [公開記録](docs/deployment-results.json) · [公開検証](specs/048-prefecture-region-maps/validation.md)
 
 AdSenseはoff、実アフィリエイトは未申請/通常リンクです。実ID/CMP/本人情報/契約/商用ホスト等は[運営上の残条件](docs/remaining-task-audit-v17.md)。申請や契約を資料だけで済んだことにしません。
 
@@ -45,6 +45,10 @@ pnpm dev
 ~~~
 
 表示されたLocal URLの`/ja/`と`/en/`を開きます。`.env`なしではpreview/noindexです。公開と同じbase/metadataでの検査は[setup](docs/setup.md#本番同等のローカル検査)を使います。ブラウザー検証にはChrome本体が必要です。
+
+## 県内を地図から探す
+
+47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 [地図の仕様](specs/048-prefecture-region-maps/spec.md)
 
 ## どこを直すか
 

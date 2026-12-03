@@ -6,7 +6,9 @@
 
 ### 最近のサイト変更
 
-公開版は **v0.34.0** です。掲載4点だった県を優先して111点を追加しました。47都道府県すべてが各7点以上です。全国で338点を紹介しています。2026-12-02 17:51 JSTに配信が完了しました。 [仕様047](specs/047-seven-per-prefecture/spec.md) · [公開検証](specs/047-seven-per-prefecture/validation.md)
+公開版は **v0.35.0** です。47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。2026-12-03 15:36 JSTに配信が完了しました。 [仕様048](specs/048-prefecture-region-maps/spec.md) · [公開検証](specs/048-prefecture-region-maps/validation.md)
+
+v0.34.0では掲載4点だった37県に111点を追加し、47都道府県で各7点以上、計338点にしました。 [仕様047](specs/047-seven-per-prefecture/spec.md)
 
 v0.33.0では37県に各1点を加え、全国各4点以上、計227点にしました。 [仕様046](specs/046-four-per-prefecture/spec.md)
 

@@ -22,9 +22,9 @@
 
 | 項目 | 2026-12-02（JST）確認時点 |
 | --- | --- |
-| アプリ | **v0.34.0**、アプリSHA `f14da7652f7c17eddced022ec1b832d16d0c544b` |
-| 配信 | GitHub Pages。2026-12-02 17:51 JSTに配信完了。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/46845039688) |
-| 照合 | [047の検証](../specs/047-seven-per-prefecture/validation.md)・[公開記録](deployment-results.json) |
+| アプリ | **v0.35.0**、アプリSHA `14b7c26f0509bf9bfcc97229945c2a06a9b57720` |
+| 配信 | GitHub Pages。2026-12-03 15:36 JSTに配信完了。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47051104847) |
+| 照合 | [048の検証](../specs/048-prefecture-region-maps/validation.md)・[公開記録](deployment-results.json) |
 | 商品・地域 | 登録345点、公開338点、下書き7点。47都道府県すべてが各7点以上です。 |
 | 工芸・購入先 | 公開に紐づく技法129件（全131件）、出典1478件。101店舗、店舗案内付き276商品。購入根拠は通販328点、予約問い合わせ1点、店舗とカタログ9点 |
 | 画像 | サイト表示用AI画像674枚（着用336・商品単体338）。京都の動画原本3枚は既存URLで参照可能 |
@@ -57,6 +57,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | [045](../specs/045-shimane-third-pick/spec.md) | 雲玉の勾玉ピアスと出雲大社店を掲載。島根3点、全47都道府県が各3点以上 |
 | [046](../specs/046-four-per-prefecture/spec.md) | 掲載3点の県を優先して37点を追加。47都道府県すべてが各4点以上になりました。 |
 | [047](../specs/047-seven-per-prefecture/spec.md) | 掲載4点の県に111点を追加。47都道府県すべてが各7点以上です。 |
+| [048](../specs/048-prefecture-region-maps/spec.md) | 47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 |
 
 ### 編集・検証の正本
 
@@ -91,7 +92,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | 購入時の情報差を減らす | 神奈川の動画掲載7商品を再照合済み。他の商品は同じ商品・色・金具・市場・販売単位で、販売元の情報と照合する。 [仕様028](../specs/028-purchase-routes/spec.md)・[仕様032](../specs/032-purchase-selections/spec.md) |
 | 全国版の継続更新 | 47都道府県版は配信済み。商品の追加・差し替えを依頼された場合は、商品・選択名・販売単位・確認日を一次情報と照合し、該当仕様の検証と公開記録を更新する。直近は[047の検証](../specs/047-seven-per-prefecture/validation.md)。 |
 | 収益化の準備 | 商用ホストの適合、BECOS等の提携条件、実アカウントの承認、広告の同意管理や画像使用条件を確認。 [申請前の確認](pre-application-checklist.md) |
-| 運用と端末の検証 | 現行版の実URLとエミュレーションは[047の検証](../specs/047-seven-per-prefecture/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
+| 運用と端末の検証 | 現行版の実URLとエミュレーションは[048の検証](../specs/048-prefecture-region-maps/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
 
 ## 実装を再開するとき
 
@@ -115,7 +116,7 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/SITE_NEW_CHAT
 日本語 https://rozawa619.github.io/japanese-craft-jewelry/ja/
 英語 https://rozawa619.github.io/japanese-craft-jewelry/en/
 
-まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.34.0。掲載4点だった県を優先して111点を追加しました。47都道府県すべてが各7点以上です。全国で338点を紹介しています。商品ごとの注文受付、選択肢と現地取扱店の確認範囲は一次情報と仕様047の検証記録で確認できます。日英の産地一覧と商品詳細も照合してください。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
+まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.35.0。47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。全国で338点を紹介しています。県別の市町村区分と作り手・店舗の対応は仕様048から辿れます。商品別の通販と現地取扱いは仕様047と一次情報を参照してください。日英の県内地図の操作も照合してください。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
 
 最初はコードと公開設定を変更せず、現在地、確認できたことと未確認事項、次の優先候補とおすすめの1件を報告してください。各候補に効果、変更対象、依存条件、検証方法を添えてください。次の作業はこちらで指定します。
 

@@ -54,6 +54,8 @@ async function open(page,url){
 
 async function verifyPage(page,locale,prefecture){
  await open(page,route(locale,prefecture));
+ // A cold WebKit navigation can deliver the HTML before its stylesheets.
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll('link[rel~="stylesheet"]')).every(link=>link.sheet));
  const map=page.locator('[data-prefecture-map]');
  assert.equal(await map.getAttribute('data-prefecture-map'),prefecture);
  const expected=regions[prefecture].regions.map(region=>region.id);
@@ -62,7 +64,10 @@ async function verifyPage(page,locale,prefecture){
   count:Number(a.getAttribute('data-piece-count')),
  })));
  assert.deepEqual(links.map(link=>link.id),expected);
- assert.ok(links.every(link=>link.height>=44&&link.href==='#region-'+link.id));
+ for(const link of links){
+  assert.equal(link.href,'#region-'+link.id);
+  assert.ok(link.height>=44,prefecture+' / '+link.id+' touch height: '+link.height);
+ }
  const shapes=await map.locator('[data-prefecture-map-shape]').evaluateAll(rows=>rows.map(a=>({
   id:a.getAttribute('data-prefecture-map-shape'),href:a.getAttribute('href'),paths:a.querySelectorAll('path').length,text:a.getAttribute('aria-label'),
  })));

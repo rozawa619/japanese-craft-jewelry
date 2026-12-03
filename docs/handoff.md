@@ -9,7 +9,7 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.34.0**、アプリSHA `f14da7652f7c17eddced022ec1b832d16d0c544b`。2026-12-02 17:51 JSTに配信完了。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.35.0**、アプリSHA `14b7c26f0509bf9bfcc97229945c2a06a9b57720`。2026-12-03 15:36 JSTに配信完了。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
 | 内容 | 公開338／登録345商品。47都道府県すべてが各7点以上です。店舗案内付き276商品 |
 | 画像 | AI画像674枚（着用336・商品単体338）。人物は架空の日本人成人女性 |
@@ -47,6 +47,8 @@
 - 店舗Mapsは初回明示許可後30日自動表示、オフで全停止。未選択/拒否/期限切れはGoogle通信0。Google帰属・外部fallback・最小Storageを保ちます。地図設定maps-v17と広告Privacy v14/広告CMPは別です。
 
 ## 公開版の検証記録
+
+v0.35.0。47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 [仕様048の検証](../specs/048-prefecture-region-maps/validation.md)
 
 v0.34.0は2026-12-02 17:51 JSTに公開しました。商品・産地ページ、画像、通販の案内、現地店舗とスマートフォン幅の検証結果を記録しています。 [仕様047の検証](../specs/047-seven-per-prefecture/validation.md)
 
