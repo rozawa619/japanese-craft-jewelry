@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-mizuhiki-pea-green-pine-ear-cuff",
-  "nextAction": "Generate Hokkaido episode 3 using exact site original; check 0, 0.5, 1 s, speech and later frames for face, cuff attachment, knot geometry and strand count, skin, pronunciation and lip sync. Hokkaido episodes 1 and 2 remain prompt-ready unless later clip evidence is provided; earlier reviews remain pending.",
+  "currentEpisodeId": "hokkaido-yukieglass-opening-angel-red-heart-pendant",
+  "nextAction": "Generate Hokkaido episode 4 using exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, cord, open-heart shape, skin, pronunciation and lip sync. Hokkaido episodes 1–3 remain prompt-ready; earlier reviews and publication reconciliation remain pending.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -966,6 +966,26 @@
       "verification": "Current main published catalog, image registry, production ledger, TikTok registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected three candidate originals, selected mizuhiki image (blob 664198e9f18e9d756341ef2cf617578336af2e67) for headroom and cuff visibility. Compared ToyToy silver necklace and Osaka Sangetsu earrings portraits; no obvious reuse. Current social grids, exhaustive previous portrait comparison and retired variants not verified.",
       "nextAction": "Generate Hokkaido episode 3 using exact site original; check 0, 0.5, 1 s, speech and later frames for face, cuff attachment, knot geometry and strand count, skin, pronunciation and lip sync. Hokkaido episodes 1 and 2 remain prompt-ready unless later clip evidence is provided; earlier reviews remain pending.",
       "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
+    },
+    {
+      "id": "hokkaido-yukieglass-opening-angel-red-heart-pendant",
+      "place": "Otaru, Hokkaido, Japan",
+      "productIds": [
+        "yukieglass-opening-angel-red-heart-pendant"
+      ],
+      "status": "prompt_ready",
+      "summary": "Selected Hokkaido episode 4 Yukie Glass red open-heart pendant after comparison of six unused candidate images.",
+      "femaleImageAssetId": "ai-styling-jp-yukieglass-opening-angel-red-heart-pendant-v37",
+      "femaleImagePath": "public/images/styling-jp-yukieglass-opening-angel-red-heart-pendant-v37.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-yukieglass-opening-angel-red-heart-pendant.md",
+      "startFrameStatus": "Original 1536×1024. Visual estimate: central 576×1024 window (x=480–1056) contains both eyes, mouth, both visible cord runs and entire open-heart pendant. Hair edges are slightly cropped and crown touches the upper source boundary; about 65px below the pendant. Use Ingredients with a wider centered chest-up portrait and generous headroom/bottom clearance. Actual Flow vertical preview remains unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "Current main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected all six eligible Hokkaido candidate originals. Selected the red heart original (blob c04b2d434882b86e0fb2ef5c90002c164b2aaf24) for its expression, centered visible necklace and distinctive motif. Exhaustive past portrait comparison, retired asset variants, current public social grids and deployed site image bytes not independently verified.",
+      "nextAction": "Generate Hokkaido episode 4 using exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, cord, open-heart shape, skin, pronunciation and lip sync. Hokkaido episodes 1–3 remain prompt-ready; earlier reviews and publication reconciliation remain pending.",
+      "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1372,6 +1392,10 @@
     {
       "date": "2026-12-03",
       "summary": "Selected Hokkaido episode 3 pine-knot mizuhiki ear cuff after original-image comparison and visual framing check. Episodes 1 and 2 remain prompt-ready."
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Selected Hokkaido episode 4 Yukie Glass Opening Angel after comparing six unused original images and checking framing. Episodes 1–3 remain prompt-ready."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1411,5 +1435,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "hokkaido-kitaichi-otaru-canal-sea-glass-earrings"
+  "previousWorkCurrentEpisodeId": "hokkaido-mizuhiki-pea-green-pine-ear-cuff"
 }
