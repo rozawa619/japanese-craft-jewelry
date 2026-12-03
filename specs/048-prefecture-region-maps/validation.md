@@ -15,3 +15,7 @@
 ## ビルドと公開
 
 単体テスト162件と型検査、静的ビルド、内部リンク、画像、広告プライバシー、日英のSEO設定が通りました。2026-12-03 15:36 JSTに配信が完了し、県ページ94件を含む公開応答100件がビルドとバイト単位で一致しました。 [配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47051104847) · [出力と公開応答の台帳](../../docs/prefecture-region-maps-v48-build-manifest.json)
+
+## Gitからの引継ぎ
+
+GitHub Actionsで新規チェックアウトして、手元の地図原本ZIPや画像原本PNGがない状態からビルドを再現しました。公開版の台帳と2,038ファイルのSHA-256が一致しました。 [再現検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47051888964)
