@@ -1,0 +1,2139 @@
+{
+  "checkedAt": "2026-12-03",
+  "baselineVersion": "0.35.0",
+  "scope": "Map areas with zero products in the previous public release.",
+  "counts": {
+    "baselinePublishedProducts": 338,
+    "currentPublishedProducts": 366,
+    "addedProducts": 28,
+    "totalMapAreas": 271,
+    "emptyAtBaseline": 189,
+    "emptyAtUpdate": 161,
+    "filledTargetAreas": 28,
+    "retailListings": 23,
+    "newTypes": {
+      "brooch": 4,
+      "clip-on-earrings": 2,
+      "ear-cuff": 1,
+      "necklace": 10,
+      "pierced-earrings": 4,
+      "ring": 7
+    },
+    "candidateScreened": 56,
+    "open": 105
+  },
+  "states": {
+    "published": "Area now has a new piece checked against the exact current order listing and a confirmed maker or local stockist.",
+    "listed-through-related-update": "No additional item chosen for this area; existing selection shows here after a separately evidenced location was added.",
+    "candidate-screened": "One or more leads checked. Current qualifying purchase evidence is missing or remains unresolved.",
+    "open": "A qualifying purchase and location have not been documented for this area. Search results or lack of leads are not evidence that no eligible craft exists."
+  },
+  "areas": [
+    {
+      "prefectureId": "hokkaido",
+      "regionId": "southern-hokkaido",
+      "name": "道南",
+      "hub": "函館・松前",
+      "areaDefinition": "https://www.pref.hokkaido.lg.jp/kz/kks/a0002.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hokkaido",
+      "regionId": "okhotsk",
+      "name": "オホーツク",
+      "hub": "網走・北見・知床",
+      "areaDefinition": "https://www.pref.hokkaido.lg.jp/kz/kks/a0002.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hokkaido",
+      "regionId": "tokachi",
+      "name": "十勝",
+      "hub": "帯広・十勝川",
+      "areaDefinition": "https://www.pref.hokkaido.lg.jp/kz/kks/a0002.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "grand-galleria-obihiro-arabesque-silver-ring-rng15",
+      "officialProductUrl": "https://item.rakuten.co.jp/grand-galleria/rng-15/",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "grand-galleria-obihiro-studio-shop"
+      ]
+    },
+    {
+      "prefectureId": "hokkaido",
+      "regionId": "kushiro-nemuro",
+      "name": "釧路・根室",
+      "hub": "釧路・根室・阿寒",
+      "areaDefinition": "https://www.pref.hokkaido.lg.jp/kz/kks/a0002.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "kotan-ya-akan-ainu-moreu-necklace",
+      "officialProductUrl": "https://ainuakan.base.shop/items/143759403",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "kotan-ya-akan-ainu-art-gallery"
+      ]
+    },
+    {
+      "prefectureId": "aomori",
+      "regionId": "sanpachi",
+      "name": "三八",
+      "hub": "八戸・三戸",
+      "areaDefinition": "https://opendata.pref.aomori.lg.jp/dataset/dataland-25/resource/26806/content.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aomori",
+      "regionId": "seihoku",
+      "name": "西北",
+      "hub": "五所川原・鰺ヶ沢",
+      "areaDefinition": "https://opendata.pref.aomori.lg.jp/dataset/dataland-25/resource/26806/content.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aomori",
+      "regionId": "kamikita",
+      "name": "上北",
+      "hub": "十和田・三沢",
+      "areaDefinition": "https://opendata.pref.aomori.lg.jp/dataset/dataland-25/resource/26806/content.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aomori",
+      "regionId": "shimokita",
+      "name": "下北",
+      "hub": "むつ・大間",
+      "areaDefinition": "https://opendata.pref.aomori.lg.jp/dataset/dataland-25/resource/26806/content.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "iwate",
+      "regionId": "central-iwate",
+      "name": "県央",
+      "hub": "盛岡・八幡平",
+      "areaDefinition": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/040/877/r3_sizenkankyouhozensisin.pdf#page=22",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "ryu-kobo-shizukuishi-nambu-iron-tetsubin-gold-foil-pendant",
+      "officialProductUrl": "https://www.japan-iron.jp/items/156498052",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "ryu-kobo-house-shizukuishi-shop"
+      ]
+    },
+    {
+      "prefectureId": "iwate",
+      "regionId": "southern-iwate",
+      "name": "県南",
+      "hub": "花巻・遠野・平泉",
+      "areaDefinition": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/040/877/r3_sizenkankyouhozensisin.pdf#page=22",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "iwate",
+      "regionId": "sanriku-coast",
+      "name": "沿岸",
+      "hub": "宮古・釜石・大船渡",
+      "areaDefinition": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/040/877/r3_sizenkankyouhozensisin.pdf#page=22",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "teshigotoya-noda-kuro-rhodonite-clip-earrings-e24",
+      "officialProductUrl": "https://teshigotoya-j.com/?pid=179058465",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "jodogahama-park-hotel-ookini"
+      ]
+    },
+    {
+      "prefectureId": "miyagi",
+      "regionId": "sennan",
+      "name": "仙南",
+      "hub": "白石・蔵王",
+      "areaDefinition": "https://www.pref.miyagi.jp/documents/27306/38715.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyagi",
+      "regionId": "osaki-area",
+      "name": "大崎",
+      "hub": "大崎・鳴子温泉",
+      "areaDefinition": "https://www.pref.miyagi.jp/documents/27306/38715.pdf#page=11",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyagi",
+      "regionId": "kurihara-area",
+      "name": "栗原",
+      "hub": "栗原・栗駒",
+      "areaDefinition": "https://www.pref.miyagi.jp/documents/27306/38715.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyagi",
+      "regionId": "tome-area",
+      "name": "登米",
+      "hub": "登米・伊豆沼",
+      "areaDefinition": "https://www.pref.miyagi.jp/documents/27306/38715.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyagi",
+      "regionId": "kesennuma-area",
+      "name": "気仙沼・本吉",
+      "hub": "気仙沼・南三陸",
+      "areaDefinition": "https://www.pref.miyagi.jp/documents/27306/38715.pdf#page=11",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "akita",
+      "regionId": "kazuno",
+      "name": "鹿角",
+      "hub": "鹿角・小坂",
+      "areaDefinition": "https://www.pref.akita.lg.jp/pages/archive/46079",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "akita",
+      "regionId": "kitaakita",
+      "name": "北秋田",
+      "hub": "大館・北秋田",
+      "areaDefinition": "https://www.pref.akita.lg.jp/pages/archive/46079",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "akita",
+      "regionId": "yamamoto",
+      "name": "山本",
+      "hub": "能代・白神山地",
+      "areaDefinition": "https://www.pref.akita.lg.jp/pages/archive/46079",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "akita",
+      "regionId": "yuri",
+      "name": "由利",
+      "hub": "由利本荘・にかほ",
+      "areaDefinition": "https://www.pref.akita.lg.jp/pages/archive/46079",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "akita",
+      "regionId": "hiraka",
+      "name": "平鹿",
+      "hub": "横手",
+      "areaDefinition": "https://www.pref.akita.lg.jp/pages/archive/46079",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "akita",
+      "regionId": "ogachi",
+      "name": "雄勝",
+      "hub": "湯沢・羽後",
+      "areaDefinition": "https://www.pref.akita.lg.jp/pages/archive/46079",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "yamagata",
+      "regionId": "mogami",
+      "name": "最上",
+      "hub": "新庄",
+      "areaDefinition": "https://www.pref.yamagata.jp/020026/kensei/information/clink.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "shinjo-higashiyama-tsuchi-green-medium-ceramic-studs",
+      "officialProductUrl": "https://mall.kinarino.jp/item-106821",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "not-confirmed",
+      "storeIds": []
+    },
+    {
+      "prefectureId": "fukushima",
+      "regionId": "northern-fukushima",
+      "name": "県北",
+      "hub": "福島市・二本松",
+      "areaDefinition": "https://wwwcms.pref.fukushima.jp/sec/21045d/kengaikyou.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukushima",
+      "regionId": "central-fukushima",
+      "name": "県中",
+      "hub": "郡山・須賀川",
+      "areaDefinition": "https://wwwcms.pref.fukushima.jp/sec/21045d/kengaikyou.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "loose-handmade-koriyama-silver950-twist-ring",
+      "officialProductUrl": "https://loose024.thebase.in/items/21767446",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "not-confirmed",
+      "storeIds": []
+    },
+    {
+      "prefectureId": "fukushima",
+      "regionId": "southern-fukushima",
+      "name": "県南",
+      "hub": "白河・棚倉",
+      "areaDefinition": "https://wwwcms.pref.fukushima.jp/sec/21045d/kengaikyou.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukushima",
+      "regionId": "minamiaizu",
+      "name": "南会津",
+      "hub": "下郷・南会津町",
+      "areaDefinition": "https://wwwcms.pref.fukushima.jp/sec/21045d/kengaikyou.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukushima",
+      "regionId": "iwaki-area",
+      "name": "いわき",
+      "hub": "いわき・小名浜",
+      "areaDefinition": "https://wwwcms.pref.fukushima.jp/sec/21045d/kengaikyou.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "minus-nine-glass-iwaki-flower-rain-red-necklace",
+      "officialProductUrl": "https://9glass.thebase.in/items/165002247",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "not-confirmed",
+      "storeIds": []
+    },
+    {
+      "prefectureId": "ibaraki",
+      "regionId": "northern-ibaraki",
+      "name": "県北",
+      "hub": "日立・大子",
+      "areaDefinition": "https://www.pref.ibaraki.jp/towns/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "ibaraki",
+      "regionId": "central-ibaraki",
+      "name": "県央",
+      "hub": "水戸・笠間",
+      "areaDefinition": "https://www.pref.ibaraki.jp/towns/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "ibaraki",
+      "regionId": "rokko",
+      "name": "鹿行",
+      "hub": "鹿嶋・潮来",
+      "areaDefinition": "https://www.pref.ibaraki.jp/towns/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "ibaraki",
+      "regionId": "western-ibaraki",
+      "name": "県西",
+      "hub": "古河・結城",
+      "areaDefinition": "https://www.pref.ibaraki.jp/towns/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tochigi",
+      "regionId": "nikko-area",
+      "name": "日光",
+      "hub": "日光・鬼怒川",
+      "areaDefinition": "https://www.tochigiji.or.jp/pamphlet/?area=kenou",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tochigi",
+      "regionId": "nasu",
+      "name": "那須",
+      "hub": "那須・大田原",
+      "areaDefinition": "https://www.tochigiji.or.jp/pamphlet/?area=kenou",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "kaname-purple-octagonal-kagome-kiriko-necklace-kn025",
+      "officialProductUrl": "https://kaname-official.com/post-1014/",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "orders-accepted-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "clover925-aquas-nasushiobara"
+      ]
+    },
+    {
+      "prefectureId": "tochigi",
+      "regionId": "southern-tochigi",
+      "name": "県南",
+      "hub": "足利・栃木・小山",
+      "areaDefinition": "https://www.tochigiji.or.jp/pamphlet/?area=kenou",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gunma",
+      "regionId": "central-gunma",
+      "name": "県央",
+      "hub": "前橋・伊勢崎・伊香保温泉",
+      "areaDefinition": "https://gunmagurashi.pref.gunma.jp/cities/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gunma",
+      "regionId": "western-gunma",
+      "name": "西部",
+      "hub": "高崎・富岡",
+      "areaDefinition": "https://gunmagurashi.pref.gunma.jp/cities/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gunma",
+      "regionId": "agatsuma",
+      "name": "吾妻",
+      "hub": "草津温泉・中之条",
+      "areaDefinition": "https://gunmagurashi.pref.gunma.jp/cities/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gunma",
+      "regionId": "tone-numata",
+      "name": "利根・沼田",
+      "hub": "沼田・みなかみ",
+      "areaDefinition": "https://gunmagurashi.pref.gunma.jp/cities/",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "taiga-glass-minakami-flower-pendant-tg0622",
+      "officialProductUrl": "https://taigaglass.c2ec.com/items/87214788",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "taiga-glass-minakami-gallery-shop"
+      ]
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "southwestern-saitama",
+      "name": "南西部",
+      "hub": "朝霞・新座",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "eastern-saitama",
+      "name": "東部",
+      "hub": "越谷・春日部",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "central-saitama",
+      "name": "県央",
+      "hub": "上尾・鴻巣",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "kawagoe-hiki",
+      "name": "川越・比企",
+      "hub": "川越・東松山",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "western-saitama",
+      "name": "西部",
+      "hub": "所沢・飯能",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "tone-saitama",
+      "name": "利根",
+      "hub": "行田・加須",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "northern-saitama",
+      "name": "北部",
+      "hub": "熊谷・深谷",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saitama",
+      "regionId": "chichibu-area",
+      "name": "秩父",
+      "hub": "秩父・長瀞",
+      "areaDefinition": "https://www.pref.saitama.lg.jp/documents/65804/hokoku.pdf#page=12",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+      "officialProductUrl": "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "chichibu-meisen-hall-direct-shop"
+      ]
+    },
+    {
+      "prefectureId": "chiba",
+      "regionId": "central-chiba",
+      "name": "千葉・市原",
+      "hub": "千葉市・市原",
+      "areaDefinition": "https://www.pref.chiba.lg.jp/kouhou/kenmin/kenmin.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11",
+      "officialProductUrl": "https://silver-ryu-zu.com/?pid=148707644",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "orders-accepted-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "ryuzu-chibadera-workshop-shop"
+      ]
+    },
+    {
+      "prefectureId": "chiba",
+      "regionId": "inba-katori",
+      "name": "印旛・香取",
+      "hub": "成田・佐原",
+      "areaDefinition": "https://www.pref.chiba.lg.jp/kouhou/kenmin/kenmin.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "chiba",
+      "regionId": "uchibo",
+      "name": "内房",
+      "hub": "木更津・富津",
+      "areaDefinition": "https://www.pref.chiba.lg.jp/kouhou/kenmin/kenmin.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokyo",
+      "regionId": "northern-tama",
+      "name": "北多摩",
+      "hub": "吉祥寺・立川",
+      "areaDefinition": "https://www.agri.metro.tokyo.lg.jp/kannai/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokyo",
+      "regionId": "southern-tama",
+      "name": "南多摩",
+      "hub": "八王子・町田",
+      "areaDefinition": "https://www.agri.metro.tokyo.lg.jp/kannai/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokyo",
+      "regionId": "western-tama",
+      "name": "西多摩",
+      "hub": "青梅・奥多摩",
+      "areaDefinition": "https://www.agri.metro.tokyo.lg.jp/kannai/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokyo",
+      "regionId": "izu-islands",
+      "name": "伊豆諸島",
+      "hub": "大島・八丈島",
+      "areaDefinition": "https://www.agri.metro.tokyo.lg.jp/kannai/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokyo",
+      "regionId": "ogasawara",
+      "name": "小笠原諸島",
+      "hub": "父島・母島",
+      "areaDefinition": "https://www.agri.metro.tokyo.lg.jp/kannai/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kanagawa",
+      "regionId": "yokohama-kawasaki",
+      "name": "横浜・川崎",
+      "hub": "横浜港・川崎",
+      "areaDefinition": "https://www.pref.kanagawa.jp/documents/5031/80625.pdf#page=3",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "somm-yokohama-sterling-gimmel-hammered-ring-35",
+      "officialProductUrl": "https://sommjewelry.fashionstore.jp/items/58526702",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "orders-accepted-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "localRetailDetail": "exact-model-can-be-ordered-in-person",
+      "storeIds": [
+        "somm-jewelry-yokohama-motomachi"
+      ]
+    },
+    {
+      "prefectureId": "kanagawa",
+      "regionId": "central-kanagawa",
+      "name": "県央",
+      "hub": "相模原・厚木",
+      "areaDefinition": "https://www.pref.kanagawa.jp/documents/5031/80625.pdf#page=3",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "silver-moon-sagamihara-lotus-rose-gold-silver-ring-tor140",
+      "officialProductUrl": "https://silvermoon.buyshop.jp/items/95342156",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "orders-accepted-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "silver-moon-sagamihara-atelier-shop"
+      ]
+    },
+    {
+      "prefectureId": "kanagawa",
+      "regionId": "shonan",
+      "name": "湘南",
+      "hub": "藤沢・平塚",
+      "areaDefinition": "https://www.pref.kanagawa.jp/documents/5031/80625.pdf#page=3",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kanagawa",
+      "regionId": "ashigarakami",
+      "name": "足柄上",
+      "hub": "南足柄・松田",
+      "areaDefinition": "https://www.pref.kanagawa.jp/documents/5031/80625.pdf#page=3",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "niigata",
+      "regionId": "kaetsu",
+      "name": "下越",
+      "hub": "新潟市・村上・弥彦",
+      "areaDefinition": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/shichoson_ichiran.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "niigata",
+      "regionId": "chuetsu",
+      "name": "中越",
+      "hub": "長岡・三条・湯沢",
+      "areaDefinition": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/shichoson_ichiran.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "niigata",
+      "regionId": "sado",
+      "name": "佐渡",
+      "hub": "佐渡・相川",
+      "areaDefinition": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/shichoson_ichiran.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "toyama",
+      "regionId": "niikawa",
+      "name": "新川",
+      "hub": "魚津・黒部・宇奈月温泉",
+      "areaDefinition": "https://toyama-teiju.jp/about/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "toyama",
+      "regionId": "toyama-area",
+      "name": "富山",
+      "hub": "富山市・立山",
+      "areaDefinition": "https://toyama-teiju.jp/about/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "toyama",
+      "regionId": "tonami-area",
+      "name": "砺波",
+      "hub": "砺波・五箇山",
+      "areaDefinition": "https://toyama-teiju.jp/about/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "ishikawa",
+      "regionId": "oku-noto",
+      "name": "奥能登",
+      "hub": "輪島・珠洲",
+      "areaDefinition": "https://www.pref.ishikawa.lg.jp/toshi/masterplan/kouikitoshiken.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "kato-wajima-tamamushi-stream-makie-pendant-top-42",
+      "officialProductUrl": "https://katosikki.official.ec/items/38784732",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "not-confirmed",
+      "storeIds": []
+    },
+    {
+      "prefectureId": "ishikawa",
+      "regionId": "naka-noto",
+      "name": "中能登",
+      "hub": "七尾・羽咋",
+      "areaDefinition": "https://www.pref.ishikawa.lg.jp/toshi/masterplan/kouikitoshiken.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+      "officialProductUrl": "https://notojofu.shop/items/66e434a96c5f9e05525665b4",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "yamazaki-noto-jofu-hakui-workshop-shop"
+      ]
+    },
+    {
+      "prefectureId": "ishikawa",
+      "regionId": "southern-kaga",
+      "name": "南加賀",
+      "hub": "加賀温泉・小松",
+      "areaDefinition": "https://www.pref.ishikawa.lg.jp/toshi/masterplan/kouikitoshiken.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukui",
+      "regionId": "fukui-sakai",
+      "name": "福井・坂井",
+      "hub": "福井市・あわら温泉",
+      "areaDefinition": "https://www.pref.fukui.lg.jp/doc/kanri/tochikihonkeikaku_d/fil/27kihonkeikaku.pdf#page=20",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukui",
+      "regionId": "okuetsu",
+      "name": "奥越",
+      "hub": "大野・勝山",
+      "areaDefinition": "https://www.pref.fukui.lg.jp/doc/kanri/tochikihonkeikaku_d/fil/27kihonkeikaku.pdf#page=20",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukui",
+      "regionId": "reinan",
+      "name": "嶺南",
+      "hub": "敦賀・小浜・若狭",
+      "areaDefinition": "https://www.pref.fukui.lg.jp/doc/kanri/tochikihonkeikaku_d/fil/27kihonkeikaku.pdf#page=20",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "yamanashi",
+      "regionId": "eastern-kofu-basin",
+      "name": "峡東",
+      "hub": "笛吹・勝沼",
+      "areaDefinition": "https://www.pref.yamanashi.jp/documents/110659/p1-p16.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "yamanashi",
+      "regionId": "kyonan",
+      "name": "峡南",
+      "hub": "身延・富士川",
+      "areaDefinition": "https://www.pref.yamanashi.jp/documents/110659/p1-p16.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "yamanashi",
+      "regionId": "fuji-tobu",
+      "name": "富士・東部",
+      "hub": "富士吉田・河口湖・大月",
+      "areaDefinition": "https://www.pref.yamanashi.jp/documents/110659/p1-p16.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "josho",
+      "name": "上小",
+      "hub": "上田・別所温泉",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "suwa-area",
+      "name": "諏訪",
+      "hub": "諏訪湖・茅野",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "kamiina",
+      "name": "上伊那",
+      "hub": "伊那・駒ヶ根",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "hanii",
+      "name": "飯伊",
+      "hub": "飯田・阿智",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "kiso-area",
+      "name": "木曽",
+      "hub": "木曽福島・南木曽",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "daihoku",
+      "name": "大北",
+      "hub": "大町・白馬",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "nagano-area",
+      "name": "長野",
+      "hub": "長野市・戸隠・小布施",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagano",
+      "regionId": "hokushin",
+      "name": "北信",
+      "hub": "飯山・野沢温泉",
+      "areaDefinition": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/gappei/gappei/mejiiko/ichiran/",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "yumeya-kijimadaira-multicolor-glass-pendant-c138",
+      "officialProductUrl": "https://www.yumeya-glass.com/product-page/%E3%83%9A%E3%83%B3%E3%83%80%E3%83%B3%E3%83%88-17",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "yumeya-glass-kijimadaira-workshop"
+      ]
+    },
+    {
+      "prefectureId": "gifu",
+      "regionId": "gifu-area",
+      "name": "岐阜",
+      "hub": "岐阜市・各務原",
+      "areaDefinition": "https://www.pref.gifu.lg.jp/uploaded/attachment/520844.pdf#page=31",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gifu",
+      "regionId": "seino",
+      "name": "西濃",
+      "hub": "大垣・関ケ原",
+      "areaDefinition": "https://www.pref.gifu.lg.jp/uploaded/attachment/520844.pdf#page=31",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gifu",
+      "regionId": "chuno",
+      "name": "中濃",
+      "hub": "関・美濃・郡上",
+      "areaDefinition": "https://www.pref.gifu.lg.jp/uploaded/attachment/520844.pdf#page=31",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "gifu",
+      "regionId": "hida",
+      "name": "飛騨",
+      "hub": "高山・下呂・白川郷",
+      "areaDefinition": "https://www.pref.gifu.lg.jp/uploaded/attachment/520844.pdf#page=31",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "yamada-hida-shunkei-green-silver-leaf-earrings-a182",
+      "officialProductUrl": "https://acstore.yamada-shunkei.com/items/119358176",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "yamada-shunkei-takayama-shop"
+      ]
+    },
+    {
+      "prefectureId": "shizuoka",
+      "regionId": "fuji-area",
+      "name": "富士",
+      "hub": "富士宮・御殿場",
+      "areaDefinition": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/979/r6doukou.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shizuoka",
+      "regionId": "okuoi",
+      "name": "奥大井",
+      "hub": "島田・焼津・川根本町",
+      "areaDefinition": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/979/r6doukou.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shizuoka",
+      "regionId": "central-eastern-enshu",
+      "name": "中東遠",
+      "hub": "磐田・掛川",
+      "areaDefinition": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/979/r6doukou.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shizuoka",
+      "regionId": "western-northern-enshu",
+      "name": "西北遠",
+      "hub": "浜松・浜名湖",
+      "areaDefinition": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/979/r6doukou.pdf#page=6",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aichi",
+      "regionId": "owari",
+      "name": "尾張",
+      "hub": "犬山・瀬戸・一宮",
+      "areaDefinition": "https://www.pref.aichi.jp/site/userguide/link-citytown.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aichi",
+      "regionId": "chita",
+      "name": "知多",
+      "hub": "常滑・半田",
+      "areaDefinition": "https://www.pref.aichi.jp/site/userguide/link-citytown.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aichi",
+      "regionId": "western-mikawa",
+      "name": "西三河",
+      "hub": "岡崎・豊田・西尾",
+      "areaDefinition": "https://www.pref.aichi.jp/site/userguide/link-citytown.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "aichi",
+      "regionId": "eastern-mikawa",
+      "name": "東三河",
+      "hub": "豊橋・蒲郡・奥三河",
+      "areaDefinition": "https://www.pref.aichi.jp/site/userguide/link-citytown.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "mie",
+      "regionId": "hokusei",
+      "name": "北勢",
+      "hub": "四日市・桑名",
+      "areaDefinition": "https://www.pref.mie.lg.jp/DATABOX/000217003_00009.htm",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "mie",
+      "regionId": "chunansei",
+      "name": "中南勢",
+      "hub": "津・松阪",
+      "areaDefinition": "https://www.pref.mie.lg.jp/DATABOX/000217003_00009.htm",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "mie",
+      "regionId": "higashi-kishu",
+      "name": "東紀州",
+      "hub": "尾鷲・熊野",
+      "areaDefinition": "https://www.pref.mie.lg.jp/DATABOX/000217003_00009.htm",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shiga",
+      "regionId": "otsu",
+      "name": "大津",
+      "hub": "大津・比叡山",
+      "areaDefinition": "https://www.pref.shiga.lg.jp/ab00/7739.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shiga",
+      "regionId": "higashiomi",
+      "name": "東近江",
+      "hub": "近江八幡・東近江",
+      "areaDefinition": "https://www.pref.shiga.lg.jp/ab00/7739.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shiga",
+      "regionId": "koto",
+      "name": "湖東",
+      "hub": "彦根・多賀",
+      "areaDefinition": "https://www.pref.shiga.lg.jp/ab00/7739.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shiga",
+      "regionId": "kohoku",
+      "name": "湖北",
+      "hub": "長浜・米原",
+      "areaDefinition": "https://www.pref.shiga.lg.jp/ab00/7739.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shiga",
+      "regionId": "takashima",
+      "name": "高島",
+      "hub": "高島・マキノ",
+      "areaDefinition": "https://www.pref.shiga.lg.jp/ab00/7739.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kyoto",
+      "regionId": "tango",
+      "name": "丹後",
+      "hub": "宮津・天橋立",
+      "areaDefinition": "https://www.pref.kyoto.jp/tokei/analysis/chiiki/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kyoto",
+      "regionId": "chutan",
+      "name": "中丹",
+      "hub": "舞鶴・福知山",
+      "areaDefinition": "https://www.pref.kyoto.jp/tokei/analysis/chiiki/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kyoto",
+      "regionId": "nantan",
+      "name": "南丹・京都丹波",
+      "hub": "亀岡・美山",
+      "areaDefinition": "https://www.pref.kyoto.jp/tokei/analysis/chiiki/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "osaka",
+      "regionId": "toyonou",
+      "name": "豊能",
+      "hub": "豊中・箕面",
+      "areaDefinition": "https://www.pref.osaka.lg.jp/o040090/toukei/gdp/area.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "osaka",
+      "regionId": "mishima",
+      "name": "三島",
+      "hub": "吹田・高槻",
+      "areaDefinition": "https://www.pref.osaka.lg.jp/o040090/toukei/gdp/area.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "osaka",
+      "regionId": "kita-kawachi",
+      "name": "北河内",
+      "hub": "枚方・守口",
+      "areaDefinition": "https://www.pref.osaka.lg.jp/o040090/toukei/gdp/area.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "osaka",
+      "regionId": "naka-kawachi",
+      "name": "中河内",
+      "hub": "東大阪・八尾",
+      "areaDefinition": "https://www.pref.osaka.lg.jp/o040090/toukei/gdp/area.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "osaka",
+      "regionId": "minami-kawachi",
+      "name": "南河内",
+      "hub": "富田林・河内長野",
+      "areaDefinition": "https://www.pref.osaka.lg.jp/o040090/toukei/gdp/area.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "osaka",
+      "regionId": "sennan",
+      "name": "泉南",
+      "hub": "岸和田・関西空港",
+      "areaDefinition": "https://www.pref.osaka.lg.jp/o040090/toukei/gdp/area.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "hanshin-south",
+      "name": "阪神南",
+      "hub": "西宮・芦屋",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "hanshin-north",
+      "name": "阪神北",
+      "hub": "宝塚・伊丹",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "east-harima",
+      "name": "東播磨",
+      "hub": "明石・加古川",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "central-harima",
+      "name": "中播磨",
+      "hub": "姫路・福崎",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "west-harima",
+      "name": "西播磨",
+      "hub": "赤穂・たつの",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "tajima",
+      "name": "但馬",
+      "hub": "豊岡・城崎温泉",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "tamba",
+      "name": "丹波",
+      "hub": "丹波篠山・丹波",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hyogo",
+      "regionId": "awaji",
+      "name": "淡路",
+      "hub": "洲本・淡路島",
+      "areaDefinition": "https://web.pref.hyogo.lg.jp/link/pref.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "carrat-awaji-shimatama-shell-pearl-clip-ons-11",
+      "officialProductUrl": "https://carrat-shop.com/product/%E8%B2%9D%E3%83%91%E3%83%BC%E3%83%AB%E3%80%8C%E5%B3%B6%E7%8F%A0%E3%80%8D%E3%82%A4%E3%83%A4%E3%83%AA%E3%83%B3%E3%82%B0%E2%91%AA/",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "orders-accepted-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "carrat-sumoto-store"
+      ]
+    },
+    {
+      "prefectureId": "nara",
+      "regionId": "west",
+      "name": "西部",
+      "hub": "斑鳩・王寺",
+      "areaDefinition": "https://www.pref.nara.jp/secure/68347/bunnsekihoukoku.pdf#page=10",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nara",
+      "regionId": "central",
+      "name": "中部",
+      "hub": "橿原・明日香",
+      "areaDefinition": "https://www.pref.nara.jp/secure/68347/bunnsekihoukoku.pdf#page=10",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nara",
+      "regionId": "east",
+      "name": "東部",
+      "hub": "桜井・宇陀",
+      "areaDefinition": "https://www.pref.nara.jp/secure/68347/bunnsekihoukoku.pdf#page=10",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nara",
+      "regionId": "gojo-totsukawa",
+      "name": "南西部",
+      "hub": "五條・十津川",
+      "areaDefinition": "https://www.pref.nara.jp/secure/68347/bunnsekihoukoku.pdf#page=10",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "wakayama",
+      "regionId": "kaiso",
+      "name": "海草",
+      "hub": "和歌山市・海南",
+      "areaDefinition": "https://www.pref.wakayama.lg.jp/prefg/022200/anabawakayama/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "wakayama",
+      "regionId": "naga",
+      "name": "那賀",
+      "hub": "紀の川・岩出",
+      "areaDefinition": "https://www.pref.wakayama.lg.jp/prefg/022200/anabawakayama/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "wakayama",
+      "regionId": "ito",
+      "name": "伊都",
+      "hub": "橋本・高野山",
+      "areaDefinition": "https://www.pref.wakayama.lg.jp/prefg/022200/anabawakayama/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "wakayama",
+      "regionId": "arida",
+      "name": "有田",
+      "hub": "有田・湯浅",
+      "areaDefinition": "https://www.pref.wakayama.lg.jp/prefg/022200/anabawakayama/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "wakayama",
+      "regionId": "higashimuro",
+      "name": "東牟婁",
+      "hub": "新宮・那智勝浦",
+      "areaDefinition": "https://www.pref.wakayama.lg.jp/prefg/022200/anabawakayama/index.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tottori",
+      "regionId": "central",
+      "name": "中部",
+      "hub": "倉吉・三朝温泉",
+      "areaDefinition": "https://www.pref.tottori.lg.jp/secure/1412402/ikkatu.pdf#page=3",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shimane",
+      "regionId": "iwami",
+      "name": "石見",
+      "hub": "浜田・石見銀山",
+      "areaDefinition": "https://www.pref.shimane.lg.jp/industry/norin/nougyo/ninaite/sityouson.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "shimane",
+      "regionId": "oki",
+      "name": "隠岐",
+      "hub": "隠岐の島・西ノ島",
+      "areaDefinition": "https://www.pref.shimane.lg.jp/industry/norin/nougyo/ninaite/sityouson.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "okayama",
+      "regionId": "mimasaka",
+      "name": "美作",
+      "hub": "津山・真庭",
+      "areaDefinition": "https://www.pref.okayama.jp/uploaded/life/796986_7466330_misc.pdf#page=3",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hiroshima",
+      "regionId": "hiroshima-west",
+      "name": "広島西",
+      "hub": "廿日市・宮島",
+      "areaDefinition": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685619.pdf#page=27",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hiroshima",
+      "regionId": "kure",
+      "name": "呉",
+      "hub": "呉市・江田島",
+      "areaDefinition": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685619.pdf#page=27",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hiroshima",
+      "regionId": "hiroshima-central",
+      "name": "広島中央",
+      "hub": "東広島・竹原",
+      "areaDefinition": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685619.pdf#page=27",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "hiroshima",
+      "regionId": "bisan",
+      "name": "尾三",
+      "hub": "尾道・三原",
+      "areaDefinition": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685619.pdf#page=27",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "watarite-onomichi-caprice-mimosa-round-ceramic-brooch",
+      "officialProductUrl": "https://watarite.official.ec/items/85970088",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "watarite-onomichi-shop"
+      ]
+    },
+    {
+      "prefectureId": "hiroshima",
+      "regionId": "fukuyama-fuchu",
+      "name": "福山・府中",
+      "hub": "福山市・府中市",
+      "areaDefinition": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685619.pdf#page=27",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+      "officialProductUrl": "https://minne.com/items/43429064",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "not-confirmed",
+      "storeIds": []
+    },
+    {
+      "prefectureId": "hiroshima",
+      "regionId": "bihoku",
+      "name": "備北",
+      "hub": "三次・庄原",
+      "areaDefinition": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/685619.pdf#page=27",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "yamaguchi",
+      "regionId": "west",
+      "name": "西部",
+      "hub": "下関・秋吉台",
+      "areaDefinition": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/244457.pdf#page=2",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "yamaguchi",
+      "regionId": "north",
+      "name": "北部",
+      "hub": "萩・長門",
+      "areaDefinition": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/244457.pdf#page=2",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokushima",
+      "regionId": "south",
+      "name": "南部",
+      "hub": "阿南・美波",
+      "areaDefinition": "https://iju.pref.tokushima.lg.jp/about/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "tokushima",
+      "regionId": "west",
+      "name": "西部・にし阿波",
+      "hub": "三好・祖谷",
+      "areaDefinition": "https://iju.pref.tokushima.lg.jp/about/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagawa",
+      "regionId": "tosan",
+      "name": "東讃",
+      "hub": "さぬき・東かがわ",
+      "areaDefinition": "https://www.pref.kagawa.lg.jp/documents/58613/r7yoron_gaiyo.pdf#page=8",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagawa",
+      "regionId": "shodo",
+      "name": "小豆",
+      "hub": "小豆島・豊島",
+      "areaDefinition": "https://www.pref.kagawa.lg.jp/documents/58613/r7yoron_gaiyo.pdf#page=8",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "corico-shodoshima-olive-blossom-triangle-studs-s",
+      "officialProductUrl": "https://www.olive-pk.com/c/corico/co56",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "localRetailDetail": "seller-reports-shared-online-and-shop-inventory",
+      "storeIds": [
+        "corico-shodoshima-olive-park-shop"
+      ]
+    },
+    {
+      "prefectureId": "kagawa",
+      "regionId": "chusan",
+      "name": "中讃",
+      "hub": "丸亀・琴平",
+      "areaDefinition": "https://www.pref.kagawa.lg.jp/documents/58613/r7yoron_gaiyo.pdf#page=8",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagawa",
+      "regionId": "seisan",
+      "name": "西讃",
+      "hub": "観音寺・三豊",
+      "areaDefinition": "https://www.pref.kagawa.lg.jp/documents/58613/r7yoron_gaiyo.pdf#page=8",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "ehime",
+      "regionId": "chuyo",
+      "name": "中予",
+      "hub": "松山・道後温泉",
+      "areaDefinition": "https://www.pref.ehime.jp/page/14990.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+      "officialProductUrl": "https://minne.com/items/35489977",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "tobe-yaki-togeikan"
+      ]
+    },
+    {
+      "prefectureId": "kochi",
+      "regionId": "aki",
+      "name": "安芸",
+      "hub": "安芸市・室戸",
+      "areaDefinition": "https://www.pref.kochi.lg.jp/doc/2020120800043/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kochi",
+      "regionId": "central-east",
+      "name": "中央東",
+      "hub": "南国・香美",
+      "areaDefinition": "https://www.pref.kochi.lg.jp/doc/2020120800043/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kochi",
+      "regionId": "susaki",
+      "name": "須崎",
+      "hub": "須崎市・梼原",
+      "areaDefinition": "https://www.pref.kochi.lg.jp/doc/2020120800043/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kochi",
+      "regionId": "hata",
+      "name": "幡多",
+      "hub": "四万十市・足摺岬",
+      "areaDefinition": "https://www.pref.kochi.lg.jp/doc/2020120800043/",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "fukuoka",
+      "regionId": "chikuho",
+      "name": "筑豊",
+      "hub": "飯塚・田川",
+      "areaDefinition": "https://www.pref.fukuoka.lg.jp/contents/kids-03.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saga",
+      "regionId": "central",
+      "name": "中部",
+      "hub": "佐賀市・吉野ヶ里",
+      "areaDefinition": "https://www.pref.saga.lg.jp/kiji003107531/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saga",
+      "regionId": "east",
+      "name": "東部",
+      "hub": "鳥栖・基山",
+      "areaDefinition": "https://www.pref.saga.lg.jp/kiji003107531/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saga",
+      "regionId": "north",
+      "name": "北部",
+      "hub": "唐津・玄海",
+      "areaDefinition": "https://www.pref.saga.lg.jp/kiji003107531/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "saga",
+      "regionId": "south",
+      "name": "南部",
+      "hub": "武雄・嬉野",
+      "areaDefinition": "https://www.pref.saga.lg.jp/kiji003107531/index.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagasaki",
+      "regionId": "kenhoku",
+      "name": "県北",
+      "hub": "佐世保・平戸",
+      "areaDefinition": "https://www.pref.nagasaki.jp/shared/uploads/2024/06/1717650925.pdf#page=3",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagasaki",
+      "regionId": "shimabara",
+      "name": "島原半島",
+      "hub": "島原・雲仙",
+      "areaDefinition": "https://www.pref.nagasaki.jp/shared/uploads/2024/06/1717650925.pdf#page=3",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagasaki",
+      "regionId": "goto",
+      "name": "五島",
+      "hub": "福江島・中通島",
+      "areaDefinition": "https://www.pref.nagasaki.jp/shared/uploads/2024/06/1717650925.pdf#page=3",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "deguchi-goto-red-coral-beaded-pendant-necklace",
+      "officialProductUrl": "https://mi-goto.shop-pro.jp/?pid=159336478",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "deguchi-sango-tomie-workshop-store"
+      ]
+    },
+    {
+      "prefectureId": "nagasaki",
+      "regionId": "iki",
+      "name": "壱岐",
+      "hub": "壱岐島・郷ノ浦",
+      "areaDefinition": "https://www.pref.nagasaki.jp/shared/uploads/2024/06/1717650925.pdf#page=3",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "nagasaki",
+      "regionId": "tsushima",
+      "name": "対馬",
+      "hub": "対馬島・厳原",
+      "areaDefinition": "https://www.pref.nagasaki.jp/shared/uploads/2024/06/1717650925.pdf#page=3",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "tsushima-pearl-three-akoya-7mm-necklace",
+      "officialProductUrl": "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "tsushima-pearl-hitakatsu-shop"
+      ]
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "uki",
+      "name": "宇城",
+      "hub": "宇土・宇城市",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "tamana",
+      "name": "玉名",
+      "hub": "玉名市・荒尾",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "kamoto",
+      "name": "鹿本",
+      "hub": "山鹿・菊鹿",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "kikuchi",
+      "name": "菊池",
+      "hub": "菊池市・合志",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "aso",
+      "name": "阿蘇",
+      "hub": "阿蘇市・南阿蘇",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "kamimashiki",
+      "name": "上益城",
+      "hub": "御船・山都",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "yatsushiro",
+      "name": "八代",
+      "hub": "八代市・氷川",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "minamata-ashikita",
+      "name": "水俣・芦北",
+      "hub": "水俣市・芦北町",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "kuma",
+      "name": "球磨",
+      "hub": "人吉・球磨川",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kumamoto",
+      "regionId": "amakusa",
+      "name": "天草",
+      "hub": "天草市・上天草",
+      "areaDefinition": "https://www.pref.kumamoto.jp/uploaded/life/267194_823689_misc.pdf#page=11",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+      "officialProductUrl": "https://www.mistore.jp/moodmark/product/MM-0420882008213.html",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "mio-camino-amakusa-marketplace"
+      ]
+    },
+    {
+      "prefectureId": "oita",
+      "regionId": "central",
+      "name": "中部",
+      "hub": "大分市・由布院",
+      "areaDefinition": "https://www.pref.oita.jp/10400/sinjidai/vol45/tokushuu03.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "oita",
+      "regionId": "south",
+      "name": "南部",
+      "hub": "佐伯・蒲江",
+      "areaDefinition": "https://www.pref.oita.jp/10400/sinjidai/vol45/tokushuu03.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "oita",
+      "regionId": "hohi",
+      "name": "豊肥",
+      "hub": "竹田・豊後大野",
+      "areaDefinition": "https://www.pref.oita.jp/10400/sinjidai/vol45/tokushuu03.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "oita",
+      "regionId": "west",
+      "name": "西部",
+      "hub": "日田・九重",
+      "areaDefinition": "https://www.pref.oita.jp/10400/sinjidai/vol45/tokushuu03.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyazaki",
+      "regionId": "nobeoka-nishiusuki",
+      "name": "延岡・西臼杵",
+      "hub": "延岡市・高千穂",
+      "areaDefinition": "https://www.pref.miyazaki.lg.jp/iryoseisaku/kense/kekaku/20251010102901.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyazaki",
+      "regionId": "hyuga-irigo",
+      "name": "日向・入郷",
+      "hub": "日向市・椎葉",
+      "areaDefinition": "https://www.pref.miyazaki.lg.jp/iryoseisaku/kense/kekaku/20251010102901.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyazaki",
+      "regionId": "miyazaki-higashimorokata",
+      "name": "宮崎・東諸県",
+      "hub": "宮崎市・綾",
+      "areaDefinition": "https://www.pref.miyazaki.lg.jp/iryoseisaku/kense/kekaku/20251010102901.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyazaki",
+      "regionId": "saito-koyu",
+      "name": "西都・児湯",
+      "hub": "西都市・高鍋",
+      "areaDefinition": "https://www.pref.miyazaki.lg.jp/iryoseisaku/kense/kekaku/20251010102901.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "miyazaki",
+      "regionId": "nishimoro",
+      "name": "西諸",
+      "hub": "小林・えびの",
+      "areaDefinition": "https://www.pref.miyazaki.lg.jp/iryoseisaku/kense/kekaku/20251010102901.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagoshima",
+      "regionId": "nansatsu",
+      "name": "南薩",
+      "hub": "指宿・知覧",
+      "areaDefinition": "https://www.pref.kagoshima.jp/ad03/documents/documents/125103_20251218162449-1.pdf#page=9",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagoshima",
+      "regionId": "hokusatsu",
+      "name": "北薩",
+      "hub": "薩摩川内・出水",
+      "areaDefinition": "https://www.pref.kagoshima.jp/ad03/documents/documents/125103_20251218162449-1.pdf#page=9",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagoshima",
+      "regionId": "osumi",
+      "name": "大隅",
+      "hub": "鹿屋・志布志",
+      "areaDefinition": "https://www.pref.kagoshima.jp/ad03/documents/documents/125103_20251218162449-1.pdf#page=9",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "kagoshima",
+      "regionId": "amami",
+      "name": "奄美",
+      "hub": "奄美大島・徳之島",
+      "areaDefinition": "https://www.pref.kagoshima.jp/ad03/documents/documents/125103_20251218162449-1.pdf#page=9",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "amami-pearl-2051-blue-mabe-18k-gold-necklace",
+      "officialProductUrl": "https://official.amamipearl.com/products/%E5%A5%84%E7%BE%8E%E3%81%AE%E8%BC%9D%E3%81%8D%C2%AE-%E8%99%B9%E7%8F%A0-%E3%83%9E%E3%83%99%E7%9C%9F%E7%8F%A0-10mm-k18%E3%82%A4%E3%82%A8%E3%83%AD%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9A%E3%83%B3%E3%83%80%E3%83%B3%E3%83%881087-%E3%82%B3%E3%83%94%E3%83%BC",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "amami-pearl-koniya-direct"
+      ]
+    },
+    {
+      "prefectureId": "okinawa",
+      "regionId": "hokubu",
+      "name": "北部",
+      "hub": "名護・本部",
+      "areaDefinition": "https://www.pref.okinawa.jp/iryokenko/iryo/1005906/1005910.html",
+      "status": "candidate-screened",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "okinawa",
+      "regionId": "kume-kerama",
+      "name": "久米島・慶良間周辺",
+      "hub": "久米島・座間味",
+      "areaDefinition": "https://www.pref.okinawa.jp/iryokenko/iryo/1005906/1005910.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    },
+    {
+      "prefectureId": "okinawa",
+      "regionId": "miyako",
+      "name": "宮古",
+      "hub": "宮古島・多良間",
+      "areaDefinition": "https://www.pref.okinawa.jp/iryokenko/iryo/1005906/1005910.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "deslie-miyako-water-bubble-sterling-ring-size-10",
+      "officialProductUrl": "https://deslie-shop.jp/?pid=69105864",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "in-stock-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "deslie-hirara-miyakojima"
+      ]
+    },
+    {
+      "prefectureId": "okinawa",
+      "regionId": "yaeyama",
+      "name": "八重山",
+      "hub": "石垣島・西表島",
+      "areaDefinition": "https://www.pref.okinawa.jp/iryokenko/iryo/1005906/1005910.html",
+      "status": "published",
+      "countAtBaseline": 0,
+      "countAtUpdate": 1,
+      "productId": "tilla-earth-ishigaki-minsa-silver-sapphire-ring-l",
+      "officialProductUrl": "https://tilla-earth.com/products/ring-17",
+      "purchaseCheckDate": "2026-12-03",
+      "purchaseStatus": "orders-accepted-at-check",
+      "localRetailStatus": "handling-confirmed-exact-stock-unverified",
+      "storeIds": [
+        "tilla-earth-ishigaki-honten"
+      ]
+    },
+    {
+      "prefectureId": "okinawa",
+      "regionId": "daito",
+      "name": "大東",
+      "hub": "南大東島・北大東島",
+      "areaDefinition": "https://www.pref.okinawa.jp/iryokenko/iryo/1005906/1005910.html",
+      "status": "open",
+      "countAtBaseline": 0,
+      "countAtUpdate": 0
+    }
+  ]
+}
