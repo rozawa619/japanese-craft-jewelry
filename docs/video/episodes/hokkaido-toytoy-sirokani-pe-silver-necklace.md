@@ -1,6 +1,6 @@
 # SORA 北海道編 第1話｜ToyToy sirokani-pe 銀の滴
 
-2026-12-02 JST。大阪編7商品の制作記録を受け、北海道編を提案・開始。生成・公開は未確認。
+2026-12-02 JST。大阪編7商品の制作記録を受け、北海道編を提案・開始。生成済み・抜粋確認済み。全編・音声・公開は未確認。
 
 - 商品ID: `toytoy-sirokani-pe-silver-necklace`
 - 画像ID: `ai-styling-jp-toytoy-sirokani-pe-silver-necklace-v23`
@@ -74,3 +74,32 @@ AI-generated styling video.
 ## 更新後の次の作業
 
 Review full Hokkaido episode 1 clip for pendant motif, chain continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual post URLs.
+
+## 添付動画確認（2026-12-04）
+
+2026-12-04 JST: Opened attached 944765154_1796309754074176(1).mp4 (10 s, 512×910, 30 fps, audio stream present). Compared ten sampled frames (0, 0.5, 1, 2, 3, 4, 5, 6, 8, 9.8 s) with exact current original WebP (blob f47444d80670d3eb240f53022ad9132df80f87a4). Shoulder-length dark hair with fringe, navy V-neck top, delicate silver-colored chain and small symmetrical openwork pendant match reference styling; soft indoor window-light setting. Head, eyes, mouth, visible necklace and pendant fit with margins in all sampled frames. No conspicuous isolated dark spots at contact-sheet scale. Fine openwork pattern, full intervening-frame continuity, audio content, pronunciation, extra speech, lip sync, actual Flow settings and publication remain unverified. Caption is editorial and its closing invitation is not a verified transcript.
+
+## Instagramリール紹介文
+
+2026-12-04 下書き。公開URL未照合。
+
+```text
+Meet me in Hokkaido. 🤍
+Soft window light, a gentle smile, and a delicate silver pendant inspired by ToyToy’s sirokani-pe necklace.
+
+北海道で待ち合わせ。
+
+柔らかな光が差し込む部屋で、あなたに微笑むひととき。
+ネイビーの装いに、繊細な銀の輝きを添えて。
+ToyToyの「sirokani-pe 銀の滴」をモチーフにした、上品で大人可愛いスタイル。
+
+もう少しだけ、一緒にいよう？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #北海道 #シルバーアクセサリー #Hokkaido #JapaneseJewelry
+```
+
+## 生成後の次の作業
+
+Review full Hokkaido episode 1 for exact pendant openwork, chain continuity, skin, speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok URLs. Later Hokkaido episode records remain unchanged.
