@@ -37,3 +37,40 @@ She finishes with a warm, slightly shy smile. Quiet indoor ambience. No zoom, ca
 ## 次の作業
 
 Generate Hokkaido episode 1 using the exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, chain, pendant pattern, skin and Japanese speech/lip sync. Osaka full reviews and publication reconciliation remain pending.
+
+## 添付動画確認（2026-12-04）
+
+2026-12-04 JST: Opened uploaded 944765154_1796309754074176.mp4 (300 frames, 30 fps, 512×910, 10 s). Visually inspected eight sampled frames at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.7 s. Shoulder-length dark hair, navy V-neck and single small silver openwork pendant match episode 1 reference styling. Entire head, both eyes, mouth and visible necklace fit with margins at sampled times; expression transitions into speech-like mouth movements and a gentle smile. No conspicuous isolated dark spots at contact-sheet scale. Fine pendant pattern, intervening frames, audio content, pronunciation, additional speech, lip sync, actual Flow settings and publication remain unverified. Caption opening follows planned dialogue, not a verified transcript.
+
+## TikTok紹介文
+
+2026-12-04 下書き。発話・公開URL未照合。
+
+```text
+ねえ、もう少し一緒にいよ？ 🤍
+
+北海道で待ち合わせ。
+
+紺色の服に、胸元でさりげなく輝く銀の滴。
+アイヌ文様の美しい曲線が、シンプルな装いを特別に。
+
+ToyToy｜sirokani-pe 銀の滴
+
+あなたと過ごす、穏やかなひととき。
+
+Meet me in Hokkaido.
+A delicate silver pendant inspired by Ainu patterns, a gentle smile, and a quiet moment together.
+
+Inspired by ToyToy’s Sirokani-pe necklace.
+
+Can we stay together a little longer?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
+```
+
+## 更新後の次の作業
+
+Review full Hokkaido episode 1 clip for pendant motif, chain continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual post URLs.
