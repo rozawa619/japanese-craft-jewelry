@@ -286,3 +286,7 @@ Hero写真はRegionHero.astroのheight:auto/元比率を保ち、固定高の親
 ## 日本人女性の人物画像023
 
 0.18.0の人物生成/編集・監査・退役と検証の方針は[023ガイド](japanese-model-styling-v21.md)・[仕様と検証](../specs/023-japanese-model-styling/)を確認します。新規22枚の生成/採用/公開と全source ZIPの照合は完了し、最終件数・app/Actions・集合/全SHAはdeployment-resultsと外部proofが正本です。旧生成logのUS/UK等は歴史として残し、現在のactive registryに対応する生成設定だけを監査します。023の新画像を、旧022の241/77/92や旧「全画像不変」の成功へ加算しません。
+
+## 県内地図で未掲載のエリアを調べる
+
+[エリア調査台帳](research/empty-area-status-2026-12-03.json)の都道府県とエリアIDから候補を絞れます。[商品別の確認記録](research/empty-area-jewelry-2026-12-03.md)には公式通販の確認箇所と、現地で扱う範囲を記録しています。注文できる商品を確認できたら、対象の市町村コードを地図データと照らし合わせます。店舗と作り手を別々に登録する手順は[仕様049](../specs/049-empty-area-jewelry/spec.md)を参照してください。
