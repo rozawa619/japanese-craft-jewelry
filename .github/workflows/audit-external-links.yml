@@ -10,6 +10,8 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - 'src/data/catalog.json'
+      - 'src/data/visits.json'
       - 'scripts/check-external.mjs'
       - 'scripts/lib/safe-outbound.ts'
       - '.github/workflows/audit-external-links.yml'
