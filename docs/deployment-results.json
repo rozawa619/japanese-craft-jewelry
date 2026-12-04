@@ -1,20 +1,20 @@
 {
   "version": "0.36.0",
-  "specification": "050-prefecture-map-completeness",
+  "specification": "051-egaho-purchase-hold",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_verified_public_unchecked",
-  "recordedAt": "2026-12-04T10:19:14Z",
-  "applicationCommit": "1a1f55b86275c82de55891d25a6293351781b554",
+  "recordedAt": "2026-12-04T11:13:57Z",
+  "applicationCommit": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
   "actions": {
-    "id": 47314577837,
-    "headSha": "1a1f55b86275c82de55891d25a6293351781b554",
+    "id": 47323126254,
+    "headSha": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314577837",
-    "deploymentCompletedAt": "2026-12-04T10:19:14Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254",
+    "deploymentCompletedAt": "2026-12-04T11:13:57Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/fae6c1445844f92183fcdcc568a74e88dca944c5/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/f22c518f16a069d2d9d00200f839a9b5d488d2a6/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -535,23 +535,23 @@
     "tilla-earth-ishigaki-minsa-silver-sapphire-ring-lJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/tilla-earth-ishigaki-minsa-silver-sapphire-ring-l/"
   },
   "content": {
-    "publishedProducts": 366,
+    "publishedProducts": 365,
     "catalogProducts": 373,
-    "draftProducts": 7,
+    "draftProducts": 8,
     "regions": 47,
-    "activeCrafts": 152,
+    "activeCrafts": 151,
     "catalogCrafts": 154,
-    "sources": 1610,
+    "sources": 1611,
     "stores": 124,
     "productsWithStores": 299,
-    "onlineEvidence": 356,
+    "onlineEvidence": 355,
     "retailCatalogEvidence": 9,
-    "publicImages": 730,
-    "stylingImages": 364,
-    "soloImages": 366,
-    "newProducts": 28,
+    "publicImages": 728,
+    "stylingImages": 363,
+    "soloImages": 365,
+    "newProducts": 0,
     "newRegions": 0,
-    "newImageFiles": 56,
+    "newImageFiles": 0,
     "existingImageBytesRetained": 674,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
@@ -633,7 +633,7 @@
     "revisedSoloImages": 0,
     "archivedVideoOriginals": 3,
     "reservationInquiryEvidence": 1,
-    "retiredProductImages": 0,
+    "retiredProductImages": 2,
     "osakaPublishedProducts": 7,
     "chibaPublishedProducts": 8,
     "shimanePublishedProducts": 7,
@@ -720,17 +720,16 @@
   "verification": "docs/handoff.md",
   "verificationSummary": {
     "unitTests": 163,
-    "generatedHtml": 1508,
-    "canonicalUrls": 1492,
-    "hrefSrcReferences": 108188,
-    "anchors": 15521,
+    "generatedHtml": 1502,
+    "canonicalUrls": 1486,
+    "hrefSrcReferences": 107888,
+    "anchors": 15475,
     "localChromeChecks": 110,
     "localChromeFailures": 0,
-    "knownDependencyVulnerabilities": 0,
     "realIPhoneSafari": "not_tested",
     "publicResponses": "not_tested"
   },
-  "outputManifestStatus": "not_rebuilt_or_publicly_matched_for_050",
+  "outputManifestStatus": "live_comparison_pending",
   "previousFullOutputManifest": "docs/empty-area-jewelry-v49-build-manifest.json",
   "buildArtifact": null,
   "mapCoverage": {
@@ -1002,51 +1001,34 @@
   },
   "handoffVerification": null,
   "previousRelease": {
-    "applicationCommit": "4bebd9acd1cde9e2427a59b6c599f408cb212a18",
-    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/fae6c1445844f92183fcdcc568a74e88dca944c5/docs/deployment-results.json",
-    "outputManifest": "docs/empty-area-jewelry-v49-build-manifest.json",
-    "verification": "specs/049-empty-area-jewelry/validation.md",
+    "applicationCommit": "1a1f55b86275c82de55891d25a6293351781b554",
+    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/f22c518f16a069d2d9d00200f839a9b5d488d2a6/docs/deployment-results.json",
     "verificationSummary": {
-      "unitTests": 162,
-      "generatedFiles": 2252,
+      "unitTests": 163,
       "generatedHtml": 1508,
       "canonicalUrls": 1492,
-      "prefecturePages": 94,
-      "localChromeChecks": 109,
-      "publicWebKitChecks": 109,
-      "viewports": [
-        320,
-        390,
-        1440
-      ],
-      "localProductJourneys": 56,
-      "publicProductJourneys": 56,
-      "matchedPublicResponses": 212,
-      "realIPhoneSafari": "not_tested"
+      "hrefSrcReferences": 108188,
+      "anchors": 15521,
+      "localChromeChecks": 110,
+      "localChromeFailures": 0,
+      "knownDependencyVulnerabilities": 0,
+      "realIPhoneSafari": "not_tested",
+      "publicResponses": "not_tested"
     },
-    "buildArtifact": {
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/15697828941/zip",
-      "bytes": 73367693,
-      "digest": "sha256:81a09f08623b15337192e4946a570e5e157629f66c89ff89726a39a3b331667e",
-      "expiresAt": "2026-12-04T08:21:00Z",
-      "headSha": "4bebd9acd1cde9e2427a59b6c599f408cb212a18",
-      "id": 15697828941,
-      "name": "github-pages"
-    },
-    "handoffVerification": {
-      "id": 47066198298,
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47066198298",
-      "headSha": "20aeecb304a34bf3fb892527d8864c650bdb9263",
+    "actions": {
+      "id": 47314577837,
+      "headSha": "1a1f55b86275c82de55891d25a6293351781b554",
+      "status": "completed",
       "conclusion": "success",
-      "completedAt": "2026-12-03T08:25:12Z",
-      "matchedBuildFiles": 2252
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314577837",
+      "deploymentCompletedAt": "2026-12-04T10:19:14Z"
     }
   },
-  "contentBasis": "Content counts carried forward from specification 049; no catalog or image changes in PR 11.",
+  "contentBasis": "Current catalog, purchase evidence, visits, image registries and sources; historical expansion counts in specification 049 are not current additions.",
   "prVerification": {
-    "id": 47296925430,
-    "headSha": "507c3695573e5a2f2845d9677b2b561d4d4964f7",
+    "id": 47322850249,
+    "headSha": "9da883c3557a892f4e9a71e0ba0c98225abec74f",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47296925430"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249"
   }
 }
