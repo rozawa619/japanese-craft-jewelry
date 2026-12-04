@@ -62,6 +62,8 @@
 
 ## 公開版の検証記録
 
+2026-12-04: [公開全件照合](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758822) でHTML1486、現行画像728、sitemap/robots2のSHA一致、下書き16 URL・退役画像50の404、公開地図110成功。[外部URL](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300) は495件中483到達、403が11・timeout1、404なし。画像728枚は一覧で一次確認済み（原寸全件・実物照合とは別）。[保守・残条件](research/maintenance-2026-12-04.md) を参照。PR #15はQAのみの変更。
+
 v0.36.0。県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。仕様049公開時の全国の公開数は366点でした。現在は365点です。全271エリアのうち、未掲載は189から161へ減りました。 [公開検証](../specs/049-empty-area-jewelry/validation.md)
 
 v0.35.0。47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 [仕様048の検証](../specs/048-prefecture-region-maps/validation.md)
