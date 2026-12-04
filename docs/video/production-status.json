@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-grand-galleria-obihiro-arabesque-silver-ring-rng15",
-  "nextAction": "Generate Hokkaido episode 6 from the exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for head/eyes/mouth, entire ring and fingertips, exact ring pattern and count, skin, voice echo/reverb, Japanese pronunciation, extra words and lip sync. Episode 5 Moreu remains revision_needed.",
+  "currentEpisodeId": "hokkaido-toytoy-ninkari-nikuri-earrings",
+  "nextAction": "Generate Hokkaido episode 7 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for full head/eyes/mouth/earring, same hook, bead and carved motif, visible count, skin, echo/reverb, pronunciation, extra dialogue and lip sync. Episode 5 remains revision_needed; episode 6 remains prompt_ready pending evidence.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1046,6 +1046,26 @@
       "verification": "2026-12-05 JST: Latest main catalog, editorial images, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Fetched four unused Hokkaido originals from GitHub and visually compared them. Selected exact ring original (blob 7217bca37e346862627784d8e10137f576469163). Central 576x1024 portrait window x=480–1056 includes both eyes, mouth, visible ring and visible fingertips with margins; outer hair is cropped and crown has little headroom in source; wrist reaches lower image boundary. Use Ingredients to compose a wider centered portrait including head and hand with clear margins. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS post grid and exhaustive cross-episode facial identity comparison unverified.",
       "nextAction": "Generate Hokkaido episode 6 from the exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for head/eyes/mouth, entire ring and fingertips, exact ring pattern and count, skin, voice echo/reverb, Japanese pronunciation, extra words and lip sync. Episode 5 Moreu remains revision_needed.",
       "statusReason": "Original and prompt prepared; generation and publication unverified."
+    },
+    {
+      "id": "hokkaido-toytoy-ninkari-nikuri-earrings",
+      "place": "Hokkaido, Japan",
+      "productIds": [
+        "toytoy-ninkari-nikuri-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared ToyToy wooden Nikuri earring exact site original and wider Ingredients prompt with dry close-miked dialogue.",
+      "femaleImageAssetId": "ai-toytoy-ninkari-nikuri-earrings-styling-v13",
+      "femaleImagePath": "public/images/toytoy-ninkari-nikuri-earrings-styling-v13.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-toytoy-ninkari-nikuri-earrings.md",
+      "startFrameStatus": "Central 9:16 cuts right edge of earring; shifted window still crowds eye and earring, source crown cropped. Wider Ingredients framing required; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and image path; no registered duplicates. Fetched and visually compared three unused Hokkaido originals. Selected exact ToyToy original (blob 8fdca0242a04aa5eeb8c0b6337112b25d6cb7a87) for its cheerful natural smile and distinctive wooden drop. Central 576x1024 window x=480–1056 includes eyes and mouth but cuts off the right portion of the visible earring (extends approximately to x=1100). A right-shifted window x≈530–1106 leaves insufficient margin for the earring and clips or crowds the far eye. Crown is clipped at the source top. Use Ingredients, wider portrait with complete head, face and earring. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified.",
+      "nextAction": "Generate Hokkaido episode 7 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for full head/eyes/mouth/earring, same hook, bead and carved motif, visible count, skin, echo/reverb, pronunciation, extra dialogue and lip sync. Episode 5 remains revision_needed; episode 6 remains prompt_ready pending evidence.",
+      "statusReason": "Original and prompt prepared; video generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1500,6 +1520,10 @@
     {
       "date": "2026-12-05",
       "summary": "Prepared Hokkaido episode 6 for Grand Galleria's Obihiro arabesque silver ring RNG-15 after comparing four unused originals; selected wider Ingredients framing and dry close-miked Japanese dialogue. Moreu remains revision_needed."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Prepared Hokkaido episode 7 ToyToy Nikuri wooden earrings after visually comparing three unused originals. Selected wider Ingredients composition and dry single Japanese line. Previous episodes retain existing statuses."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
