@@ -13,7 +13,7 @@
 
 - [監査実行](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314774860)：496件、要再確認15件。別経路で403・タイムアウトの13件（BEAMS3商品と京都店、藤村2商品、畠山、HAKATA JAPAN白黒細献上、能登上布白亀甲ブローチ、対馬真珠、ちちぶ銘仙館、伊勢丹BLUE HANNA、おかや木芸）の公式ページ本文を取得。11商品の掲載価格はcatalogと一致し、注文受付表示または在庫表示を確認。2店舗の案内ページを確認。カート操作や注文は未実施。これは全商品の在庫確認ではない。
 - [PR #13](https://github.com/rozawa619/japanese-craft-jewelry/pull/13)：山月工房の旧access.htmlを公式shopへ変更。住所・アクセスを再確認。営業時間の旧確認日は維持。[配信成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322314524)。
-- [PR #14](https://github.com/rozawa619/japanese-craft-jewelry/pull/14)：ヱガホ個別商品ページ404、公式一覧には同名商品あり。販売終了ではなく購入根拠未確認としてdraftに戻し、比較・技法・日英本文・公開画像の登録を同期した。[仕様051](../specs/051-egaho-purchase-hold/spec.md)・[CI成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249)。単体163件、HTML1502、正規URL1486、地図110件成功。mainへマージ済み。配信の最終結果は[Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254)を確認し、公開記録のSHAと区別する。ソースは公開365/登録373/下書き8、公開技法151、画像728（着用363・単体365）。47県各7点以上と県内地図の掲載範囲は維持。元画像の復帰条件は仕様051を参照。
+- [PR #14](https://github.com/rozawa619/japanese-craft-jewelry/pull/14)：ヱガホ個別商品ページ404、公式一覧には同名商品あり。販売終了ではなく購入根拠未確認としてdraftに戻し、比較・技法・日英本文・公開画像の登録を同期した。[仕様051](../specs/051-egaho-purchase-hold/spec.md)・[CI成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249)。単体163件、HTML1502、正規URL1486、地図110件成功。mainへマージ済み。[本番配信成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254)を確認。2026-12-04T11:13:57Z。ソースは公開365/登録373/下書き8、公開技法151、画像728（着用363・単体365）。47県各7点以上と県内地図の掲載範囲は維持。元画像の復帰条件は仕様051を参照。
 - 未実施：修正後の496件相当の再監査、481到達URLの全SKU在庫/価格再調査、画像の全件目視、公開後の実URL/実機確認。
 
 ## 完了しているもの
@@ -23,15 +23,15 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.36.0**、アプリSHA `1a1f55b86275c82de55891d25a6293351781b554`。2026-12-04 19:19 JSTに配信完了（バージョン番号は変更なし）。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.36.0**、アプリSHA `684ca4b4b63c9117fc0b8fa366933bfd3467d917`。2026-12-04 20:13 JSTに配信完了（バージョン番号は変更なし）。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
-| 内容 | 公開366／登録373商品。47都道府県すべてが各7点以上です。店舗案内付き299商品 |
-| 画像 | AI画像730枚（着用364・商品単体366）。人物は架空の日本人成人女性 |
+| 内容 | 公開365／登録373商品。47都道府県すべてが各7点以上です。店舗案内付き299商品 |
+| 画像 | AI画像728枚（着用363・商品単体365）。人物は架空の日本人成人女性 |
 | AI画像の確認案内 | v0.22.1で日英の商品詳細と着用AI画像付きのカードに表示。実物の色・模様・形・金具は販売元の商品情報へ案内する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 販売元の選択名と販売単位 | v0.22.2で10商品の日英購入導線に選択名・カタログ掲載名を表示。凛然 星華 琥珀の国内・海外価格に1組の販売単位を表示。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | 動画で紹介した商品 | v0.23.1の日英 `/sora/` で、公開14投稿に対応する京都4・神奈川7商品へ案内。神奈川7商品の購入案内を公式情報と再照合。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 全国掲載と旅先検索 | v0.24.0から47都道府県・88商品。注文受付を確認した19県の19商品を追加し、日英で地方・県・訪問エリアから商品に案内。v0.24.1でスマートフォンの初期画面に検索への通常リンクを追加し、選択後の商品プレビューのリンクの高さを44px以上に修正。 [仕様035](../specs/035-national-travel-discovery/spec.md) · [一次情報](research/national-listings-2026-11-24.md) |
-| 直近の産地別商品追加 | 県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。全国の公開数は366点です。 [仕様049](../specs/049-empty-area-jewelry/spec.md) · [一次情報](research/empty-area-jewelry-2026-12-03.md) |
+| 直近の産地別商品追加 | 県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。仕様049公開時の全国の公開数は366点でした。現在は365点です。 [仕様049](../specs/049-empty-area-jewelry/spec.md) · [一次情報](research/empty-area-jewelry-2026-12-03.md) |
 | 完了した023の変更 | 22人物を新生成・採用・公開、既存36人物と単体60を保持。新22枚は25〜30歳、かわいい系11/綺麗な系統11 |
 | 退役画像 | 48画像を配信対象から外した。京都の動画原本3枚を既存URLで参照できる |
 | 収益化 | AdSense off、実提携未申請、商品リンクは通常URL。広告resolverとPrivacyの土台は実装済み |
@@ -62,7 +62,7 @@
 
 ## 公開版の検証記録
 
-v0.36.0。県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。全国の公開数は366点です。全271エリアのうち、未掲載は189から161へ減りました。 [公開検証](../specs/049-empty-area-jewelry/validation.md)
+v0.36.0。県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。仕様049公開時の全国の公開数は366点でした。現在は365点です。全271エリアのうち、未掲載は189から161へ減りました。 [公開検証](../specs/049-empty-area-jewelry/validation.md)
 
 v0.35.0。47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 [仕様048の検証](../specs/048-prefecture-region-maps/validation.md)
 
