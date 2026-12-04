@@ -7,7 +7,14 @@
 - [PR #11](https://github.com/rozawa619/japanese-craft-jewelry/pull/11)をmainへマージ。県内地図の掲載エリア件数、未掲載エリアの代替リンク、全県商品一覧への導線、地域販売店のみの商品の未割当集計を修正。商品・画像・広告設定の変更なし。
 - [PR検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47296925430)：verify/SEO/Chrome地図110件、失敗0。
 - [配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314577837)：単体163件成功、型エラー/警告0、1508 HTML・108188 href/src・15521アンカー・1492正規URLを検査、既知依存脆弱性0、deploy成功。配信完了 2026-12-04T10:19:14Z。今回の公開後の実URL・全ファイルSHA・実機iPhoneは未検証。前回049の公開照合結果を今回の結果に読み替えない。
-- [PR #12](https://github.com/rozawa619/japanese-craft-jewelry/pull/12)で公開商品・店舗URLに絞る検査とGitHub Actionsを追加。[検査実行](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314774860)の結果は未確定。到達性だけでは在庫・販売終了を断定しない。修正は要再確認URLの一次情報を読んでから行う。
+- [PR #12](https://github.com/rozawa619/japanese-craft-jewelry/pull/12)で公開商品・店舗URLに絞る検査とGitHub Actionsを追加。[検査実行](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314774860)は完了し、496 URL中481到達、404が2、403が11、タイムアウトが2。PR #12はmainへマージ済み。到達性だけでは在庫・販売終了を断定しない。
+
+## 2026-12-04 外部リンク再調査
+
+- [監査実行](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314774860)：496件、要再確認15件。別経路で403・タイムアウトの13件（BEAMS3商品と京都店、藤村2商品、畠山、HAKATA JAPAN白黒細献上、能登上布白亀甲ブローチ、対馬真珠、ちちぶ銘仙館、伊勢丹BLUE HANNA、おかや木芸）の公式ページ本文を取得。11商品の掲載価格はcatalogと一致し、注文受付表示または在庫表示を確認。2店舗の案内ページを確認。カート操作や注文は未実施。これは全商品の在庫確認ではない。
+- [PR #13](https://github.com/rozawa619/japanese-craft-jewelry/pull/13)：山月工房の旧access.htmlを公式shopへ変更。住所・アクセスを再確認。営業時間の旧確認日は維持。[配信成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322314524)。
+- [PR #14](https://github.com/rozawa619/japanese-craft-jewelry/pull/14)：ヱガホ個別商品ページ404、公式一覧には同名商品あり。販売終了ではなく購入根拠未確認としてdraftに戻し、比較・技法・日英本文・公開画像の登録を同期した。[仕様051](../specs/051-egaho-purchase-hold/spec.md)・[CI成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249)。単体163件、HTML1502、正規URL1486、地図110件成功。mainへマージ済み。配信の最終結果は[Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254)を確認し、公開記録のSHAと区別する。ソースは公開365/登録373/下書き8、公開技法151、画像728（着用363・単体365）。47県各7点以上と県内地図の掲載範囲は維持。元画像の復帰条件は仕様051を参照。
+- 未実施：修正後の496件相当の再監査、481到達URLの全SKU在庫/価格再調査、画像の全件目視、公開後の実URL/実機確認。
 
 ## 完了しているもの
 
