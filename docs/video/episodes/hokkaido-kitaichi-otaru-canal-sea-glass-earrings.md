@@ -1,6 +1,6 @@
 # SORA 北海道編 第2話｜北一硝子 運河の灯り（Sea）ピアス
 
-2026-12-02 JST。指示文準備済み。生成・公開は未確認。
+2026-12-02 JST。生成済み・抜粋確認済み。全編・音声・公開は未確認。
 
 - 商品ID: `kitaichi-otaru-canal-sea-glass-earrings`
 - 画像ID: `ai-styling-jp-kitaichi-otaru-canal-sea-glass-earrings-v44`
@@ -37,3 +37,31 @@ She finishes with a gentle, slightly shy smile. Her head stays nearly still. Qui
 ## 次の作業
 
 Generate Hokkaido episode 2 from exact site original in Ingredients (or Frames only if actual vertical preview has adequate margins). Inspect 0, 0.5, 1 s, speech and later frames for face, hook, three bead colors/order/shape, skin, pronunciation and lip sync. Hokkaido episode 1 remains prompt-ready and unverified; earlier reviews remain pending.
+
+## 添付動画確認（2026-12-04）
+
+2026-12-04 JST: Opened attached authenticated_video_7696285160144530100(1).mp4 (10 s, 512×910, 30 fps, audio stream present). Compared ten sampled frames at 0, 0.5, 1, 1.43, 2.86, 4.29, 5.71, 7.14, 8.57 and 9.85 s against the exact current original WebP (blob e1720afc393217a954aa221658a1c112611c3755). Dark shoulder-length hair, light blue blouse and three descending blue glass beads match reference styling; canal-like outdoor background. Head, eyes, mouth and visible drop fit in sampled frames. The reference shows the main earring on screen-left, while video shows the main earring on screen-right, with the other earring visible in some samples; pose/orientation differs and exact side and pair continuity cannot be established. Fine bead color/order, hook geometry, full intervening frames, audio content, pronunciation, extra dialogue, lip sync, actual Flow settings and publication remain unverified. Caption is editorial, not a verified transcript; location is the episode setting rather than verified actual footage.
+
+## Instagramリール紹介文
+
+2026-12-04 下書き。公開URL未照合。
+
+```text
+Meet me in Otaru, Hokkaido. 💙
+A quiet canal, a gentle smile, and three shades of blue glass catching the light. Inspired by Kitaichi Glass’s Canal Lights earrings.
+
+北海道・小樽で待ち合わせ。
+
+運河の穏やかな景色と、耳元で揺れる透き通った青いガラス玉。
+北一硝子の「運河の灯り（Sea）」をモチーフにした、爽やかで上品な装い。
+
+今日はふたりで、小樽の街をゆっくり歩こう？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #小樽 #北一硝子 #Otaru #JapaneseJewelry
+```
+
+## 生成後の次の作業
+
+Review full Hokkaido episode 2 for three-bead color/order and shape, fitting, orientation and pair continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok URLs. Later episode records remain unchanged.
