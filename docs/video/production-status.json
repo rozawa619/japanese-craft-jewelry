@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
@@ -988,19 +988,20 @@
       "productIds": [
         "yukieglass-opening-angel-red-heart-pendant"
       ],
-      "status": "prompt_ready",
-      "summary": "Selected Hokkaido episode 4 Yukie Glass red open-heart pendant after comparison of six unused candidate images.",
+      "status": "generated_unreviewed",
+      "summary": "Matched uploaded Hokkaido episode 4 clip to Yukie Glass red open-heart pendant; sampled framing reviewed and TikTok caption drafted.",
       "femaleImageAssetId": "ai-styling-jp-yukieglass-opening-angel-red-heart-pendant-v37",
       "femaleImagePath": "public/images/styling-jp-yukieglass-opening-angel-red-heart-pendant-v37.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/hokkaido-yukieglass-opening-angel-red-heart-pendant.md",
-      "startFrameStatus": "Original 1536×1024. Visual estimate: central 576×1024 window (x=480–1056) contains both eyes, mouth, both visible cord runs and entire open-heart pendant. Hair edges are slightly cropped and crown touches the upper source boundary; about 65px below the pendant. Use Ingredients with a wider centered chest-up portrait and generous headroom/bottom clearance. Actual Flow vertical preview remains unverified.",
+      "startFrameStatus": "Head, both eyes, mouth, visible cord and entire pendant fit with margins in eight sampled frames. Actual Flow settings unverified.",
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "Current main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected all six eligible Hokkaido candidate originals. Selected the red heart original (blob c04b2d434882b86e0fb2ef5c90002c164b2aaf24) for its expression, centered visible necklace and distinctive motif. Exhaustive past portrait comparison, retired asset variants, current public social grids and deployed site image bytes not independently verified.",
-      "nextAction": "Generate Hokkaido episode 4 using exact site original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for face, cord, open-heart shape, skin, pronunciation and lip sync. Hokkaido episodes 1–3 remain prompt-ready; earlier reviews and publication reconciliation remain pending.",
-      "statusReason": "Exact original and prompt ready; generated clip and publication unverified."
+      "verification": "Current main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and path; no registered duplicate found. Fetched and visually inspected all six eligible Hokkaido candidate originals. Selected the red heart original (blob c04b2d434882b86e0fb2ef5c90002c164b2aaf24) for its expression, centered visible necklace and distinctive motif. Exhaustive past portrait comparison, retired asset variants, current public social grids and deployed site image bytes not independently verified. 2026-12-05 JST: Opened uploaded authenticated_video_cd87423ee26c10c131da350a046b0781c11533730e27d313c6e9a47f3e260679.mp4 (512×910, 300 frames, 30 fps, 10 s, stereo audio stream present). Visually inspected eight samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.7 s. Black bob, ivory knit, single glossy red open-heart pendant and black cord match recorded episode 4 original styling. Indoor cafe-like background. Head, both eyes, mouth, visible cord and pendant fit with margins in all samples. The open center remains visible in sampled frames. Expression transitions from gentle smile through speech-like mouth movement to a brighter smile. No conspicuous isolated dark marks at contact-sheet scale. Full intervening frames, fine pendant geometry, actual speech, reverb, pronunciation, extra dialogue, lip sync, Flow settings and publication remain unverified. Caption opening uses planned dialogue, not verified transcript; Otaru is the episode setting, not verified footage location.",
+      "nextAction": "Review full Hokkaido episode 4 for heart shape, cord and attachment continuity, speech, reverb, pronunciation, extra dialogue and lip sync; reconcile actual SNS post URLs.",
+      "statusReason": "Generated and sampled; full jewelry continuity, audio including reverb, and publication pending.",
+      "captionDraft": "ねえ、このハート、かわいいでしょ？ ❤️\n\n北海道・小樽で待ち合わせ。\n\n白いニットに、胸元で輝く赤いガラスのハート。\n今日はいつもより、ちょっとだけ可愛く。\n\n幸愛硝子｜Opening Angel\n\nあなたと過ごす時間が、もっと特別になりますように。\n\nMeet me in Otaru, Hokkaido.\nA little red glass heart, a soft ivory knit, and a sweet smile just for you.\n\nInspired by Yukie Glass’s Opening Angel pendant.\n\nWould you take her on a romantic date?\n\n※映像はAIで制作した着用イメージです。\nAI-generated styling video.\n\n#SORA旅先で待ち合わせ #小樽 #幸愛硝子 #Hokkaido #JapaneseJewelry"
     },
     {
       "id": "hokkaido-kotan-ya-akan-ainu-moreu-necklace",
@@ -1463,6 +1464,10 @@
     {
       "date": "2026-12-04",
       "summary": "Recorded user-reported echo in Hokkaido episode 5, revised prompt to dry close-miked Japanese voice without room ambience, and marked revision needed."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Reviewed Hokkaido episode 4 sampled frames and saved TikTok caption; retained episode 5 audio revision as current task."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
