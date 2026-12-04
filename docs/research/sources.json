@@ -2157,7 +2157,7 @@
   },
   {
     "id": "sangetsu-maker-access-v11",
-    "url": "https://izumi-tombodama.com/access.html",
+    "url": "https://izumi-tombodama.com/shop",
     "title": "Sangetsu workshop and permanent retail stores",
     "checkedAt": "2026-11-16",
     "access": "body_read",
@@ -17337,5 +17337,16 @@
     ],
     "checkedAt": "2026-12-03",
     "access": "body_read"
+  },
+  {
+    "id": "sangetsu-shop-url-recheck-20261204",
+    "url": "https://izumi-tombodama.com/shop",
+    "title": "Sangetsu Kobo official shop information",
+    "checkedAt": "2026-12-04",
+    "access": "body_read",
+    "method": "Official shop page linked from maker home; old access.html returned HTTP 404 in CI. Current page body read.",
+    "supports": [
+      "Sakaihigashi shop at Kishida second floor, Sakai-ku Nakakawaramachi 1-4-25; four-minute walk from Sakaihigashi Station; permanent retail location. Current business hours and exact SKU stock not independently verified."
+    ]
   }
 ]
