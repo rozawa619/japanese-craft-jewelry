@@ -1,7 +1,7 @@
 ---
 productId: "egaho-gathered-kurume-kasuri-ear-jewelry"
 locale: "ja"
-publishStatus: "published"
+publishStatus: "draft"
 ---
 
 久留米絣を寄せることで、布のひだ自体を飾りにした耳飾りです。平たい面ではなく、立体になった布の上へ柄が現れ、その下に模様のあるビーズを添えています。きっちり繰り返す輪郭より、布が形になる様子に惹かれるときの候補です。
