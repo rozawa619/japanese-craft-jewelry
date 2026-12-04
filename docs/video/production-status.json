@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-yukieglass-mint-veil-earrings",
-  "nextAction": "Generate Hokkaido episode 8 from exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, full glass drop and hook, original mint swirl, visible count, skin, echo/reverb, pronunciation, extra words and lip sync. Previous episode statuses remain unchanged.",
+  "currentEpisodeId": "hokkaido-grand-galleria-obihiro-arabesque-silver-ring-rng15",
+  "nextAction": "Regenerate episode 6 with v2 shorter natural everyday Japanese line, normal conversational pace, dry close-miked voice and original framing/jewelry. Check actual audio for natural pitch, pacing, exact line, no reverb or extra words and synchronized mouth, plus full visual continuity. Other episode statuses unchanged.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1038,19 +1038,19 @@
       "productIds": [
         "grand-galleria-obihiro-arabesque-silver-ring-rng15"
       ],
-      "status": "prompt_ready",
-      "summary": "Prepared exact site ring original and wider centered Ingredients prompt with dry close-miked dialogue.",
+      "status": "revision_needed",
+      "summary": "Uploaded ring clip sampled visually; user reports unnatural speaking style; shorter conversational Japanese v2 prepared.",
       "femaleImageAssetId": "ai-styling-jp-grand-galleria-obihiro-arabesque-silver-ring-rng15-v49",
       "femaleImagePath": "public/images/styling-jp-grand-galleria-obihiro-arabesque-silver-ring-rng15-v49.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/hokkaido-grand-galleria-obihiro-arabesque-silver-ring-rng15.md",
-      "startFrameStatus": "Original central 9:16 estimate fits eyes, mouth, ring and visible fingertips; head/hair margins insufficient; wider Ingredients composition recommended; actual preview unverified.",
-      "currentPromptVersion": "v1-ready",
+      "startFrameStatus": "Sampled opening and later frames show head, eyes, mouth, ring and visible fingers inside frame; full continuity unverified.",
+      "currentPromptVersion": "v2-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "2026-12-05 JST: Latest main catalog, editorial images, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Fetched four unused Hokkaido originals from GitHub and visually compared them. Selected exact ring original (blob 7217bca37e346862627784d8e10137f576469163). Central 576x1024 portrait window x=480–1056 includes both eyes, mouth, visible ring and visible fingertips with margins; outer hair is cropped and crown has little headroom in source; wrist reaches lower image boundary. Use Ingredients to compose a wider centered portrait including head and hand with clear margins. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS post grid and exhaustive cross-episode facial identity comparison unverified.",
-      "nextAction": "Generate Hokkaido episode 6 from the exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for head/eyes/mouth, entire ring and fingertips, exact ring pattern and count, skin, voice echo/reverb, Japanese pronunciation, extra words and lip sync. Episode 5 Moreu remains revision_needed.",
-      "statusReason": "Original and prompt prepared; generation and publication unverified."
+      "verification": "2026-12-05 JST: Latest main catalog, editorial images, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Fetched four unused Hokkaido originals from GitHub and visually compared them. Selected exact ring original (blob 7217bca37e346862627784d8e10137f576469163). Central 576x1024 portrait window x=480–1056 includes both eyes, mouth, visible ring and visible fingertips with margins; outer hair is cropped and crown has little headroom in source; wrist reaches lower image boundary. Use Ingredients to compose a wider centered portrait including head and hand with clear margins. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS post grid and exhaustive cross-episode facial identity comparison unverified. 2026-12-05 JST: User supplied authenticated_video_40ba0d33c8fcad7589ca4908927b52e8cf8be6d2808015647c17e1c5eaaf34e7.mp4 (512×910, 10.0 s, stereo audio 48 kHz). Matched lavender knit, brown hair, hand near chin and wide patterned ring against the exact original. Visual samples at 0, 0.5, 1, 3, 5, 9.8 s show head, eyes, mouth, visible fingers and one ring within frame; later smile visible. Fine motif continuity and full-frame skin review not established. User reports unnatural speaking style. Audio stream verified, but actual words, pitch, pronunciation, pace, reverb and lip sync not independently auditioned or verified. Cause unconfirmed.",
+      "nextAction": "Regenerate episode 6 with v2 shorter natural everyday Japanese line, normal conversational pace, dry close-miked voice and original framing/jewelry. Check actual audio for natural pitch, pacing, exact line, no reverb or extra words and synchronized mouth, plus full visual continuity. Other episode statuses unchanged.",
+      "statusReason": "User reports unnatural delivery; revised v2 not yet generated or verified."
     },
     {
       "id": "hokkaido-toytoy-ninkari-nikuri-earrings",
@@ -1561,6 +1561,10 @@
     {
       "date": "2026-12-05",
       "summary": "Prepared Hokkaido episode 8 for Yukie Glass Mint Veil after comparing the two remaining originals. Selected wider recentered Ingredients composition and dry close-miked Japanese dialogue. Prior episode statuses unchanged."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Matched supplied Hokkaido episode 6 ring clip and sampled opening/later frames. Logged user-reported unnatural speech and prepared v2 with shorter everyday Japanese, natural pace and dry voice. Episode 8 remains prompt_ready; audio not independently auditioned."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
