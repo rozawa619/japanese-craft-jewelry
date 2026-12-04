@@ -1,6 +1,6 @@
 # SORA 北海道編 第3話｜北海道水引 松結びイヤーカフ（豌豆緑）
 
-2026-12-03 JST。指示文準備済み。生成・公開未確認。
+2026-12-03 JST。生成済み・抜粋確認済み。全編・音声・公開は未確認。
 
 - 商品ID: `hokkaido-mizuhiki-pea-green-pine-ear-cuff`
 - 画像ID: `ai-styling-jp-hokkaido-mizuhiki-pea-green-pine-ear-cuff-v44`
@@ -74,3 +74,32 @@ AI-generated styling video.
 ## 更新後の次の作業
 
 Review full Hokkaido episode 3 clip for original cuff placement, attachment, knot geometry and strand continuity, Japanese speech, pronunciation, extra dialogue and lip sync; reconcile actual post URLs.
+
+## 添付動画確認（2026-12-04）
+
+2026-12-04 JST: Opened attached authenticated_video_4176988378148786604(1).mp4 (10 s, 512×910, 30 fps, 300 frames; audio and video streams present). Compared ten sampled frames at 0, 0.5, 1, 2, 3, 4, 5, 6, 8 and 9.8 s with exact current site original WebP (blob 664198e9f18e9d756341ef2cf617578336af2e67). Short dark hair, white blouse, rust-brown cardigan, single green interwoven ornament and silver-colored cuff match the recorded styling. Café-like background. Head, eyes, mouth and visible ear cuff fit in all sampled frames. The visible cuff is on screen-left in the clip versus screen-right in the original; pose/orientation is changed. Exact anatomical side, loop geometry, parallel strand count, attachment and full intervening-frame continuity are not established. Audio content, pronunciation, extra speech, lip sync, actual Flow settings and publication unverified. Caption is editorial, not a transcript. Asahikawa is the episode setting, not a verified filming location.
+
+## Instagramリール紹介文
+
+2026-12-04 下書き。公開URL未照合。
+
+```text
+Meet me in Asahikawa, Hokkaido. 💚
+A cozy café, a warm smile, and a delicate green mizuhiki ear cuff inspired by Japanese knotting craftsmanship.
+
+北海道・旭川で待ち合わせ。
+
+暖かなカフェで過ごす、ふたりだけのひととき。
+ブラウンのカーディガンに、耳元を彩る優しい緑色。
+北海道水引の「松結びイヤーカフ」をモチーフにした、和の美しさを感じる装い。
+
+今日は一緒に、温かいものを飲もう？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #北海道 #水引アクセサリー #Asahikawa #JapaneseJewelry
+```
+
+## 生成後の次の作業
+
+Review full Hokkaido episode 3 for original ear side, fitting, pine-knot loop geometry and strand continuity, skin, Japanese speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok URLs. Preserve later current episode.
