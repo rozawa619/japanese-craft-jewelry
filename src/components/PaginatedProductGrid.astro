@@ -1,0 +1,23 @@
+---
+import ProductCard from './ProductCard.astro';
+import PagerControls from './PagerControls.astro';
+import {t,type Locale} from '../lib/i18n';
+import type {Product} from '../lib/schema';
+interface Props{items:Product[];locale:Locale;id:string;pageKey?:string;startIndex?:number;showNumber?:boolean}
+const {items,locale,id,pageKey=id+'-page',startIndex=0,showNumber=true}=Astro.props;
+---
+<PagerControls target={id} locale={locale} position="top"/>
+<div class="product-grid" id={id} data-paginated-list data-page-key={pageKey} data-page-locale={locale} tabindex="-1" aria-label={t(locale,'Jewelry results','掲載商品')}>
+ {items.map((product,index)=><ProductCard product={product} index={startIndex+index} locale={locale} showNumber={showNumber}/>)}
+</div>
+<PagerControls target={id} locale={locale}/>
+<script>
+import {createListPager} from '../lib/list-pagination';
+for(const list of document.querySelectorAll<HTMLElement>('[data-paginated-list]')){
+ const pager=createListPager(list,list.dataset.pageKey!,list.dataset.pageLocale!);
+ pager.read();window.addEventListener('popstate',()=>pager.read());
+}
+</script>
+<style>
+ .product-grid{scroll-margin-top:20px}
+</style>
