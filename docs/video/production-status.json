@@ -7,7 +7,7 @@
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
   "currentEpisodeId": "hokkaido-kotan-ya-akan-ainu-moreu-necklace",
-  "nextAction": "Generate Hokkaido episode 5 from exact original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for clearance, spiral motif, three beads, cord, skin and natural Japanese/lip sync. Hokkaido episodes 1–4 remain prompt-ready unless clip evidence is supplied; earlier reviews and publication reconciliation remain pending.",
+  "nextAction": "Regenerate Hokkaido episode 5 with v2 dry close-miked dialogue, no echo/reverb or room ambience. Retain current framing and exact original jewelry; compare audio and check full visual continuity, pronunciation, extra words and lip sync before publication.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1008,19 +1008,19 @@
       "productIds": [
         "kotan-ya-akan-ainu-moreu-necklace"
       ],
-      "status": "prompt_ready",
-      "summary": "Selected Hokkaido episode 5 Moreu necklace after comparing five unused originals; prepared framing and prompt.",
+      "status": "revision_needed",
+      "summary": "Uploaded Moreu clip sampled visually; user reports voice reverberation; dry voice prompt prepared.",
       "femaleImageAssetId": "ai-styling-jp-kotan-ya-akan-ainu-moreu-necklace-v49",
       "femaleImagePath": "public/images/styling-jp-kotan-ya-akan-ainu-moreu-necklace-v49.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/hokkaido-kotan-ya-akan-ainu-moreu-necklace.md",
-      "startFrameStatus": "Original 1536×1024. Visual estimate: central 576×1024 window x=480–1056 includes both eyes, whole mouth, visible black cord, three brown beads and entire spiral pendant. The top of the hair is clipped by the source boundary and the pendant bottom is around y=964, leaving roughly 60px below. Use Ingredients and a wider centered portrait from frame zero, with adequate margins above hair and below pendant. Actual Flow preview unverified.",
-      "currentPromptVersion": "v1-ready",
+      "startFrameStatus": "Three sampled frames show head, eyes, mouth and visible pendant inside frame with margins; full continuity unverified.",
+      "currentPromptVersion": "v2-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "Latest main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Fetched and visually compared five unused Hokkaido originals; selected exact Moreu original (blob 962f210aa956488af15140f1a5e592da73647f79) for centered necklace, clear expression and no hand occlusion. Exhaustive visual identity comparison, deployed image bytes and current social profile grids not independently verified.",
-      "nextAction": "Generate Hokkaido episode 5 from exact original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for clearance, spiral motif, three beads, cord, skin and natural Japanese/lip sync. Hokkaido episodes 1–4 remain prompt-ready unless clip evidence is supplied; earlier reviews and publication reconciliation remain pending.",
-      "statusReason": "Original and prompt ready; generated clip and publication unverified."
+      "verification": "Latest main published catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Fetched and visually compared five unused Hokkaido originals; selected exact Moreu original (blob 962f210aa956488af15140f1a5e592da73647f79) for centered necklace, clear expression and no hand occlusion. Exhaustive visual identity comparison, deployed image bytes and current social profile grids not independently verified. 2026-12-04 JST: Uploaded authenticated_video_39ad553bbe8af3cffa4b9fabeb6a7020656456a3a9ce9cb36351ddc0c3305e59.mp4 verified as 512×910, 10 s with stereo audio stream. Three sampled visual frames show pinned-up hair, beige blouse, Moreu-style pendant and indoor setting; head, eyes, mouth and visible pendant fit. User reports voice reverberation. Audio stream presence verified, but subjective echo, exact speech, full motif continuity and lip sync not independently auditioned/verified. Possible room ambience influence is a hypothesis, not a confirmed cause.",
+      "nextAction": "Regenerate Hokkaido episode 5 with v2 dry close-miked dialogue, no echo/reverb or room ambience. Retain current framing and exact original jewelry; compare audio and check full visual continuity, pronunciation, extra words and lip sync before publication.",
+      "statusReason": "User-reported voice reverberation requires revision; new take not verified."
     }
   ],
   "observedLinks": [
@@ -1459,6 +1459,10 @@
     {
       "date": "2026-12-04",
       "summary": "Saved Hokkaido episode 3 Instagram caption and compared ten sampled frames of the attached green mizuhiki ear-cuff clip with the exact site original; screen orientation differs, full review and publication unverified; retained later current episode."
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Recorded user-reported echo in Hokkaido episode 5, revised prompt to dry close-miked Japanese voice without room ambience, and marked revision needed."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
