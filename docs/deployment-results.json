@@ -3,7 +3,7 @@
   "specification": "051-egaho-purchase-hold",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
-  "status": "deployed_ci_verified_public_unchecked",
+  "status": "deployed_ci_and_live_verified",
   "recordedAt": "2026-12-04T11:13:57Z",
   "applicationCommit": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
   "actions": {
@@ -727,9 +727,14 @@
     "localChromeChecks": 110,
     "localChromeFailures": 0,
     "realIPhoneSafari": "not_tested",
-    "publicResponses": "not_tested"
+    "publicResponses": "all_canonical_html_active_images_metadata_matched",
+    "publicHtmlMatched": 1486,
+    "publicImagesMatched": 728,
+    "publicMetadataMatched": 2,
+    "publicMapChecks": 110,
+    "publicMapFailures": 0
   },
-  "outputManifestStatus": "live_comparison_pending",
+  "outputManifestStatus": "canonical_html_active_images_metadata_verified",
   "previousFullOutputManifest": "docs/empty-area-jewelry-v49-build-manifest.json",
   "buildArtifact": null,
   "mapCoverage": {
@@ -1030,5 +1035,30 @@
     "headSha": "9da883c3557a892f4e9a71e0ba0c98225abec74f",
     "conclusion": "success",
     "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249"
+  },
+  "liveVerification": {
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758822",
+    "artifactId": 15849009350,
+    "canonicalHtmlMatched": 1486,
+    "activeImagesMatched": 728,
+    "metadataMatched": 2,
+    "withdrawnProduct404": 16,
+    "retiredImage404": 50,
+    "publicMapChecks": 110,
+    "externalAudit": {
+      "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
+      "total": 495,
+      "reachable": 483,
+      "forbidden": 11,
+      "timeout": 1,
+      "notFound": 0
+    },
+    "visualTriage": {
+      "contactSheets": 62,
+      "styling": 363,
+      "standalone": 365,
+      "fullResolutionAll": false,
+      "report": "docs/research/maintenance-2026-12-04.md"
+    }
   }
 }
