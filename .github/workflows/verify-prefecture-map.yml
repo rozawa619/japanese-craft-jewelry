@@ -5,6 +5,8 @@ on:
     paths:
       - 'src/**'
       - 'tests/prefecture-regions.test.ts'
+      - 'tests/list-pagination.test.ts'
+      - 'scripts/check-product-pagination.mjs'
       - 'scripts/check-prefecture-region-maps.mjs'
       - 'package.json'
       - 'pnpm-lock.yaml'
@@ -52,3 +54,4 @@ jobs:
           done
           curl -fsS http://127.0.0.1:4328/japanese-craft-jewelry/ja/ > /dev/null
           pnpm check:prefecture-maps
+          node scripts/check-product-pagination.mjs
