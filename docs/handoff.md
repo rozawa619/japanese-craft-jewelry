@@ -1,6 +1,13 @@
 # 現在の状態と保守の引継ぎ
 
-2026-12-03。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+2026-12-04。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+
+## 2026-12-04 県内地図の修正と検証
+
+- [PR #11](https://github.com/rozawa619/japanese-craft-jewelry/pull/11)をmainへマージ。県内地図の掲載エリア件数、未掲載エリアの代替リンク、全県商品一覧への導線、地域販売店のみの商品の未割当集計を修正。商品・画像・広告設定の変更なし。
+- [PR検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47296925430)：verify/SEO/Chrome地図110件、失敗0。
+- [配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314577837)：単体163件成功、型エラー/警告0、1508 HTML・108188 href/src・15521アンカー・1492正規URLを検査、既知依存脆弱性0、deploy成功。配信完了 2026-12-04T10:19:14Z。今回の公開後の実URL・全ファイルSHA・実機iPhoneは未検証。前回049の公開照合結果を今回の結果に読み替えない。
+- [PR #12](https://github.com/rozawa619/japanese-craft-jewelry/pull/12)で公開商品・店舗URLに絞る検査とGitHub Actionsを追加。[検査実行](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314774860)の結果は未確定。到達性だけでは在庫・販売終了を断定しない。修正は要再確認URLの一次情報を読んでから行う。
 
 ## 完了しているもの
 
@@ -9,7 +16,7 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.36.0**、アプリSHA `4bebd9acd1cde9e2427a59b6c599f408cb212a18`。2026-12-03 17:21 JSTに配信完了。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.36.0**、アプリSHA `1a1f55b86275c82de55891d25a6293351781b554`。2026-12-04 19:19 JSTに配信完了（バージョン番号は変更なし）。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
 | 内容 | 公開366／登録373商品。47都道府県すべてが各7点以上です。店舗案内付き299商品 |
 | 画像 | AI画像730枚（着用364・商品単体366）。人物は架空の日本人成人女性 |
