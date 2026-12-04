@@ -15,10 +15,10 @@
     "specification": "051-egaho-purchase-hold",
     "status": "ready",
     "basedOnDocumentationCommit": "f22c518f16a069d2d9d00200f839a9b5d488d2a6",
-    "activeSiteImplementationTask": "PR #15: full live byte comparison, URL audit and visual review preparation",
-    "nextAction": "Inspect PR #15 results; recheck unresolved URLs, complete visual review and draft/area eligibility. No unverified listings.",
+    "activeSiteImplementationTask": "Public audit complete; outstanding full-resolution visual and item-level purchase evidence checks",
+    "nextAction": "Read docs/research/maintenance-2026-12-04.md; address flagged images, individual price/stock evidence and eligible empty-area candidates. Real operator conditions remain separate.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "docs/handoff.md",
+    "verificationReport": "docs/research/maintenance-2026-12-04.md",
     "validatedSourceCommit": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
     "cleanRunnerVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249",
     "historicalVerification": {
@@ -562,7 +562,7 @@
     "report": "docs/deployment-results.json",
     "verification": "docs/handoff.md",
     "outputManifest": null,
-    "outputManifestStatus": "live_comparison_pending",
+    "outputManifestStatus": "canonical_html_active_images_metadata_verified",
     "previousFullOutputManifest": "docs/prefecture-region-maps-v48-build-manifest.json",
     "buildArtifact": null
   },
@@ -757,11 +757,11 @@
     "cuteAndElegant": true,
     "clearSkin": true,
     "visibleCaption": "AIイメージ / AI image",
-    "stylingImages": 364,
-    "standaloneImages": 366,
+    "stylingImages": 363,
+    "standaloneImages": 365,
     "replacedIn023": 22,
     "retainedIn023": 36,
-    "retiredLocalImages": 48,
+    "retiredLocalImages": 50,
     "manifest": "docs/image-generation-japanese-v23.json",
     "latestGenerationRecords": [
       "docs/image-generation-styling-v49.json",
@@ -895,8 +895,10 @@
     "assets": "docs/assets.json",
     "documentation": "docs/handoff.md",
     "summary": "docs/deployment-results.json",
-    "publicResponses": "pending",
-    "gitOnly": null
+    "publicResponses": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758822",
+    "gitOnly": null,
+    "externalUrlAudit": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
+    "maintenance": "docs/research/maintenance-2026-12-04.md"
   },
   "snapshotVersion": "0.36.0",
   "mapCoverage": {
@@ -1165,5 +1167,30 @@
     },
     "candidateScreened": 56,
     "open": 105
+  },
+  "liveVerification": {
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758822",
+    "artifactId": 15849009350,
+    "canonicalHtmlMatched": 1486,
+    "activeImagesMatched": 728,
+    "metadataMatched": 2,
+    "withdrawnProduct404": 16,
+    "retiredImage404": 50,
+    "publicMapChecks": 110,
+    "externalAudit": {
+      "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
+      "total": 495,
+      "reachable": 483,
+      "forbidden": 11,
+      "timeout": 1,
+      "notFound": 0
+    },
+    "visualTriage": {
+      "contactSheets": 62,
+      "styling": 363,
+      "standalone": 365,
+      "fullResolutionAll": false,
+      "report": "docs/research/maintenance-2026-12-04.md"
+    }
   }
 }
