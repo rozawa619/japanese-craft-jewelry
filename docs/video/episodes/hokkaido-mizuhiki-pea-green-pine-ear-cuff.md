@@ -37,3 +37,40 @@ She finishes with a charming, gentle smile. Quiet room ambience. No zoom, camera
 ## 次の作業
 
 Generate Hokkaido episode 3 using exact site original; check 0, 0.5, 1 s, speech and later frames for face, cuff attachment, knot geometry and strand count, skin, pronunciation and lip sync. Hokkaido episodes 1 and 2 remain prompt-ready unless later clip evidence is provided; earlier reviews remain pending.
+
+## 添付動画確認（2026-12-04）
+
+2026-12-04 JST: Opened attached authenticated_video_4176988378148786604.mp4 (300 frames, 30 fps, 512×910, 10 s; audio stream present). Visually inspected eight samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.7 s. Short dark hair, white blouse, rust cardigan and green ear ornament match episode 3 reference styling; warm cafe background. Head, eyes, mouth and visible ornament fit within the frame with margins in samples. The reference shows the cuff on screen-right, whereas the clip shows it on screen-left; pose/orientation differs and exact attachment side, fitting and knot geometry/strand count cannot be established from the contact sheet. No conspicuous isolated dark marks at sample scale. Full intervening frames, audio content, pronunciation, extra dialogue, lip sync, actual Flow settings and publication unverified. Caption uses planned dialogue, not a verified transcript; Asahikawa is the episode setting, not verified footage location.
+
+## TikTok紹介文
+
+2026-12-04 下書き。発話・公開URL未照合。
+
+```text
+ねえ、あったかいもの、飲みにいこう？ ☕️
+
+北海道・旭川で待ち合わせ。
+
+温かみのあるカーディガンに、耳元を彩る淡い緑の水引。
+日本の美しい結びの技を、普段の装いにさりげなく。
+
+北海道水引｜松結び イヤーカフ
+
+今日はふたりで、ゆっくり過ごそうね。
+
+Meet me in Asahikawa, Hokkaido.
+A delicate green mizuhiki knot, a cozy café, and a sweet smile just for you.
+
+Inspired by Hokkaido Mizuhiki’s pine-knot ear cuff.
+
+Would you share a warm cup of coffee with her?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #北海道 #水引アクセサリー #Hokkaido #JapaneseJewelry
+```
+
+## 更新後の次の作業
+
+Review full Hokkaido episode 3 clip for original cuff placement, attachment, knot geometry and strand continuity, Japanese speech, pronunciation, extra dialogue and lip sync; reconcile actual post URLs.
