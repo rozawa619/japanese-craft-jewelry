@@ -1,0 +1,55 @@
+name: Verify deployed pages and review assets
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-live-maintenance.yml'
+      - 'scripts/check-live-maintenance.mjs'
+permissions:
+  contents: read
+concurrency:
+  group: live-maintenance-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      PUBLIC_SITE_URL: https://rozawa619.github.io
+      PUBLIC_BASE_PATH: /japanese-craft-jewelry/
+      PUBLIC_PUBLISH_MODE: public
+      PUBLIC_REPOSITORY_URL: https://github.com/rozawa619/japanese-craft-jewelry
+      PUBLIC_OPERATOR_NAME: SORA
+      PUBLIC_CONTACT_EMAIL: ''
+      CHECK_BASE_URL: https://rozawa619.github.io
+      CHECK_PREFECTURE_MAP_REPORT_PATH: artifacts/maintenance/maps.json
+      CHECK_WITHDRAWN_REPORT_PATH: artifacts/maintenance/withdrawn.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+          check-latest: true
+      - run: node scripts/check-runtime.mjs
+      - run: npm install -g pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: mkdir -p artifacts/maintenance
+      - name: Compare every canonical HTML page and active image with deployed bytes
+        run: node scripts/check-live-maintenance.mjs
+      - name: Confirm withdrawn products and images are not served
+        if: '!cancelled()'
+        run: node scripts/check-withdrawn-hosted.mjs
+      - name: Exercise live prefecture map navigation
+        if: '!cancelled()'
+        run: pnpm check:prefecture-maps
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: live-maintenance-review
+          path: artifacts/maintenance/
+          if-no-files-found: warn
+          retention-days: 30
