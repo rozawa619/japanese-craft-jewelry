@@ -97,3 +97,28 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
 ```
+
+## 再添付動画の抜粋確認（2026-12-05）
+
+2026-12-05 JST: Reattached clip authenticated_video_39ad553bbe8af3cffa4b9fabeb6a7020656456a3a9ce9cb36351ddc0c3305e59(2).mp4, 512×910, 10.0 s, 30 fps, stereo AAC stream. Compared ten sampled frames (0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9, 9.8 s) with the exact GitHub styling WebP (blob 962f210aa956488af15140f1a5e592da73647f79). Pinned-up hair, beige blouse, single dark cord and Moreu-style pendant match the episode; both eyes, mouth, entire visible pendant and head fit with margins at samples, with a gentle smile and no obvious prominent new dark facial spot at sample scale. Fine motif and bead continuity, all frames, actual speech, echo/reverb and lip sync remain unverified; no evidence that this is a corrected v2 take. Keep revision_needed and prior audio revision action. Instagram draft only; actual publication unverified.
+
+## Instagramリール紹介文
+
+2026-12-05 JST。下書き。実投稿URL未確認。
+
+```text
+Meet me in Lake Akan, Hokkaido. 🤍
+
+A quiet moment together, a gentle smile, and a necklace inspired by the beautiful curves of the traditional Ainu Moreu motif.
+
+北海道、阿寒湖で待ち合わせ。
+
+優しい光に包まれて、ふたりで過ごす穏やかな時間。
+
+今日のアクセサリーは、アイヌ文様ネックレス「Moreu」。
+美しい曲線が、ナチュラルな装いにそっと彩りを添えてくれます。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
+```
