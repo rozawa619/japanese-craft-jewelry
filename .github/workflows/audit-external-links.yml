@@ -1,0 +1,55 @@
+name: Audit published product and store links
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: URLs to check
+        type: choice
+        options: [published, all]
+        default: published
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/check-external.mjs'
+      - 'scripts/lib/safe-outbound.ts'
+      - '.github/workflows/audit-external-links.yml'
+permissions:
+  contents: read
+concurrency:
+  group: external-link-audit-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      CHECK_LINK_SCOPE: ${{ inputs.scope || 'published' }}
+      CHECK_LINK_REPORT_PATH: artifacts/checks/external-links.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+          check-latest: true
+      - run: node scripts/check-runtime.mjs
+      - run: npm install -g pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check:links
+      - name: Summarize results (reachability only)
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync,appendFileSync} from 'node:fs';
+          const r=JSON.parse(readFileSync(process.env.CHECK_LINK_REPORT_PATH,'utf8'));
+          const lines=['## External URL reachability', '', 'Checked: '+r.total, '', ...Object.entries(r.summary).map(([k,v])=>'- '+k+': '+v), '', 'Published purchase/store URLs: '+r.publishedProductAndStoreSubset.uniqueUrls, 'Reachable: '+r.publishedProductAndStoreSubset.reachable, 'Review needed: '+r.publishedProductAndStoreSubset.unresolved.length, '', 'HTTP status does not establish stock, closure, price or permission. Manually verify unresolved entries before edits.'];
+          console.log(lines.join('\n'));
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
+          JS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: external-link-audit
+          path: artifacts/checks/external-links.json
+          if-no-files-found: warn
+          retention-days: 30
