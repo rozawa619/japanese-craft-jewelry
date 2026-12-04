@@ -1,6 +1,6 @@
-# Google Flow プロンプト標準テンプレート — SORA v2.4（サイト掲載原本優先）
+# Google Flow プロンプト標準テンプレート — SORA v2.5（サイト掲載原本優先）
 
-2026-11-25更新。[制作仕様 v1.13](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
+2026-12-04更新。[制作仕様 v1.14](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
 
 **重要**：以前の長文テンプレートで重複した手首が防げなかったため、開始画像を検査して**短い1シーン/1動作**の指示に変更。Google公式は画像→動画で「画像が示す人物/風景を再説明せず動きに集中」を推奨する。「No / Don't」の長い否定命令も排除。これらは再現性の改善を狙う運用仮説で、重複ゼロを保証するものではない。
 
@@ -28,17 +28,21 @@ Soft, even light preserves her natural skin tone and fine texture. Both cheeks, 
 [POSITIVE COMPOSITION: for a bracelet, a close portrait with the single bracelet-wearing wrist visible near her torso and her other arm outside the composition.]
 
 Motion: [ONE SMALL ACTION: she meets the viewer's gaze with a small, warm smile. Her bracelet wrist stays relaxed and still].
-Camera: locked-off, natural eye level. Soft ambient sound.
+Camera: locked-off, natural eye level.
+Audio: one clean, dry, close-miked female voice, natural conversational volume. The room is visual only. No echo, reverb, doubled voice, delayed repeats, room ambience, background conversation or music.
 
-The woman speaks in natural, conversational standard Japanese:
+The woman says exactly once in natural, conversational standard Japanese:
 [ONE SHORT JAPANESE SENTENCE IN HIRAGANA AS NEEDED]
+Her voice ends cleanly with no reverberation tail or extra words. She smiles quietly with accurate lip sync during the line.
 
 Avoid: heavy skin smoothing, duplicated jewelry, extra limbs, distorted hands, captions, logos, jump cuts.
 ```
 
 **発話テスト**：Google Cloudのガイドでは `The woman says: 発話` 形式（引用符なし）を紹介。DeepMindでは引用符ありの例もある。字幕が混入する/発音が変なら引用符の有無を単独変数として試す。生成プロンプトに訳・ローマ字・Meaningの解説を入れず、辞書的な読みは episode の人間向け欄に記録。
 
-## B. 無音版（発音失敗を切り分ける）
+**反響対策（全新作・再生成）**：北海道編第5話でユーザーから反響の申告があったため、通常版の音声条件を更新。実際の音声を聴取して判定し、聴取できない場合は未確認とする。音声の失敗が続く場合は無音版と後録りへ。既存の各話指示文は履歴として保持する。
+
+## B. 無音版（発音・反響の失敗を切り分ける）
 
 Google Flowの **project Settings → Return silent videos** をON（公式ヘルプで確認）。映像だけを生成し、CapCut等の編集ソフトで自然な日本語音声を合成する。**口パクの同期は別工程**であり、無音のモデルの口の動きを自動で直したとはみなさない。
 
@@ -61,7 +65,7 @@ Avoid: heavy skin smoothing, duplicated jewelry, extra limbs, distorted hands, c
 2. 公開商品ID・サイト女性画像IDをTikTok台帳と照合し、短い指示文で1クリップ生成する。画像・モード・モデル・尺を記録する
 3. **0秒・0.5秒・1秒で両目・口元・装身具を確認する。** 顔が見える後半も元画像と照合する。冒頭の見切れ、ほくろや濃い点のいずれかがあれば `revision_needed` とし、縦の開始画角とモードを見直す
 4. 商品が複製された場合は構図と動きを変更する
-5. 発音だけ悪い場合は短い1行と話者形式をテストし、改善しなければ無音版と後録りに切り替える
+5. 発音だけ悪い場合は短い1行と話者形式をテスト。反響があれば音声条件だけを近接収録風・無残響に修正して `revision_needed` とする。改善しなければ無音版と後録りに切り替える
 6. 結果を `production-status.json` とepisodeに記録する。動画保存先と投稿URLも記録する
 
 ## 投稿文（Flowとは別）
