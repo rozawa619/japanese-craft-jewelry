@@ -37,3 +37,33 @@ She finishes with a warm, slightly shy smile in silence. Keep her head, shoulder
 ## 次の作業
 
 Generate Hokkaido episode 6 from the exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for head/eyes/mouth, entire ring and fingertips, exact ring pattern and count, skin, voice echo/reverb, Japanese pronunciation, extra words and lip sync. Episode 5 Moreu remains revision_needed.
+
+## 添付動画確認・要修正（2026-12-05）
+
+2026-12-05 JST: User supplied authenticated_video_40ba0d33c8fcad7589ca4908927b52e8cf8be6d2808015647c17e1c5eaaf34e7.mp4 (512×910, 10.0 s, stereo audio 48 kHz). Matched lavender knit, brown hair, hand near chin and wide patterned ring against the exact original. Visual samples at 0, 0.5, 1, 3, 5, 9.8 s show head, eyes, mouth, visible fingers and one ring within frame; later smile visible. Fine motif continuity and full-frame skin review not established. User reports unnatural speaking style. Audio stream verified, but actual words, pitch, pronunciation, pace, reverb and lip sync not independently auditioned or verified. Cause unconfirmed.
+
+## Flow指示文 v2（自然な会話）
+
+原本・画角を維持。セリフを短くし、普通の会話速度、自然な高低アクセント、演技調・引き伸ばし禁止を追加。改善結果は未確認。
+
+```text
+Use the supplied original site image as the sole visual reference. Vertical 9:16, 10 seconds if supported. One continuous fixed eye-level boyfriend-POV shot in Obihiro, Hokkaido.
+
+Keep a centered, slightly wider portrait from the first frame. Her entire head, both eyes, whole mouth, ring and all visible fingers of the ring-wearing hand remain comfortably inside the frame with clear margins.
+
+Preserve her original adult face, brown hair, lavender knit top and hand pose near her chin. Keep the single silver arabesque ring on the same finger with its original shape, pattern and size. Her hand stays still.
+
+Soft natural light, clear luminous skin with realistic fine texture, no added dark spots, and a warm natural smile.
+
+She speaks like a native Japanese woman casually talking to her boyfriend in real life, in her ordinary everyday voice. Use natural Japanese pitch accent, connected speech and normal conversational speed. Relaxed, spontaneous and friendly, not a performance. Say the following line once, naturally, in about two seconds:
+
+この指輪、似合う？
+
+Do not stretch the words to fill the video. No exaggerated pauses, syllable-by-syllable delivery, theatrical intonation, whispering, narration or overly sweet voice. After speaking, she smiles quietly. Natural lip movement synchronized with the words.
+
+Clean, dry, close-miked voice only. No echo, reverb, doubled voice, room ambience, environmental sounds or music. No additional dialogue, camera movement, extra jewelry, captions or logos.
+```
+
+## 更新後の次の作業
+
+Regenerate episode 6 with v2 shorter natural everyday Japanese line, normal conversational pace, dry close-miked voice and original framing/jewelry. Check actual audio for natural pitch, pacing, exact line, no reverb or extra words and synchronized mouth, plus full visual continuity. Other episode statuses unchanged.
