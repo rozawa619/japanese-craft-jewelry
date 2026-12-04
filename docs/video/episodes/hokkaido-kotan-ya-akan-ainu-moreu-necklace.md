@@ -67,3 +67,33 @@ The voice stops cleanly at the end of the sentence, with no audible reverberatio
 ## 更新後の次の作業
 
 Regenerate Hokkaido episode 5 with v2 dry close-miked dialogue, no echo/reverb or room ambience. Retain current framing and exact original jewelry; compare audio and check full visual continuity, pronunciation, extra words and lip sync before publication.
+
+## TikTok紹介文（2026-12-05 JST・下書き）
+
+2026-12-05 JST: Opened attached authenticated_video_39ad553bbe8af3cffa4b9fabeb6a7020656456a3a9ce9cb36351ddc0c3305e59(1).mp4 (512×910, 30 fps, 300 frames, 10 s, stereo AAC stream). Compared eight sampled frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with the current site original WebP (blob 962f210aa956488af15140f1a5e592da73647f79). Pinned-up dark hair, beige blouse, black cord and single antiqued spiral pendant match the reference styling. Head, both eyes, mouth and necklace fit with margins throughout sampled frames; natural-looking skin and smile, no conspicuous isolated dark spots at contact-sheet scale. Exact fine motif/bead continuity and intervening frames not verified. Audio stream confirmed but echo, pronunciation, spoken words, extra dialogue and lip sync not independently auditioned. Caption is an editorial invitation, not a verified transcript. Whether this is a v2 regeneration is unconfirmed; preserve revision_needed and the later current episode. No publication verified.
+
+```text
+ねえ、もうちょっと一緒にいようよ？🤍
+
+北海道・阿寒湖で待ち合わせ。
+
+優しい笑顔と、胸元を彩る美しいアイヌ文様。
+素朴な装いに、印象的な曲線のネックレスを合わせて。
+
+コタン屋｜アイヌ文様ネックレス Moreu
+
+あなたなら、こんなデートで何を話したい？
+
+Meet me in Lake Akan, Hokkaido.
+
+A gentle smile, a cozy moment together, and the beautiful curves of an Ainu-inspired necklace.
+
+Inspired by Kotan-ya’s Moreu necklace.
+
+Would you stay here with me a little longer?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
+```
