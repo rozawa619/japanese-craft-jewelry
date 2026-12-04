@@ -73,6 +73,15 @@ async function verifyPage(page,locale,prefecture){
  })));
  assert.deepEqual(shapes.map(row=>row.id),expected);
  assert.ok(shapes.every(row=>row.href==='#region-'+row.id&&row.paths>0&&row.text?.trim()));
+ const overview=map.locator('[data-prefecture-map-overview]');
+ const listed=links.filter(link=>link.count>0);
+ assert.equal(await overview.locator('a[href="#prefecture-jewelry"]').count(),1);
+ assert.match(await overview.innerText(),new RegExp(locale==='ja'?`${links.length}エリア中${listed.length}エリア`:`${listed.length} of ${links.length} areas`));
+ for(const link of links.filter(link=>!link.count)){
+  const alternatives=await result(page,link.id).locator('.listed-alternatives a').evaluateAll(anchors=>anchors.map(a=>a.getAttribute('href')));
+  assert.deepEqual(alternatives,listed.map(item=>item.href));
+  assert.equal(await result(page,link.id).locator('a[href="#prefecture-jewelry"]').count(),1);
+ }
  const countById=await map.locator('[data-prefecture-region-result]').evaluateAll(rows=>Object.fromEntries(rows.map(node=>[
   node.getAttribute('data-prefecture-region-result'),node.querySelectorAll('[data-prefecture-region-product]').length,
  ])));
@@ -131,6 +140,19 @@ try{
    }));
   }
  }
+ await check('Empty-area navigation with JavaScript disabled',()=>withPage(390,async page=>{
+  await verifyPage(page,'ja','hokkaido');
+  const empty=page.locator('[data-prefecture-region-link][data-piece-count="0"]').first();
+  if(!await empty.count())return {skipped:'All Hokkaido areas now have listings'};
+  const id=await empty.getAttribute('data-prefecture-region-link');
+  await empty.tap();
+  await expectRegion(page,id);
+  const alternative=result(page,id).locator('.listed-alternatives a').first();
+  const target=await alternative.getAttribute('href');
+  await alternative.tap();
+  await expectRegion(page,target.slice('#region-'.length));
+  return {emptyArea:id,alternative:target};
+ },{javaScriptEnabled:false}));
  await check('No JavaScript and direct fragment on Yamagata',()=>withPage(390,async page=>{
   await open(page,route('ja','yamagata','#region-shonai'));
   await expectRegion(page,'shonai');
