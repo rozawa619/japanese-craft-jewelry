@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-toytoy-ninkari-nikuri-earrings",
-  "nextAction": "Generate Hokkaido episode 7 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for full head/eyes/mouth/earring, same hook, bead and carved motif, visible count, skin, echo/reverb, pronunciation, extra dialogue and lip sync. Episode 5 remains revision_needed; episode 6 remains prompt_ready pending evidence.",
+  "currentEpisodeId": "hokkaido-yukieglass-mint-veil-earrings",
+  "nextAction": "Generate Hokkaido episode 8 from exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, full glass drop and hook, original mint swirl, visible count, skin, echo/reverb, pronunciation, extra words and lip sync. Previous episode statuses remain unchanged.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1071,6 +1071,26 @@
       "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked for product ID, asset ID and image path; no registered duplicates. Fetched and visually compared three unused Hokkaido originals. Selected exact ToyToy original (blob 8fdca0242a04aa5eeb8c0b6337112b25d6cb7a87) for its cheerful natural smile and distinctive wooden drop. Central 576x1024 window x=480–1056 includes eyes and mouth but cuts off the right portion of the visible earring (extends approximately to x=1100). A right-shifted window x≈530–1106 leaves insufficient margin for the earring and clips or crowds the far eye. Crown is clipped at the source top. Use Ingredients, wider portrait with complete head, face and earring. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified.",
       "nextAction": "Generate Hokkaido episode 7 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for full head/eyes/mouth/earring, same hook, bead and carved motif, visible count, skin, echo/reverb, pronunciation, extra dialogue and lip sync. Episode 5 remains revision_needed; episode 6 remains prompt_ready pending evidence.",
       "statusReason": "Original and prompt prepared; video generation and publication unverified."
+    },
+    {
+      "id": "hokkaido-yukieglass-mint-veil-earrings",
+      "place": "Otaru, Hokkaido, Japan",
+      "productIds": [
+        "yukieglass-mint-veil-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared exact Mint Veil site original and wider recentered Ingredients prompt with dry single Japanese line.",
+      "femaleImageAssetId": "ai-yukie-mint-glass-styling-v9",
+      "femaleImagePath": "public/images/yukie-mint-glass-styling-v9.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-yukieglass-mint-veil-earrings.md",
+      "startFrameStatus": "Central crop excludes earring; shifted crop crowds far eye and glass edge; source crown cropped. Wider centered Ingredients framing needed; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicates. Fetched and visually compared both remaining Hokkaido originals. Selected exact Mint Veil original (blob e13113ee35f2d5565bd121ce646a8f8a988cfaed) for natural gentle smile and clear skin. Central 576x1024 window x=480–1056 excludes the screen-right earring. Right-shifted window around x=740–1316 crowds/crops the far eye and outer edge of the glass drop (roughly x=1240–1320); crown is clipped by source top. Use Ingredients and wider recentered chest-up framing. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified.",
+      "nextAction": "Generate Hokkaido episode 8 from exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, full glass drop and hook, original mint swirl, visible count, skin, echo/reverb, pronunciation, extra words and lip sync. Previous episode statuses remain unchanged.",
+      "statusReason": "Original and prompt prepared; video generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1537,6 +1557,10 @@
     {
       "date": "2026-12-05",
       "summary": "Matched reattached Hokkaido episode 5 Moreu clip to exact site original using ten sampled frames and saved bilingual Instagram caption draft. Audio revision remains open; no publication confirmed. Retained current later episode and its next action."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Prepared Hokkaido episode 8 for Yukie Glass Mint Veil after comparing the two remaining originals. Selected wider recentered Ingredients composition and dry close-miked Japanese dialogue. Prior episode statuses unchanged."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
