@@ -48,7 +48,16 @@ async function check([url, references]) {
     return { url, references, method: 'GET', status: null, finalUrl: null, redirected: null, contentType: null, classification:error instanceof OutboundPolicyError?'review_unsafe_destination':['TimeoutError', 'AbortError'].includes(error.name)?'review_timeout':'review_network_error',error:error instanceof OutboundPolicyError?error.code:error.cause?.code||error.name,durationMs:Math.round(performance.now()-started)};
   }
 }
-const pending = [...urls.entries()];
+const catalog=JSON.parse(await readFile(resolve(root,'src/data/catalog.json'),'utf8'));
+const visits=JSON.parse(await readFile(resolve(root,'src/data/visits.json'),'utf8'));
+const publishedIds=new Set(catalog.products.filter(product=>product.publishStatus==='published').map(product=>product.id));
+const normalize=value=>{const url=new URL(value);url.hash='';return url.href};
+const purchaseAndStoreUrls=[...new Set([...catalog.links.filter(link=>publishedIds.has(link.productId)&&link.officialProductUrl).map(link=>normalize(link.officialProductUrl)),...visits.stores.map(store=>normalize(store.officialStoreUrl))])];
+const scope=process.env.CHECK_LINK_SCOPE||'all';
+if(!['all','published'].includes(scope))throw new Error('Unknown CHECK_LINK_SCOPE: '+scope);
+const targetUrls=new Set(purchaseAndStoreUrls);
+for(const url of targetUrls)if(!urls.has(url))throw new Error('Published purchase or store URL missing from collection: '+url);
+const pending = [...urls.entries()].filter(([url])=>scope==='all'||targetUrls.has(url));
 const results = [];
 let cursor = 0;
 await Promise.all(Array.from({ length: Math.min(4, pending.length) }, async () => {
@@ -65,13 +74,8 @@ const report = {
   checkedDateJapan: new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date()),
   method:'Direct HTTPS GET, at most5 manual redirects, public-unicast A/AAAA validation and pinned lookup at every hop,15-second whole-chain timeout,concurrency4;TLS certificate verification enabled,environment proxies not used,bodies discarded after headers',
   interpretation: 'Reachability only; does not confirm product facts, eligibility, licensing, active stock or approval. Restricted, missing, temporary and network results require manual recheck; no result alone proves closure.',
-  inputFiles, total: results.length, summary, results,
+  scope, inputFiles, total: results.length, summary, results,
 };
-const catalog=JSON.parse(await readFile(resolve(root,'src/data/catalog.json'),'utf8'));
-const visits=JSON.parse(await readFile(resolve(root,'src/data/visits.json'),'utf8'));
-const publishedIds=new Set(catalog.products.filter(product=>product.publishStatus==='published').map(product=>product.id));
-const normalize=value=>{const url=new URL(value);url.hash='';return url.href};
-const purchaseAndStoreUrls=[...new Set([...catalog.links.filter(link=>publishedIds.has(link.productId)&&link.officialProductUrl).map(link=>normalize(link.officialProductUrl)),...visits.stores.map(store=>normalize(store.officialStoreUrl))])];
 const unresolved=purchaseAndStoreUrls.flatMap(url=>{const result=results.find(result=>result.url===url);return result?.classification==='reachable'?[]:[{url,status:result?.status??null,classification:result?.classification??'missing-from-scan'}]});
 report.publishedProductAndStoreSubset={uniqueUrls:purchaseAndStoreUrls.length,reachable:purchaseAndStoreUrls.length-unresolved.length,unresolved};
 const output = resolve(root, process.env.CHECK_LINK_REPORT_PATH || 'docs/editorial-stage-external-links.json');
