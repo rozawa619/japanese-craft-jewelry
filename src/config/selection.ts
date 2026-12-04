@@ -30,7 +30,6 @@ export const selection={
   'sirisiri-silver-thread-hoop-mini',
   'hario-little-tears-clip-on-earrings',
   'nousaku-aya-tin-pendant',
-  'egaho-gathered-kurume-kasuri-ear-jewelry',
   'rinzen-leaf-glass-pendant',
   'maruyama-clip-c',
   'six-kiln-blue-bouquet-pierced-earrings',
