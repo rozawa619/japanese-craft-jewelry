@@ -22,6 +22,7 @@ const insets=data?data.map.panels.flatMap(({id,box,label})=>{
  return [{id,label,owner:owner?.id,x,y,width,height,number:owner&&!markerInBox?data.regions.indexOf(owner)+1:0}];
 }):[];
 const empty=t(locale,'No listings yet','未掲載');
+const listedRegions=data?.regions.filter(region=>region.products.length>0)??[];
 const count=(n:number)=>n?t(locale,`${n} ${n===1?'piece':'pieces'}`,`${n}点`):empty;
 const label=(maker:boolean,visit:boolean)=>maker&&visit
  ?t(locale,'Maker and place to visit','作り手・訪問先')
@@ -31,6 +32,10 @@ const label=(maker:boolean,visit:boolean)=>maker&&visit
  <header class="map-header">
   <h2 id="prefecture-map-title">{t(locale,'Explore by area','県内のエリアを地図で選ぶ')}</h2>
   <p>{t(locale,'Choose a part of the map to see pieces linked to makers or places you can visit there.','地図を押すと、そのエリアに作り手や訪問先があるジュエリーを見られます。')}</p>
+  <p class="map-overview" data-prefecture-map-overview>
+   {t(locale,`${listedRegions.length} of ${data.regions.length} areas have listings.`,`${data.regions.length}エリア中${listedRegions.length}エリアに掲載商品があります。`)}
+   <a href="#prefecture-jewelry">{t(locale,'View all jewelry in this prefecture','県内の掲載商品をすべて見る')}</a>
+  </p>
  </header>
  <div class="map-layout">
   <figure class="map-figure">
@@ -75,12 +80,19 @@ const label=(maker:boolean,visit:boolean)=>maker&&visit
      <a href="#prefecture-map" class="map-back">{t(locale,'Back to map','地図に戻る')} <span aria-hidden="true">↑</span></a>
     </div>
     {products.length?<AreaProductLinks locale={locale} forMap items={products.map(({product,hasMaker,hasVisit})=>({product,note:label(hasMaker,hasVisit)}))}/>
-    :<p class="empty-message">{t(locale,'We haven’t listed pieces with a confirmed maker location or a place to visit in this area yet.','このエリアに作り手や訪問先がある商品は、まだ掲載していません。')} <a href="#prefecture-jewelry">{t(locale,'See all jewelry in this prefecture','県内の掲載商品をすべて見る')}</a></p>}
+    :<div class="empty-message">
+     <p>{t(locale,'We haven’t listed pieces with a confirmed maker location or a place to visit in this area yet. This does not mean that no craft jewelry exists here.','このエリアに作り手や訪問先がある商品は、まだ掲載していません。工芸ジュエリーが存在しないという意味ではありません。')}</p>
+     {listedRegions.length>0&&<div class="listed-alternatives">
+      <p>{t(locale,'Other areas in this prefecture with listings','同じ県内の掲載エリア')}</p>
+      <ul>{listedRegions.map(region=><li><a href={'#'+regionMapAnchor(region.id)}>{region.name[locale]} · {count(region.products.length)}</a></li>)}</ul>
+     </div>}
+     <a href="#prefecture-jewelry">{t(locale,'See all jewelry in this prefecture','県内の掲載商品をすべて見る')}</a>
+    </div>}
    </section>;
   })}
  </div>
  {data.withoutRegion.length>0&&<p class="map-note">
-  {t(locale,`${data.withoutRegion.length} ${data.withoutRegion.length===1?'piece has':'pieces have'} a prefecture-level connection. `,`県内エリアまで特定できていない${data.withoutRegion.length}点も、`)}
+  {t(locale,`${data.withoutRegion.length} ${data.withoutRegion.length===1?'piece is':'pieces are'} not linked to a specific area on this map. `,`この地図のエリアに紐づけられていない${data.withoutRegion.length}点も、`)}
   <a href="#prefecture-jewelry">{t(locale,'See the full prefecture selection','県全体の商品一覧')}</a>{locale==='ja'&&'で見られます。'}
  </p>}
  <p class="map-credit">
@@ -109,6 +121,8 @@ const label=(maker:boolean,visit:boolean)=>maker&&visit
  .map-header{margin-bottom:16px}
  .map-header h2{font-size:clamp(24px,3.4vw,35px);line-height:1.35;margin:0 0 8px}
  .map-header p,.map-note{color:var(--muted);font-size:13px;line-height:1.65;margin:0}
+ .map-header .map-overview{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
+ .map-overview a{display:inline-flex;align-items:center;min-height:44px}
  .map-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start;gap:20px}
  .map-figure{min-width:0;padding:10px 13px 8px;border:1px solid #b9c8c0;background:#eaf0ec}
  .area-map{display:block;width:100%;height:clamp(230px,30vw,340px)}
@@ -146,6 +160,9 @@ const label=(maker:boolean,visit:boolean)=>maker&&visit
  .map-back{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding-inline:3px;font-size:12px}
  .empty-message{font-size:13px;margin:0}
  .empty-message a{display:inline-flex;align-items:center;min-height:44px}
+ .empty-message p{margin:0 0 4px}
+ .listed-alternatives ul{display:flex;flex-wrap:wrap;gap:4px 12px;list-style:none;padding:0;margin:0 0 6px}
+ .listed-alternatives li{min-width:0}
  .map-note{margin-top:12px}
  .map-credit{color:var(--muted);margin:9px 0 0;font-size:11px;line-height:1.65;overflow-wrap:anywhere}
  .map-license{white-space:nowrap}

@@ -1,0 +1,54 @@
+name: Verify prefecture map changes
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'tests/prefecture-regions.test.ts'
+      - 'scripts/check-prefecture-region-maps.mjs'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/verify-prefecture-map.yml'
+permissions:
+  contents: read
+concurrency:
+  group: prefecture-map-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PUBLIC_SITE_URL: https://rozawa619.github.io
+      PUBLIC_BASE_PATH: /japanese-craft-jewelry/
+      PUBLIC_PUBLISH_MODE: public
+      PUBLIC_REPOSITORY_URL: https://github.com/rozawa619/japanese-craft-jewelry
+      PUBLIC_OPERATOR_NAME: SORA
+      PUBLIC_CONTACT_EMAIL: ''
+      CHECK_BASE_URL: http://127.0.0.1:4328
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+          check-latest: true
+      - run: node scripts/check-runtime.mjs
+      - run: npm install -g pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm verify
+      - run: pnpm check:seo
+      - name: Verify map navigation in Chrome
+        shell: bash
+        run: |
+          google-chrome --version
+          pnpm preview --port 4328 > /tmp/sora-preview.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; cat /tmp/sora-preview.log' EXIT
+          for i in {1..60}; do
+            if curl -fsS http://127.0.0.1:4328/japanese-craft-jewelry/ja/ > /dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:4328/japanese-craft-jewelry/ja/ > /dev/null
+          pnpm check:prefecture-maps

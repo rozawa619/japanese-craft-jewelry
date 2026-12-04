@@ -60,3 +60,16 @@ test('Oriori is linked to Shonai by maker base and Okitama by its visit address'
  assert.ok(okitama?.hasVisit&&!okitama.hasMaker);
  assert.ok(yamagata.regions.every(region=>new Set(region.products.map(item=>item.product.id)).size===region.products.length));
 });
+
+ test('the map and its fallback account for both local and retailer-only selections',()=>{
+ const products=productsFor('ja');
+ const local=products.filter(product=>product.prefectureIds.includes('yamagata'));
+ const retailer=products.filter(product=>!product.prefectureIds.includes('yamagata'));
+ // Deliberately include unmapped retailer-only products to exercise the fallback.
+ const map=prefectureMapFor('yamagata',{local,retailer});
+ assert.ok(map);
+ const assigned=new Set(map.regions.flatMap(region=>region.products.map(item=>item.product.id)));
+ const missing=new Set(map.withoutRegion.map(product=>product.id));
+ assert.ok(retailer.some(product=>missing.has(product.id)));
+ for(const product of [...local,...retailer])assert.notEqual(assigned.has(product.id),missing.has(product.id),product.id);
+ });
