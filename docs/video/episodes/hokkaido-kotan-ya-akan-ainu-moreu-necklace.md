@@ -37,3 +37,33 @@ She finishes with a warm, slightly shy smile. Keep head and shoulders nearly sti
 ## 次の作業
 
 Generate Hokkaido episode 5 from exact original in Ingredients; inspect 0, 0.5, 1 s, speech and later frames for clearance, spiral motif, three beads, cord, skin and natural Japanese/lip sync. Hokkaido episodes 1–4 remain prompt-ready unless clip evidence is supplied; earlier reviews and publication reconciliation remain pending.
+
+## 添付動画確認・要修正（2026-12-04）
+
+2026-12-04 JST: Uploaded authenticated_video_39ad553bbe8af3cffa4b9fabeb6a7020656456a3a9ce9cb36351ddc0c3305e59.mp4 verified as 512×910, 10 s with stereo audio stream. Three sampled visual frames show pinned-up hair, beige blouse, Moreu-style pendant and indoor setting; head, eyes, mouth and visible pendant fit. User reports voice reverberation. Audio stream presence verified, but subjective echo, exact speech, full motif continuity and lip sync not independently auditioned/verified. Possible room ambience influence is a hypothesis, not a confirmed cause.
+
+## Flow指示文 v2（反響対策）
+
+同じ原本をIngredientsに使用。室内は映像設定のみ。今後の動画でも残響のない近接収録風の声を優先する。
+
+```text
+Use the supplied site image as the sole visual reference. Vertical 9:16, 10 seconds if supported. One continuous, locked-off eye-level boyfriend-POV shot during a cozy indoor date near Lake Akan, Hokkaido.
+
+From the first frame, use a slightly wider centered chest-up portrait. Keep her entire head, both eyes, whole mouth, both visible sides of the black cord, all three brown beads and the entire Moreu pendant comfortably inside the frame. Leave approximately 10% headroom and at least 12% space below the pendant. Maintain the same framing throughout.
+
+Preserve her original adult face, softly pinned-up dark hair, beige blouse and single necklace. Preserve the exact curved spiral motif, three brown beads, black cord, visible knots, size, color and orientation. Keep her hands out of frame.
+
+Soft diffused window light, beautiful clear luminous skin with realistic fine texture, bright eyes and a sweet, refined natural smile. No excessive smoothing or newly generated dark spots.
+
+AUDIO PRIORITY: One clean, dry, close-miked female voice, as if recorded in an acoustically treated studio. The indoor setting is visual only; do not simulate its room acoustics. No echo, reverb, delayed repeats, doubled voices, spatial audio effects, background conversations, room ambience or music. Natural conversational volume, gentle and affectionate tone, native Japanese pronunciation, accurate lip sync.
+
+She looks at the viewer and says exactly once:
+
+ねえ、もうちょっと、ここにいようよ。
+
+The voice stops cleanly at the end of the sentence, with no audible reverberation tail or extra words. She finishes with a warm, slightly shy smile in silence. Keep her head and shoulders nearly still. No zoom, camera movement, extra jewelry, captions or logos.
+```
+
+## 更新後の次の作業
+
+Regenerate Hokkaido episode 5 with v2 dry close-miked dialogue, no echo/reverb or room ambience. Retain current framing and exact original jewelry; compare audio and check full visual continuity, pronunciation, extra words and lip sync before publication.
