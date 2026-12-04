@@ -65,3 +65,32 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 生成後の次の作業
 
 Review full Hokkaido episode 2 for three-bead color/order and shape, fitting, orientation and pair continuity, speech, pronunciation, extra dialogue and lip sync; reconcile actual Instagram/TikTok URLs. Later episode records remain unchanged.
+
+## TikTok紹介文
+
+2026-12-04 下書き。添付 authenticated_video_7696285160144530100.mp4 の10フレーム抽出でも画角・青い耳飾りを確認。冒頭は予定セリフで発話未照合。公開URL未照合。
+
+```text
+ねえ、一緒に運河を歩こう？ 🩵
+
+北海道・小樽で待ち合わせ。
+
+淡いブルーのブラウスに、耳元で揺れる海色のガラス玉。
+運河の風景に溶け込む、爽やかで上品な装い。
+
+北一硝子｜運河の灯り ピアス（Sea）
+
+今日はふたりで、ゆっくり小樽を巡ろう。
+
+Meet me in Otaru, Hokkaido.
+Ocean-blue glass beads, a soft smile, and a romantic moment by the canal.
+
+Inspired by Kitaichi Glass’s Canal Lights earrings.
+
+Would you take a walk with her?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #小樽 #小樽ガラス #Hokkaido #JapaneseJewelry
+```
