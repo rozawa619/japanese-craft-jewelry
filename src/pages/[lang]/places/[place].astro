@@ -1,7 +1,7 @@
 ---
 import {render} from 'astro:content';
 import Base from '../../../layouts/Base.astro';
-import ProductCard from '../../../components/ProductCard.astro';
+import PaginatedProductGrid from '../../../components/PaginatedProductGrid.astro';
 import Sources from '../../../components/Sources.astro';
 import Disclosure from '../../../components/Disclosure.astro';
 import RegionalChoiceGuide from '../../../components/RegionalChoiceGuide.astro';
@@ -39,11 +39,11 @@ const region=travelRegions.find(region=>region.prefectures.includes(prefecture.i
   <RegionalChoiceGuide prefectureId={prefecture.id} products={local} locale={locale}/>
   <div class="section-heading" id="prefecture-jewelry"><h2>{t(locale,'Jewelry connected to this region.','この産地のジュエリー。')}</h2></div>
   <Disclosure productIds={[...local,...retailer].map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
-  <div class="product-grid">{local.map((p,i)=><ProductCard product={p} index={i} locale={locale}/>)}</div>
+  <PaginatedProductGrid items={local} locale={locale} id="regional-jewelry-grid" pageKey="page"/>
   {retailer.length>0&&<section class="maker-block">
    <h2>{t(locale,'From a regional retailer.','地域の販売店が扱う商品。')}</h2>
    <p>{t(locale,'The retailer is in this region. The maker and manufacturing location of each piece remain unconfirmed.','この地域の販売店が扱う商品です。個別の作り手と製造地は未確認のため、工房との関連とは区別しています。')}</p>
-   <div class="product-grid">{retailer.map((p,i)=><ProductCard product={p} index={i+local.length} locale={locale}/>)}</div>
+   <PaginatedProductGrid items={retailer} locale={locale} id="retailer-jewelry-grid" pageKey="retailer-page" startIndex={local.length}/>
   </section>}
   <details class="collection-context"><summary>{t(locale,'About the regional connection','産地との関係について')}</summary><div class="prose"><Content/></div></details>
   <div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div>
