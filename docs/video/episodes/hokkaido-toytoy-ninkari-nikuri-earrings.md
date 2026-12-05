@@ -69,3 +69,34 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
 ```
+
+## 添付動画確認（2026-12-05）
+
+2026-12-05 JST: Opened attached authenticated_video_f1aaa796ea60db92652a2f67ea5caf2cb755a74dde520b223816052f6f1ed467(1).mp4 (512×910, 300 frames, 30 fps, 10 s, stereo AAC 48 kHz). Visually compared ten sampled frames at 0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9 and 9.8 s with exact site original (blob 8fdca0242a04aa5eeb8c0b6337112b25d6cb7a87). Short brown bob, ivory blouse and one visible dark wooden diamond earring with pale motif at screen right match. Both eyes, mouth and full visible earring fit at sampled times; head fits, although side hair comes close to edge during speech. Gentle smile and no obvious new dark facial mark or extra earring at contact-sheet scale. Fine motif, hook and bead continuity and all intervening frames not fully verified. Audio stream present; actual words, pronunciation, natural delivery, echo/reverb, extra dialogue and lip sync not independently auditioned. Caption question is editorial, not a verified transcript. Instagram publication unverified.
+
+## Instagramリール紹介文
+
+2026-12-05 JST・下書き。実投稿URL未確認。
+
+```text
+Meet me in Hokkaido. 🤎
+
+A gentle smile, a soft ivory blouse, and beautiful wooden earrings inspired by Ainu patterns.
+
+Where shall we go next?
+
+北海道で待ち合わせ。
+
+優しい笑顔と、ナチュラルなアイボリーのブラウス。
+耳元には、木の温もりと美しい文様が魅力のピアス。
+
+今日のアクセサリーは、ToyToyの「ニンカリ ニクリ」。
+
+北海道の文化を感じながら、ふたりで過ごす旅のひととき。
+
+ねえ、次はどこに行こうか？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
+```
