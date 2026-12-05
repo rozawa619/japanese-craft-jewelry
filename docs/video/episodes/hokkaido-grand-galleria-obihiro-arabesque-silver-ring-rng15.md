@@ -67,3 +67,34 @@ Clean, dry, close-miked voice only. No echo, reverb, doubled voice, room ambienc
 ## 更新後の次の作業
 
 Regenerate episode 6 with v2 shorter natural everyday Japanese line, normal conversational pace, dry close-miked voice and original framing/jewelry. Check actual audio for natural pitch, pacing, exact line, no reverb or extra words and synchronized mouth, plus full visual continuity. Other episode statuses unchanged.
+
+## TikTok紹介文（2026-12-05 JST・下書き）
+
+2026-12-05 JST: Opened attached authenticated_video_b9eb9ea42233830cd5d8d60af1c6a31ce031427904b5c4878911e05726b13647.mp4 (512×910, 300 frames, 30 fps, 10 s, stereo AAC). Compared eight sampled frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with the exact site original (blob 7217bca37e346862627784d8e10137f576469163). Brown shoulder-length hair, lavender knit, hand under chin and one wide patterned silver ring match original styling. Head, both eyes, mouth, ring and visible fingers fit at all sampled times. A relaxed smile appears later, with no conspicuous isolated dark spots or obvious jewelry duplication at contact-sheet scale. Exact fine arabesque motif continuity, full intervening frames and detailed skin review remain unverified. Audio stream presence verified; actual speech, pacing, pronunciation, reverb, additional words and lip sync not independently auditioned. Caption is editorial, not a verified transcript. Prompt version used for this attachment and resolution of previously reported unnatural delivery are unverified; retain revision_needed. No SNS publication verified.
+
+```text
+ねえ、この指輪、似合う？💕
+
+北海道・帯広で待ち合わせ。
+
+ラベンダー色のニットに、存在感のあるシルバーリング。
+美しい唐草模様が、いつもの装いを少し特別に。
+
+帯広の工房で作られるアクセサリー。
+Grand Galleria｜唐草リング（RNG-15）
+
+今日はどこに連れていってくれる？
+
+Meet me in Obihiro, Hokkaido.
+
+A soft lavender knit paired with a beautiful silver arabesque ring inspired by handcrafted jewelry from Obihiro.
+
+Inspired by Grand Galleria’s Arabesque Ring (RNG-15).
+
+Where would you take me on our date today?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #北海道 #シルバーアクセサリー #Hokkaido #JapaneseJewelry
+```
