@@ -7,7 +7,7 @@
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
   "currentEpisodeId": "hokkaido-yukieglass-rouge-veil-earrings",
-  "nextAction": "Generate Hokkaido episode 9 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, entire red drop and hook, swirl pattern, count, skin, natural Japanese pitch and pace, reverb, extra words and lip sync. All nine currently published Hokkaido products now have episode records; prior revisions and unverified generations/publications remain open.",
+  "nextAction": "Regenerate Hokkaido episode 9 from same original using v2 single-utterance timeline: silence 0–1 s, one sentence 1–3 s, silence 3–10 s. Check entire audio for no repeated words or ending, natural Japanese, no echo and accurate lip sync; review full jewelry/skin/framing continuity. Publication remains unverified.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1108,19 +1108,19 @@
       "productIds": [
         "yukieglass-rouge-veil-earrings"
       ],
-      "status": "prompt_ready",
-      "summary": "Prepared final unused Hokkaido product Rouge Veil using exact original, wider Ingredients framing and ordinary conversational Japanese with dry voice.",
+      "status": "revision_needed",
+      "summary": "Uploaded Rouge Veil clip sampled visually; user reports repeated ending; v2 single-utterance timeline prepared.",
       "femaleImageAssetId": "ai-yukie-rouge-glass-styling-v9",
       "femaleImagePath": "public/images/yukie-rouge-glass-styling-v9.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/hokkaido-yukieglass-rouge-veil-earrings.md",
-      "startFrameStatus": "Central crop clips far eye and mouth; right-shifted crop crowds earring and far eye; source crown cropped. Wider recentered Ingredients portrait required; actual preview unverified.",
-      "currentPromptVersion": "v1-ready",
+      "startFrameStatus": "Sampled opening and later frames show head, eyes, mouth and one visible red drop inside frame; full visual continuity unverified.",
+      "currentPromptVersion": "v2-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Rouge Veil is the sole remaining unused published Hokkaido product. Fetched exact site original (blob f99bd0c2134eb1ec3e1cec9d886ded883c94e919) and inspected visually. Central 576x1024 window x=480–1056 clips the far eye and mouth. Right-shifted window approximately x=750–1326 places the left edge of the earring (roughly x=750–836) at the frame boundary and crowds the far eye. Source crown is cropped. Use wider recentered Ingredients portrait. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified. Applied the shorter, ordinary conversational delivery approach from episode 6 v2; its effectiveness remains unverified.",
-      "nextAction": "Generate Hokkaido episode 9 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, entire red drop and hook, swirl pattern, count, skin, natural Japanese pitch and pace, reverb, extra words and lip sync. All nine currently published Hokkaido products now have episode records; prior revisions and unverified generations/publications remain open.",
-      "statusReason": "Original and prompt prepared; generation and publication unverified."
+      "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Rouge Veil is the sole remaining unused published Hokkaido product. Fetched exact site original (blob f99bd0c2134eb1ec3e1cec9d886ded883c94e919) and inspected visually. Central 576x1024 window x=480–1056 clips the far eye and mouth. Right-shifted window approximately x=750–1326 places the left edge of the earring (roughly x=750–836) at the frame boundary and crowds the far eye. Source crown is cropped. Use wider recentered Ingredients portrait. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified. Applied the shorter, ordinary conversational delivery approach from episode 6 v2; its effectiveness remains unverified. 2026-12-05 JST: User supplied authenticated_video_8648323ef2ce25f457fb2a07cc7b3d4ff6999e035d4ff4d020acfc6a46d1fe07.mp4 (512x910, 10.0 s, stereo audio 48 kHz). Compared sampled frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.5 s with exact original: dark swept-back hair, navy top, single red drop at screen left match; head, eyes, mouth and visible earring fit, later natural smile visible. Fine swirl continuity, full-frame skin and lip sync remain unverified. User reports the ending '来ようね' is spoken twice. Audio stream verified, but exact spoken words, repetition timing, pronunciation and reverberation not independently auditioned. Cause unconfirmed.",
+      "nextAction": "Regenerate Hokkaido episode 9 from same original using v2 single-utterance timeline: silence 0–1 s, one sentence 1–3 s, silence 3–10 s. Check entire audio for no repeated words or ending, natural Japanese, no echo and accurate lip sync; review full jewelry/skin/framing continuity. Publication remains unverified.",
+      "statusReason": "User reports repeated ending; revised generation unverified."
     }
   ],
   "observedLinks": [
@@ -1615,6 +1615,10 @@
     {
       "date": "2026-12-05",
       "summary": "Prepared Hokkaido episode 9 Rouge Veil, the sole remaining unused published Hokkaido product, after exact original and duplicate checks. Applied episode 6 v2 conversational speech guidance. All nine currently published products have episode records; earlier outstanding reviews and revisions remain."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Reviewed sampled Rouge Veil clip and recorded user-reported repeated ending. Prepared v2 with one timed utterance and silence afterward; audio words not independently auditioned. Previous statuses unchanged."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
