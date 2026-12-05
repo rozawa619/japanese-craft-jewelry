@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "aomori-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard",
-  "nextAction": "Generate Aomori episode 1 from exact original still using Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for full head, eyes, mouth and single brooch, original stitching pattern, skin, natural Japanese, no repeat or reverb and lip sync. Hokkaido revisions and pending reviews/publication checks remain open.",
+  "currentEpisodeId": "aomori-kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248",
+  "nextAction": "Generate Aomori episode 2 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete necklace, original bead count/spacing and central lacquer bead pattern, skin, natural Japanese, no repeated speech or reverb and lip sync. Preserve all prior episode statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1141,6 +1141,26 @@
       "verification": "2026-12-06 JST: Latest main handoff, spec, flow template, published catalog, editorial images, production ledger, TikTok publication registry and Kyoto plan consulted. All nine published Hokkaido products have episode records; no unused Hokkaido candidate. Aomori selected by geographic continuity, not explicit user regional preference. All seven published Aomori products have registered originals and no product ID, asset ID or path match in the checked production/publication/plan records. Fetched and visually compared four Aomori candidate originals (Fukushi blue triangle, Lanka brooch, Fukushi red pick pendant, KABA square necklace). Selected exact Lanka portrait (blob f94a51dbd6215d9f6fc816ed447a58c4ce848c59, 1086×1448). Central 9:16 window approximately 815×1448, x=136–950, contains the head, eyes, mouth and full brooch at x≈640–780, with lateral and lower margins; headroom only approximately 22 px in source. Use slightly wider Ingredients portrait for generous headroom; actual Flow preview unverified. Fresh short Japanese line and natural delivery completed within five seconds follow user preference and Rouge Veil v4 approach; efficacy unverified. Deployed page/image bytes, current live SNS grids, exhaustive visual identity comparison against all earlier episodes, generated output and audio unverified.",
       "nextAction": "Generate Aomori episode 1 from exact original still using Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for full head, eyes, mouth and single brooch, original stitching pattern, skin, natural Japanese, no repeat or reverb and lip sync. Hokkaido revisions and pending reviews/publication checks remain open.",
       "statusReason": "Original and prompt prepared; generation and publication unverified."
+    },
+    {
+      "id": "aomori-kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248",
+      "place": "Hirosaki, Aomori, Japan",
+      "productIds": [
+        "kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared exact Kobayashi indigo lacquer bead necklace portrait and centered Ingredients prompt with natural single Japanese utterance completed within five seconds.",
+      "femaleImageAssetId": "ai-styling-jp-kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248-v47",
+      "femaleImagePath": "public/images/styling-jp-kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248-v47.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/aomori-kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248.md",
+      "startFrameStatus": "Central 9:16 estimate includes eyes, mouth and full necklace with lateral and lower margins; source headroom insufficient. Slightly wider Ingredients composition recommended; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-06 JST: Latest main published catalog, editorial images, production ledger, TikTok publication registry, Kyoto plan, video spec and Flow template consulted. Seven published Aomori products; six unused candidates after episode 1. All six candidate original images fetched and visually compared. Selected exact Kobayashi indigo lacquer bead necklace original (blob 7270910b768c0ea5ebb47ebdbdcc14946e1eea1b, 1536×1024), prioritizing natural smile, clear skin and centered composition. Product ID, asset ID and image path have no match in checked production/publication/plan records. Central 576×1024 window x=480–1056 visually includes both eyes, whole mouth, full visible necklace (approximately x=630–947, y=638–845), with lateral and lower margins. Hair fits laterally but source crown has only about 20 px headroom. Use slightly wider centered Ingredients portrait with additional headroom. Actual Flow preview, live deployed page/image byte identity, current SNS grids, exhaustive facial identity comparison against all earlier episodes, generated video and audio unverified.",
+      "nextAction": "Generate Aomori episode 2 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete necklace, original bead count/spacing and central lacquer bead pattern, skin, natural Japanese, no repeated speech or reverb and lip sync. Preserve all prior episode statuses.",
+      "statusReason": "Original and prompt prepared; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1651,6 +1671,10 @@
     {
       "date": "2026-12-06",
       "summary": "Started Aomori series after confirming no remaining unused published Hokkaido products. Selected Lanka kogin brooch after comparing four Aomori originals; prepared v1 with single natural line within five seconds. All prior episode statuses preserved."
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "Prepared Aomori episode 2 for Kobayashi Shikki's indigo lacquer bead necklace after comparing six unused originals. Selected centered Ingredients composition and short natural Japanese dialogue within five seconds. Prior episode statuses unchanged."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
