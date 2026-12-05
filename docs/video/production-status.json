@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-yukieglass-rouge-veil-earrings",
-  "nextAction": "Generate episode 9 as a fresh Flow clip using only the original still and v4; single new sentence finished naturally within first five seconds, then silence. Check actual audio, no repeated or old words, natural Japanese, reverb and lip sync; full visual continuity. If failure persists, consider silent generation and separately recorded voice with lip-sync adjustment.",
+  "currentEpisodeId": "aomori-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard",
+  "nextAction": "Generate Aomori episode 1 from exact original still using Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for full head, eyes, mouth and single brooch, original stitching pattern, skin, natural Japanese, no repeat or reverb and lip sync. Hokkaido revisions and pending reviews/publication checks remain open.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1121,6 +1121,26 @@
       "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Rouge Veil is the sole remaining unused published Hokkaido product. Fetched exact site original (blob f99bd0c2134eb1ec3e1cec9d886ded883c94e919) and inspected visually. Central 576x1024 window x=480–1056 clips the far eye and mouth. Right-shifted window approximately x=750–1326 places the left edge of the earring (roughly x=750–836) at the frame boundary and crowds the far eye. Source crown is cropped. Use wider recentered Ingredients portrait. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified. Applied the shorter, ordinary conversational delivery approach from episode 6 v2; its effectiveness remains unverified. 2026-12-05 JST: User supplied authenticated_video_8648323ef2ce25f457fb2a07cc7b3d4ff6999e035d4ff4d020acfc6a46d1fe07.mp4 (512x910, 10.0 s, stereo audio 48 kHz). Compared sampled frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.5 s with exact original: dark swept-back hair, navy top, single red drop at screen left match; head, eyes, mouth and visible earring fit, later natural smile visible. Fine swirl continuity, full-frame skin and lip sync remain unverified. User reports the ending '来ようね' is spoken twice. Audio stream verified, but exact spoken words, repetition timing, pronunciation and reverberation not independently auditioned. Cause unconfirmed. 2026-12-05 JST: User supplied authenticated_video_02a7f403ee7990a155425a69ca6e61160a59feb84bd8b5881f22e5224a48c21d.mp4 (512×910, 10.0 s, stereo audio 48 kHz) and reported the ending is still repeated. User prefers speech completed within five seconds rather than three. Visual samples at 0, 0.5, 1, 3, 5, 7, 9 and 9.7 s show both eyes, mouth, head and single visible red earring within the frame, with a closed-mouth smile in later samples; mouth open at 3 s. Full continuity, exact words, timing of repeated words, actual audio quality, and lip sync not independently verified. Changed line to また一緒に来たいな。 and removed rigid two-second delivery/timing; finish naturally within first five seconds. This is a new mitigation test, not verified resolution. 2026-12-05 JST: User supplied authenticated_video_4624db2851dcdb9ae47c1abe2ca131a10186d79ea3517b9dee4afa4c723441e9.mp4; ffprobe confirms 512×910, 10.0 s, stereo 48 kHz audio. Extracted and inspected eight frames at 0, 0.5, 1, 2.5, 4, 5, 7 and 9.7 s. Both eyes, mouth, head and single visible red earring fit in sampled frames; later gentle smile visible. Full motif/skin continuity and lip sync unverified. User reports the previous ending still occurs twice and requests a substantially different line. Actual speech, repetition timing and audio quality not independently auditioned. It is unclear whether the submitted generation used v3 or retained older dialogue; no cause established. v4 replaces the entire dialogue with 今日、すごく楽しかった。 and retains the user's five-second speech window. Recommend a fresh Flow generation with only the original still and v4, not an extension/remix of a previous take. Improvement unverified.",
       "nextAction": "Generate episode 9 as a fresh Flow clip using only the original still and v4; single new sentence finished naturally within first five seconds, then silence. Check actual audio, no repeated or old words, natural Japanese, reverb and lip sync; full visual continuity. If failure persists, consider silent generation and separately recorded voice with lip-sync adjustment.",
       "statusReason": "Repeated speech persists per user report; v4 not generated or verified."
+    },
+    {
+      "id": "aomori-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard",
+      "place": "Aomori, Japan",
+      "productIds": [
+        "lanka-tsugaru-kogin-mameko-brooch-ivory-mustard"
+      ],
+      "status": "prompt_ready",
+      "summary": "Started Aomori series with Lanka kogin brooch exact portrait, generous framing and single natural Japanese line ending within five seconds.",
+      "femaleImageAssetId": "ai-styling-jp-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard-v36",
+      "femaleImagePath": "public/images/styling-jp-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard-v36.webp",
+      "femaleImageDimensions": "1086x1448",
+      "episodePath": "docs/video/episodes/aomori-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard.md",
+      "startFrameStatus": "Central 9:16 estimate contains eyes, mouth and entire brooch, with little headroom. Wider Ingredients composition recommended; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-06 JST: Latest main handoff, spec, flow template, published catalog, editorial images, production ledger, TikTok publication registry and Kyoto plan consulted. All nine published Hokkaido products have episode records; no unused Hokkaido candidate. Aomori selected by geographic continuity, not explicit user regional preference. All seven published Aomori products have registered originals and no product ID, asset ID or path match in the checked production/publication/plan records. Fetched and visually compared four Aomori candidate originals (Fukushi blue triangle, Lanka brooch, Fukushi red pick pendant, KABA square necklace). Selected exact Lanka portrait (blob f94a51dbd6215d9f6fc816ed447a58c4ce848c59, 1086×1448). Central 9:16 window approximately 815×1448, x=136–950, contains the head, eyes, mouth and full brooch at x≈640–780, with lateral and lower margins; headroom only approximately 22 px in source. Use slightly wider Ingredients portrait for generous headroom; actual Flow preview unverified. Fresh short Japanese line and natural delivery completed within five seconds follow user preference and Rouge Veil v4 approach; efficacy unverified. Deployed page/image bytes, current live SNS grids, exhaustive visual identity comparison against all earlier episodes, generated output and audio unverified.",
+      "nextAction": "Generate Aomori episode 1 from exact original still using Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for full head, eyes, mouth and single brooch, original stitching pattern, skin, natural Japanese, no repeat or reverb and lip sync. Hokkaido revisions and pending reviews/publication checks remain open.",
+      "statusReason": "Original and prompt prepared; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1627,14 +1647,18 @@
     {
       "date": "2026-12-05",
       "summary": "Logged third Rouge Veil supplied clip and repeated old ending per user report. Prepared v4 with entirely different dialogue, five-second window and fresh-generation recommendation; actual speech not independently auditioned."
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "Started Aomori series after confirming no remaining unused published Hokkaido products. Selected Lanka kogin brooch after comparing four Aomori originals; prepared v1 with single natural line within five seconds. All prior episode statuses preserved."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
   "seriesFocus": {
-    "mode": "hokkaido-first",
-    "prefectureId": "hokkaido",
-    "scope": "Prepare one episode at a time from published unused Hokkaido products and exact original styling images. Previous Osaka reviews remain open.",
-    "setAt": "2026-12-02"
+    "mode": "aomori-first",
+    "prefectureId": "aomori",
+    "scope": "Prepare one episode at a time from published unused Aomori products and exact original styling images. All nine Hokkaido products have episode records; prior revisions, generation reviews and publication reconciliation remain open.",
+    "setAt": "2026-12-06"
   },
   "nextPlannedEpisodeId": null,
   "imagePolicyDefault": "Show and use exact original image in src/data/editorial-images.json for site-published product; do not create any variant unless explicitly requested (2026-11-22 user directive).",
