@@ -99,3 +99,29 @@ One clean, dry, close-miked voice only, without echo, reverb, doubled voice, roo
 ## 更新後の次の作業
 
 Regenerate Hokkaido episode 9 from same original using v3: changed short line, natural pace, complete one utterance within first five seconds, then closed-mouth smile and silence. Check entire audio for repeated words, natural speech, echo and lip sync; if repetition persists, consider a silent video plus separately recorded voice with lip-sync adjustment. Keep all earlier records.
+
+## 追加再生成確認・要修正（2026-12-05）
+
+2026-12-05 JST: User supplied authenticated_video_4624db2851dcdb9ae47c1abe2ca131a10186d79ea3517b9dee4afa4c723441e9.mp4; ffprobe confirms 512×910, 10.0 s, stereo 48 kHz audio. Extracted and inspected eight frames at 0, 0.5, 1, 2.5, 4, 5, 7 and 9.7 s. Both eyes, mouth, head and single visible red earring fit in sampled frames; later gentle smile visible. Full motif/skin continuity and lip sync unverified. User reports the previous ending still occurs twice and requests a substantially different line. Actual speech, repetition timing and audio quality not independently auditioned. It is unclear whether the submitted generation used v3 or retained older dialogue; no cause established. v4 replaces the entire dialogue with 今日、すごく楽しかった。 and retains the user's five-second speech window. Recommend a fresh Flow generation with only the original still and v4, not an extension/remix of a previous take. Improvement unverified.
+
+## Flow指示文 v4（発話内容を全面変更）
+
+同じ原本をIngredientsに設定し、新規生成として実施。旧動画の延長・リミックスは避ける。5秒以内に自然に一言、その後は無言。
+
+```text
+Use the supplied original site image as the sole visual reference. Vertical 9:16, 10 seconds if supported. One continuous fixed eye-level boyfriend-POV shot in Otaru, Hokkaido, Japan.
+
+From the first frame, keep her entire head, both eyes, whole mouth and complete red glass earring visible with generous margins. Preserve her original adult face, swept-back dark brown hair, low ponytail, navy top and the single visible earring at screen left, including its exact hook, red teardrop shape and internal swirl. Soft natural light, clear luminous skin with realistic fine texture and a warm, refined smile. No added dark spots.
+
+She looks at the viewer and says this single sentence exactly once in her natural everyday Japanese voice:
+
+今日、すごく楽しかった。
+
+Use normal conversational speed, natural Japanese pitch accent and accurate lip sync. Finish speaking within the first five seconds, without rushing. Then she gently closes her lips and smiles silently until the end. The entire clip contains only that one sentence, with no other words or repeated fragments.
+
+One clean, dry, close-miked voice. No echo, reverb, doubled voices, room ambience, environmental sounds or music. Keep her head and shoulders relaxed, hands outside the frame and the camera fixed. No extra jewelry, captions or logos.
+```
+
+## 更新後の次の作業
+
+Generate episode 9 as a fresh Flow clip using only the original still and v4; single new sentence finished naturally within first five seconds, then silence. Check actual audio, no repeated or old words, natural Japanese, reverb and lip sync; full visual continuity. If failure persists, consider silent generation and separately recorded voice with lip-sync adjustment.
