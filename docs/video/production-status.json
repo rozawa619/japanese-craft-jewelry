@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "hokkaido-grand-galleria-obihiro-arabesque-silver-ring-rng15",
-  "nextAction": "Regenerate episode 6 with v2 shorter natural everyday Japanese line, normal conversational pace, dry close-miked voice and original framing/jewelry. Check actual audio for natural pitch, pacing, exact line, no reverb or extra words and synchronized mouth, plus full visual continuity. Other episode statuses unchanged.",
+  "currentEpisodeId": "hokkaido-yukieglass-rouge-veil-earrings",
+  "nextAction": "Generate Hokkaido episode 9 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, entire red drop and hook, swirl pattern, count, skin, natural Japanese pitch and pace, reverb, extra words and lip sync. All nine currently published Hokkaido products now have episode records; prior revisions and unverified generations/publications remain open.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1101,6 +1101,26 @@
       "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicates. Fetched and visually compared both remaining Hokkaido originals. Selected exact Mint Veil original (blob e13113ee35f2d5565bd121ce646a8f8a988cfaed) for natural gentle smile and clear skin. Central 576x1024 window x=480–1056 excludes the screen-right earring. Right-shifted window around x=740–1316 crowds/crops the far eye and outer edge of the glass drop (roughly x=1240–1320); crown is clipped by source top. Use Ingredients and wider recentered chest-up framing. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified.",
       "nextAction": "Generate Hokkaido episode 8 from exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, full glass drop and hook, original mint swirl, visible count, skin, echo/reverb, pronunciation, extra words and lip sync. Previous episode statuses remain unchanged.",
       "statusReason": "Original and prompt prepared; video generation and publication unverified."
+    },
+    {
+      "id": "hokkaido-yukieglass-rouge-veil-earrings",
+      "place": "Otaru, Hokkaido, Japan",
+      "productIds": [
+        "yukieglass-rouge-veil-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared final unused Hokkaido product Rouge Veil using exact original, wider Ingredients framing and ordinary conversational Japanese with dry voice.",
+      "femaleImageAssetId": "ai-yukie-rouge-glass-styling-v9",
+      "femaleImagePath": "public/images/yukie-rouge-glass-styling-v9.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/hokkaido-yukieglass-rouge-veil-earrings.md",
+      "startFrameStatus": "Central crop clips far eye and mouth; right-shifted crop crowds earring and far eye; source crown cropped. Wider recentered Ingredients portrait required; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-05 JST: Latest main catalog, editorial image registry, production ledger, TikTok publication registry and Kyoto plan checked against product ID, asset ID and image path; no registered duplicate. Rouge Veil is the sole remaining unused published Hokkaido product. Fetched exact site original (blob f99bd0c2134eb1ec3e1cec9d886ded883c94e919) and inspected visually. Central 576x1024 window x=480–1056 clips the far eye and mouth. Right-shifted window approximately x=750–1326 places the left edge of the earring (roughly x=750–836) at the frame boundary and crowds the far eye. Source crown is cropped. Use wider recentered Ingredients portrait. Actual Flow preview, generated video, audio, live deployed page/image bytes, current SNS grid and exhaustive cross-episode facial identity comparison unverified. Applied the shorter, ordinary conversational delivery approach from episode 6 v2; its effectiveness remains unverified.",
+      "nextAction": "Generate Hokkaido episode 9 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, entire red drop and hook, swirl pattern, count, skin, natural Japanese pitch and pace, reverb, extra words and lip sync. All nine currently published Hokkaido products now have episode records; prior revisions and unverified generations/publications remain open.",
+      "statusReason": "Original and prompt prepared; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1591,6 +1611,10 @@
     {
       "date": "2026-12-05",
       "summary": "Matched attached Hokkaido episode 7 ToyToy Nikuri clip against exact original using ten sampled frames and saved bilingual Instagram caption draft. Audio and full continuity remain unverified; no publication confirmed. Preserved unrelated current episode and revision work."
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Prepared Hokkaido episode 9 Rouge Veil, the sole remaining unused published Hokkaido product, after exact original and duplicate checks. Applied episode 6 v2 conversational speech guidance. All nine currently published products have episode records; earlier outstanding reviews and revisions remain."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
