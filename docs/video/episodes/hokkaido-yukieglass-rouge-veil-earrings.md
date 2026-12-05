@@ -73,3 +73,29 @@ No camera movement, zoom, extra jewelry, captions or logos.
 ## 更新後の次の作業
 
 Regenerate Hokkaido episode 9 from same original using v2 single-utterance timeline: silence 0–1 s, one sentence 1–3 s, silence 3–10 s. Check entire audio for no repeated words or ending, natural Japanese, no echo and accurate lip sync; review full jewelry/skin/framing continuity. Publication remains unverified.
+
+## 再生成確認・要修正（2026-12-05）
+
+2026-12-05 JST: User supplied authenticated_video_02a7f403ee7990a155425a69ca6e61160a59feb84bd8b5881f22e5224a48c21d.mp4 (512×910, 10.0 s, stereo audio 48 kHz) and reported the ending is still repeated. User prefers speech completed within five seconds rather than three. Visual samples at 0, 0.5, 1, 3, 5, 7, 9 and 9.7 s show both eyes, mouth, head and single visible red earring within the frame, with a closed-mouth smile in later samples; mouth open at 3 s. Full continuity, exact words, timing of repeated words, actual audio quality, and lip sync not independently verified. Changed line to また一緒に来たいな。 and removed rigid two-second delivery/timing; finish naturally within first five seconds. This is a new mitigation test, not verified resolution.
+
+## Flow指示文 v3（自然な発話・5秒以内）
+
+同じ原本をIngredientsで使用。セリフの語尾を変更し、発話速度を固定せず5秒以内に終了。以後は無言。改善結果は未確認。
+
+```text
+Use the supplied original site image as the sole visual reference. Vertical 9:16, 10 seconds if supported. One continuous, locked-off eye-level boyfriend-POV shot in Otaru, Hokkaido, Japan.
+
+Keep a centered chest-up portrait from the first frame, with her entire head, both eyes, whole mouth and complete red glass earring visible with generous margins. Preserve her original adult face, swept-back dark brown hair, low ponytail, navy top and single visible earring at screen left, including its hook, exact red teardrop shape and internal swirl. Soft natural light, clear luminous skin with realistic fine texture, no added dark spots and a warm natural smile.
+
+She looks at the viewer and speaks naturally in her everyday native Japanese voice, as if talking casually to her boyfriend. Normal conversational speed and natural Japanese pitch accent, with accurate lip sync. Begin when natural and finish the following single utterance within the first five seconds:
+
+また一緒に来たいな。
+
+This is the only utterance in the entire video. After it ends, she relaxes her lips into a gentle closed-mouth smile and remains silent until the final frame. No repeated words, repeated endings, extra dialogue or speech-like mouth movements after the line. Do not rush or stretch the sentence.
+
+One clean, dry, close-miked voice only, without echo, reverb, doubled voice, room ambience, environmental sounds or music. Keep her head and shoulders relaxed and nearly still. No camera movement, zoom, extra jewelry, captions or logos.
+```
+
+## 更新後の次の作業
+
+Regenerate Hokkaido episode 9 from same original using v3: changed short line, natural pace, complete one utterance within first five seconds, then closed-mouth smile and silence. Check entire audio for repeated words, natural speech, echo and lip sync; if repetition persists, consider a silent video plus separately recorded voice with lip-sync adjustment. Keep all earlier records.
