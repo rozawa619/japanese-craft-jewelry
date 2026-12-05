@@ -98,3 +98,29 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #北海道 #シルバーアクセサリー #Hokkaido #JapaneseJewelry
 ```
+
+## Instagramリール紹介文
+
+2026-12-05 JST・下書き。実投稿URL未確認。
+
+2026-12-05 JST: Inspected attached authenticated_video_b9eb9ea42233830cd5d8d60af1c6a31ce031427904b5c4878911e05726b13647(1).mp4 (512×910, 300 frames at 30 fps, 10.0 s, stereo AAC). Compared ten samples at 0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9 and 9.8 s with exact site original (blob 7217bca37e346862627784d8e10137f576469163). Brown hair, lavender knit, hand near chin and one wide silver patterned ring match. Head, eyes, mouth, visible fingers and ring fit at sampled times; gentle later smile, no obvious added dark spot or ring duplication at sample scale. Fine arabesque pattern and intervening frames not fully verified. Actual audio content, natural delivery, reverb, pronunciation, extra words and lip sync not independently auditioned; v2 correction not established. Retain revision_needed. Instagram caption is a draft, not a verified transcript or publication.
+
+```text
+Meet me in Obihiro, Hokkaido. 💜
+
+A soft smile, a lavender knit, and a beautiful silver arabesque ring inspired by handcrafted jewelry from Obihiro.
+
+北海道、帯広で待ち合わせ。
+
+柔らかな光と、ふたりで過ごす穏やかなひととき。
+
+ラベンダー色のニットに合わせたのは、Grand Galleriaの唐草リング（RNG-15）。
+
+美しい唐草模様とシルバーの輝きが、今日の装いを少し特別に。
+
+今日はどこに連れていってくれる？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #北海道 #シルバーアクセサリー #Hokkaido #JapaneseJewelry
+```
