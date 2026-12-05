@@ -37,3 +37,35 @@ She finishes with a warm, charming smile in silence. Keep her head and shoulders
 ## 次の作業
 
 Generate Hokkaido episode 7 from exact original in Flow Ingredients using v1. Inspect 0, 0.5 and 1 s, speech and later frames for full head/eyes/mouth/earring, same hook, bead and carved motif, visible count, skin, echo/reverb, pronunciation, extra dialogue and lip sync. Episode 5 remains revision_needed; episode 6 remains prompt_ready pending evidence.
+
+## 添付動画確認（2026-12-05 JST）
+
+2026-12-05 JST: Opened attached authenticated_video_f1aaa796ea60db92652a2f67ea5caf2cb755a74dde520b223816052f6f1ed467.mp4 (512×910, 300 frames, 30 fps, 10 s, stereo AAC). Compared eight sampled frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with exact current site original (blob 8fdca0242a04aa5eeb8c0b6337112b25d6cb7a87). Short brown bob, ivory blouse, single visible screen-right wooden diamond-shaped earring with pale motif match reference styling; indoor background differs from source. Both eyes, mouth, head and visible earring fit in all sampled frames, though outer hair approaches the frame edge in some later samples. Later frames show a warm smile; no conspicuous added dark spots or obvious duplication at contact-sheet scale. Exact fine motif, bead and hook continuity and intervening frames remain unverified. Audio stream presence verified; actual words, natural pronunciation, reverberation, additional speech and lip sync not independently auditioned. Caption follows planned dialogue, not a verified transcript. Actual Flow settings and SNS publication remain unverified.
+
+## TikTok紹介文（2026-12-05 JST・下書き）
+
+```text
+ねえ、次はどこに行こうか？🤎
+
+北海道で待ち合わせ。
+
+優しい笑顔と、耳元で揺れる木のアクセサリー。
+美しいアイヌ文様と木の温もりが、ナチュラルな装いを引き立ててくれます。
+
+ToyToy｜ニンカリ（ピアス）ニクリ
+
+あなたと一緒に、北海道の素敵な場所を巡りたいな。
+
+Meet me in Hokkaido.
+
+A warm smile, a soft ivory blouse, and beautiful wooden earrings featuring Ainu-inspired patterns.
+
+Inspired by ToyToy’s Ninkari Nikuri earrings.
+
+Where shall we go together next?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #北海道 #アイヌ文様 #Hokkaido #JapaneseJewelry
+```
