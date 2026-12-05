@@ -27,6 +27,11 @@ export async function assertPageStylingFigures(page,locale,registry){
   const assetId=await figure.getAttribute('data-editorial-asset'),alt=await figure.locator('img').getAttribute('alt');
   const candidates=Object.values(registry).filter(image=>image.assetId===assetId&&image.alt[locale]===alt);
   assert.ok(candidates.length,'Rendered styling image must match reviewed asset/locale metadata: '+assetId);
+  if(!await figure.isVisible()){
+   const navigation=await figure.evaluate(node=>{const card=node.closest('[data-product-card]');const grid=card?.parentElement;if(!card||!grid?.id||!card.hidden)return null;return {target:grid.id,page:Math.floor([...grid.children].indexOf(card)/8)+1}});
+   assert.ok(navigation,'An image is unexpectedly hidden outside a paginated list');
+   await page.locator('[data-pager-target="'+navigation.target+'"][data-pager-position="top"] [data-page-jump]').selectOption(String(navigation.page));
+  }
   records.push(await assertStylingFigure(figure,candidates[0],locale,page.url()));
  }
  return records;

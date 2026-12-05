@@ -1,6 +1,7 @@
 ---
 import {productsFor,labels} from '../lib/catalog';
 import MarketPrice from './MarketPrice.astro';
+import PagerControls from './PagerControls.astro';
 import {pagePath} from '../config/site';
 import {t,type Locale} from '../lib/i18n';
 interface Props {productIds?:string[];locale?:Locale}
@@ -9,6 +10,18 @@ const products=productsFor(locale);
 const {productIds=products.filter(p=>p.productType.some(type=>type.includes('earrings'))).map(p=>p.id)}=Astro.props;
 const items=products.filter(p=>productIds.includes(p.id));
 ---
-<section class="comparison-section" aria-labelledby="compare-heading"><div class="section-heading"><h2 id="compare-heading">{t(locale,'The details, side by side.','仕様を並べて比べる。')}</h2><span class="eyebrow">{t(locale,'Published facts, not a ranking','確認できた情報の比較・順位付けではありません')}</span></div>
+<details class="comparison-section comparison-fold"><summary id="compare-heading">{t(locale,'Compare earring specifications','イヤリング・ピアスの仕様を比較する')} <small>{t(locale,`${items.length} pieces`,`${items.length}点`)}</small></summary><div class="section-heading"><span class="eyebrow">{t(locale,'Published facts, not a ranking','確認できた情報の比較・順位付けではありません')}</span></div>
 <p class="muted">{t(locale,'Japan online reference prices and official measurements. Open a piece to find its sources and checked dates. In-store prices are not confirmed.','日本向け通販の参考価格と、公式情報に基づくサイズです。出典と確認日は各商品の詳細で開けます。実店舗の価格は未確認です。')}</p>
-<div class="table-scroll" tabindex="0" role="region" aria-label={t(locale,'Jewelry comparison, scroll horizontally on small screens','ジュエリーの比較表。小さい画面では横にスクロールできます。')}><table><caption class="sr-only">{t(locale,'Verified jewelry details','確認できたジュエリーの仕様')}</caption><thead><tr><th scope="col">{t(locale,'Jewelry','ジュエリー')}</th><th scope="col">{t(locale,'Type','種類')}</th><th scope="col">{t(locale,'Size / weight','寸法・重量')}</th><th scope="col">{t(locale,'Materials','素材')}</th><th scope="col">{t(locale,'Japan online reference','日本向け通販の参考価格')}</th></tr></thead><tbody>{items.map(p=><tr><th scope="row"><a href={pagePath(`objects/${p.slug}/`,locale)}>{p.title}</a></th><td>{labels('productTypes',p.productType,locale)}</td><td>{p.size||t(locale,'Size unconfirmed','寸法は未確認')}<br/>{p.weightPerPieceGrams===null?t(locale,'Weight unconfirmed','重量は未確認'):t(locale,`${p.weightPerPieceGrams} g per piece`,`1点あたり${p.weightPerPieceGrams} g`)}</td><td>{labels('materials',p.materialIds,locale)}<br/>{p.findings||t(locale,'Hardware unconfirmed','金具の仕様は未確認')}</td><td><MarketPrice productId={p.id} locale={locale}/>{p.availability==='out_of_stock'&&<small>{t(locale,'Sold out when checked','確認時点で欠品')}</small>}</td></tr>)}</tbody></table></div></section>
+<PagerControls target="comparison-results" locale={locale} position="top"/>
+<div class="table-scroll" tabindex="0" role="region" aria-label={t(locale,'Jewelry comparison, scroll horizontally on small screens','ジュエリーの比較表。小さい画面では横にスクロールできます。')}><table><caption class="sr-only">{t(locale,'Verified jewelry details','確認できたジュエリーの仕様')}</caption><thead><tr><th scope="col">{t(locale,'Jewelry','ジュエリー')}</th><th scope="col">{t(locale,'Type','種類')}</th><th scope="col">{t(locale,'Size / weight','寸法・重量')}</th><th scope="col">{t(locale,'Materials','素材')}</th><th scope="col">{t(locale,'Japan online reference','日本向け通販の参考価格')}</th></tr></thead><tbody id="comparison-results" tabindex="-1">{items.map(p=><tr><th scope="row"><a href={pagePath(`objects/${p.slug}/`,locale)}>{p.title}</a></th><td>{labels('productTypes',p.productType,locale)}</td><td>{p.size||t(locale,'Size unconfirmed','寸法は未確認')}<br/>{p.weightPerPieceGrams===null?t(locale,'Weight unconfirmed','重量は未確認'):t(locale,`${p.weightPerPieceGrams} g per piece`,`1点あたり${p.weightPerPieceGrams} g`)}</td><td>{labels('materials',p.materialIds,locale)}<br/>{p.findings||t(locale,'Hardware unconfirmed','金具の仕様は未確認')}</td><td><MarketPrice productId={p.id} locale={locale}/>{p.availability==='out_of_stock'&&<small>{t(locale,'Sold out when checked','確認時点で欠品')}</small>}</td></tr>)}</tbody></table></div><PagerControls target="comparison-results" locale={locale}/></details>
+<script>
+import {createListPager} from "../lib/list-pagination";
+const list=document.querySelector<HTMLElement>("#comparison-results");
+if(list){const pager=createListPager(list,"compare-page",document.documentElement.lang);pager.read();window.addEventListener("popstate",()=>pager.read());}
+</script>
+<style>
+ .comparison-fold{margin:32px 0;border:1px solid var(--line);padding:14px 16px}
+ .comparison-fold>summary{font-size:16px;font-weight:600;min-height:44px;padding:10px 0;cursor:pointer}
+ .comparison-fold>summary small{font-weight:400;font-size:12px;color:var(--muted);margin-left:8px}
+ #comparison-results{scroll-margin-top:30px}
+</style>
