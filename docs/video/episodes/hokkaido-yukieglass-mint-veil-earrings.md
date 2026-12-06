@@ -70,3 +70,33 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #小樽 #ガラスアクセサリー #Hokkaido #JapaneseJewelry
 ```
+
+## 添付動画確認（2026-12-06）
+
+2026-12-06 JST: Opened supplied 632007587_1796474551076581(1).mp4 (512×910, 300 frames, 30 fps, 10 s, stereo AAC 48 kHz). Compared ten sampled frames at 0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9 and 9.8 s with exact GitHub site original (blob e13113ee35f2d5565bd121ce646a8f8a988cfaed). Brown bangs, low ponytail, grey top and single visible translucent mint-green teardrop earring on screen right match original styling. Head, both eyes, mouth and full visible glass drop fit at sampled times. Gentle smile and no conspicuous added dark facial mark or extra earring at contact-sheet scale. Exact internal swirl and hook detail, full intervening frames and detailed skin continuity remain unverified. Audio stream exists; actual words, pronunciation, natural delivery, reverb, repeated dialogue and lip sync not independently auditioned. Caption question is editorial rather than verified transcript. No actual Instagram post URL or publication verified.
+
+## Instagramリール紹介文
+
+2026-12-06 JST・下書き。実投稿URL未確認。
+
+```text
+Meet me in Otaru, Hokkaido. 🌿
+
+A gentle smile and translucent mint-green glass earrings inspired by Yukie Glass’s Mint Veil.
+
+Shall we spend a little more time together?
+
+北海道、小樽で待ち合わせ。
+
+柔らかな笑顔と、耳元で揺れる淡いミントグリーン。
+
+今日のアクセサリーは、小樽のガラス工房・幸愛硝子の「Mint Veil｜若葉の薄衣」。
+
+若葉のような優しい色合いと、ガラスならではの透明感が魅力。
+
+もう少し、一緒に歩こう？
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #小樽 #ガラスアクセサリー #Otaru #JapaneseJewelry
+```
