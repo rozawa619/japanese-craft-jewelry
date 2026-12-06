@@ -37,3 +37,36 @@ She finishes with a sweet, slightly shy smile in silence. Keep her head and shou
 ## 次の作業
 
 Generate Hokkaido episode 8 from exact original in Flow Ingredients using v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, full glass drop and hook, original mint swirl, visible count, skin, echo/reverb, pronunciation, extra words and lip sync. Previous episode statuses remain unchanged.
+
+## 添付動画確認（2026-12-06 JST）
+
+2026-12-06 JST: Opened attached 632007587_1796474551076581.mp4 (512×910, 300 frames, 30 fps, 10 s, stereo audio stream). Compared eight sampled frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with exact current site original (blob e13113ee35f2d5565bd121ce646a8f8a988cfaed). Brown bangs, low ponytail, grey top and single visible screen-right translucent mint-green teardrop earring with swirling pattern match reference styling. Both eyes, mouth, head and visible earring including hook fit in sampled frames; headroom is modest. Natural-looking smile and no conspicuous isolated dark spots or obvious jewelry duplication at sampled scale. Exact fine internal pattern and fitting continuity, intervening frames and detailed skin review unverified. Audio stream present, but actual words, pronunciation, extra speech, echo/reverb and lip sync not independently auditioned. Caption opening follows planned line, not a verified transcript. Actual Flow settings and SNS publication unverified.
+
+## TikTok紹介文（2026-12-06 JST・下書き）
+
+```text
+ねえ、もう少し一緒に歩こう？🌿
+
+北海道・小樽で待ち合わせ。
+
+耳元で輝く、淡いミントグリーンのガラス。
+若葉のような優しい色合いが、今日の装いに透明感を添えてくれます。
+
+小樽の工房で生まれたガラスアクセサリー。
+幸愛硝子｜Mint Veil 若葉の薄衣 1/2
+
+あなたと小樽の街をゆっくり歩きたいな。
+
+Meet me in Otaru, Hokkaido.
+
+A gentle smile and translucent mint-green glass earrings, inspired by the delicate beauty of fresh leaves.
+
+Inspired by Yukie Glass’s Mint Veil earrings.
+
+Shall we take a little walk together?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #小樽 #ガラスアクセサリー #Hokkaido #JapaneseJewelry
+```
