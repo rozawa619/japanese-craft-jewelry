@@ -45,3 +45,7 @@ Generate Aomori episode 3 using exact original still in Flow Ingredients v1. Che
 ## 次の作業（第3話）
 
 Review the trimmed 10-second candidate for actual spoken line, natural Japanese, no repeats/reverb, lip sync and complete visual/product continuity before drafting captions or publishing. If generating again, select one clip only and explicitly request a single 10-second take without extension or concatenation.
+
+## 生成ツールの訂正・Gemini代替運用（2026-12-07）
+
+2026-12-07 JST: User clarified that the supplied 20-second clip was generated in Gemini after running out of Flow credits. Google Gemini Apps Help (https://support.google.com/gemini/answer/16126339?hl=ja, checked 2026-12-07) describes Omni 1.2 Flash, 3–10 s video generation (up to 15 s for Ultra), multi-turn video editing, aspect ratio selection with reference aspect inherited by default, and extensions up to an additional 10 s. The specific model, generation settings and whether extension or prior chat context caused this clip are unverified. Recommend a fresh Gemini chat for each standalone clip, exact site still only, explicit 9:16 selection and one 10-second take, no extension. This mitigation is untested.
