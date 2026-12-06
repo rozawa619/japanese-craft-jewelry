@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {videoJewelryFor} from '../src/lib/video-jewelry.ts';
+import {videoJewelryFor,wearingVideosFor} from '../src/lib/video-jewelry.ts';
 import {productImageFor} from '../src/lib/editorial-images.ts';
 
 const visible='listed_on_public_profile';
@@ -43,4 +43,27 @@ test('a verified archived portrait can use its reviewed revision as the profile 
  const archived={...post(1,product.id),imageAssetId:'ai-morphosphere-blue-pansy-styling-v9',siteImagePath:'images/morphosphere-blue-pansy-styling-v9.webp'};
  assert.deepEqual(videoJewelryFor([product],[archived]),[{product,image:current}]);
  assert.deepEqual(videoJewelryFor([product],[{...archived,siteImagePath:current.path}]),[{product,image:undefined}]);
+});
+
+test('wearing links require a published product and its current or archived-revised image',()=>{
+ const product={id:'hamamatsuya-pendant',publishStatus:'published'} as const;
+ const current=productImageFor(product.id)!;
+ const matching={...post(1,product.id),imageAssetId:current.assetId,siteImagePath:current.path};
+ const instagram={...matching,url:'https://www.instagram.com/reel/Abc_123-/'};
+ const newAccount={...matching,url:'https://www.tiktok.com/@ayanosesora/video/2'};
+ assert.deepEqual(wearingVideosFor(product,[matching,matching,instagram,newAccount,
+  {...matching,availability:'unconfirmed'},{...matching,productId:'different'},
+  {...matching,siteImagePath:'images/wrong.webp'},{...matching,url:'https://www.tiktok.com/@other/video/3'},
+  {...matching,url:'https://www.instagram.com/soracraftdiary/'},
+  {...matching,url:'https://www.instagram.com/reel/Abc_123-/?redirect=1'},
+  {...matching,url:'https://www.instagram.com.evil.example/reel/Abc/'}
+ ]),[{platform:'TikTok',url:matching.url},{platform:'Instagram',url:instagram.url},{platform:'TikTok',url:newAccount.url}]);
+ assert.deepEqual(wearingVideosFor({...product,publishStatus:'draft'},[matching]),[]);
+ assert.deepEqual(wearingVideosFor(product,[{...matching,imageAssetId:'wrong'}]),[]);
+});
+test('previously verified registry links match the published styling images',()=>{
+ const product={id:'morphosphere-ultramarine-pansy-pierced-earrings',publishStatus:'published'} as const;
+ assert.equal(wearingVideosFor(product).length,1);
+ assert.equal(wearingVideosFor({id:'hamamatsuya-pendant',publishStatus:'published'}).length,2);
+ assert.deepEqual(wearingVideosFor({id:'unmatched',publishStatus:'published'}),[]);
 });

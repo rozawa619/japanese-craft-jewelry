@@ -161,3 +161,7 @@ Flowは縦9:16で、選べる場合は10秒。一人称デート視点の固定�
 ## 8. Flow・Gemini並列運用（2026-12-07）
 
 生成ツールの事前指定は不要。「次の動画を作ろう」では同じ商品・女性原本・セリフ・演出で、Flow版とGemini版の英語指示文を独立したコピペ用ブロックで毎回両方提示する。クレジット状況に応じてユーザーが選ぶ。両方とも縦9:16、選択可能なら10秒、固定カメラ、自然な日本語の一言を5秒以内に一度だけ、その後は無言。Flowは開始プレビューに応じたIngredients/Frames、Geminiは新規チャットで原本1枚のみ、新規の独立した1クリップ（延長・連結なし）。両方の指示文を該当episodeに保存し、生成ツール・モデル・設定は確認できた場合のみ記録する。未申告でも検品・紹介文作成を進め、ツールは未確認とする。
+
+## 商品詳細のAI着用動画リンク（2026-12-07）
+
+公開照合台帳の `knownPostLinks`（TikTok）と `instagramPostLinks`（Instagram）を商品詳細がビルド時に参照する。新規投稿は実際に個別投稿を確認してから、url、availability（listed_on_public_profile）、productId、imageAssetId、siteImagePath、observedOn、source、evidence を記録する。TikTokは旧/現行の登録プロフィールの個別動画URLのみ、Instagramは確認済みの公式運用アカウントの個別リールURL（https://www.instagram.com/reel/短縮コード/）のみ。商品・画像が一致しない場合、下書き、非公開、削除、未確認の投稿は表示しない（削除等が判明したらavailabilityを更新する）。画像と動画の対応は修正前の画像を台帳で追跡できる場合も許可する。紹介文を作成しただけでは投稿済みと扱わない。Instagramの確認済みURLは制作台帳のinstagramCaptionにも記録する。既存のTikTok14件は11月の照合記録であり、12月7日時点の再生可否は未再確認。
