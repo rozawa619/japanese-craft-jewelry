@@ -68,3 +68,36 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #弘前 #津軽塗 #Aomori #JapaneseJewelry
 ```
+
+## 添付動画確認（2026-12-07 JST）
+
+2026-12-07 JST: Opened attached authenticated_video_56e83bb26ed4840330f90945897ee250c6bff73058ad302c6183e799a271d4a6(1).mp4; OpenCV reports 512×910, 300 frames, 30 fps, 10 seconds; ffprobe confirms H.264 video and stereo AAC audio stream. Extracted and visually compared eight frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with exact current site original (blob 7270910b768c0ea5ebb47ebdbdcc14946e1eea1b). Dark hair in low updo, side-swept bangs, ivory top and single indigo bead necklace with larger dark central patterned bead match reference styling. Background differs from original. Head, both eyes, mouth and entire visible necklace fit with margins in all sampled frames. Gentle head tilt and mouth movement early, relaxed smile later. No obvious added necklace, major shape change or conspicuous isolated dark spots at contact-sheet scale. Exact bead count, spacing, gold-colored fleck pattern, intervening-frame continuity and detailed skin review unverified. Audio stream present but actual words, repetition, pronunciation, echo/reverb and lip sync not independently auditioned. Caption opening follows planned dialogue, not a verified transcript. Actual Flow settings and SNS publication remain unverified.
+
+## TikTok紹介文（2026-12-07 JST・下書き）
+
+```text
+会えるの、楽しみにしてた。💙
+
+青森・弘前で待ち合わせ。
+
+胸元で輝く深い藍色と、金色の美しい模様。
+津軽塗ならではの風合いが、シンプルな装いを上品に彩ります。
+
+青森の伝統工芸、津軽塗。
+小林漆器｜ビーズ×漆玉ネックレス 中
+
+今日はあなたと、どこへ行こうかな？
+
+Meet me in Hirosaki, Aomori.
+
+A gentle smile and an elegant indigo necklace featuring the beauty of traditional Tsugaru lacquerware.
+
+Inspired by Kobayashi Shikki’s lacquer bead necklace.
+
+Where shall we go together today?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseJewelry
+```
