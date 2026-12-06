@@ -60,3 +60,22 @@
 - 第二弾head b47aed9779c12cc6d5536b2fce106468f75f7e4e の地図検証・外部リンク監査は成功を取得。第三弾のCI結果とは区別する。
 - 別途、既存公開品 hamaco-ise-305534-akoya-diamond-platinum-pendant のURLが検索結果上で品番304650と表示される可能性を検出。キャッシュ差異・商品差し替えを公式本文で再確認するまで変更しない。
 - 残り: 個別購入根拠の更新、日英Markdown・比較・選び方、着用/単体画像の作成と原寸検品・登録、CIと本番配信。画像生成結果のバイトをGitHubに登録する経路は未確立。既存画像・公開商品・広告設定は変更せず、PRはdraftのまま。
+
+## 第四弾（2026-12-06）
+
+残る7県に7候補を追加し、累計27県27点。作業ブランチ登録400点（公開365、下書き35うち新規27）。候補をすべて公開できれば392点、全47県8点以上、公開400点まで残り8点となる。
+
+| 県 | 商品ID | 取得表示価格 |
+| --- | --- | ---: |
+| 秋田 | yadome-akita-filigree-shizuku-earrings-pi-ys03 | 15,400円 |
+| 福井 | sur-sabae-basic6-cow-gray-acetate-pierced-earrings | 5,720円 |
+| 栃木 | farwest-utsunomiya-eight-point-star-pendant | 14,800円（トップのみ） |
+| 静岡 | euony-matsuzaki-glass-drop-clip-ons | 3,080円 |
+| 和歌山 | reve-minabe-openwork-arabesque-silver-ring | 22,000円 |
+| 岡山 | sakata-kibitsu-rough-hammered-wide-silver950-ring | 9,000円 |
+| 高知 | inoue-tosa-washi-niyodo-blue-chain-pierced-earrings | 10,000円 |
+
+- 日英商品詳細ストーリーは新規27点分登録済み。全27件のsource参照、JA翻訳、商品リンク一意性、ストーリー存在、47県の候補込み最低8点を確認。
+- 秋田は公式STORESに残り2点の表示、新規merchantを登録。静岡のフープCとFlower Dropは売切れ表示で除外し、カート表示のある雫イヤリングを選択。福井・高知は金具選択肢別在庫、和歌山は号数と在庫、栃木はトップ素材・別売りチェーンを公開前に確認。岡山はセミオーダー。
+- 第三弾head f44108a258375b15fcddaeddbaa901532d406a81 の地図検証と外部リンク監査はともに成功。第四弾CIは未確認。
+- 既存公開商品は未変更。画像ファイルの登録経路は未確立であり、画像・原寸検品、日英Markdown、比較・選び方・個別購入根拠、公開前検証を完了するまでdraft維持。登録400点を公開400点とは扱わない。
