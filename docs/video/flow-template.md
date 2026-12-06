@@ -71,3 +71,25 @@ Avoid: heavy skin smoothing, duplicated jewelry, extra limbs, distorted hands, c
 ## 投稿文（Flowとは別）
 
 TikTokキャプションは「問いかけ → 地域・商品 → 視聴者への質問 → AI注記 → 少数ハッシュタグ」。商品の事実と現行URLはサイトの台帳から確認。字幕・BGMは編集段階で追加する。
+
+## D. Gemini アプリ代替生成（2026-12-07）
+
+Flowのクレジット不足時のみGeminiアプリを代替候補とする。ユーザーがGeminiで生成した青森第3話は20秒となり後半で髪型・服装が変化した。原因は未確定。通常の新規生成と動画延長を区別する。
+
+[Google公式 Gemini 動画生成ヘルプ](https://support.google.com/gemini/answer/16126339?hl=ja)（2026-12-07確認）：通常3〜10秒、Ultraは最大15秒、同一チャットでの動画編集、最大10秒の延長、アスペクト比選択（参照素材と同じ比率が初期値となる場合あり）。
+
+各動画は新規チャットで、サイト原本1枚のみ添付。動画作成と縦9:16を選択できる場合はUIでも選択し、以前の動画は添付しない。Flow固有のIngredients/Frames用語は使わない。5秒以内に自然な発話を一度だけ、残りは無言。設定・生成尺・出力数を確認し、実際に検品できた事項だけ記録する。対策の有効性は未検証。Flowの従来テンプレートは維持する。
+
+```text
+Create ONE new standalone 10-second video from the attached still image only. Vertical 9:16, single continuous take, fixed eye-level camera, boyfriend POV in [LOCATION], Japan. This is a fresh video, not an edit or extension of an earlier video.
+
+Use a centered, slightly wider portrait from the first frame, keeping her entire head, both eyes, whole mouth and [ACCESSORY] fully visible with comfortable margins throughout. Preserve the original woman's face, hairstyle, outfit, and the exact jewelry shape, pattern, size, position and visible count. Clear luminous skin with natural fine texture and a sweet, relaxed smile. Her hands remain outside the frame.
+
+She looks at the viewer and says exactly once in natural conversational Japanese:
+
+[JAPANESE LINE]
+
+Finish the single sentence naturally within the first five seconds, with natural pitch accent and accurate lip sync. Then she closes her lips and smiles silently until the end. Clean, dry, close-miked voice only; no echo, reverb, other voices, ambient sound or music.
+
+One scene, one woman, one take. No extension, concatenation, repetition, camera movement, additional jewelry, subtitles or logos.
+```
