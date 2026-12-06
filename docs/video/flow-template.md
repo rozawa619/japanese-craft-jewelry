@@ -1,4 +1,4 @@
-# Google Flow プロンプト標準テンプレート — SORA v2.5（サイト掲載原本優先）
+# Google Flow プロンプト標準テンプレート — SORA v2.6（Flow・Gemini両対応／サイト掲載原本優先）
 
 2026-12-04更新。[制作仕様 v1.14](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
 
@@ -74,7 +74,7 @@ TikTokキャプションは「問いかけ → 地域・商品 → 視聴者へ�
 
 ## D. Gemini アプリ代替生成（2026-12-07）
 
-Flowのクレジット不足時のみGeminiアプリを代替候補とする。ユーザーがGeminiで生成した青森第3話は20秒となり後半で髪型・服装が変化した。原因は未確定。通常の新規生成と動画延長を区別する。
+FlowとGeminiはクレジット状況に応じて選べる並列の生成手段とする。ユーザーがGeminiで生成した青森第3話は20秒となり後半で髪型・服装が変化した。原因は未確定。通常の新規生成と動画延長を区別する。
 
 [Google公式 Gemini 動画生成ヘルプ](https://support.google.com/gemini/answer/16126339?hl=ja)（2026-12-07確認）：通常3〜10秒、Ultraは最大15秒、同一チャットでの動画編集、最大10秒の延長、アスペクト比選択（参照素材と同じ比率が初期値となる場合あり）。
 
@@ -93,3 +93,7 @@ Finish the single sentence naturally within the first five seconds, with natural
 
 One scene, one woman, one take. No extension, concatenation, repetition, camera movement, additional jewelry, subtitles or logos.
 ```
+
+## E. 毎回の両ツール向け指示文（2026-12-07 ユーザー指定）
+
+生成ツールの事前指定は不要。「次の動画を作ろう」では同じ商品・女性原本・セリフ・演出で、Flow版とGemini版の英語指示文を独立したコピペ用ブロックで毎回両方提示する。クレジット状況に応じてユーザーが選ぶ。両方とも縦9:16、選択可能なら10秒、固定カメラ、自然な日本語の一言を5秒以内に一度だけ、その後は無言。Flowは開始プレビューに応じたIngredients/Frames、Geminiは新規チャットで原本1枚のみ、新規の独立した1クリップ（延長・連結なし）。両方の指示文を該当episodeに保存し、生成ツール・モデル・設定は確認できた場合のみ記録する。未申告でも検品・紹介文作成を進め、ツールは未確認とする。
