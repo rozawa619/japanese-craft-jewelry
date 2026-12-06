@@ -125,3 +125,36 @@ One clean, dry, close-miked voice. No echo, reverb, doubled voices, room ambienc
 ## 更新後の次の作業
 
 Generate episode 9 as a fresh Flow clip using only the original still and v4; single new sentence finished naturally within first five seconds, then silence. Check actual audio, no repeated or old words, natural Japanese, reverb and lip sync; full visual continuity. If failure persists, consider silent generation and separately recorded voice with lip-sync adjustment.
+
+## 添付動画確認（2026-12-06 JST）
+
+2026-12-06 JST: Opened attached authenticated_video_7e57f18001d90f491dac5e3422b144fe325fbc37134249ae845510f8469b2cbe.mp4 (512×910, 300 frames, 30 fps, 10 s, stereo AAC stream confirmed by ffprobe). Extracted and visually compared eight frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with exact current site original (blob f99bd0c2134eb1ec3e1cec9d886ded883c94e919). Dark brown swept-back hair and low ponytail, navy top, single visible screen-left red teardrop earring match reference styling. Head, both eyes, mouth and visible red drop fit with margins at all sampled times; mouth open at 2.5 s, gentle closed-mouth smile later. No conspicuous isolated dark spots or obvious jewelry duplication at contact-sheet scale. Fine internal swirl, hook and full intervening-frame continuity unverified. Audio stream present but actual words, speech repetition, timing, pronunciation, reverberation and lip sync not independently auditioned. Caption opening uses v4 planned line as editorial copy, not a verified transcript. Whether this is a v4 generation and whether prior repeated speech is resolved remain unconfirmed; retain revision_needed. SNS publication unverified.
+
+## TikTok紹介文（2026-12-06 JST・下書き）
+
+```text
+今日、すごく楽しかった。❤️
+
+北海道・小樽で待ち合わせ。
+
+耳元を彩る、透明感のある深紅のガラス。
+シンプルな装いに、上品な赤を添えて。
+
+小樽の工房で生まれたガラスアクセサリー。
+幸愛硝子｜Rouge Veil 紅の薄衣 1/2
+
+次はあなたと、どんな思い出を作ろうかな？
+
+Meet me in Otaru, Hokkaido.
+
+A gentle smile and beautiful crimson glass earrings that add a touch of elegance to a simple navy outfit.
+
+Inspired by Yukie Glass’s Rouge Veil earrings.
+
+Where shall we make our next memory together?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #小樽 #ガラスアクセサリー #Hokkaido #JapaneseJewelry
+```
