@@ -1807,6 +1807,10 @@
     {
       "date": "2026-12-07",
       "summary": "User clarified Gemini was used after Flow credits ran out. Recorded source correction and separate Gemini fallback template with new-chat standalone generation guidance; extension cause and effectiveness unverified. Current episode pointer and statuses preserved."
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "User explicitly requested both Flow and Gemini copy-ready prompts every time without needing to specify tool, to choose based on available credits. Updated spec, common template and new-chat handoff. Same episode, original, dialogue and visual requirements; separate tool instructions; actual tool unknown unless confirmed. Existing episode status and current pointer preserved."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
