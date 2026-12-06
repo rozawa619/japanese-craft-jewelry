@@ -37,3 +37,11 @@ One clean, dry, close-miked voice only. No echo, reverb, doubled voices, room am
 ## 次の作業
 
 Generate Aomori episode 3 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original lacquer pattern and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.
+
+## 20秒の添付動画確認・10秒編集（2026-12-07）
+
+2026-12-07 JST: User supplied authenticated_video_3c357710ca66df4a0986053146858d9a3372d9e0506a31db8929aab92322fa4d.mp4. ffprobe confirms 20.000 s, 512×910, 30 fps, 600 video frames, audio 19.986667 s. Sixteen sampled frames show first ~10 s with short brown bob, beige knit, gold-toned chain and amber-brown diamond pendant visually matching Aomori episode 3 original, rather than current episode 5. At 10.5 s hair becomes longer and top grey; pendant remains similar. Cause of apparent two-take combination unknown; no Flow UI/settings inspected. Created a separate 0–10 s trim SORA_Aomori_03_KABA_10s.mp4 (H.264/AAC re-encoded, 512×910, 300 frames, video and audio both exactly 10.000 s). Inspected first segment samples and trimmed final frame: eyes, mouth, head, visible chain and single pendant fit, smile and skin look natural. Audio amplitude analysis at -38 dB with minimum silence 0.5 s indicates initial sound roughly 1.316–3.489 s and second-half sound around 11–13.3 s; this does not establish dialogue or lip sync. Audio not independently auditioned; exact spoken words, repetitions, reverb, pronunciation, full visual continuity and precise pendant pattern remain unverified. Trim supplied as chat attachment, not uploaded to repo or published. No prompt revision needed at this point; current episode 5 pointer preserved.
+
+## 次の作業（第3話）
+
+Review the trimmed 10-second candidate for actual spoken line, natural Japanese, no repeats/reverb, lip sync and complete visual/product continuity before drafting captions or publishing. If generating again, select one clip only and explicitly request a single 10-second take without extension or concatenation.
