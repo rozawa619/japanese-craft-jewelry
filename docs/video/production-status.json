@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "aomori-kaba-tsugarunuri-basic-square-karanuri-kincha-necklace",
-  "nextAction": "Generate Aomori episode 3 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original lacquer pattern and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.",
+  "currentEpisodeId": "aomori-kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115",
+  "nextAction": "Generate Aomori episode 4 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete brooch, single brooch count and original ring pattern and blossom motifs, skin, natural Japanese, no repetition or reverb and lip sync. Preserve all prior episode statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1191,6 +1191,26 @@
       "verification": "2026-12-06 JST: Latest main published catalog, editorial image registry, production ledger, TikTok publication registry, Kyoto plan, video spec and Flow template checked. Seven published Aomori products; five unused candidates after episodes 1–2. All five original images fetched and visually compared. Selected exact KABA square necklace original (blob 793a338b258914bab118594fb693fcca2717e836, 1536×1024) for centered face/pendant, clear skin and cheerful smile. No product ID, asset ID or path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 contains both eyes, mouth, visible chain (approximately x=635–920) and entire pendant (approximately x=750–820, y=862–939). Crown nearly touches source top, and side hair margins are tight; bottom pendant margin approximately 85 px. Recommend slightly wider centered Ingredients portrait with headroom and space below pendant; actual Flow preview unverified. Live deployed page/image bytes, current SNS grids, exhaustive cross-episode facial identity comparison, generated video and audio unverified.",
       "nextAction": "Generate Aomori episode 3 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original lacquer pattern and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.",
       "statusReason": "Original and prompt prepared; generation and publication unverified."
+    },
+    {
+      "id": "aomori-kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115",
+      "place": "Hirosaki, Aomori, Japan",
+      "productIds": [
+        "kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared exact Kobayashi Nanako Sakura brooch portrait and wider centered Ingredients prompt with natural single Japanese utterance within five seconds.",
+      "femaleImageAssetId": "ai-styling-jp-kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115-v47",
+      "femaleImagePath": "public/images/styling-jp-kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115-v47.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/aomori-kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115.md",
+      "startFrameStatus": "Central 9:16 estimate includes eyes, mouth and complete brooch, but right and lower margins are tight, hair is cropped and headroom is insufficient. Wider Ingredients framing recommended; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-06 JST: Latest main published catalog, editorial image registry, production ledger, TikTok publication registry, Kyoto plan, video spec and Flow template checked. Seven published Aomori products; four unused candidates after episodes 1–3. All four original images fetched and visually compared. Selected exact Kobayashi Nanako Sakura brooch original (blob b8b846ee3ad816437b22b1b0514036336680dbbd, 1536×1024) for bright natural smile, clear skin and variety after two necklace episodes. No product ID, asset ID or path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 includes both eyes, whole mouth and complete brooch (approximately x=908–1030, y=825–949); only about 26 px right margin and 75 px below brooch. Hair extends outside central crop and crown is near source top. Recommend wider centered Ingredients framing with generous headroom, side and lower margins; actual Flow preview unverified. Live deployed page/image bytes, current SNS grids, exhaustive cross-episode facial identity comparison, generated video and audio unverified.",
+      "nextAction": "Generate Aomori episode 4 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete brooch, single brooch count and original ring pattern and blossom motifs, skin, natural Japanese, no repetition or reverb and lip sync. Preserve all prior episode statuses.",
+      "statusReason": "Original and prompt prepared; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1725,6 +1745,10 @@
     {
       "date": "2026-12-06",
       "summary": "Matched latest supplied Hokkaido episode 9 Rouge Veil clip to exact site original using ten sampled frames and saved bilingual Instagram draft. Prior repetition revision remains open; no publication verified. Preserved current episode and next action."
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "Prepared Aomori episode 4 for Kobayashi Shikki Nanako Sakura brooch after visually comparing four unused originals. Selected wider Ingredients framing and natural single Japanese dialogue within five seconds. Prior statuses unchanged."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
