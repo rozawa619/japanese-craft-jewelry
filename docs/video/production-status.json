@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "aomori-kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant",
-  "nextAction": "Generate Aomori episode 5 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original three circular motifs and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.",
+  "currentEpisodeId": "aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings",
+  "nextAction": "Generate Aomori episode 6 from exact original using either Flow Ingredients v1 or Gemini standalone v1, based on available credits. Check 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, full single visible triangular earring, lacquer pattern, skin, natural Japanese, no repetition or reverb, lip sync and single-clip duration. Tool/model unknown until confirmed. Preserve prior episode statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1251,6 +1251,26 @@
       "verification": "2026-12-07 JST: Latest main published catalog, editorial image registry, production ledger, TikTok publication registry, Kyoto plan, video spec and Flow template checked. Seven published Aomori products; three unused candidates after episodes 1–4. All three original images fetched and visually compared. Selected exact Kobayashi layered urushi pendant original (blob 07973e8de8a2201375e00687b5be30e5d71fae0c, 1536×1024) for clear skin, gentle smile and centered face/necklace. No product ID, asset ID or path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 includes both eyes, mouth and full visible necklace (chain approximately x=650–950, pendant x=781–836, y=906–960); crown has about 20 px headroom and pendant has about 64 px below it, side hair margins tight. Recommend wider centered Ingredients framing with generous headroom, lateral and lower margins; actual Flow preview unverified. Live deployed page/image bytes, current SNS grids, exhaustive cross-episode facial identity comparison, generated video and audio unverified.",
       "nextAction": "Generate Aomori episode 5 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original three circular motifs and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.",
       "statusReason": "Original and prompt prepared; generation and publication unverified."
+    },
+    {
+      "id": "aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings",
+      "place": "Aomori City, Aomori, Japan",
+      "productIds": [
+        "fukushi-tsugaru-blue-triangle-clip-on-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared exact Fukushi blue triangular clip-on original and both Flow and Gemini v1 prompts with wider framing and single natural Japanese utterance within five seconds.",
+      "femaleImageAssetId": "ai-styling-jp-fukushi-tsugaru-blue-triangle-clip-on-earrings-v27",
+      "femaleImagePath": "public/images/styling-jp-fukushi-tsugaru-blue-triangle-clip-on-earrings-v27.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings.md",
+      "startFrameStatus": "Central 9:16 estimate clips far eye and mouth; shifted crop has insufficient margins and source crown is cropped. Wider centered Ingredients or Gemini still-reference composition recommended; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-07 JST: Latest main published catalog, editorial images, production ledger, TikTok publication registry, Kyoto plan, video spec v1.15 and dual-tool template v2.6 checked. Seven published Aomori products; two unused candidates after episodes 1–5. Both original images fetched and visually compared. Selected exact Fukushi blue triangular clip-on original (blob c4568e3979231ca740743ed9b1f359de325b6981, 1536×1024) for bright natural smile, clear skin and jewelry variety. No product ID, asset ID or image path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 contains the full earring (approximately x=590–670, y=455–700) but clips the far eye and mouth at screen right. A shifted window approximately x=580–1156 leaves only about 10 px to the earring and little margin near the far eye/face; the crown is cropped by source top. Use wider centered Ingredients composition or fresh Gemini still-reference generation; actual preview unverified. Both prompts share the same exact still, dialogue and visual requirements, with tool-specific instructions. Live deployed page/image bytes, current SNS grids, exhaustive visual identity comparison against earlier episodes, generated video, actual tool/model and audio unverified.",
+      "nextAction": "Generate Aomori episode 6 from exact original using either Flow Ingredients v1 or Gemini standalone v1, based on available credits. Check 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, full single visible triangular earring, lacquer pattern, skin, natural Japanese, no repetition or reverb, lip sync and single-clip duration. Tool/model unknown until confirmed. Preserve prior episode statuses.",
+      "statusReason": "Both tool prompts prepared; generation, tool/model and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1837,6 +1857,10 @@
     {
       "date": "2026-12-07",
       "summary": "Matched attached Aomori episode 4 Kobayashi Nanako Sakura brooch video to exact site original using ten sampled frames, recorded generated_unreviewed and saved bilingual Instagram draft. Audio, fine pattern continuity and publication remain unverified. Preserved unrelated current episode and next action."
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Prepared Aomori episode 6 for Fukushi blue triangular clip-on after comparing both remaining unused originals. Saved separate Flow and Gemini v1 prompts per dual-tool standard, with identical dialogue and visual constraints. Prior statuses unchanged."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
