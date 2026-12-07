@@ -49,3 +49,37 @@ Review the trimmed 10-second candidate for actual spoken line, natural Japanese,
 ## 生成ツールの訂正・Gemini代替運用（2026-12-07）
 
 2026-12-07 JST: User clarified that the supplied 20-second clip was generated in Gemini after running out of Flow credits. Google Gemini Apps Help (https://support.google.com/gemini/answer/16126339?hl=ja, checked 2026-12-07) describes Omni 1.2 Flash, 3–10 s video generation (up to 15 s for Ultra), multi-turn video editing, aspect ratio selection with reference aspect inherited by default, and extensions up to an additional 10 s. The specific model, generation settings and whether extension or prior chat context caused this clip are unverified. Recommend a fresh Gemini chat for each standalone clip, exact site still only, explicit 9:16 selection and one 10-second take, no extension. This mitigation is untested.
+
+## 添付10秒動画確認（2026-12-07 JST）
+
+2026-12-07 JST: Opened attached authenticated_video_3564e312b08709d4233e33caf4e26ed3ddddddb5a478b7ca0af9886a1a247342.mp4; OpenCV confirms 512×910, 300 frames, 30 fps; ffprobe confirms 10.000 s, H.264 and stereo AAC audio. Visually compared eight frames at 0, 0.5, 1, 2.5, 4, 6, 8 and 9.8 s with exact current site original (blob 793a338b258914bab118594fb693fcca2717e836). Short brown bob, beige square-neck knit, fine gold-colored chain and one amber-brown diamond-oriented pendant match reference styling. Head, eyes, mouth, chain and full pendant fit with margins at sampled times. Mouth opens early; gentle closed-mouth smile later. No conspicuous added dark spots, necklace duplication, major shape changes or the previous 20-second take's second-half hair/clothing drift in these samples. Exact fine lacquer pattern, all intervening frames and detailed skin continuity unverified. Audio stream present; actual words, repetition, pronunciation, reverb and lip sync not independently auditioned. Caption opening follows planned dialogue, not a verified transcript. Generation tool, relationship to earlier trimmed candidate and SNS publication unverified.
+
+## TikTok紹介文（2026-12-07 JST・下書き）
+
+```text
+一緒にいると落ち着く。🤎
+
+青森・弘前で待ち合わせ。
+
+胸元で輝く、琥珀色の美しい漆模様。
+伝統と現代のデザインが溶け合う、小さなアクセサリー。
+
+青森の伝統工芸、津軽塗。
+KABA｜ベーシック ネックレス しかく 唐塗（金茶）
+
+あなたと過ごす、何気ない時間が好き。
+次はどこへデートに行こうか？
+
+Meet me in Hirosaki, Aomori.
+
+A gentle smile, a cozy beige knit, and a beautiful amber-colored pendant inspired by traditional Tsugaru lacquerware.
+
+Inspired by KABA’s square lacquer necklace.
+
+Where shall we go on our next date?
+
+※映像はAIで制作した着用イメージです。
+AI-generated styling video.
+
+#SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseJewelry
+```
