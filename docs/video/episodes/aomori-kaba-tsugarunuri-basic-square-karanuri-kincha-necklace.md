@@ -83,3 +83,34 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseJewelry
 ```
+
+## 10秒添付動画確認（2026-12-07）
+
+2026-12-07 JST: Opened attached authenticated_video_3564e312b08709d4233e33caf4e26ed3ddddddb5a478b7ca0af9886a1a247342(1).mp4. OpenCV and ffprobe confirm 512×910, 300 frames at 30 fps, 10.000 s video, 9.981667 s stereo AAC audio at 48 kHz. Compared ten sampled frames at 0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9 and 9.8 s with exact site original (blob 793a338b258914bab118594fb693fcca2717e836). Short brown bob, beige knit, fine gold-colored chain and one diamond-oriented amber-brown pendant match Aomori episode 3. Head, both eyes, mouth, visible chain and entire pendant fit at all ten samples. Gentle smile later; no conspicuous new facial spots, duplicate necklace, or second-half hair/clothing drift at sampled times. Background is a softly lit indoor scene rather than the plain original. Exact lacquer pattern, full intervening frames and detailed skin continuity unverified. Audio stream present, but actual words, pronunciation, delivery, repetition, reverb and lip sync not independently auditioned. Caption's affectionate line is editorial, not a verified transcript. Specific generator/model/prompt and whether this is the earlier trim or a fresh take unverified. Instagram draft only; publication unverified.
+
+## Instagramリール紹介文
+
+2026-12-07 JST・下書き。実投稿URL未確認。
+
+```text
+Meet me in Hirosaki, Aomori. 🤎
+
+A gentle smile, a cozy beige knit, and a beautiful amber-brown pendant inspired by KABA’s Tsugaru lacquer jewelry.
+
+Being with you feels like home.
+
+青森、弘前で待ち合わせ。
+
+柔らかな笑顔と、ベージュのニットに映える金茶色のネックレス。
+
+今日のアクセサリーは、KABAの「ベーシック ネックレス しかく」。
+
+一つひとつ異なる美しい模様。
+青森の伝統工芸、津軽塗をさりげなく日常の装いに。
+
+一緒にいると、なんだか落ち着くね。💕
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #弘前 #津軽塗 #Aomori #JapaneseJewelry
+```
