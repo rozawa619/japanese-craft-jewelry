@@ -70,3 +70,34 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseJewelry
 ```
+
+## 添付動画確認（2026-12-07）
+
+2026-12-07 JST: Opened attached 219577460_1796596556251994(1).mp4. OpenCV and ffprobe confirm 512×910, 300 frames, 30 fps, 10.000 s video, 9.981667 s stereo AAC audio at 48 kHz. Compared ten sampled frames at 0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9 and 9.8 s with exact site original (blob b8b846ee3ad816437b22b1b0514036336680dbbd). Short dark bob, taupe jacket, ivory top and one round glossy red brooch with pale gold blossom motifs on the same lapel match Aomori episode 4. Background differs from original, showing a softly blurred scene with lights and greenery. Entire head, eyes, mouth and visible brooch fit with margins in sampled frames. Natural smile, no obvious duplicate brooch or conspicuous facial dark spots at sample scale. Exact nanako ring pattern and blossom details, full intervening frames, detailed skin continuity, actual spoken words, delivery, pronunciation, repeats, reverb and lip sync not verified. Audio stream presence only confirmed. Caption's question is editorial and based on prompt, not a verified transcript. Generator and prompt version unverified. No actual SNS publication verified.
+
+## Instagramリール紹介文
+
+2026-12-07 JST・下書き。実投稿URL未確認。
+
+```text
+Meet me in Hirosaki, Aomori. 🌸
+
+A gentle smile, an elegant jacket, and a beautiful red cherry blossom brooch inspired by Kobayashi Shikki’s traditional Tsugaru lacquerware.
+
+Where will you take me today?
+
+青森、弘前で待ち合わせ。
+
+上品なジャケットに、胸元を彩る艶やかな茜色。
+
+今日のアクセサリーは、小林漆器の「七々子塗／桜」のブローチ。
+
+繊細な漆の模様と、可憐な桜の花。
+青森の伝統工芸、津軽塗の美しさを日常の装いに。
+
+ねえ、今日はどこに連れていってくれるの？💕
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #弘前 #津軽塗 #Aomori #JapaneseJewelry
+```
