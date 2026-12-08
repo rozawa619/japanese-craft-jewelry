@@ -1,7 +1,7 @@
 ---
 productId: "nori-jewel-miyakonojo-hand-engraved-scroll-drop-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Hand-engraved scrolling lines on drop-shaped silver.

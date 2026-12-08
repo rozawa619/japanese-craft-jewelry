@@ -1,7 +1,7 @@
 ---
 productId: "tsumuring-yuki-tsumugi-gray-amazonite-pierced-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Gray silk threads frame a green amazonite accent.

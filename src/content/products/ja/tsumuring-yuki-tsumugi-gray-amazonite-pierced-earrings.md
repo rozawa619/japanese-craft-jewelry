@@ -1,7 +1,7 @@
 ---
 productId: "tsumuring-yuki-tsumugi-gray-amazonite-pierced-earrings"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 グレーの絹糸に緑のアマゾナイトを組み合わせた耳飾り。

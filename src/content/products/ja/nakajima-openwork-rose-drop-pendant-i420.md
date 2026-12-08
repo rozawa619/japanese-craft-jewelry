@@ -1,7 +1,7 @@
 ---
 productId: "nakajima-openwork-rose-drop-pendant-i420"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 雫の輪郭に透かしの薔薇を配したペンダント。

@@ -1,7 +1,7 @@
 ---
 productId: "lajemmica-sendai-driftwood-fine-silver-stud-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Small irregular silver forms inspired by driftwood.

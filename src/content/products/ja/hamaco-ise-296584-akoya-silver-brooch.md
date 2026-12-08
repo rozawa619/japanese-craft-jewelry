@@ -1,7 +1,7 @@
 ---
 productId: "hamaco-ise-296584-akoya-silver-brooch"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 襟元やフォーマルな服に合わせやすい、小ぶりな銀とアコヤ真珠のブローチ。

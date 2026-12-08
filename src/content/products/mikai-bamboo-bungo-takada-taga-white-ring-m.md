@@ -1,7 +1,7 @@
 ---
 productId: "mikai-bamboo-bungo-takada-taga-white-ring-m"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 A woven natural bamboo ring with a curved profile.

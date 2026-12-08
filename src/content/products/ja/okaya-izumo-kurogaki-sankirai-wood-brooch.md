@@ -1,7 +1,7 @@
 ---
 productId: "okaya-izumo-kurogaki-sankirai-wood-brooch"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 黒柿の自然な木目を生かした植物モチーフのブローチ。

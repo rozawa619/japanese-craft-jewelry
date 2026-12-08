@@ -1,7 +1,7 @@
 ---
 productId: "shiroitani-nichinan-fossil-rod-yosegi-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Slender wooden forms emphasize the differences between joined woods.

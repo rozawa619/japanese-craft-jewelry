@@ -1,7 +1,7 @@
 ---
 productId: "reve-minabe-openwork-arabesque-silver-ring"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 An openwork scrolling pattern across a broad silver band.

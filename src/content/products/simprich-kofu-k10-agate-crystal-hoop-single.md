@@ -1,7 +1,7 @@
 ---
 productId: "simprich-kofu-k10-agate-crystal-hoop-single"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Triangular gray-and-white stone motif on a gold hoop.

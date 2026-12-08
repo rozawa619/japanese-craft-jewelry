@@ -1,7 +1,7 @@
 ---
 productId: "fukushi-tsugaru-ro-rod-pierced-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Slim lacquered rods in the natural color of urushi.

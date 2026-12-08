@@ -1,7 +1,7 @@
 ---
 productId: "sakata-kibitsu-rough-hammered-wide-silver950-ring"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Irregular hammered facets catch light across a substantial silver band.

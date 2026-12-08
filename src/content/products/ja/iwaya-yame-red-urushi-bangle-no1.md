@@ -1,7 +1,7 @@
 ---
 productId: "iwaya-yame-red-urushi-bangle-no1"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 内外を赤い漆で仕上げたC型の木製バングル。

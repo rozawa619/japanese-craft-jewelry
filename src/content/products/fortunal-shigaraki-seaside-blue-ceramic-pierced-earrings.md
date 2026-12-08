@@ -1,7 +1,7 @@
 ---
 productId: "fortunal-shigaraki-seaside-blue-ceramic-pierced-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Blue glass melted onto ceramic forms a changing seaside-like gradient.

@@ -1,7 +1,7 @@
 ---
 productId: "ninomiya-kanzan-arita-tako-karakusa-brooch-buf080"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Blue underglaze vines on a porcelain brooch.

@@ -1,7 +1,7 @@
 ---
 productId: "tamura-owari-enamel-wave-necklace"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 波を思わせる線と、透ける色のグラデーションが特徴の七宝ネックレス。

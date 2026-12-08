@@ -1,7 +1,7 @@
 ---
 productId: "lajemmica-sendai-driftwood-fine-silver-stud-earrings"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 流木から着想を得た小さな不規則な銀の形。

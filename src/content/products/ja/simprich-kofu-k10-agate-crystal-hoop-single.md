@@ -1,7 +1,7 @@
 ---
 productId: "simprich-kofu-k10-agate-crystal-hoop-single"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 灰色のアゲートと白い水晶の三角形を金のフープに合わせた片耳飾り。

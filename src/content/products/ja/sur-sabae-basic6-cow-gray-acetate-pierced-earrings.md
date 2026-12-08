@@ -1,7 +1,7 @@
 ---
 productId: "sur-sabae-basic6-cow-gray-acetate-pierced-earrings"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 ブラウンと乳白の柄に透明感のあるグレーの円を重ねた耳飾り。

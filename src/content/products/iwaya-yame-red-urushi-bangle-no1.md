@@ -1,7 +1,7 @@
 ---
 productId: "iwaya-yame-red-urushi-bangle-no1"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 A C-shaped wooden bangle finished in red lacquer inside and out.

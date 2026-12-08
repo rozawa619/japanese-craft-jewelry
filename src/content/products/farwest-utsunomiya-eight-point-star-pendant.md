@@ -1,7 +1,7 @@
 ---
 productId: "farwest-utsunomiya-eight-point-star-pendant"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 An eight-point star with darkened recesses and a contrasting surface.

@@ -1,7 +1,7 @@
 ---
 productId: "tamura-owari-enamel-wave-necklace"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Wave-like lines and translucent gradations define the enamel pendant.

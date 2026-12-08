@@ -1,7 +1,7 @@
 ---
 productId: "nakajima-openwork-rose-drop-pendant-i420"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 A rose motif within a drop-shaped openwork pendant.

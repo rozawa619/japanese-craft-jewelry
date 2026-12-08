@@ -1,7 +1,7 @@
 ---
 productId: "nousaku-takaoka-yui-hana-tin-pendant"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 A knot-like floral form on a long silver chain.

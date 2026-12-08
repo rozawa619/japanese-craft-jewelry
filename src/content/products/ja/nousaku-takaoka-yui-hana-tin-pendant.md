@@ -1,7 +1,7 @@
 ---
 productId: "nousaku-takaoka-yui-hana-tin-pendant"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 錫を結ったような花の形を長めの銀のチェーンに合わせた装い。

@@ -1,7 +1,7 @@
 ---
 productId: "reve-minabe-openwork-arabesque-silver-ring"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 幅のある銀のリングに透かし唐草模様を配した品。

@@ -1,7 +1,7 @@
 ---
 productId: "hamaco-ise-296584-akoya-silver-brooch"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 A compact silver brooch with an Akoya pearl for a lapel or formal outfit.

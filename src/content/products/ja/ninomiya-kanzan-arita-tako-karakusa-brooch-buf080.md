@@ -1,7 +1,7 @@
 ---
 productId: "ninomiya-kanzan-arita-tako-karakusa-brooch-buf080"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 染付のたこ唐草が磁器に広がるブローチ。

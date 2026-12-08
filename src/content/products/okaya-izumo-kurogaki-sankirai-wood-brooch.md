@@ -1,7 +1,7 @@
 ---
 productId: "okaya-izumo-kurogaki-sankirai-wood-brooch"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 A plant-themed wooden brooch using naturally contrasting kurogaki grain.

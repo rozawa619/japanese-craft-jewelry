@@ -1,7 +1,7 @@
 ---
 productId: "kotaki-itoigawa-pale-green-jade-tube-necklace-yne0025"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 淡緑色の円柱形管玉と長さ調整可能な銀チェーン。

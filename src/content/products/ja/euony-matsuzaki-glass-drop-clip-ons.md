@@ -1,7 +1,7 @@
 ---
 productId: "euony-matsuzaki-glass-drop-clip-ons"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 金銀の蒸着で奥行きのある色合いを表現したガラスの雫。

@@ -1,7 +1,7 @@
 ---
 productId: "noichi-shunan-negaitama-pink-ryusui-glass-earrings"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Small pink glass beads with a flowing-water pattern dangle from the ear.
