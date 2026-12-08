@@ -56,3 +56,35 @@ Output exactly one 10-second clip, one scene, one woman and one take. No 20-seco
 ## 次の作業
 
 どちらかのツールで独立した動画1本を生成。0秒・0.5秒・1秒・発話中・後半・終了付近で頭、両目、口元、ネックレスの全体と模様・個数、肌、髪・服の連続性、尺、発話の自然さ・重複・反響・口パクを確認する。聴取できない音声項目は未確認。TikTok/Instagram紹介文・実投稿URLは別管理。前話の状態は維持。
+
+## 添付動画の検品（2026-12-08 JST）
+
+2026-12-08 JST: Inspected actual attachment 287422483_1796702299146035.mp4 (10.000 s, 512×910, 30 fps, audio stream present). Latest main catalog, editorial images, production ledger, publication registry and episode 7 original blob d476d38cd846c61b22b5331d3fb7f5bb3108f9cf checked. The red pick pendant with three dark/gold pattern areas, fine gold-colored chain, ivory ribbed knit, dark side-parted bob and book-lined interior closely match episode 7; earlier pendant product records were considered. Samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s and full-resolution 1 s show complete head, both eyes, mouth, chain and single pendant within frame, natural-looking smile, consistent hair/outfit and broadly similar pendant shape and pattern. Fine lacquer pattern fidelity is not guaranteed; small visible cheek spots remain near screen left at 1 s, also visible in the original, so the clean-skin acceptance criterion requires revision/review. Audio not listened to: exact dialogue, natural pitch, pace, repetition, reverb, lip sync and speaking duration unverified. Tool/model, full continuous visual inspection, actual location and publication unverified. Caption uses scene and planned book theme, not a transcript.
+
+## TikTok紹介文（下書き・2026-12-08 JST）
+
+```text
+今日は、ふたりで本を選ぶデート。❤️
+
+青森で待ち合わせ。
+好きな本の話をしながら、ゆっくり過ごすひととき。
+
+今日のアクセサリーは、福士工房の「津軽塗ピック型ネックレス」。
+鮮やかな赤と漆の美しい模様が、シンプルな装いのアクセントに。
+
+あなたはどんな本が好きですか？
+
+A little bookshop date in Aomori. ❤️
+
+Today's accessory is a red guitar-pick-shaped necklace by Fukushi Workshop, featuring the beautiful colors and patterns of traditional Tsugaru lacquerware.
+
+What kind of books do you like?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseCraft
+```
+
+## 次の作業（TikTok追記）
+
+Review or regenerate episode 7 with exact v39 original, retaining wide framing, original hair/outfit and single red pick pendant. Check the small visible cheek spots against the clean-skin criterion, exact lacquer pattern, complete visual continuity, actual dialogue, pace, pronunciation, repeats, reverb and lip sync. TikTok caption drafted, publication unverified; preserve prior episodes. All seven published Aomori products now have production records.
