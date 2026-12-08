@@ -154,3 +154,39 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Keep latest Flow candidate; verify fine motif details and actual audio/lip sync before full acceptance. Instagram caption drafted; public URL unverified. Preserve current Akita episode 2 and previous rejected takes. Record Flow model/mode if confirmed.
+
+## TikTok添付動画の再確認（2026-12-09 JST）
+
+2026-12-09 JST: Reopened actual TikTok request attachment 389925328_1796769069329315(1).mp4; ffprobe confirms 10.000 s, 512x910, 30 fps, audio stream present. Inspected 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s plus full-size 1 s frame. Compared latest main catalog, editorial-image registry, production ledger, publication registry and exact Akita episode 1 site original (blob 4cd2f14ea7f4bee4e0d6574b7cedf39c7a2db1f1); current episode 2 checkerboard necklace original also checked and excluded. Dark bob, beige blazer, ivory inner and circular reddish-brown brooch with diagonal pale blue-green arrow-fletching inlay match episode 1 and the previously user-reported Flow improvement. Entire head, both eyes (natural blink), mouth and complete single brooch fit with margins in inspected samples. Natural smile, no obvious isolated dark spots at inspected resolution. Motif overall much closer than earlier rejected takes; exact inlay edges/spacing and pixel-level fidelity cannot be certified. Full continuous frame review, actual words, pronunciation, repetition, reverb, pace, lip sync and actual model/mode unverified. Caption opening is scene-based, not a transcript; no public post URL verified.
+
+## TikTok紹介文（下書き・2026-12-09 JST）
+
+```text
+もう少しだけ、一緒にいたいな。🤍
+
+秋田・角館で待ち合わせ。
+柔らかな陽射しの中、ふたりで過ごす穏やかな時間。
+
+今日のアクセサリーは、冨岡商店の「KAVERS 矢羽根ブローチ」。
+
+角館の伝統工芸「樺細工」と、光によって表情を変える螺鈿の美しさ。
+上品なジャケットに、日本の手仕事を添えて。
+
+こんな彼女と角館を旅してみませんか？
+
+Stay with me a little longer. 🤍
+
+A quiet date in Kakunodate, Akita, Japan.
+
+Today's accessory is the KAVERS Yabane brooch by Tomioka, combining traditional cherry-bark craftsmanship with beautiful mother-of-pearl inlay.
+
+Would you explore Kakunodate with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #角館 #樺細工 #Akita #JapaneseCraft
+```
+
+## 次の作業（TikTok追記）
+
+Retain improved Flow take as candidate. TikTok draft saved; finish fine motif continuity and actual audio/lip sync review before full acceptance. Record actual post URL only after matching product and video. Preserve current Akita episode 2 and other episodes.
