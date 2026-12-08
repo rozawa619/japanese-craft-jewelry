@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-08T05:30:52.283Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,15 +12,15 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "051-egaho-purchase-hold",
+    "specification": "052-compact-product-pagination",
     "status": "ready",
-    "basedOnDocumentationCommit": "f22c518f16a069d2d9d00200f839a9b5d488d2a6",
-    "activeSiteImplementationTask": "Public audit complete; outstanding full-resolution visual and item-level purchase evidence checks",
-    "nextAction": "Read docs/research/maintenance-2026-12-04.md; address flagged images, individual price/stock evidence and eligible empty-area candidates. Real operator conditions remain separate.",
+    "basedOnDocumentationCommit": "72923534af22f5284266d45309d46bc9d442ec4e",
+    "activeSiteImplementationTask": null,
+    "nextAction": "PR #17 is underway. Read current order and local retail evidence before promoting drafts.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "docs/research/maintenance-2026-12-04.md",
-    "validatedSourceCommit": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
-    "cleanRunnerVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249",
+    "verificationReport": "specs/052-compact-product-pagination/validation.md",
+    "validatedSourceCommit": "72923534af22f5284266d45309d46bc9d442ec4e",
+    "cleanRunnerVerification": null,
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -30,15 +30,16 @@
     "siteGuide": "docs/SITE_NEW_CHAT_HANDOFF.md"
   },
   "production": {
-    "version": "0.36.0",
-    "applicationCommit": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
+    "version": "0.36.1",
+    "applicationCommit": "72923534af22f5284266d45309d46bc9d442ec4e",
     "actions": {
-      "id": 47323126254,
-      "headSha": "684ca4b4b63c9117fc0b8fa366933bfd3467d917",
+      "id": 47994580702,
+      "headSha": "72923534af22f5284266d45309d46bc9d442ec4e",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254",
-      "deploymentCompletedAt": "2026-12-04T11:13:57Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47994580702",
+      "deploymentCompletedAt": "2026-12-08T05:30:08Z",
+      "observedAt": "2026-12-08T05:30:52.283Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -560,11 +561,19 @@
       "tilla-earth-ishigaki-minsa-silver-sapphire-ring-lJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/tilla-earth-ishigaki-minsa-silver-sapphire-ring-l/"
     },
     "report": "docs/deployment-results.json",
-    "verification": "docs/handoff.md",
-    "outputManifest": null,
+    "verification": "specs/052-compact-product-pagination/validation.md",
+    "outputManifest": "docs/pagination-v36-1-build-manifest.json",
     "outputManifestStatus": "canonical_html_active_images_metadata_verified",
-    "previousFullOutputManifest": "docs/prefecture-region-maps-v48-build-manifest.json",
-    "buildArtifact": null
+    "previousFullOutputManifest": "docs/empty-area-jewelry-v49-build-manifest.json",
+    "buildArtifact": {
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16138582673/zip",
+      "bytes": 75149709,
+      "digest": "sha256:e80f8a5ee52aff9ee714a2abaf5f398ee101c1680a2b548c0b37f7e9f9d11f07",
+      "expiresAt": "2026-12-09T05:29:42Z",
+      "headSha": "72923534af22f5284266d45309d46bc9d442ec4e",
+      "id": 16138582673,
+      "name": "github-pages"
+    }
   },
   "snapshot": {
     "publishedProducts": 365,
@@ -651,16 +660,9 @@
     "singleItemPrefectures": 0,
     "twoItemPrefectures": 0,
     "minimumProductsPerPrefecture": 7,
-    "newProductTypes": {
-      "brooch": 4,
-      "clip-on-earrings": 2,
-      "ear-cuff": 1,
-      "necklace": 10,
-      "pierced-earrings": 4,
-      "ring": 7
-    },
-    "newProductsWithStores": 23,
-    "tokyoPublishedProducts": 10,
+    "newProductTypes": {},
+    "newProductsWithStores": 0,
+    "tokyoPublishedProducts": 11,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
     "archivedVideoOriginals": 3,
@@ -671,28 +673,7 @@
     "shimanePublishedProducts": 7,
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
-    "expandedPrefectures": [
-      "hokkaido",
-      "iwate",
-      "yamagata",
-      "fukushima",
-      "tochigi",
-      "gunma",
-      "saitama",
-      "chiba",
-      "kanagawa",
-      "ishikawa",
-      "nagano",
-      "gifu",
-      "hyogo",
-      "hiroshima",
-      "kagawa",
-      "ehime",
-      "nagasaki",
-      "kumamoto",
-      "kagoshima",
-      "okinawa"
-    ],
+    "expandedPrefectures": [],
     "fourItemPrefectures": 0,
     "fiveItemPrefectures": 0,
     "sixItemPrefectures": 0,
@@ -860,7 +841,8 @@
     "048-prefecture-region-maps",
     "049-empty-area-jewelry",
     "050-prefecture-map-completeness",
-    "051-egaho-purchase-hold"
+    "051-egaho-purchase-hold",
+    "052-compact-product-pagination"
   ],
   "historicalOnlyScripts": [
     {
@@ -890,17 +872,16 @@
     }
   ],
   "verification": {
-    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254",
-    "local": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47994580702",
+    "local": "specs/052-compact-product-pagination/validation.md",
     "assets": "docs/assets.json",
-    "documentation": "docs/handoff.md",
-    "summary": "docs/deployment-results.json",
-    "publicResponses": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758822",
-    "gitOnly": null,
+    "documentation": "specs/052-compact-product-pagination/validation.md",
+    "summary": "specs/052-compact-product-pagination/validation.md",
+    "publicResponses": "docs/pagination-v36-1-build-manifest.json",
     "externalUrlAudit": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
     "maintenance": "docs/research/maintenance-2026-12-04.md"
   },
-  "snapshotVersion": "0.36.0",
+  "snapshotVersion": "0.36.1",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,

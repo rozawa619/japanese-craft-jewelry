@@ -9,6 +9,7 @@
 | 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
+| 直近の公開検証 | [商品一覧のページ切替](../specs/052-compact-product-pagination/validation.md) |
 | 直近の地図更新 | [仕様048](../specs/048-prefecture-region-maps/spec.md)・[境界データと出典](../docs/research/prefecture-map-boundaries-2026-12-03.md)・[公開検証](../specs/048-prefecture-region-maps/validation.md) |
 | 直近の商品追加と一次情報 | [仕様049](../specs/049-empty-area-jewelry/spec.md)・[購入・訪問調査](research/empty-area-jewelry-2026-12-03.md)・[未掲載エリア台帳](research/empty-area-status-2026-12-03.json) |
 | 起動/build/env/公開/復旧/ZIP | [setup](setup.md) |

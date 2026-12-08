@@ -28,9 +28,11 @@ v0.34.0では掲載4点だった県を優先して111点を追加し、47都道�
 
 公開365／登録373商品、下書き8商品。公開に紐づく技法151／全154件、出典1611件。124店舗を登録し、299商品に訪問案内があります。購入根拠は通販355点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ728枚（着用363・商品単体365）。
 
-公開版は **v0.36.0**、アプリSHAは `684ca4b4b63c9117fc0b8fa366933bfd3467d917` です。2026-12-04 20:13 JSTに配信が完了しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254) · [公開記録](docs/deployment-results.json) · [直近の修正](specs/051-egaho-purchase-hold/spec.md)
+公開版は **v0.36.1**、アプリSHAは `72923534af22f5284266d45309d46bc9d442ec4e` です。2026-12-08 14:30 JSTに配信しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47994580702) [公開記録](docs/deployment-results.json) · [公開検証](specs/052-compact-product-pagination/validation.md)
 
-県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。当時の公開数は366点でした。現在はヱガホ1点の公開保留により365点です。全271エリアのうち、未掲載は189から161へ減りました。 [商品ごとの確認記録](docs/research/empty-area-jewelry-2026-12-03.md)
+県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。当時の公開数は366点でした。その後、ヱガホ1点を公開保留にしました。全271エリアのうち、未掲載は189から161へ減りました。 [商品ごとの確認記録](docs/research/empty-area-jewelry-2026-12-03.md)
+
+日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [操作と検証](specs/052-compact-product-pagination/validation.md)
 
 AdSenseはoff、実アフィリエイトは未申請/通常リンクです。実ID/CMP/本人情報/契約/商用ホスト等は[運営上の残条件](docs/remaining-task-audit-v17.md)。申請や契約を資料だけで済んだことにしません。
 

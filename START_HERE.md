@@ -6,7 +6,7 @@
 
 ### 最近のサイト変更
 
-公開版は **v0.36.0**（12月4日の修正版）です。現在は365商品・47県各7点以上、下書き8点です。[最新公開記録](docs/deployment-results.json)・[仕様051](specs/051-egaho-purchase-hold/spec.md)。県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。仕様049公開時の全国の公開数は366点でした。全271エリアのうち、未掲載は189から161へ減りました。 [仕様049](specs/049-empty-area-jewelry/spec.md) · [一次情報](docs/research/empty-area-jewelry-2026-12-03.md) · [公開検証](specs/049-empty-area-jewelry/validation.md)
+公開版は **v0.36.1** です。日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。公開365点、下書き8点。47都道府県すべてが各7点以上です。県内地図は全271エリアで、161エリアが未掲載です。 [公開記録](docs/deployment-results.json) · [公開検証](specs/052-compact-product-pagination/validation.md)
 
 v0.35.0で47都道府県の県内地図を公開しました。 [仕様048](specs/048-prefecture-region-maps/spec.md)
 
