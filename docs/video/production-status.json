@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings",
-  "nextAction": "Generate Aomori episode 6 from exact original using either Flow Ingredients v1 or Gemini standalone v1, based on available credits. Check 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, full single visible triangular earring, lacquer pattern, skin, natural Japanese, no repetition or reverb, lip sync and single-clip duration. Tool/model unknown until confirmed. Preserve prior episode statuses.",
+  "currentEpisodeId": "aomori-fukushi-tsugaru-red-pick-necklace",
+  "nextAction": "Generate Aomori episode 7 using exact original with either Flow Ingredients v1 or Gemini standalone v1. Check 0, 0.5 and 1 s, speech, later and final frames for complete head, eyes, mouth, chain and single red pick pendant with unchanged lacquer pattern, natural skin, hairstyle/outfit continuity, natural single Japanese line within five seconds, no repetition/reverb, lip sync and one 10-second clip. Actual tool/model unknown until confirmed. Preserve all prior statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1275,6 +1275,26 @@
       "verification": "2026-12-07 JST: Latest main published catalog, editorial images, production ledger, TikTok publication registry, Kyoto plan, video spec v1.15 and dual-tool template v2.6 checked. Seven published Aomori products; two unused candidates after episodes 1–5. Both original images fetched and visually compared. Selected exact Fukushi blue triangular clip-on original (blob c4568e3979231ca740743ed9b1f359de325b6981, 1536×1024) for bright natural smile, clear skin and jewelry variety. No product ID, asset ID or image path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 contains the full earring (approximately x=590–670, y=455–700) but clips the far eye and mouth at screen right. A shifted window approximately x=580–1156 leaves only about 10 px to the earring and little margin near the far eye/face; the crown is cropped by source top. Use wider centered Ingredients composition or fresh Gemini still-reference generation; actual preview unverified. Both prompts share the same exact still, dialogue and visual requirements, with tool-specific instructions. Live deployed page/image bytes, current SNS grids, exhaustive visual identity comparison against earlier episodes, generated video, actual tool/model and audio unverified.",
       "nextAction": "Generate Aomori episode 6 from exact original using either Flow Ingredients v1 or Gemini standalone v1, based on available credits. Check 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, full single visible triangular earring, lacquer pattern, skin, natural Japanese, no repetition or reverb, lip sync and single-clip duration. Tool/model unknown until confirmed. Preserve prior episode statuses.",
       "statusReason": "Both tool prompts prepared; generation, tool/model and publication unverified."
+    },
+    {
+      "id": "aomori-fukushi-tsugaru-red-pick-necklace",
+      "place": "Aomori City, Aomori, Japan",
+      "productIds": [
+        "fukushi-tsugaru-red-pick-necklace"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared exact Fukushi red pick-shaped Tsugaru lacquer necklace original and both Flow and Gemini v1 prompts with wider portrait framing and one natural book-date question within five seconds.",
+      "femaleImageAssetId": "ai-styling-jp-fukushi-tsugaru-red-pick-necklace-v39",
+      "femaleImagePath": "public/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/aomori-fukushi-tsugaru-red-pick-necklace.md",
+      "startFrameStatus": "Central 9:16 estimate fits eyes, mouth, chain and pendant but clips right-side hair; source crown cropped. Wider centered Ingredients or Gemini reference composition; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-08 JST: Re-fetched main handoff, production ledger, spec v1.15, dual-tool template v2.6, catalog, editorial-image registry, SNS registry and Kyoto plan. Seven published Aomori products; only this product remains without a production entry. No product ID, asset ID or image path match in the production/publication/plan records or six existing Aomori episode files. Fetched original WebP blob d476d38cd846c61b22b5331d3fb7f5bb3108f9cf and visually inspected it. The estimated central 576x1024 window x=480–1056 includes both eyes, mouth and the red pendant (approx x=695–795, y=850–955) and visible chain, but clips the hair on the right and the source itself clips the crown; the chain begins near the sides, and the pendant has about 69 px below it. Wider Ingredients/still-reference portrait recommended; no source edit performed. Small isolated spots on original cheek visible; request clean natural skin in video, preserve identity. Actual Flow preview, live deployment, current SNS grids, exhaustive cross-region episode text and visual identity comparison, generation, audio and publication remain unverified.",
+      "nextAction": "Generate Aomori episode 7 using exact original with either Flow Ingredients v1 or Gemini standalone v1. Check 0, 0.5 and 1 s, speech, later and final frames for complete head, eyes, mouth, chain and single red pick pendant with unchanged lacquer pattern, natural skin, hairstyle/outfit continuity, natural single Japanese line within five seconds, no repetition/reverb, lip sync and one 10-second clip. Actual tool/model unknown until confirmed. Preserve all prior statuses.",
+      "statusReason": "Both tool prompts prepared; generation, captions, tool/model, audio and publication unverified."
     }
   ],
   "observedLinks": [
@@ -1869,6 +1889,10 @@
     {
       "date": "2026-12-08",
       "summary": "Aomori episode 5 video sample review and Instagram draft recorded; original hair/top differ, audio unverified; episode 6 remains current."
+    },
+    {
+      "date": "2026-12-08",
+      "summary": "Prepared Aomori episode 7 Fukushi red pick-shaped necklace, last unused published Aomori product per current catalog. Checked exact original, central framing and duplicate records; saved both Flow and Gemini v1 prompts. All seven published Aomori products now have production entries; prior review/revision/publication statuses preserved."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -1908,5 +1932,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "hokkaido-yukieglass-opening-angel-red-heart-pendant"
+  "previousWorkCurrentEpisodeId": "aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings"
 }
