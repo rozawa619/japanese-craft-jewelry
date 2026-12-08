@@ -118,3 +118,39 @@ Google official Gemini model help https://support.google.com/gemini/answer/18648
 ## 次の作業（最新）
 
 Retain latest Flow take as candidate; no need to regenerate merely to test Gemini. Review fine motif continuity at full available resolution and actual Japanese audio/lip sync before final acceptance; prepare captions on request, reconcile SNS URLs only with evidence. Record successful Flow model and Frames/Ingredients setting if user provides them. For future complex designs prefer the successful Flow configuration; optional controlled Neon vs Auto Gemini test, no unverified claims about backend. Preserve prior statuses.
+
+## Instagram用添付動画確認（2026-12-09 JST）
+
+2026-12-09 JST: Opened uploaded 389925328_1796769069329315(2).mp4 and inspected actual frames at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.85 s; ffprobe 10.000 s, 512×910, 30 fps, audio stream 9.981667 s. Compared exact site original v47 (blob 4cd2f14ea7f4bee4e0d6574b7cedf39c7a2db1f1). Round reddish-brown brooch with pale blue-green diagonal feather motifs, dark bob with bangs, beige blazer, ivory top and warm background match Akita episode 1 and prior Flow candidate. Entire head, eyes (natural blink at 1 s), mouth and single screen-right lapel brooch fit in all eight samples. Motif is substantially closer to original than rejected takes; no obvious large design change or duplicate across samples, but fine inlay count, geometry, texture and pixel-exact fidelity not certified. Hair/outfit broadly stable; natural smile and no obvious added isolated dark spots at sample resolution. Audio not listened to: speech content, pronunciation, duration, repeats, reverb and lip sync unverified. Flow attribution based on earlier user report for similarly named take; actual model/mode/prompt unknown, file byte identity with earlier upload not checked. Caption dialogue is planned line, not transcript; actual venue and publication unverified.
+
+## Instagramリール紹介文
+
+2026-12-09 JST。下書き・公開未確認。セリフは指示文に基づく演出で実音声の書き起こしではない。
+
+```text
+Meet me in Kakunodate, Akita.
+
+Can we stay together a little longer? 🤍
+
+A quiet moment in the soft afternoon light.
+
+Today's accessory is the KAVERS Yabane brooch by Tomioka Shoten. The beautiful combination of cherry bark and shimmering mother-of-pearl reflects the timeless elegance of Kakunodate's traditional craftsmanship.
+
+秋田・角館で待ち合わせ。
+
+「もう少し、一緒にいない？」
+
+今日のアクセサリーは、冨岡商店のKAVERS 矢羽根ブローチ。
+
+角館の伝統工芸「樺細工」ならではの桜皮の温かみと、光を受けて輝く螺鈿の美しい模様。
+
+こんな穏やかな時間が、もう少し続いたらいいな。🤍
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #角館 #樺細工 #Kakunodate #JapaneseCraft
+```
+
+## Instagram作成後の次の作業
+
+Keep latest Flow candidate; verify fine motif details and actual audio/lip sync before full acceptance. Instagram caption drafted; public URL unverified. Preserve current Akita episode 2 and previous rejected takes. Record Flow model/mode if confirmed.
