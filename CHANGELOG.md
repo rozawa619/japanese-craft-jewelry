@@ -1,5 +1,9 @@
 # 更新履歴
 
+## 0.37.0 — 2026-12-08
+
+- 26都道府県に26点追加しました。 [公開検証](specs/053-catalog-expansion-publication/validation.md)
+
 ## 0.36.1 — 2026-12-08
 
 - 日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [公開検証](specs/052-compact-product-pagination/validation.md)

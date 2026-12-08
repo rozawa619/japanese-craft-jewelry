@@ -26,11 +26,13 @@ SORAのSNSプロフィール用ページから、特集商品と旅先ごとの�
 
 v0.34.0では掲載4点だった県を優先して111点を追加し、47都道府県すべてが各7点以上、全国で338点になりました。 [追加商品の一次情報](docs/research/seven-per-prefecture-2026-12-02.md)
 
-公開365／登録373商品、下書き8商品。公開に紐づく技法151／全154件、出典1611件。124店舗を登録し、299商品に訪問案内があります。購入根拠は通販355点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ728枚（着用363・商品単体365）。
+公開391／登録400商品、下書き9商品。公開に紐づく技法151／全154件、出典1705件。124店舗を登録し、317商品に訪問案内があります。購入根拠は通販381点、予約問い合わせ1点、店舗とカタログ9点です。AIイメージ780枚（着用389・商品単体391）。
 
-公開版は **v0.36.1**、アプリSHAは `72923534af22f5284266d45309d46bc9d442ec4e` です。2026-12-08 14:30 JSTに配信しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47994580702) [公開記録](docs/deployment-results.json) · [公開検証](specs/052-compact-product-pagination/validation.md)
+公開版は **v0.37.0**、アプリSHAは `9b4131d12e85f496e973b5b318322e91a8bf7af9` です。2026-12-08 14:53 JSTに配信しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47997639372) [公開記録](docs/deployment-results.json) · [公開検証](specs/053-catalog-expansion-publication/validation.md)
 
 県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。当時の公開数は366点でした。その後、ヱガホ1点を公開保留にしました。全271エリアのうち、未掲載は189から161へ減りました。 [商品ごとの確認記録](docs/research/empty-area-jewelry-2026-12-03.md)
+
+26都道府県に26点追加しました。秋田は7点、ほかの46都道府県は各8点以上です。 [商品別の確認](docs/research/catalog-expansion-2026-12-08.md)
 
 日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [操作と検証](specs/052-compact-product-pagination/validation.md)
 
