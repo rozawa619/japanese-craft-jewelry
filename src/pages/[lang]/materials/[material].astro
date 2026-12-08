@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Disclosure from '../../../components/Disclosure.astro';
-import ProductCard from '../../../components/ProductCard.astro';
+import PaginatedProductGrid from '../../../components/PaginatedProductGrid.astro';
 import {pagePath, site} from '../../../config/site';
 import {productsFor} from '../../../lib/catalog';
 import {productImageFor} from '../../../lib/editorial-images';
@@ -51,9 +51,7 @@ const breadcrumbs = site.url ? [
         <h2 id="material-products">{t(locale, `${items.length} pieces to compare`, `掲載商品 ${items.length}点`)}</h2>
       </div>
       <Disclosure productIds={items.map(product => product.id)} locale={locale} purchaseMarket="japan" />
-      <div class="product-grid">
-        {items.map((product, index) => <ProductCard product={product} index={index} locale={locale} showNumber={false} />)}
-      </div>
+      <PaginatedProductGrid items={items} locale={locale} id="material-jewelry-grid" pageKey="page" showNumber={false}/>
     </section>
   </div>
 </Base>

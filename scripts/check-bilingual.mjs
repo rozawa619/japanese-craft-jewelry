@@ -138,8 +138,8 @@ async function assertProductFlow(page,locale,product){
 async function setFilters(page,filters){
  for(const name of ['type','prefecture','material','craft'])await page.locator('select[name="'+name+'"]').selectOption(filters[name]||'');
  const expected=expectedCount(filters);
- await page.waitForFunction(count=>document.querySelectorAll('[data-product-card]:not([hidden])').length===count,expected);
- assert.equal(await page.locator('[data-product-card]:visible').count(),expected);
+ await page.waitForFunction(count=>document.querySelectorAll('[data-product-card]:not([hidden])').length===count,Math.min(expected,8));
+ assert.equal(await page.locator('[data-product-card]:visible').count(),Math.min(expected,8));
  assert.equal(await page.locator('#empty-state').isVisible(),expected===0);
  return expected;
 }
@@ -283,14 +283,14 @@ try{
     assert.equal(new URL(page.url()).searchParams.get('prefecture'),'kanagawa');
     assert.equal(new URL(page.url()).hash,'#object-results');
     assert.equal(await page.locator('select[name="type"]').inputValue(),'pierced-earrings');
-    assert.equal(await page.locator('[data-product-card]:visible').count(),count);
+    assert.equal(await page.locator('[data-product-card]:visible').count(),Math.min(count,8));
     for(const value of await page.locator('[data-product-card]:visible').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('data-prefecture'))))assert.ok(value.split(' ').includes('kanagawa'));
     const emptyCombination=catalog.productTypes.flatMap(type=>[...new Set(published.flatMap(product=>product.materialIds))].map(material=>({type:type.id,material}))).find(filters=>published.some(product=>product.productType.includes(filters.type))&&expectedCount(filters)===0);
     assert.ok(emptyCombination,'Exercise the real empty state with an available but nonmatching filter combination.');
     await setFilters(page,emptyCombination);
     assert.equal(await page.locator('[data-product-card]:visible').count(),0);
     await page.locator('#empty-reset').click();
-    assert.equal(await page.locator('[data-product-card]:visible').count(),published.length);
+    assert.equal(await page.locator('[data-product-card]:visible').count(),Math.min(published.length,8));
     assert.equal(new URL(page.url()).search,'');
     const materials=[...new Set(published.flatMap(product=>product.materialIds))];
     assert.ok(['wood','glass','porcelain'].every(material=>materials.includes(material)),'Published material choices should include wood, glass and porcelain.');
@@ -302,7 +302,7 @@ try{
     }
     await setFilters(page,{material:'surgical-stainless-steel'});
     await page.locator('button[type="reset"]').click();
-    assert.equal(await page.locator('[data-product-card]:visible').count(),published.length);
+    assert.equal(await page.locator('[data-product-card]:visible').count(),Math.min(published.length,8));
     return {combinedCount:count,total:published.length,materialCounts};
    });
    if(viewport.width<720)await check(viewport.name+' '+locale+' mobile navigation retains locale',async()=>{

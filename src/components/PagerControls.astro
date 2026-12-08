@@ -1,0 +1,24 @@
+---
+import {t,type Locale} from '../lib/i18n';
+interface Props{target:string;locale:Locale;position?:'top'|'bottom'}
+const {target,locale,position='bottom'}=Astro.props;
+---
+<nav class="list-pager" data-pager-target={target} data-pager-position={position} aria-label={position==='top'?t(locale,'Pages (top)','ページ切替（上）'):t(locale,'Pages (bottom)','ページ切替（下）')} hidden>
+ <span class="pager-range" data-page-range role="status" aria-live={position==='top'?'polite':'off'}></span>
+ <div class="pager-actions">
+  <button type="button" data-page-prev>{t(locale,'← Previous','← 前へ')}</button>
+  <label><span class="sr-only">{t(locale,'Go to page','ページを選択')}</span><select data-page-jump aria-label={t(locale,'Go to page','ページを選択')}></select><span data-page-total></span></label>
+  <button type="button" data-page-next>{t(locale,'Next →','次へ →')}</button>
+ </div>
+</nav>
+<style>
+ .list-pager{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:16px 0 24px;font-size:13px}
+ .pager-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+ .pager-actions button,.pager-actions select{background:var(--paper);border:1px solid var(--line);min-height:44px;padding:8px 11px;font-size:13px}
+ .pager-actions select{font-size:16px;min-width:56px}
+ .pager-actions button:not(:disabled){background:var(--forest);color:var(--paper)}
+ .pager-actions button:disabled{opacity:.5;cursor:default}
+ .pager-actions label{display:flex;align-items:center;gap:5px;white-space:nowrap}
+ .pager-range{color:var(--muted)}
+ @media(max-width:420px){.list-pager{justify-content:center}.pager-range{width:100%;text-align:center}.pager-actions{gap:6px;justify-content:center}.pager-actions button,.pager-actions select{padding:8px}.pager-actions button{font-size:12px}}
+</style>
