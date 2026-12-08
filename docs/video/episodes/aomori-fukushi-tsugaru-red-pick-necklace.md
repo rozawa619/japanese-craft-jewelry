@@ -9,7 +9,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp
 - 指示文：v1-ready（Flow Ingredients / Gemini 新規チャット）
 - セリフ：「どんな本が好きなの？」（生成用：どんなほんがすきなの？、想定2〜3秒、実際の音声未確認）
-- 状態：prompt_ready。動画、紹介文、SNS公開は未確認・未作成。
+- 状態：generated_unreviewed。動画生成済み・8時点の映像サンプル確認済み、音声・全編検品残あり。Instagram紹介文下書き済み、SNS公開未確認。
 
 ## 縦画角・重複確認
 
@@ -53,38 +53,39 @@ Finish naturally within the first five seconds with natural pitch accent, everyd
 Output exactly one 10-second clip, one scene, one woman and one take. No 20-second output, extension, concatenation, repeated segment, hairstyle or outfit changes, additional jewelry, camera movement, subtitles or logos.
 ```
 
-## 次の作業
+## 2026-12-08 添付動画の検品
 
-どちらかのツールで独立した動画1本を生成。0秒・0.5秒・1秒・発話中・後半・終了付近で頭、両目、口元、ネックレスの全体と模様・個数、肌、髪・服の連続性、尺、発話の自然さ・重複・反響・口パクを確認する。聴取できない音声項目は未確認。TikTok/Instagram紹介文・実投稿URLは別管理。前話の状態は維持。
+2026-12-08 JST: Inspected uploaded 287422483_1796702299146035(1).mp4 using ffprobe and eight visual samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.85 s. Video 10.000 s, 512×910 (approximately 9:16), 30 fps; audio stream duration 9.982 s. Compared with exact original v39 obtained from main. The book-lined interior, short dark side-parted bob, ivory ribbed top, gold-colored chain and red pick pendant match the planned styling. Full head, both eyes, mouth, chain and pendant fit in sampled frames with clear margins. One pendant remains visible, red shape and dark patterned accents broadly consistent with original; small differences in apparent pattern/scale possible, exact SKU reproduction not guaranteed. Natural smile and relaxed head movement; hair and top broadly consistent in sampled frames; no obvious newly added dark spots at sample resolution. Mouth moves around 1–2 s and is closed in later samples; this does not establish exact speech, speech duration or lip sync. Full frame-by-frame continuity not verified. Audio not independently listened to, so pronunciation, repetition, reverb, exact line, environmental sound and lip sync unverified. Actual generation tool/model/prompt version unverified. Caption question is based on planned dialogue rather than transcription; bookshop is creative scene, no actual venue identified. Publication unverified.
 
-## 添付動画の検品（2026-12-08 JST）
+## Instagramリール紹介文
 
-2026-12-08 JST: Inspected actual attachment 287422483_1796702299146035.mp4 (10.000 s, 512×910, 30 fps, audio stream present). Latest main catalog, editorial images, production ledger, publication registry and episode 7 original blob d476d38cd846c61b22b5331d3fb7f5bb3108f9cf checked. The red pick pendant with three dark/gold pattern areas, fine gold-colored chain, ivory ribbed knit, dark side-parted bob and book-lined interior closely match episode 7; earlier pendant product records were considered. Samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s and full-resolution 1 s show complete head, both eyes, mouth, chain and single pendant within frame, natural-looking smile, consistent hair/outfit and broadly similar pendant shape and pattern. Fine lacquer pattern fidelity is not guaranteed; small visible cheek spots remain near screen left at 1 s, also visible in the original, so the clean-skin acceptance criterion requires revision/review. Audio not listened to: exact dialogue, natural pitch, pace, repetition, reverb, lip sync and speaking duration unverified. Tool/model, full continuous visual inspection, actual location and publication unverified. Caption uses scene and planned book theme, not a transcript.
-
-## TikTok紹介文（下書き・2026-12-08 JST）
+2026-12-08 JST。下書き・公開未確認。セリフは制作指示に基づく演出で、実音声の書き起こしではない。
 
 ```text
-今日は、ふたりで本を選ぶデート。❤️
-
-青森で待ち合わせ。
-好きな本の話をしながら、ゆっくり過ごすひととき。
-
-今日のアクセサリーは、福士工房の「津軽塗ピック型ネックレス」。
-鮮やかな赤と漆の美しい模様が、シンプルな装いのアクセントに。
-
-あなたはどんな本が好きですか？
-
-A little bookshop date in Aomori. ❤️
-
-Today's accessory is a red guitar-pick-shaped necklace by Fukushi Workshop, featuring the beautiful colors and patterns of traditional Tsugaru lacquerware.
+Meet me in Aomori. ❤️
 
 What kind of books do you like?
+
+A quiet bookshop date with you.
+Today's little accent is a red guitar-pick-shaped necklace by Fukushi Workshop, featuring the beautiful colors and intricate patterns of traditional Tsugaru lacquerware.
+
+青森で待ち合わせ。
+
+「どんな本が好きなの？」
+
+今日は、本に囲まれながらゆっくりデート。
+
+アクセサリーは、福士工房の津軽塗ピック型ネックレス（赤）。
+
+鮮やかな赤と漆の奥深い模様が、シンプルなニットに映えてお気に入り。
+
+あなたの好きな本、私にも教えてほしいな。❤️
 
 AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseCraft
 ```
 
-## 次の作業（TikTok追記）
+## 次の作業
 
-Review or regenerate episode 7 with exact v39 original, retaining wide framing, original hair/outfit and single red pick pendant. Check the small visible cheek spots against the clean-skin criterion, exact lacquer pattern, complete visual continuity, actual dialogue, pace, pronunciation, repeats, reverb and lip sync. TikTok caption drafted, publication unverified; preserve prior episodes. All seven published Aomori products now have production records.
+Listen to actual episode 7 audio and verify natural single Japanese line, no repeats/reverb, speech completion within five seconds, lip sync and full continuity. Instagram caption drafted; TikTok caption and public URLs remain unconfirmed. All seven currently published Aomori products now have generated video evidence or earlier production records; preserve prior revision statuses and recheck latest catalog for next region when requested.
