@@ -81,3 +81,7 @@ Finish naturally within five seconds with native pitch accent and accurate lip s
 ## 更新後の次の作業
 
 Regenerate from exact source. Flow v1 remains available and preferred, Frames only if actual 9:16 preview fits eyes, mouth, crown, cord and bead with margins; otherwise Ingredients. Gemini v2 explicitly locks source expression, lighting/color balance, relative bead size, gloss and bare ears. No extra jewelry; reject any design/color drift. Check opening, speech, later and final frames against source; actual audio/lip sync and publication unverified. Preserve earlier statuses.
+
+## 日本語表記の比較案（2026-12-09 JST）
+
+2026-12-09 JST: User asked whether natural kanji/kana dialogue is preferable to hiragana-only for intonation. Proposed a controlled speech-only test with ordinary Japanese spelling (今日、どこに行こうか？) and native standard Japanese pitch accent, natural conversational rhythm, gentle rising question ending, exact utterance once within five seconds and silence afterward. Google's video prompting guidance describes speaker/action and dialogue, including colon notation to reduce on-screen text (https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice?hl=en); no verified official comparison of kanji versus hiragana for Japanese intonation. This is a test hypothesis, not a confirmed improvement. Keep existing Flow v1/Gemini v2 visual constraints, original still, episode status and publication fields unchanged; no new generation or audio review.
