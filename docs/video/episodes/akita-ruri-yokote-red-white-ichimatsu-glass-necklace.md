@@ -7,9 +7,9 @@
 - 女性画像ID：`ai-styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54`
 - 原本：`public/images/styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54.webp`（1122×1402）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54.webp
-- 指示文：v1-ready（Flow優先、Frames/Ingredientsは実プレビューによる・Gemini新規チャット）
+- 指示文：v2-ready（Flow v1継続／Gemini v2、原本の色調・表情・装身具固定）
 - セリフ：「今日、どこに行こうか？」（生成用：きょう、どこにいこうか？、想定2〜3秒、実音声未確認）
-- 状態：prompt_ready。生成・検品・紹介文・公開は未確認／未作成。
+- 状態：revision_needed。Gemini添付動画は原本にないピアス・色調等の変化により不採用。再生成・公開未確認。
 
 ## 縦画角・重複確認
 
@@ -54,3 +54,30 @@ Output one 10-second clip only. No extension, concatenation, repeated segment, s
 ## 次の作業
 
 Generate Akita episode 2 using exact original with Flow first when credits allow (Frames only if actual 9:16 preview fits entire head, eyes, mouth, visible cord and bead with margins; otherwise Ingredients), or Gemini fresh standalone v1. Inspect 0, 0.5, 1 s, speech, later and final frames for unchanged checkerboard count/layout/orientation, single glass bead, original black cord, skin, hair, outfit, duration, single natural Japanese line within five seconds, no repetition/reverb and lip sync. Reject any design drift; audio unverified until auditioned. Preserve prior statuses.
+
+## Gemini添付動画確認・要修正（2026-12-09 JST）
+
+2026-12-09 JST: User identified supplied authenticated_video_7b6e6fb8a6835c532a2dd2646ce06cad9623fce9df0bb684fa3a7a51056efec5.mp4 as Gemini-generated and reported reduced attractiveness and poor accessory colors. Re-fetched exact original site WebP and compared eight video samples at 0, 0.5, 1, 2.5, 4, 5.5, 7.5, 9.967 s. ffprobe confirms 10.000 s, 512x910, 30 fps, audio track present. Sampled frames show both eyes, mouth, full visible necklace; hands outside frame. Compared with original bright warm-neutral portrait, video has dimmer grayish illumination, less luminous skin, altered facial appearance/expression, changed background and blouse neckline/pleating. Single checkerboard bead remains recognizable but appears smaller relative to face, with subdued red/white contrast and glass highlights; exact checker geometry not certified at this resolution. Additional dangling blue/silver-tone earrings appear on both ears from opening, absent from source. Reject take for unauthorized jewelry and source/color drift. Audio actual words, pronunciation, repetition, echo and lip sync not auditioned; full continuity, actual Gemini model/setting and prompt version, publication unverified.
+
+## Gemini指示文 v2（原本の可愛らしさ・色調・装身具固定）
+
+新規チャット、原本1枚のみ。Flow v1は変更せず優先候補として維持。
+
+```text
+Animate the attached original site photograph, not a newly designed portrait. Create ONE standalone 10-second vertical 9:16 boyfriend-POV video, fixed eye-level camera, one continuous take.
+
+Exact source fidelity is the highest priority. Preserve her original face, soft charming smile, eye shape, cheek contours, natural pink lips, tied-back dark hair, wispy bangs, ivory scoop-neck blouse and beige background. Match the original bright, soft, warm-neutral illumination and clear luminous skin with natural fine texture. Keep the original exposure, white balance and color saturation. No dark cinematic grading, gray cast, beauty-filter distortion, new moles or isolated dark spots.
+
+Keep the exact original necklace: one glossy red-and-white checkerboard glass bead and the same black multi-strand cord, with the original bead-to-face size ratio, vivid red squares, clean bright white squares, exact pattern geometry and glass highlights. Preserve its position and orientation. Her ears remain bare as in the reference. The necklace is the only jewelry. No earrings, additional ornaments, recoloring, resizing or redesign.
+
+From frame zero, retain a close head-and-upper-chest portrait with both eyes, full mouth, visible cord and bead comfortably in frame. Keep her head and shoulders nearly still, with natural blinking and a gentle affectionate smile. Hands stay outside the frame.
+
+She says exactly once in natural conversational Japanese:
+きょう、どこにいこうか？
+
+Finish naturally within five seconds with native pitch accent and accurate lip sync. Then smile silently. Clean, dry, close-miked voice only; no echo, reverb, extra words, repeats, ambient sound or music. No extension, concatenation, second scene, camera movement, subtitles or logos.
+```
+
+## 更新後の次の作業
+
+Regenerate from exact source. Flow v1 remains available and preferred, Frames only if actual 9:16 preview fits eyes, mouth, crown, cord and bead with margins; otherwise Ingredients. Gemini v2 explicitly locks source expression, lighting/color balance, relative bead size, gloss and bare ears. No extra jewelry; reject any design/color drift. Check opening, speech, later and final frames against source; actual audio/lip sync and publication unverified. Preserve earlier statuses.
