@@ -1,6 +1,6 @@
 # 現在の状態と保守の引継ぎ
 
-2026-12-04。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+2026-12-05。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
 
 ## 2026-12-04 県内地図の修正と検証
 
@@ -14,7 +14,33 @@
 - [監査実行](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47314774860)：496件、要再確認15件。別経路で403・タイムアウトの13件（BEAMS3商品と京都店、藤村2商品、畠山、HAKATA JAPAN白黒細献上、能登上布白亀甲ブローチ、対馬真珠、ちちぶ銘仙館、伊勢丹BLUE HANNA、おかや木芸）の公式ページ本文を取得。11商品の掲載価格はcatalogと一致し、注文受付表示または在庫表示を確認。2店舗の案内ページを確認。カート操作や注文は未実施。これは全商品の在庫確認ではない。
 - [PR #13](https://github.com/rozawa619/japanese-craft-jewelry/pull/13)：山月工房の旧access.htmlを公式shopへ変更。住所・アクセスを再確認。営業時間の旧確認日は維持。[配信成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322314524)。
 - [PR #14](https://github.com/rozawa619/japanese-craft-jewelry/pull/14)：ヱガホ個別商品ページ404、公式一覧には同名商品あり。販売終了ではなく購入根拠未確認としてdraftに戻し、比較・技法・日英本文・公開画像の登録を同期した。[仕様051](../specs/051-egaho-purchase-hold/spec.md)・[CI成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47322850249)。単体163件、HTML1502、正規URL1486、地図110件成功。mainへマージ済み。[本番配信成功](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254)を確認。2026-12-04T11:13:57Z。ソースは公開365/登録373/下書き8、公開技法151、画像728（着用363・単体365）。47県各7点以上と県内地図の掲載範囲は維持。元画像の復帰条件は仕様051を参照。
-- 未実施：修正後の496件相当の再監査、481到達URLの全SKU在庫/価格再調査、画像の全件目視、公開後の実URL/実機確認。
+- 当時の未実施項目は下記の後続監査で一部解消。全SKUの価格・在庫、全画像の原寸目視、実機確認は引き続き未完了。
+
+## 2026-12-05 保守点検（文書のみ更新）
+
+- main `fb0132b539d31dde36611cb7b1e366bae93a31ad` と公開アプリ `684ca4b4b63c9117fc0b8fa366933bfd3467d917` の差分を確認。文書・動画台帳・QAのみで、サイトのアプリコードや商品データの差分なし。
+- [配信CI](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47323126254) のbuild、依存audit、verify、SEO、deploy成功をActions APIで再確認。
+- [公開照合](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758822)・[外部URL再検査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300) の成功をActions APIで再確認。12月4日の結果は[保守調査](research/maintenance-2026-12-04.md)参照。canonical HTML 1486/1486、画像728/728、地図110成功、495 URL中483到達・403が11・timeoutが1・404が0。
+- 12月5日に要確認12 URLを販売元ページ本文で再照合。11商品の税込価格はcatalogと一致し、購入ボタン表示を確認（注文操作なし）。1店舗の案内ページも取得。能登上布は公式カテゴリから既存商品URLへ辿って本文を確認。価格・在庫は取得時点の表示であり保証ではない。
+- 商品の削除・価格/URL変更を要する新しい根拠は確認できず、商品・画像・広告設定・公開アプリは変更しない。全商品や全出典の確認日を一括更新しない。
+- 今回の環境では公開サイトへの直接接続、ローカルbuild、実機表示、全画像原寸の再確認はできなかった。前日のActions結果を本日の実測に読み替えない。
+
+| 販売元の再確認ページ | 税込価格 |
+| --- | ---: |
+| [BEAMS あきた米ピアス](https://www.beams.co.jp/item/beams_japan/accessory/56420298390/) | 16,500円 |
+| [BEAMS いぶりがっこ](https://www.beams.co.jp/item/beams_japan/accessory/56420300390/) | 12,100円 |
+| [BEAMS あきた米3粒](https://www.beams.co.jp/item/beams_japan/accessory/56420297390/?color=90) | 14,300円 |
+| [畠山七宝 スターリングシャイン・ミニ](https://tokyo-shippou.com/products/detail/124) | 11,000円 |
+| [藤村 トンボ玉シルバーブローチ](https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7) | 44,000円 |
+| [藤村 ルリ色ピアス](https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a) | 7,700円 |
+| [HAKATA JAPAN 細献上 白黒](https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d) | 3,300円 |
+| [能登上布 白亀甲ブローチ](https://notojofu.shop/items/66e434a96c5f9e05525665b4) | 3,520円 |
+| [対馬真珠 3粒ネックレス](https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c) | 16,500円 |
+| [秩父銘仙 リーフ型ブローチ](https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec) | 700円 |
+| [伊勢丹 BLUE HANNA 鳥ブローチ](https://www.mistore.jp/moodmark/product/MM-0420882008213.html) | 4,300円 |
+| [BEAMS JAPAN 京都](https://www.beams.co.jp/shop/jk/) | 店舗案内 |
+
+次の優先事項は、保守調査で指摘された画像の原寸検品、その他の公開商品の個別購入根拠再照合、実機Safari・SNS内ブラウザー検査。収益化の契約・権利・本人設定は別途対応。
 
 ## 完了しているもの
 

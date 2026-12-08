@@ -1,6 +1,6 @@
 # SORA｜旅先で待ち合わせ — 新チャットへの完全引継ぎ入口
 
-**最終更新 2026-12-04（JST）｜アクセサリー副業プロジェクト**
+**最終更新 2026-12-08（JST）｜アクセサリー副業プロジェクト**
 
 新しいチャットや別のAIは、このページを最初に開き、**毎回GitHubの最新 `main` を読む**。進行中の回と次の作業は[制作台帳](production-status.json)の `currentEpisodeId` と `nextAction` で確認する。回ごとの記録は `episodePath`、現行指示文は `currentPromptVersion` を参照する。添付やTikTokを閲覧できない場合は該当項目を未確認として扱う。 [コピペ用の引継ぎ文](#6-新しいチャットや別のaiに渡す引継ぎ文)
 
@@ -23,32 +23,26 @@
 
 ### 再開メモ
 
-**2026-12-04（JST）の台帳スナップショット。以後は毎回最新 main を優先。** 現在は北海道編。進行中は [第5話 アイヌ文様ネックレス Moreu](episodes/hokkaido-kotan-ya-akan-ainu-moreu-necklace.md)、`currentEpisodeId`: `hokkaido-kotan-ya-akan-ainu-moreu-necklace`、指示文 `v2-ready`。ユーザーが声の反響を報告し要修正。次の作業は同じ着用原本・画角で反響防止v2を再生成し、音声と装身具の連続性を確認すること。聴取による反響の独立確認と再生成結果は未確認。 `nextPlannedEpisodeId` は未選定。
+**2026-12-08（JST）確認時点の台帳スナップショット。再開時は必ず最新 main を優先。** 現在は青森編。進行中は [第6話 福士工房 津軽塗三角イヤリング（青）](episodes/aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings.md)。`currentEpisodeId`: `aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings`、`currentPromptVersion`: `v1-ready`。Flow版・Gemini版とも準備済み。生成・音声・公開は未確認。次の作業は同じ原本でどちらかのツールから1本生成し検品すること。`nextPlannedEpisodeId` は未選定。「次の動画を作ろう」の場合は未使用候補を最新データで確認して新作を選ぶ。
 
-| 北海道編 | 制作状況 | 紹介文 |
+| 青森編 | 制作状況 | 紹介文 |
 | --- | --- | --- |
-| [第1話 ToyToy 銀の滴](episodes/hokkaido-toytoy-sirokani-pe-silver-necklace.md) | 生成済み・抜粋検品済み。全編・音声・公開は未確認 | TikTok 下書きあり / Instagram 下書きあり |
-| [第2話 北一硝子 運河の灯り（Sea）](episodes/hokkaido-kitaichi-otaru-canal-sea-glass-earrings.md) | 生成済み・抜粋検品済み。全編・音声・公開は未確認 | TikTok 下書きあり / Instagram 下書きあり |
-| [第3話 北海道水引 松結びイヤーカフ](episodes/hokkaido-mizuhiki-pea-green-pine-ear-cuff.md) | 生成済み・抜粋検品済み。全編・音声・公開は未確認 | TikTok 下書きあり / Instagram 下書きあり |
-| [第4話 幸愛硝子 Opening Angel](episodes/hokkaido-yukieglass-opening-angel-red-heart-pendant.md) | 指示文準備済み。動画生成・公開は未確認 | TikTok 未作成 / Instagram 未確認 |
-| [第5話 アイヌ文様ネックレス Moreu](episodes/hokkaido-kotan-ya-akan-ainu-moreu-necklace.md) | 要修正（音声の反響、v2-ready） | TikTok 未作成 / Instagram 未確認 |
+| [第1話 lanka こぎん刺しブローチ](episodes/aomori-lanka-tsugaru-kogin-mameko-brooch-ivory-mustard.md) | 生成済み・検品残あり | 日英TikTok・Instagramあり |
+| [第2話 小林漆器 ビーズ×漆玉ネックレス](episodes/aomori-kobayashi-tsugaru-indigo-lacquer-bead-necklace-ac00248.md) | 生成済み・検品残あり | 両方あり |
+| [第3話 KABA しかくネックレス](episodes/aomori-kaba-tsugarunuri-basic-square-karanuri-kincha-necklace.md) | 生成済み・検品残あり（Geminiの20秒動画を前半10秒に編集した候補あり） | 両方あり |
+| [第4話 小林漆器 七々子塗／桜ブローチ](episodes/aomori-kobayashi-tsugaru-nanako-sakura-akane-brooch-ac00115.md) | 生成済み・検品残あり | 両方あり |
+| [第5話 小林漆器 堆漆ネックレス](episodes/aomori-kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant.md) | 指示文準備済み | 未作成 |
+| [第6話 福士工房 青い三角イヤリング](episodes/aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings.md) | 両ツール指示文準備済み | 未作成 |
 
-北海道の掲載商品は9点、5点に制作記録がある。次の新作候補は以下の4点（選定前に最新の公開・重複・原本画角を再照合）。
+青森の公開7商品中6商品に着手。未使用候補は福士工房「津軽塗ピック型ネックレス(赤)」（`fukushi-tsugaru-red-pick-necklace`、[商品ページ](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fukushi-tsugaru-red-pick-necklace/)、[女性原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp)）。候補であり、未選定。制作前に最新の公開・重複・原本画角を再照合する。
 
-- 幸愛硝子 Mint Veil｜若葉の薄衣 1/2（`yukieglass-mint-veil-earrings`）
-- 幸愛硝子 Rouge Veil｜紅の薄衣 1/2（`yukieglass-rouge-veil-earrings`）
-- ニンカリ(ピアス) ニクリ（`toytoy-ninkari-nikuri-earrings`）
-- 唐草リング（RNG-15）（`grand-galleria-obihiro-arabesque-silver-ring-rng15`）
+- 北海道編は全9商品に着手。生成済み・検品残あり6件、要修正3件： [第5話 Moreu](episodes/hokkaido-kotan-ya-akan-ainu-moreu-necklace.md)（反響、v2-ready）、[第6話 唐草リング](episodes/hokkaido-grand-galleria-obihiro-arabesque-silver-ring-rng15.md)（不自然な話し方、v2-ready）、[第9話 Rouge Veil](episodes/hokkaido-yukieglass-rouge-veil-earrings.md)（語尾の繰り返し、v4-ready、セリフを「今日、すごく楽しかった。」へ全面変更）。改善結果は未確認。
+- 神奈川・京都・東京・千葉・大阪は既存制作記録を重複防止に使用。東京5件、千葉2件、大阪1件、神奈川総集編1件も要修正。京都候補表の過去の見切れ記録も参照。
+- Geminiで20秒になった青森第3話は原因未確定。今後は新規チャット・原本1枚・独立した1クリップ、延長／連結なし。Flow・Geminiとも自然な一言を5秒以内に一度だけ。その後は無言。
 
-- 大阪編は掲載7点の生成記録あり。第1話はルリ色ピアスの縁の変化で要修正、第2〜7話は全編・音声などの検品待ち。TikTok・Instagram紹介文は下書き済み。公開照合は別作業。
-- 千葉編は7話。第4・7話は要修正、第5話は再生成で冒頭改善。
-- 東京編は10話。第1・3・6〜8話は要修正。
-- 京都編は7商品を重複防止対象にする。第6話の青い組紐の見切れは過去の要修正記録。旧プロフィールで第1〜4話を照合済み。詳細は[京都編](#4-京都府シリーズ)と各話の記録を参照。
-- 神奈川総集編は冒頭のブレスレットの見切れと両手首への重複で要修正。[総集編](episodes/kanagawa-compilation.md)
+制作台帳の状態集計：53件（unknown 1件、published 6件、generated_unreviewed 30件、prompt_ready 4件、revision_needed 12件）。制作記録数とSNS投稿数は別。要修正は `episodes[].status === "revision_needed"` で抽出する。
 
-制作台帳の状態集計：43件（unknown 1件、published 6件、generated_unreviewed 23件、prompt_ready 3件、revision_needed 10件）。これは台帳上のレコード数で、過去SNSの投稿数とは異なる。要修正は `episodes[].status === "revision_needed"` を抽出する。別途京都候補表にある過去の要修正も見落とさない。
-
-公開照合：旧TikTokプロフィールで14投稿・11商品を照合（表示投稿数15、2026-11-24記録）。現行 [@ayanosesora](https://www.tiktok.com/@ayanosesora) の個別投稿URL照合は未確認。Instagram [@soracraftdiary](https://www.instagram.com/soracraftdiary/) の下書きは台帳上36件、TikTokの `captionDraft` は33件。下書きを投稿済みとみなさない。
+SNS紹介文：TikTok 43件、Instagram 46件。旧TikTokプロフィールの14投稿・11商品の照合記録あり（11月時点）。現行 [@ayanosesora](https://www.tiktok.com/@ayanosesora) の個別投稿URL照合は未確認。Instagram [@soracraftdiary](https://www.instagram.com/soracraftdiary/) の確認済みリールURLは公開台帳に0件。下書きは投稿済みではない。商品詳細のSNSリンクは確認済みの個別投稿URLのみを使用する（末尾の運用ルール参照）。
 
 ### 今後の全動画に共通する基準
 
@@ -64,19 +58,19 @@
 
 - **ブランド名**：SORA｜旅先で待ち合わせ
 - **作品世界**：各都道府県を旅して、サイトのアクセサリーを着けた日本人の成人女性と一人称のデートをするような雰囲気。視聴者は恋人目線。1本約10秒、女性から自然な日本語で問いかけ、親しみやすい微笑みと商品を見せる。女性は商品ごとにサイト掲載の異なる設定であり、単一主人公の使い回しではない。
-- 神奈川・京都・東京・千葉・大阪を経て北海道編を制作。制作地域と進行中の回は最新の[制作台帳](production-status.json)の `seriesFocus` と `currentEpisodeId` で確認する。
+- 神奈川・京都・東京・千葉・大阪・北海道を経て青森編を制作。制作地域と進行中の回は最新の[制作台帳](production-status.json)の `seriesFocus` と `currentEpisodeId` で確認する。
 - **事業**：国内・海外向け日本工芸アクセサリーの紹介メディア。最終的にアフィリエイト収益化を目指す。現時点のサイトは紹介中心で、実アフィリエイト提携は未申請、通常リンク。存在しない商品/契約/承認/アクセス実績を捏造しない。
 - サイトの公開版と商品数は[公開記録](../deployment-results.json)で確認する。
 - **出典ポリシー**：作成済みサイトに掲載されている商品・女性画像から動画を作る。サイト外の商品や架空のモデルを「サイト掲載済み」と言わない。商品情報は src/data/catalog.json と src/data/translations/ja.json、画像対応は src/data/editorial-images.json。
 
 ## 2. 新動画の標準ワークフロー（重要な最新ユーザー指示）
 
-1. ユーザーが「次の動画」「次の女性」と言ったら、最新の [商品台帳](../../src/data/catalog.json) と [女性画像台帳](../../src/data/editorial-images.json) を照合して**未使用商品を1件選ぶ**。ユーザーがFlowで生成するため、着用原本・商品ページ・元画像の直接URL・コピペ用の指示文を1本分提示する。公開サイトの変更はサイト制作の依頼を受けたときに行う。
+1. ユーザーが「次の動画」「次の女性」と言ったら、最新の [商品台帳](../../src/data/catalog.json) と [女性画像台帳](../../src/data/editorial-images.json) を照合して**未使用商品を1件選ぶ**。ユーザーがクレジット状況に応じFlowまたはGeminiで生成するため、着用原本・商品ページ・元画像の直接URL・同一エピソードのFlow版とGemini版のコピペ用指示文を別々に両方提示する。使用ツールを事前に聞かない。公開サイトの変更はサイト制作の依頼を受けたときに行う。
 2. **新しい開始画像は作らない。** サイトの女性画像（public/images 配下の元WebP）を**そのまま画面に表示**し、画像の直接URLとサイト商品ページURLを渡す。画像編集、若返り、服の色変更、Canva、縦9:16の追加クロップはユーザーが明示的に依頼した場合のみ。過去には画像を再生成すると別人化、ブラウスの色やブレスレットの数が変わった。ユーザーはこの試行錯誤を繰り返したくない。
 3. **重複チェックを先に行う。** TikTok投稿照合台帳、制作台帳、過去エピソードを読み、**商品IDと女性元画像の assetId/path を両方確認**する。制作済み/投稿済み/投稿疑い/予約済みのいずれかと重なれば、ユーザーの再制作指示がない限り候補から外す。顔が同じに見える別ファイルも手で見比べる。
-4. [今後の全動画に共通する基準](#今後の全動画に共通する基準)を適用する。Google Flowは縦9:16、10秒を選べる場合は10秒。1ショットの一人称デート視点で手の動きを抑え、装身具の左右と数を保つ。
+4. [今後の全動画に共通する基準](#今後の全動画に共通する基準)を適用する。Flow・Geminiとも縦9:16、10秒を選べる場合は10秒。1ショットの一人称デート視点で手の動きを抑え、装身具の左右と数を保つ。
 5. **音声**：若い成人日本人女性の自然な標準日本語、短文で正しい抑揚。誤読しやすい外来語は避け、ひらがな中心のセリフ1行。過去の「ブレスレット」が「ブレスレ」になる問題があった。読みの英訳/ローマ字を大量に同じ生成プロンプトへ書かない。近接マイク収録風の無残響の音声を標準とし、エコー・二重音声・環境音を生成しない。改善しない場合は映像無音＋後付け日本語音声（別途口パク要調整）。
-6. **Flow生成時に字幕・ロゴ・BGMを入れない**。字幕、説明文、音楽、URL誘導は後編集。完成動画が来たらその実ファイルを確認し、商品・女性との一致、装身具の重複、音声を可能な範囲で検査する。
+6. **Flow・Gemini生成時に字幕・ロゴ・BGMを入れない**。字幕、説明文、音楽、URL誘導は後編集。完成動画が来たらその実ファイルを確認し、商品・女性との一致、装身具の重複、音声を可能な範囲で検査する。
 7. TikTokは添付を該当話の原本と照合し、セリフや場面から始まる日英の本文に、地域・商品・視聴者への質問・AI生成注記・5個前後のタグを入れる。Instagramは[共通テンプレート](instagram-caption-template.md)に沿い、各話の「Instagramリール紹介文」に全文、制作台帳の `instagramCaption` に下書きと公開URLの確認状況を記録する。
 8. 作業後は同じチャットのうちにGitHubの[制作台帳](production-status.json)と各話の制作記録を更新する。生成済み、全編確認前、要修正、公開照合済みを区別する。投稿を確認した場合は実投稿URLと商品・動画の対応を[TikTok公開台帳](tiktok-publication-registry.json)へ記録する。
 
@@ -138,15 +132,15 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/NEW_CHA
 
 そこから最新mainのAGENTS.md、動画SDD、Flow共通テンプレート、制作台帳、TikTok公開台帳、京都編候補表を確認してください。currentEpisodeId・nextActionで再開地点を、episodePath・currentPromptVersionで各話の現行指示文を確認してください。まず、現在の回・要修正の回・投稿照合の状況・次回候補の有無を短く教えてください。
 
-「次の動画作ろう」と言ったら、catalog.json・editorial-images.jsonと制作台帳・公開台帳・候補表で、商品ID、女性画像ID、画像パスを照合してください。過去に差し替えた画像も照合し、未使用商品を1件選びます。原本の縦9:16相当の中央を見て、人物が寄っていれば人物側に移した画角も確認してください。着用原本をそのままチャットに表示し、商品ページ・元画像の直接URL・コピペ用のFlow指示文を出してください。生成は私がFlowで行います。
+「次の動画作ろう」と言ったら、catalog.json・editorial-images.jsonと制作台帳・公開台帳・候補表で、商品ID、女性画像ID、画像パスを照合してください。過去に差し替えた画像も照合し、未使用商品を1件選びます。原本の縦9:16相当の中央を見て、人物が寄っていれば人物側に移した画角も確認してください。着用原本をそのままチャットに表示し、商品ページ・元画像の直接URL・コピペ用のFlow版とGemini版の指示文を別々に両方出してください。クレジット状況に応じて私がどちらかで生成します。生成ツールを事前に聞かないでください。
 
-Flowは縦9:16で、選べる場合は10秒。一人称デート視点の固定構図と、短い自然な日本語を一言。実際の縦開始プレビューで両目・口元・装身具全体が余白付きで収まればFrames、見切れやプレビュー未確認なら同じ原本1枚をIngredientsに使ってください。0秒から必要な余白を取り、手元が主役なら着用側の指先まで収めます。顔・髪・服と装身具の形・位置・見える数を保ち、柔らかな光と自然な微笑みで可愛らしく上品に見せてください。肌のキメを保ち、頬・口元・あごにほくろや単独の濃い点が出ないようにします。音声は自然な日本語の短いセリフ1回。近接マイク収録風のクリアな声とし、エコー・反響・残響・二重音声・環境音を禁止してください。室内設定は映像のみで、音響には反映しません。字幕とBGMは後編集です。
+Flowは縦9:16で、選べる場合は10秒。一人称デート視点の固定構図と、短い自然な日本語を一言。実際の縦開始プレビューで両目・口元・装身具全体が余白付きで収まればFrames、見切れやプレビュー未確認なら同じ原本1枚をIngredientsに使ってください。0秒から必要な余白を取り、手元が主役なら着用側の指先まで収めます。顔・髪・服と装身具の形・位置・見える数を保ち、柔らかな光と自然な微笑みで可愛らしく上品に見せてください。肌のキメを保ち、頬・口元・あごにほくろや単独の濃い点が出ないようにします。音声は自然な日本語の短いセリフ1回。近接マイク収録風のクリアな声とし、エコー・反響・残響・二重音声・環境音を禁止してください。室内設定は映像のみで、音響には反映しません。字幕とBGMは後編集です。Geminiは新規チャットに原本1枚のみ添付し、縦9:16・新規の独立した10秒動画1本（選択可能な場合）、延長・連結なしを指定してください。両版の同じセリフは自然な速度で5秒以内に一度だけ、残りは無言とします。
 
 生成後は0秒・0.5秒・1秒、発話中、後半を原本と見比べて、見切れ・肌・装身具と、音声の反響・発音・追加セリフ・口の動きを確認してください。見切れ、ほくろや濃い点、装身具の形・位置・数の変化、声の反響があれば要修正として記録します。「TikTok紹介文作って」には、添付動画を該当話に照合し、セリフか場面から始まる日英の本文、地域・商品、質問、AI生成注記、5個前後のタグをコピペ用にまとめてください。
 
 「インスタ紹介文作って」と言われたら、添付動画の装いと商品を該当episodeに照合し、英語「Meet me in …」と日本語「…で待ち合わせ。」、AI生成の注記、タグ5個を1つのコピー用ブロックにまとめます。紹介文は該当episodeの「Instagramリール紹介文」節に、下書きの管理は制作台帳のinstagramCaptionに残します。Instagram投稿の確認には、実投稿URLと動画・商品の照合が必要です。
 
-作業結果はGitHubの該当話と制作台帳に保存します。実ファイルを開けない場合は映像・音声を未確認とし、実投稿URLと商品・動画を照合できた場合に公開確認済みとしてください。
+作業結果はGitHubの該当話と制作台帳に保存してください。添付が現在回と異なる場合も実際の該当話を更新し、現在回とnextActionを不用意に巻き戻さないでください。音声を聴取できない場合は音声内容・反響・発音・口パクを未確認とし、予定セリフを実際の文字起こしと混同しないでください。実ファイルを開けない場合は映像・音声を未確認とし、実投稿URLと商品・動画を照合できた場合にのみ公開確認済みとしてください。
 ~~~
 
 ## 7. 引継ぎの完成判定
@@ -157,3 +151,11 @@ Flowは縦9:16で、選べる場合は10秒。一人称デート視点の固定�
 - サイト原本の9:16の収まりを提案前に確認し、生成後の見切れ・肌・音声反響の採用基準を適用できること
 
 過去の添付動画が新しいチャットから開けない場合は、必要な動画を再添付して検品する。制作記録をもとに、確認済みの範囲と未確認事項を引き継ぐ。
+
+## 8. Flow・Gemini並列運用（2026-12-07）
+
+生成ツールの事前指定は不要。「次の動画を作ろう」では同じ商品・女性原本・セリフ・演出で、Flow版とGemini版の英語指示文を独立したコピペ用ブロックで毎回両方提示する。クレジット状況に応じてユーザーが選ぶ。両方とも縦9:16、選択可能なら10秒、固定カメラ、自然な日本語の一言を5秒以内に一度だけ、その後は無言。Flowは開始プレビューに応じたIngredients/Frames、Geminiは新規チャットで原本1枚のみ、新規の独立した1クリップ（延長・連結なし）。両方の指示文を該当episodeに保存し、生成ツール・モデル・設定は確認できた場合のみ記録する。未申告でも検品・紹介文作成を進め、ツールは未確認とする。
+
+## 商品詳細のAI着用動画リンク（2026-12-07）
+
+公開照合台帳の `knownPostLinks`（TikTok）と `instagramPostLinks`（Instagram）を商品詳細がビルド時に参照する。新規投稿は実際に個別投稿を確認してから、url、availability（listed_on_public_profile）、productId、imageAssetId、siteImagePath、observedOn、source、evidence を記録する。TikTokは旧/現行の登録プロフィールの個別動画URLのみ、Instagramは確認済みの公式運用アカウントの個別リールURL（https://www.instagram.com/reel/短縮コード/）のみ。商品・画像が一致しない場合、下書き、非公開、削除、未確認の投稿は表示しない（削除等が判明したらavailabilityを更新する）。画像と動画の対応は修正前の画像を台帳で追跡できる場合も許可する。紹介文を作成しただけでは投稿済みと扱わない。Instagramの確認済みURLは制作台帳のinstagramCaptionにも記録する。既存のTikTok14件は11月の照合記録であり、12月7日時点の再生可否は未再確認。
