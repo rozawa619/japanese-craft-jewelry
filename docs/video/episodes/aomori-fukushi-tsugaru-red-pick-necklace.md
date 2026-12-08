@@ -9,7 +9,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp
 - 指示文：v1-ready（Flow Ingredients / Gemini 新規チャット）
 - セリフ：「どんな本が好きなの？」（生成用：どんなほんがすきなの？、想定2〜3秒、実際の音声未確認）
-- 状態：generated_unreviewed。動画生成済み・8時点の映像サンプル確認済み、音声・全編検品残あり。Instagram紹介文下書き済み、SNS公開未確認。
+- 状態：revision_needed。動画生成済み・映像サンプル確認済み。別の検品で頬の小さな点が確認されたため要修正を維持。Instagram紹介文下書き済み、音声・SNS公開未確認。
 
 ## 縦画角・重複確認
 
@@ -86,6 +86,10 @@ AIで描いた旅のワンシーン｜AI-generated video
 #SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseCraft
 ```
 
+## 追加の検品記録との照合
+
+同日の別検品では1秒の頬に小さな点が残ると記録されている。制作台帳の要修正判定を維持し、音声・公開は未確認とする。TikTok下書き作成済みとの制作台帳記録も維持する。
+
 ## 次の作業
 
-Listen to actual episode 7 audio and verify natural single Japanese line, no repeats/reverb, speech completion within five seconds, lip sync and full continuity. Instagram caption drafted; TikTok caption and public URLs remain unconfirmed. All seven currently published Aomori products now have generated video evidence or earlier production records; preserve prior revision statuses and recheck latest catalog for next region when requested.
+Review or regenerate episode 7 with exact v39 original, retaining wide framing, original hair/outfit and single red pick pendant. Check the small visible cheek spots against the clean-skin criterion, exact lacquer pattern, complete visual continuity, actual dialogue, pace, pronunciation, repeats, reverb and lip sync. TikTok caption drafted, publication unverified; preserve prior episodes. All seven published Aomori products now have production records. Instagram紹介文も下書き済み。
