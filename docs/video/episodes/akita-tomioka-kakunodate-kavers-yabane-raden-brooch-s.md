@@ -9,7 +9,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tomioka-kakunodate-kavers-yabane-raden-brooch-s-v47.webp
 - 指示文：v2-ready（Flow / Gemini、商品意匠最優先）
 - セリフ：「もう少し、一緒にいない？」（生成用：もうすこし、いっしょにいない？、想定約3秒、実音声未確認）
-- 状態：revision_needed。v1添付動画は意匠不一致で不採用。v2生成・公開未確認。
+- 状態：generated_unreviewed。初回・再添付は意匠不一致で不採用。最新Flow動画は改善候補、細部・音声・公開未確認。
 
 ## 縦画角・重複確認
 
@@ -106,3 +106,15 @@ Regenerate with the unchanged original still using v2. Flow Frames only if actua
 ## 次の作業（再発時）
 
 Do not spend further generation credits merely repeating the same prompt. Consider Flow Frames from original only if actual vertical preview contains full face/brooch with margins; exact product still not guaranteed. Preferred strict-fidelity alternative is user-approved non-generative compositing of the exact original brooch pixels onto a suitable fixed-camera take, with tracked placement/scale/rotation and visual checks, or an original-preserving portrait layout if appropriate. Do not edit source or perform compositing without explicit request. Inspect design at 0, 0.5, 1 s, speech, later and final samples; no publication recommendation unless exact design is preserved. Preserve other statuses.
+
+## Flow生成の改善候補（2026-12-09 JST）
+
+2026-12-09 JST: User confirmed latest supplied 389925328_1796769069329315.mp4 was generated in Flow; user contrasts it with Gemini and asks about selecting Neon instead of Auto. ffprobe: 10.000 s, 512x910, 30 fps, audio track present. Sampled 0, 0.5, 1, 2.5, 4, 5.5, 7.5, 9.97 s; original-like single round reddish-brown brooch with elongated diagonal blue-green arrow-fletching inlays remains visible on screen-right lapel, substantially closer to original than both rejected takes; hair, outfit and framing also closer. Both eyes, mouth and complete brooch fit in sampled frames (natural blinking). Fine inlay details and pixel-exact identity cannot be certified at video resolution; full continuity, actual dialogue, audio pronunciation/repetition/echo and lip sync not auditioned. Flow model, mode, prompt version and actual publication unconfirmed. Latest take is a promising candidate, not fully verified; previous rejected takes remain in history. Status generated_unreviewed.
+
+## Gemini Auto / Neon と動画モデルの区別（2026-12-09 JST）
+
+Google official Gemini model help https://support.google.com/gemini/answer/18648722 describes Gemini 4 Neon as a reasoning/chat model; video generation help https://support.google.com/gemini/answer/16126339 identifies Gemini Omni as the video generator (current indexed version Omni 1.2 Flash). No official evidence that selecting Neon improves video reference fidelity or changes video backend. Flow model help https://support.google.com/flow/answer/16352836 distinguishes video generation models and modes; official current options include Omni Flash 1.2 and Veo 3.1 Lite (4/6/8s). Treat actual Flow generation settings as unknown until user confirms. Recommended Flow-first for complex product motifs on evidence of this episode; Gemini Neon vs Auto can be a controlled experiment with identical original, prompt, duration and ratio, not a guaranteed fix.
+
+## 次の作業（最新）
+
+Retain latest Flow take as candidate; no need to regenerate merely to test Gemini. Review fine motif continuity at full available resolution and actual Japanese audio/lip sync before final acceptance; prepare captions on request, reconcile SNS URLs only with evidence. Record successful Flow model and Frames/Ingredients setting if user provides them. For future complex designs prefer the successful Flow configuration; optional controlled Neon vs Auto Gemini test, no unverified claims about backend. Preserve prior statuses.
