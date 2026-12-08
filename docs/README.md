@@ -9,9 +9,9 @@
 | 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
-| 直近の公開検証 | [県別の商品追加と既存リンク](../specs/055-eight-prefecture-expansion/validation.md) |
+| 直近の公開検証 | [県別の商品追加と既存リンク](../specs/056-nine-prefecture-expansion/validation.md) |
 | 直近の地図更新 | [仕様048](../specs/048-prefecture-region-maps/spec.md)・[境界データと出典](../docs/research/prefecture-map-boundaries-2026-12-03.md)・[公開検証](../specs/048-prefecture-region-maps/validation.md) |
-| 直近の商品追加と一次情報 | [仕様055](../specs/055-eight-prefecture-expansion/spec.md)・[商品別の確認](research/eight-prefecture-expansion-2026-12-08.md)・[既存16リンクの再確認](research/external-recheck-16-2026-12-08.md) |
+| 直近の商品追加と一次情報 | [仕様056](../specs/056-nine-prefecture-expansion/spec.md)・[商品別の確認](research/nine-prefecture-expansion-2026-12-08.md)・[既存10リンクの再確認](research/external-recheck-10-2026-12-08.md) |
 | 起動/build/env/公開/復旧/ZIP | [setup](setup.md) |
 | 編集箇所と更新単位 | [editing-guide](editing-guide.md)・[src/data](../src/data/README.md) |
 | 構造・データの流れ | [architecture](architecture.md)・[src](../src/README.md) |
@@ -21,7 +21,7 @@
 
 ## 人物画像の方針
 
-新規33枚の着用画像は架空の成人日本人女性の設定です。 [着用画像の生成記録](image-generation-styling-v55.json) · [単体画像の生成記録](image-generation-solo-v55.json) · [原本](handoff-assets.md#商品追加055の採用原本)
+新規28枚の着用画像は架空の成人日本人女性の設定です。 [着用画像の生成記録](image-generation-styling-v56.json) · [単体画像の生成記録](image-generation-solo-v56.json) · [原本](handoff-assets.md#商品追加056の採用原本)
 
 仕様023では25〜33歳の設定で22枚を差し替えました。 [画像ガイド](japanese-model-styling-v21.md) · [生成記録](image-generation-japanese-v23.json)
 
@@ -35,7 +35,7 @@
 
 ## 検証と未完了条件
 
-- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)と[最新の公開検証](../specs/055-eight-prefecture-expansion/validation.md)で確認できます。
+- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)と[最新の公開検証](../specs/056-nine-prefecture-expansion/validation.md)で確認できます。
 - サイト保守と運営の残条件：[残タスク](remaining-task-audit-v17.md)・[申請前](pre-application-checklist.md)・[提携準備](affiliate-readiness.md)・[提携設定](affiliate-operations.md)。
 - 法務/hosting：[法務再確認](legal-review-v17.md)・[商用ホスト移行準備](commercial-host-migration-v17.md)。実契約/本人情報/アカウント設定は未確認のまま完了にしません。
 

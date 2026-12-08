@@ -1,21 +1,21 @@
 {
-  "version": "0.39.0",
-  "specification": "055-eight-prefecture-expansion",
+  "version": "0.40.0",
+  "specification": "056-nine-prefecture-expansion",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-08T07:32:55.223Z",
-  "applicationCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
+  "recordedAt": "2026-12-08T08:20:11.126Z",
+  "applicationCommit": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
   "actions": {
-    "id": 48010969629,
-    "headSha": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
+    "id": 48018166264,
+    "headSha": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010969629",
-    "deploymentCompletedAt": "2026-12-08T07:29:54Z",
-    "observedAt": "2026-12-08T07:32:55.223Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48018166264",
+    "deploymentCompletedAt": "2026-12-08T08:18:45Z",
+    "observedAt": "2026-12-08T08:20:11.126Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/f69e8abd2f798a4d346bedac828953b6b82ab64a/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/794b10fe4dededf54ee95ade45ff5987e6681748/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -537,28 +537,28 @@
     "akitaNewV38": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/akita/"
   },
   "content": {
-    "publishedProducts": 447,
-    "catalogProducts": 456,
+    "publishedProducts": 475,
+    "catalogProducts": 484,
     "draftProducts": 9,
     "regions": 47,
-    "activeCrafts": 178,
-    "catalogCrafts": 181,
-    "sources": 1919,
-    "stores": 153,
-    "productsWithStores": 369,
-    "onlineEvidence": 437,
+    "activeCrafts": 189,
+    "catalogCrafts": 192,
+    "sources": 2023,
+    "stores": 167,
+    "productsWithStores": 397,
+    "onlineEvidence": 465,
     "retailCatalogEvidence": 9,
-    "publicImages": 892,
-    "stylingImages": 445,
-    "soloImages": 447,
-    "newProducts": 33,
+    "publicImages": 948,
+    "stylingImages": 473,
+    "soloImages": 475,
+    "newProducts": 28,
     "newRegions": 0,
-    "newImageFiles": 66,
+    "newImageFiles": 56,
     "existingImageBytesRetained": 674,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
-    "productsWithVerifiedListingSelections": 391,
+    "productsWithVerifiedListingSelections": 419,
     "productsInVideoShowcase": 11,
     "matchedPublicVideoPosts": 14,
     "videoShowcaseByPrefecture": {
@@ -575,12 +575,12 @@
       {
         "rank": 2,
         "prefectureId": "osaka",
-        "count": 9
+        "count": 10
       },
       {
         "rank": 3,
         "prefectureId": "chiba",
-        "count": 9
+        "count": 10
       },
       {
         "rank": 4,
@@ -590,7 +590,7 @@
       {
         "rank": 5,
         "prefectureId": "fukuoka",
-        "count": 9
+        "count": 10
       },
       {
         "rank": 6,
@@ -600,7 +600,7 @@
       {
         "rank": 7,
         "prefectureId": "nara",
-        "count": 9
+        "count": 10
       },
       {
         "rank": 8,
@@ -615,55 +615,59 @@
       {
         "rank": 10,
         "prefectureId": "aichi",
-        "count": 9
+        "count": 10
       }
     ],
     "singleItemPrefectures": 0,
     "twoItemPrefectures": 0,
-    "minimumProductsPerPrefecture": 9,
+    "minimumProductsPerPrefecture": 10,
     "newProductTypes": {
-      "ring": 10,
-      "necklace": 14,
-      "pierced-earrings": 3,
-      "brooch": 2,
-      "bracelet": 4
+      "necklace": 20,
+      "pierced-earrings": 2,
+      "ring": 4,
+      "bracelet": 1,
+      "clip-on-earrings": 1
     },
-    "newProductsWithStores": 30,
+    "newProductsWithStores": 28,
     "tokyoPublishedProducts": 11,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
     "archivedVideoOriginals": 3,
     "reservationInquiryEvidence": 1,
     "retiredProductImages": 2,
-    "osakaPublishedProducts": 9,
-    "chibaPublishedProducts": 9,
-    "shimanePublishedProducts": 9,
+    "osakaPublishedProducts": 10,
+    "chibaPublishedProducts": 10,
+    "shimanePublishedProducts": 10,
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
     "expandedPrefectures": [
-      "saitama",
-      "toyama",
-      "yamagata",
-      "niigata",
-      "shizuoka",
-      "nagano",
-      "shiga",
-      "chiba",
-      "osaka",
-      "aichi",
-      "nara",
-      "yamanashi",
-      "gifu",
-      "mie",
-      "kumamoto",
-      "kagawa",
-      "okayama",
-      "wakayama",
-      "tokushima",
+      "saga",
+      "oita",
+      "kagoshima",
+      "miyazaki",
+      "fukuoka",
+      "ehime",
       "kochi",
-      "yamaguchi",
+      "aomori",
+      "yamagata",
+      "miyagi",
+      "ibaraki",
+      "tochigi",
+      "akita",
+      "gunma",
+      "nagano",
+      "aichi",
+      "shizuoka",
+      "osaka",
+      "chiba",
+      "fukui",
+      "nara",
+      "kagawa",
       "hyogo",
-      "tottori",
+      "yamaguchi",
+      "tokushima",
+      "wakayama",
+      "okayama",
       "shimane"
     ],
     "fourItemPrefectures": 0,
@@ -674,91 +678,92 @@
     "publishedProductsByPrefecture": {
       "kanagawa": 10,
       "tokyo": 11,
-      "saga": 9,
+      "saga": 10,
       "ishikawa": 10,
       "kyoto": 10,
-      "aichi": 9,
-      "chiba": 9,
-      "osaka": 9,
-      "nara": 9,
-      "fukuoka": 9,
+      "aichi": 10,
+      "chiba": 10,
+      "osaka": 10,
+      "nara": 10,
+      "fukuoka": 10,
       "yamanashi": 10,
       "hokkaido": 10,
       "toyama": 10,
       "mie": 10,
-      "akita": 9,
-      "fukui": 9,
+      "akita": 10,
+      "fukui": 10,
       "gifu": 10,
       "hiroshima": 10,
-      "kagoshima": 9,
-      "tokushima": 9,
+      "kagoshima": 10,
+      "tokushima": 10,
       "tottori": 10,
       "okinawa": 10,
       "kumamoto": 10,
-      "shimane": 9,
-      "aomori": 9,
+      "shimane": 10,
+      "aomori": 10,
       "iwate": 10,
-      "yamagata": 9,
-      "oita": 9,
-      "miyagi": 9,
+      "yamagata": 10,
+      "oita": 10,
+      "miyagi": 10,
       "fukushima": 10,
-      "ibaraki": 9,
-      "tochigi": 9,
-      "gunma": 9,
+      "ibaraki": 10,
+      "tochigi": 10,
+      "gunma": 10,
       "saitama": 10,
       "niigata": 10,
-      "nagano": 9,
-      "shizuoka": 9,
+      "nagano": 10,
+      "shizuoka": 10,
       "shiga": 10,
-      "hyogo": 9,
-      "wakayama": 9,
-      "okayama": 9,
-      "yamaguchi": 9,
-      "kagawa": 9,
-      "ehime": 9,
-      "kochi": 9,
+      "hyogo": 10,
+      "wakayama": 10,
+      "okayama": 10,
+      "yamaguchi": 10,
+      "kagawa": 10,
+      "ehime": 10,
+      "kochi": 10,
       "nagasaki": 10,
-      "miyazaki": 9
+      "miyazaki": 10
     },
     "prefecturesWithAtLeastEight": 47,
-    "prefecturesWithAtLeastTen": 19,
-    "priorityPrefectures": 24,
-    "priorityPrefecturesWithResearch": 24,
+    "prefecturesWithAtLeastTen": 47,
+    "priorityPrefectures": 28,
+    "priorityPrefecturesWithResearch": 28,
     "prefecturesAtEight": 0,
-    "prefecturesWithAtLeastNine": 47
+    "prefecturesWithAtLeastNine": 47,
+    "prefecturesAtNine": 0
   },
-  "outputManifest": "docs/verified-national-v39-build-manifest.json",
-  "verification": "specs/055-eight-prefecture-expansion/validation.md",
+  "outputManifest": "docs/verified-national-v40-build-manifest.json",
+  "verification": "specs/056-nine-prefecture-expansion/validation.md",
   "verificationSummary": {
     "unitTests": 168,
-    "generatedFiles": 2634,
-    "generatedHtml": 1724,
-    "canonicalUrls": 1708,
-    "matchedPublicResponses": 2634,
-    "preservedPriorWebpFiles": 829,
-    "localNewProductJourneys": 66,
-    "publicNewProductJourneys": 66,
+    "generatedFiles": 2770,
+    "generatedHtml": 1804,
+    "canonicalUrls": 1788,
+    "recheckedLinkPages": 20,
+    "matchedPublicResponses": 2770,
+    "preservedPriorWebpFiles": 895,
+    "localNewProductJourneys": 56,
+    "publicNewProductJourneys": 56,
     "publicPaginationWebKitChecks": 16,
     "publicPrefecturePages": 94,
-    "realIPhoneSafari": "not_tested",
-    "recheckedLinkPages": 12
+    "realIPhoneSafari": "not_tested"
   },
   "outputManifestStatus": "all_generated_files_matched_live_responses",
-  "previousFullOutputManifest": "docs/verified-national-v38-build-manifest.json",
+  "previousFullOutputManifest": "docs/verified-national-v39-build-manifest.json",
   "buildArtifact": {
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16144134570/zip",
-    "bytes": 95069620,
-    "digest": "sha256:5984914cd23c83f3a912f3e1e7ca2f576bae049556ea5502203748d6707cc574",
-    "expiresAt": "2026-12-09T07:29:33Z",
-    "headSha": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
-    "id": 16144134570,
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16148318693/zip",
+    "bytes": 103015782,
+    "digest": "sha256:726faf49dc36a89fb195a3fe9b859440f4ff1f56b85aca73c73cf345b7cb91a0",
+    "expiresAt": "2026-12-09T08:18:25Z",
+    "headSha": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
+    "id": 16148318693,
     "name": "github-pages"
   },
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
     "areas": 271,
-    "empty": 152,
+    "empty": 149,
     "municipalities": 1741,
     "counts": [
       {
@@ -789,7 +794,7 @@
       {
         "id": "fukui",
         "areas": 4,
-        "empty": 3
+        "empty": 2
       },
       {
         "id": "fukuoka",
@@ -824,12 +829,12 @@
       {
         "id": "hyogo",
         "areas": 10,
-        "empty": 7
+        "empty": 6
       },
       {
         "id": "ibaraki",
         "areas": 5,
-        "empty": 3
+        "empty": 2
       },
       {
         "id": "ishikawa",
@@ -1023,67 +1028,66 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "previousRelease": {
-    "version": "0.38.0",
-    "applicationCommit": "556a8bb07a674fc2a8d6431e22f81b55a0f1a517",
+    "version": "0.39.0",
+    "applicationCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
     "actions": {
-      "id": 48003951628,
-      "headSha": "556a8bb07a674fc2a8d6431e22f81b55a0f1a517",
+      "id": 48010969629,
+      "headSha": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48003951628",
-      "deploymentCompletedAt": "2026-12-08T06:40:21Z",
-      "observedAt": "2026-12-08T06:41:41.159Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010969629",
+      "deploymentCompletedAt": "2026-12-08T07:29:54Z",
+      "observedAt": "2026-12-08T07:32:55.223Z"
     },
-    "outputManifest": "docs/verified-national-v38-build-manifest.json",
+    "outputManifest": "docs/verified-national-v39-build-manifest.json",
     "verificationSummary": {
       "unitTests": 168,
-      "generatedFiles": 2468,
-      "generatedHtml": 1624,
-      "canonicalUrls": 1608,
-      "matchedPublicResponses": 2468,
-      "preservedPriorWebpFiles": 783,
-      "localNewProductJourneys": 46,
-      "publicNewProductJourneys": 46,
+      "generatedFiles": 2634,
+      "generatedHtml": 1724,
+      "canonicalUrls": 1708,
+      "matchedPublicResponses": 2634,
+      "preservedPriorWebpFiles": 829,
+      "localNewProductJourneys": 66,
+      "publicNewProductJourneys": 66,
       "publicPaginationWebKitChecks": 16,
       "publicPrefecturePages": 94,
-      "heldDraftUrlChecks": 2,
-      "realIPhoneSafari": "not_tested"
+      "realIPhoneSafari": "not_tested",
+      "recheckedLinkPages": 12
     },
-    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/f69e8abd2f798a4d346bedac828953b6b82ab64a/docs/deployment-results.json"
+    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/794b10fe4dededf54ee95ade45ff5987e6681748/docs/deployment-results.json"
   },
   "contentBasis": "Current catalog, purchase evidence, visits, image registries and sources, with per-prefecture counts and candidate screening dated 2026-12-08.",
   "prVerification": {
-    "id": 48010463209,
-    "headSha": "155155ed3d452ec0182fc8c65946c536aa7a13df",
+    "id": 48017554755,
+    "headSha": "151ab837b979e495f7828118b8b1feb7f6135949",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010463209"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48017554755"
   },
   "liveVerification": {
-    "recordedAt": "2026-12-08T07:32:55.223Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010969629",
-    "applicationCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
-    "artifactId": 16144134570,
-    "outputManifest": "docs/verified-national-v39-build-manifest.json",
-    "generatedFiles": 2634,
-    "liveResponsesMatched": 2634,
-    "canonicalUrls": 1708,
-    "newlyPublishedMobileJourneyChecks": 66,
+    "recordedAt": "2026-12-08T08:20:11.126Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48018166264",
+    "applicationCommit": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
+    "artifactId": 16148318693,
+    "outputManifest": "docs/verified-national-v40-build-manifest.json",
+    "generatedFiles": 2770,
+    "liveResponsesMatched": 2770,
+    "canonicalUrls": 1788,
+    "newlyPublishedMobileJourneyChecks": 56,
     "prefecturePagesChecked": 94,
     "externalAudit": {
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010463144",
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48017554780",
       "conclusion": "success",
       "status": "completed",
-      "total": 606,
+      "total": 648,
       "summary": {
-        "reachable": 591,
+        "reachable": 632,
         "review_access_restricted": 12,
-        "review_temporary_server_error": 2,
-        "review_timeout": 1
+        "review_timeout": 4
       },
-      "publicationOfferUrls": 33,
-      "publicationOfferUrlsReachable": 33,
+      "publicationOfferUrls": 28,
+      "publicationOfferUrlsReachable": 28,
       "publicationShopUrls": 28,
-      "publicationShopUrlsReachable": 28,
+      "publicationShopUrlsReachable": 27,
       "existingUrlsRequiringReachabilityReview": [
         {
           "url": "https://www.beams.co.jp/item/beams_japan/accessory/56420298390/",
@@ -1122,13 +1126,13 @@
         },
         {
           "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430004",
-          "status": 503,
-          "classification": "review_temporary_server_error"
+          "status": null,
+          "classification": "review_timeout"
         },
         {
           "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430002",
-          "status": 503,
-          "classification": "review_temporary_server_error"
+          "status": null,
+          "classification": "review_timeout"
         },
         {
           "url": "https://notojofu.shop/items/66e434a96c5f9e05525665b4",
@@ -1159,26 +1163,31 @@
           "url": "https://www.beams.co.jp/shop/jk/",
           "status": 403,
           "classification": "review_access_restricted"
+        },
+        {
+          "url": "https://www.utsunomiya-sk.com/paseo/shop/detail/403",
+          "status": null,
+          "classification": "review_timeout"
         }
-      ]
+      ],
+      "followupProof": "docs/verified-national-v40-store-followup.json"
     }
   },
-  "preMergeVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010463209",
+  "preMergeVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48017554755",
   "externalReachability": {
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010463144",
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48017554780",
     "conclusion": "success",
     "status": "completed",
-    "total": 606,
+    "total": 648,
     "summary": {
-      "reachable": 591,
+      "reachable": 632,
       "review_access_restricted": 12,
-      "review_temporary_server_error": 2,
-      "review_timeout": 1
+      "review_timeout": 4
     },
-    "publicationOfferUrls": 33,
-    "publicationOfferUrlsReachable": 33,
+    "publicationOfferUrls": 28,
+    "publicationOfferUrlsReachable": 28,
     "publicationShopUrls": 28,
-    "publicationShopUrlsReachable": 28,
+    "publicationShopUrlsReachable": 27,
     "existingUrlsRequiringReachabilityReview": [
       {
         "url": "https://www.beams.co.jp/item/beams_japan/accessory/56420298390/",
@@ -1217,13 +1226,13 @@
       },
       {
         "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430004",
-        "status": 503,
-        "classification": "review_temporary_server_error"
+        "status": null,
+        "classification": "review_timeout"
       },
       {
         "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430002",
-        "status": 503,
-        "classification": "review_temporary_server_error"
+        "status": null,
+        "classification": "review_timeout"
       },
       {
         "url": "https://notojofu.shop/items/66e434a96c5f9e05525665b4",
@@ -1254,8 +1263,14 @@
         "url": "https://www.beams.co.jp/shop/jk/",
         "status": 403,
         "classification": "review_access_restricted"
+      },
+      {
+        "url": "https://www.utsunomiya-sk.com/paseo/shop/detail/403",
+        "status": null,
+        "classification": "review_timeout"
       }
-    ]
+    ],
+    "followupProof": "docs/verified-national-v40-store-followup.json"
   },
   "catalogHold": {
     "id": "yadome-akita-filigree-shizuku-earrings-pi-ys03",
@@ -1297,41 +1312,32 @@
       }
     ]
   },
-  "catalogExpansionMobile": "docs/verified-national-v39-mobile.json",
+  "catalogExpansionMobile": "docs/verified-national-v40-mobile.json",
   "originalsArchive": {
-    "record": "docs/verified-national-v39-originals.json",
+    "record": "docs/verified-national-v40-originals.json",
     "archives": [
       {
-        "id": "originals-0.39.0-part-1",
-        "url": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.39.0-part-1.zip",
-        "bytes": 116225417,
-        "sha256": "ba89f1c6c7bde4ddca2473796bbb7456ed34f89f928b50e44291b64bddb7e502"
+        "id": "originals-0.40.0-part-1",
+        "url": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.40.0-part-1.zip",
+        "bytes": 118670824,
+        "sha256": "fab2eda8a4211bbee7310134e70ddb13bfde914dd6b013858fe0fa486b43f0aa"
       },
       {
-        "id": "originals-0.39.0-part-2",
-        "url": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.39.0-part-2.zip",
-        "bytes": 48787849,
-        "sha256": "6ee5c76982d711c45213af187c95eefdb05895f11acc95ff164a34075383adf1"
+        "id": "originals-0.40.0-part-2",
+        "url": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.40.0-part-2.zip",
+        "bytes": 20375612,
+        "sha256": "97cb6b42a47f6ba3f14daa68efa7ad3897105aef1b1824ac87594f95d024d150"
       }
     ],
     "verifiedDownload": true
   },
   "externalLinkRecheck": {
-    "file": "docs/research/external-recheck-16-2026-12-08.json",
-    "order-reconfirmed": 4,
-    "store-reconfirmed": 2,
+    "file": "docs/research/external-recheck-10-2026-12-08.json",
+    "total": 10,
+    "reconfirmed": 0,
     "unresolved": 10,
-    "publicDisplayProof": "docs/verified-national-v39-link-recheck.json"
-  },
-  "handoffVerification": {
-    "status": "passed",
-    "runId": 48011767852,
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48011767852",
-    "sourceCommit": "e89b55137176cffdb2e20136d254b1687c0b47dc",
-    "applicationCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
-    "checkedAt": "2026-12-08T07:35:10.732Z",
-    "files": 2634,
-    "allSha256Match": true,
-    "proof": "docs/verified-national-v39-git-handoff.json"
+    "accessRestricted": 8,
+    "maintenance": 2,
+    "publicDisplayProof": "docs/verified-national-v40-link-recheck.json"
   }
 }
