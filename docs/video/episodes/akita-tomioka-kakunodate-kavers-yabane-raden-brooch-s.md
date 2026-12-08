@@ -7,9 +7,9 @@
 - 女性画像ID：`ai-styling-jp-tomioka-kakunodate-kavers-yabane-raden-brooch-s-v47`
 - 原本：`public/images/styling-jp-tomioka-kakunodate-kavers-yabane-raden-brooch-s-v47.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tomioka-kakunodate-kavers-yabane-raden-brooch-s-v47.webp
-- 指示文：v1-ready（Flow Ingredients / Gemini 新規チャット）
+- 指示文：v2-ready（Flow / Gemini、商品意匠最優先）
 - セリフ：「もう少し、一緒にいない？」（生成用：もうすこし、いっしょにいない？、想定約3秒、実音声未確認）
-- 状態：prompt_ready。生成・検品・紹介文・公開は未確認／未作成。
+- 状態：revision_needed。v1添付動画は意匠不一致で不採用。v2生成・公開未確認。
 
 ## 縦画角・重複確認
 
@@ -56,3 +56,45 @@ Output exactly one 10-second clip, one scene, one woman and one take. No 20-seco
 ## 次の作業
 
 Generate Akita episode 1 from exact original using either Flow Ingredients v1 or Gemini standalone v1. Check 0, 0.5 and 1 s, speech, later and final frames for entire head, both eyes, mouth, complete single brooch and unchanged feather inlay, skin, hairstyle/outfit, single natural Japanese line within five seconds, no repetition/reverb, lip sync and single-clip duration. Actual tool/model unknown until confirmed. Preserve prior statuses.
+
+## 添付動画確認・要修正（2026-12-09 JST）
+
+2026-12-09 JST: User questioned jewelry mismatch. Inspected actual uploaded authenticated_video_b2b3c40ee9e835b525b306db2ad46f04722cbe12b63a3a1c267d896acd459a6c.mp4; ffprobe duration 10.000s, 512x910, audio track present. Sampled 0, 0.5, 1, 2.5, 4, 5.5, 7.5, 9.97 s. Original has diagonal blue-green arrow-fletching inlays across circular reddish-brown cherry-bark face; video has a central blue/green eye-like motif and different red/orange surface pattern from opening through sampled end. Round shape and single lapel position broadly retained, but pattern and color mismatch are disqualifying. Hair has outward flips rather than original inward bob; face/outfit details also differ. Sampled framing shows both eyes, mouth, full brooch; hands not visible. Audio pronunciation, actual dialogue, reverb, repetition and lip sync not auditioned; full-frame continuity, generator/model and SNS publication unverified. Reject this take; revision_needed.
+
+## Flow指示文 v2（商品意匠固定）
+
+実開始プレビューが十分ならFrames、未確認／見切れ時はIngredients。原本1枚のみ。
+
+```text
+Use the attached original site image as the sole visual reference. Vertical 9:16, one continuous 10-second boyfriend-POV shot if supported.
+
+PRODUCT FIDELITY IS THE HIGHEST PRIORITY. Preserve the exact source brooch as an unchanged physical object on her screen-right lapel. Match its circular outline, reddish-brown cherry-bark ground and every original pale blue-green diagonal arrow-fletching inlay, including their exact number, spacing, direction, shape and placement. Do not redraw, reinterpret or simplify the pattern. No peacock-eye, circular eye motif or new decoration. Keep its original relative size, orientation and attachment point.
+
+Preserve the original woman's face, inward-curving short dark bob, wispy bangs, beige blazer, ivory top and original background. Keep her head and shoulders nearly still. Frame her entire head, both eyes, mouth and complete brooch with comfortable margins from frame zero. Fixed eye-level camera. Soft daylight, luminous natural skin texture without isolated dark spots. Only subtle facial motion and natural blinking.
+
+She says exactly once in natural everyday Japanese:
+もうすこし、いっしょにいない？
+
+Finish within five seconds with natural pitch and accurate lip sync. Then smile silently. Dry close-miked voice only, without echoes, reverberation, repeats, extra words, ambient sound or music. No cuts, zoom, extra jewelry, subtitles or logos.
+```
+
+## Gemini指示文 v2（商品意匠固定）
+
+新規チャット、原本1枚のみ。
+
+```text
+Create ONE new standalone 10-second vertical 9:16 video using only the attached original site still. One continuous fixed eye-level boyfriend-POV shot.
+
+PRODUCT FIDELITY IS THE HIGHEST PRIORITY. Preserve the exact source brooch as an unchanged physical object on her screen-right lapel. Match its circular outline, reddish-brown cherry-bark ground and every original pale blue-green diagonal arrow-fletching inlay, including their exact number, spacing, direction, shape and placement. Do not redraw, reinterpret or simplify the pattern. No peacock-eye, circular eye motif or new decoration. Keep its original relative size, orientation and attachment point.
+
+Preserve the original woman's face, inward-curving short dark bob, wispy bangs, beige blazer, ivory top and original background throughout. Keep her head and shoulders nearly still. From the first frame, show her entire head, both eyes, mouth and complete brooch with comfortable margins. Soft daylight, luminous natural skin texture without isolated dark spots. Only subtle facial motion and natural blinking.
+
+She says exactly once in natural everyday Japanese:
+もうすこし、いっしょにいない？
+
+Finish within five seconds with natural pitch and accurate lip sync. Then smile silently. Dry close-miked voice only, without echoes, reverberation, repeats, extra words, ambient sound or music. Output one 10-second clip only. No extension, concatenation, second scene, repeated segment, hairstyle or outfit changes, cuts, zoom, additional jewelry, subtitles or logos.
+```
+
+## 更新後の次の作業
+
+Regenerate with the unchanged original still using v2. Flow Frames only if actual 9:16 preview fits entire head, eyes, mouth and brooch with margins; otherwise Ingredients. Gemini fresh chat, one original still. Prioritize exact Yabane inlay geometry and source identity over aesthetics. Verify exact source design at opening, 0.5, 1 s, speech, later and final frames; reject any motif/color/shape/count/position drift. Check hair, skin, audio, lip sync and duration. No posting this take. If repeat drift, consider user-approved original-preserving portrait layout or non-generative motion/compositing; do not modify source without permission.
