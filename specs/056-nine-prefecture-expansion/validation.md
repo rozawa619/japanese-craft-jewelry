@@ -27,3 +27,7 @@ v0.40.0を2026-12-08 17:18 JSTに公開しました。 [配信結果](https://gi
 ## 原本と引継ぎ
 
 56枚の採用原本をGitHub Releaseに保存し、取得したZIPのSHA-256を照合しました。単体画像7枚は、原本を保存し、公開用の余白を整えた範囲を生成記録へ残しました。 [画像の引継ぎ](../../docs/handoff-assets.md#商品追加056の採用原本) · [引継ぎの入口](../../START_HERE.md)
+
+## GitHubからの再現検証
+
+新しいGitHub Actions環境でソースを取得し、依存関係をロックファイルから復元して再ビルドしました。全2,770ファイルのSHA-256が公開マニフェストと一致しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48018779068) · [再現結果](../../docs/verified-national-v40-git-handoff.json)

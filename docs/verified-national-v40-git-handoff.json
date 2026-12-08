@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "runId": 48018779068,
+  "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48018779068",
+  "sourceCommit": "ad9e02c6563990a34f5f8f84bdd14467da64b15d",
+  "applicationCommit": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
+  "checkedAt": "2026-12-08T08:22:21.787Z",
+  "files": 2770,
+  "allSha256Match": true,
+  "proof": "docs/verified-national-v40-git-handoff.json",
+  "preflight": {
+    "checkedAt": "2026-12-08T08:21:31.540Z",
+    "mode": "fresh-clone-preflight",
+    "node": "v24.23.0",
+    "sourceCommit": "ad9e02c6563990a34f5f8f84bdd14467da64b15d",
+    "productionApplication": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
+    "checks": [
+      {
+        "name": "Entry, current state and every required source are Git-contained",
+        "status": "passed",
+        "detail": {
+          "entry": "START_HERE.md",
+          "completedSiteSpecification": "023",
+          "pendingSiteBatch": false
+        }
+      },
+      {
+        "name": "All three proof copies preserve the exact published bytes",
+        "status": "passed",
+        "detail": {
+          "proofs": 3,
+          "release": "https://github.com/rozawa619/japanese-craft-jewelry/releases/tag/ai-handoff-2026-11-17"
+        }
+      },
+      {
+        "name": "Fresh clone has no private environment or dependency/original folders",
+        "status": "passed",
+        "detail": {
+          "presence": {
+            "node_modules": false,
+            "dist": false,
+            ".astro": false,
+            ".env": false,
+            ".env.local": false,
+            ".env.production": false,
+            ".env.production.local": false,
+            "artifacts/runtime": false,
+            "generated-originals": false
+          },
+          "siblingDelivery": false
+        }
+      }
+    ],
+    "failures": [],
+    "status": "passed",
+    "summary": {
+      "checks": 3,
+      "passed": 3,
+      "failed": 0
+    }
+  },
+  "staticChecks": {
+    "typeFiles": 180,
+    "unitTests": 168,
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "result": {
+    "checkedAt": "2026-12-08T08:22:21.787Z",
+    "mode": "built-output-and-handoff",
+    "node": "v24.23.0",
+    "sourceCommit": "ad9e02c6563990a34f5f8f84bdd14467da64b15d",
+    "productionApplication": "b314e83d22d212057aabcbe20ec5242e1cfd2514",
+    "checks": [
+      {
+        "name": "Entry, current state and every required source are Git-contained",
+        "status": "passed",
+        "detail": {
+          "entry": "START_HERE.md",
+          "completedSiteSpecification": "023",
+          "pendingSiteBatch": false
+        }
+      },
+      {
+        "name": "All three proof copies preserve the exact published bytes",
+        "status": "passed",
+        "detail": {
+          "proofs": 3,
+          "release": "https://github.com/rozawa619/japanese-craft-jewelry/releases/tag/ai-handoff-2026-11-17"
+        }
+      },
+      {
+        "name": "Every generated file matches the published app baseline",
+        "status": "passed",
+        "detail": {
+          "files": 2770,
+          "html": 1804,
+          "webp": 951,
+          "allSha256Match": true,
+          "baseline": "docs/verified-national-v40-build-manifest.json"
+        }
+      }
+    ],
+    "failures": [],
+    "status": "passed",
+    "summary": {
+      "checks": 3,
+      "passed": 3,
+      "failed": 0
+    }
+  }
+}
