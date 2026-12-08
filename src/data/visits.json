@@ -598,8 +598,14 @@
       "kind": "maker-or-stockist-shop",
       "officialUrl": "https://www.kazarino.com/",
       "officialStoreUrl": "https://www.beams.co.jp/shop/jk/",
-      "hours": null,
-      "closedDays": null,
+      "hours": {
+        "ja": "11:00〜20:00",
+        "en": "11:00–20:00"
+      },
+      "closedDays": {
+        "ja": "不定休",
+        "en": "Irregular closing days"
+      },
       "access": null,
       "visitSummary": {
         "en": "KAZARINO names this Kyoto stockist specifically for Hanabishi pierced earrings and Shippo/Karakusa bangles. Size and current stock must be checked.",
@@ -611,11 +617,14 @@
       },
       "mapQuery": "ビームス ジャパン 京都 〒604-8172 京都府京都市中京区烏丸通姉小路下ル場之町586-2 新風館1F",
       "sourceIds": [
+        "beams-japan-kyoto-kazarino-store-recheck-v55",
+        "beams-japan-kyoto-kazarino-retail-v55-1",
+        "beams-japan-kyoto-kazarino-retail-v55-2",
         "kazarino-stockists-v11",
         "beams-kyoto-current-store-v11",
         "shinpuhkan-beams-current-v11"
       ],
-      "checkedAt": "2026-11-16"
+      "checkedAt": "2026-12-08"
     },
     {
       "id": "showen-uji-main",
@@ -3041,13 +3050,15 @@
       },
       "mapQuery": "おかや木芸 出雲市斐川町直江4844-1",
       "sourceIds": [
+        "okaya-mokugei-izumo-main-store-recheck-v55",
+        "okaya-mokugei-izumo-main-retail-v55-1",
         "okaya-izumo-kurogaki-faceted-bead-necklace-store",
         "okaya-izumo-kurogaki-three-tier-necklace-store",
         "okaya-izumo-kurogaki-lacquered-sphere-clip-ons-store",
         "okaya-izumo-kurogaki-small-bead-stretch-bracelet-store",
         "okaya-izumo-kurogaki-camellia-wood-brooch-store"
       ],
-      "checkedAt": "2026-12-02"
+      "checkedAt": "2026-12-08"
     },
     {
       "id": "shiroitani-kobo-nichinan",
@@ -4435,14 +4446,14 @@
         "ja": "園内の雑貨コリコでは、オリーブの花を使ったものを含め、手作りのフラワーアクセサリーを扱っています。オリーブ公園口バス停から公園まで徒歩約7分です。"
       },
       "stockNote": {
-        "en": "The online and physical shops share inventory. Confirm small triangle model co56 before visiting.",
-        "ja": "公式通販と実店舗は在庫を共有しています。来店前に小さい三角のピアス（co56）の在庫をご確認ください。"
+        "ja": "公式通販と実店舗は在庫を共有しています。訪問前に希望商品の在庫をご確認ください。",
+        "en": "Online and in-store inventory is shared. Ask the shop about the item you plan to see before visiting."
       },
       "mapQuery": "雑貨コリコ 道の駅 小豆島オリーブ公園 香川県小豆郡小豆島町西村甲1941-1",
       "sourceIds": [
         "corico-shodoshima-olive-blossom-triangle-studs-s-store"
       ],
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-08"
     },
     {
       "hours": {
@@ -5265,6 +5276,674 @@
         "each-of-life-kiryu-official-shop",
         "each-of-life-sakaso-kutani-kiryu-earrings",
         "each-of-life-kiryu-stocked-brands"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "to-labo-kofu-shop-studio",
+      "name": {
+        "ja": "TO LABO shop&studio",
+        "en": "TO LABO shop & studio"
+      },
+      "address": {
+        "ja": "〒400-0031 山梨県甲府市丸の内1丁目14-14 オリオン共同ビル104",
+        "en": "Orion Kyodo Building 104, 1-14-14 Marunouchi, Kofu, Yamanashi 400-0031, Japan"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://tolabo.myshopify.com/pages/about-us",
+      "officialStoreUrl": "https://tolabo.myshopify.com/pages/access",
+      "hours": {
+        "ja": "木曜〜日曜 12:00〜17:30。変更の場合あり。",
+        "en": "Thu–Sun 12:00–17:30. Hours can change."
+      },
+      "closedDays": {
+        "ja": "月曜〜水曜。臨時変更は公式案内をご確認ください。",
+        "en": "Mon–Wed. Check the official guide for exceptions."
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "作り手の作品と石を紹介する甲府の工房兼ショップです。",
+        "en": "A maker’s shop and studio showing gemstones and jewelry in Kofu."
+      },
+      "stockNote": {
+        "ja": "甲府の直営ショップ兼工房でジュエリーを展示販売しています。HAKUのゴールド仕様の展示や来店時の購入については、訪問前にお店へご確認ください。",
+        "en": "The Kofu maker’s shop and studio displays and sells jewelry. Ask the shop ahead of your visit whether the gold HAKU option is on display and how to order there."
+      },
+      "mapQuery": "TO LABO shop&studio 山梨県甲府市丸の内1丁目14-14",
+      "sourceIds": [
+        "to-labo-kofu-haku-gold-necklace-055-about",
+        "to-labo-kofu-haku-gold-necklace-055-store"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "purantan-takaoka-workshop",
+      "name": {
+        "ja": "Purantan / this 高岡工房店",
+        "en": "Purantan / this Takaoka Workshop"
+      },
+      "address": {
+        "ja": "富山県高岡市本郷2-3-2 四屋テナント001",
+        "en": "Shiya Tenant 001, 2-3-2 Hongo, Takaoka, Toyama"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://printemps10.buyshop.jp/about",
+      "officialStoreUrl": "https://printemps10.buyshop.jp/about",
+      "hours": {
+        "ja": "11:00〜17:00",
+        "en": "11:00–17:00"
+      },
+      "closedDays": {
+        "ja": "不定休。営業日は公式プロフィールを確認。",
+        "en": "Irregular. Check the shop’s current schedule."
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "高岡のアトリエで真鍮や銀の装身具を制作・展示販売しています。",
+        "en": "The Takaoka atelier makes, displays and sells brass and silver jewellery."
+      },
+      "stockNote": {
+        "ja": "掲載仕様の店頭在庫、納期、店頭価格は訪問前にご確認ください。",
+        "en": "Confirm the selected item, lead time and in-store price before your visit."
+      },
+      "mapQuery": "Purantan / this 高岡工房店 富山県高岡市本郷2-3-2 四屋テナント001",
+      "checkedAt": "2026-12-08",
+      "sourceIds": [
+        "purantan-takaoka-pole-ball-silver-necklace-37-visit-20261208"
+      ]
+    },
+    {
+      "id": "atelier-gemcafe-yamagata-shop",
+      "name": {
+        "ja": "アトリエジェムカフェ",
+        "en": "Atelier Gemcafe"
+      },
+      "address": {
+        "ja": "〒990-0885 山形県山形市嶋北1丁目20-30",
+        "en": "1-20-30 Shimakita, Yamagata City, Yamagata 990-0885"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://www.gemcafe.shop/infomation",
+      "officialStoreUrl": "https://www.gemcafe.shop/infomation",
+      "hours": {
+        "ja": "10:30〜18:30。日曜は完全予約制。",
+        "en": "10:30–18:30; Sundays by appointment only."
+      },
+      "closedDays": {
+        "ja": "木曜、年末年始・お盆に休業あり。",
+        "en": "Closed Thursdays, with year-end and Obon closures."
+      },
+      "access": {
+        "ja": "店舗案内では駐車場3台。",
+        "en": "The official shop lists three parking spaces."
+      },
+      "visitSummary": {
+        "ja": "山形産のめのうなどを使ったオリジナルジュエリーの制作・販売を行う店。",
+        "en": "A jewellery atelier and shop with original designs including pieces in Yamagata agate."
+      },
+      "stockNote": {
+        "ja": "掲載仕様の店頭在庫、納期、店頭価格は訪問前にご確認ください。",
+        "en": "Confirm the selected item, lead time and in-store price before your visit."
+      },
+      "mapQuery": "アトリエジェムカフェ 〒990-0885 山形県山形市嶋北1丁目20-30",
+      "checkedAt": "2026-12-08",
+      "sourceIds": [
+        "gemcafe-yamagata-gassan-agate-wawawa-necklace-visit-20261208"
+      ]
+    },
+    {
+      "id": "oyama-pearl-ise-main",
+      "name": {
+        "ja": "大山真珠店 伊勢本店",
+        "en": "Oyama Pearl Ise main shop"
+      },
+      "address": {
+        "ja": "〒516-0074 三重県伊勢市本町18番19号",
+        "en": "18-19 Honmachi, Ise, Mie 516-0074, Japan"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://oyamapearl.co.jp/",
+      "officialStoreUrl": "https://oyamapearl.co.jp/store/index.html",
+      "hours": {
+        "ja": "9:00〜17:00。",
+        "en": "09:00–17:00."
+      },
+      "closedDays": {
+        "ja": "公式案内は年中無休。",
+        "en": "Listed as open daily."
+      },
+      "access": {
+        "ja": "JR伊勢市駅から徒歩約5分、近鉄宇治山田駅から徒歩約10分。",
+        "en": "About 5 min on foot from JR Iseshi Station or about 10 min from Kintetsu Ujiyamada Station."
+      },
+      "visitSummary": {
+        "ja": "伊勢でジュエリーを加工・製造する真珠店の本店です。",
+        "en": "Main shop of an Ise business that makes and processes pearl jewelry."
+      },
+      "stockNote": {
+        "ja": "伊勢市駅近くの大山真珠店でオリジナルの真珠ジュエリーを取り扱っています。㉟の店頭在庫・価格は訪問前にお店へご確認ください。",
+        "en": "Oyama’s Ise shop carries its own pearl jewelry. Check the local price and stock for pendant No. 35 before visiting."
+      },
+      "mapQuery": "大山真珠店 三重県伊勢市本町18-19",
+      "sourceIds": [
+        "oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-local"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kino-art-studio-kumamoto",
+      "name": {
+        "ja": "きのアート工房",
+        "en": "Kino Art Studio"
+      },
+      "address": {
+        "ja": "〒862-0912 熊本県熊本市東区錦ヶ丘15-15",
+        "en": "15-15 Nishikigaoka, Higashi-ku, Kumamoto, Kumamoto 862-0912, Japan"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://kinoshitayouko.com/",
+      "officialStoreUrl": "https://kinoshitayouko.com/kinoart/",
+      "hours": {
+        "ja": "水〜土 11:00〜19:00。作品展等で変更あり。",
+        "en": "Wednesday to Saturday 11:00–19:00; exhibitions may affect hours."
+      },
+      "closedDays": {
+        "ja": "日〜火。別日の来店は公式案内をご確認ください。",
+        "en": "Sunday to Tuesday; see the official guide for arranging a visit on other days."
+      },
+      "access": {
+        "ja": "自衛隊前のバス停から徒歩約4分、錦ヶ丘住宅前から徒歩約7分。",
+        "en": "About 4 min on foot from Jieitai-mae bus stop or 7 min from Nishikigaoka Jutaku-mae."
+      },
+      "visitSummary": {
+        "ja": "きのしたようこの肥後象がん・彫金の展示販売と受注相談を行う工房です。",
+        "en": "Workshop displaying and selling Yoko Kinoshita’s inlay and metalwork, with made-to-order consultations."
+      },
+      "stockNote": {
+        "ja": "熊本市錦ヶ丘のきのアート工房で作家の肥後象がんやネックレスを展示販売しています。金魚ペンダントは受注制作です。現物の展示や店頭での注文は事前にお店へご確認ください。",
+        "en": "Kino Art Studio in Kumamoto displays and sells the maker’s Higo inlay jewelry, including necklaces. The goldfish pendant is made to order. Ask whether there is a sample and how to order in person."
+      },
+      "mapQuery": "きのアート工房 熊本市東区錦ヶ丘15-15",
+      "sourceIds": [
+        "kino-kumamoto-higo-inlay-goldfish-leather-necklace-shop"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "leger-tsubame-sanjo-products-hall",
+      "name": {
+        "ja": "燕三条地場産センター 物産館",
+        "en": "Tsubame-Sanjo Regional Products Hall"
+      },
+      "address": {
+        "ja": "〒959-0092 新潟県三条市須頃1-17",
+        "en": "1-17 Sugoro, Sanjo, Niigata"
+      },
+      "kind": "brand-stockist",
+      "officialUrl": "https://www.tsjiba.or.jp/michi/store/",
+      "officialStoreUrl": "https://www.tsjiba.or.jp/michi/store/",
+      "hours": {
+        "ja": "9:30〜17:30",
+        "en": "9:30–17:30"
+      },
+      "closedDays": {
+        "ja": "毎月第1水曜日、年末年始",
+        "en": "First Wednesday of each month and the year-end holiday period"
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "ブランドが指輪・チェーンの取扱先として案内する物産館です。",
+        "en": "The regional store is listed by Leger as a retailer for its rings and chains."
+      },
+      "stockNote": {
+        "ja": "U62SDの10号相当の店頭在庫は訪問前にご確認ください。",
+        "en": "Ask about the exact size-10 equivalent U62SD before visiting."
+      },
+      "mapQuery": "燕三条地場産センター 物産館 新潟県三条市須頃1-17",
+      "sourceIds": [
+        "leger-sanjo-potide-titanium-pearl-ring-10-visit-20261208",
+        "leger-sanjo-potide-titanium-pearl-ring-10-retailer-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "nagasawa-kawara-shimizu-workshop-shop",
+      "name": {
+        "ja": "長澤瓦商店 清水の工房店",
+        "en": "Nagasawa Kawara Shimizu Workshop Shop"
+      },
+      "address": {
+        "ja": "〒424-0063 静岡県静岡市清水区能島160-3",
+        "en": "160-3 Nojima, Shimizu-ku, Shizuoka 424-0063, Japan"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://nagasawaroof.buyshop.jp/about",
+      "officialStoreUrl": "https://nagasawaroof.buyshop.jp/about",
+      "hours": null,
+      "closedDays": null,
+      "access": null,
+      "visitSummary": {
+        "ja": "手作りの瓦小物を扱う工房店。営業日・時間は公式案内に複数の表記があるため、来店前に最新の情報をご確認ください。",
+        "en": "The workshop shop carries handmade tile items. Its published opening information differs between sections, so check the current schedule before visiting."
+      },
+      "stockNote": {
+        "ja": "長方形のピアスタイプの店頭在庫は未確認です。公式案内からお問い合わせください。",
+        "en": "The exact rectangular pierced option was not verified at the shop. Ask the maker before visiting."
+      },
+      "mapQuery": "長澤瓦商店 静岡県静岡市清水区能島160-3",
+      "sourceIds": [
+        "nagasawa-shimizu-kawara-rectangle-chain-pearl-pierced-earrings-visit-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "magische-vissen-matsumoto-workshop-shop",
+      "name": {
+        "ja": "マジェスフィッセン 松本工房店",
+        "en": "Magische Vissen Matsumoto Workshop Shop"
+      },
+      "address": {
+        "ja": "長野県松本市中央1-12-14",
+        "en": "1-12-14 Chuo, Matsumoto, Nagano"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://www.magischevissen.com/",
+      "officialStoreUrl": "https://www.magischevissen.com/",
+      "hours": {
+        "ja": "11:00〜20:00",
+        "en": "11:00–20:00"
+      },
+      "closedDays": {
+        "ja": "水曜・木曜",
+        "en": "Wednesdays and Thursdays"
+      },
+      "access": {
+        "ja": "松本駅から徒歩約5分。",
+        "en": "About five minutes on foot from Matsumoto Station."
+      },
+      "visitSummary": {
+        "ja": "オリジナルの銀の装身具を扱う松本の工房・店舗です。",
+        "en": "The Matsumoto shop carries the workshop’s original silver jewellery."
+      },
+      "stockNote": {
+        "ja": "11号の店頭在庫は訪問前にご確認ください。",
+        "en": "Confirm stock in JP size 11 before visiting."
+      },
+      "mapQuery": "マジェスフィッセン 長野県松本市中央1-12-14",
+      "sourceIds": [
+        "magische-vissen-matsumoto-beak-silver-ring-11-visit-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "ootera-kohachiro-kanayamachi-shop",
+      "name": {
+        "ja": "大寺幸八郎商店 金屋町店",
+        "en": "Ootera Kohachiro Kanayamachi Shop"
+      },
+      "address": {
+        "ja": "〒933-0841 富山県高岡市金屋町6-9",
+        "en": "6-9 Kanayamachi, Takaoka, Toyama 933-0841"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://ootera.com/pages/access",
+      "officialStoreUrl": "https://ootera.com/pages/access",
+      "hours": {
+        "ja": "10:00〜17:00",
+        "en": "10:00–17:00"
+      },
+      "closedDays": {
+        "ja": "火曜定休（祝日の場合は営業）",
+        "en": "Closed Tuesdays unless it is a public holiday"
+      },
+      "access": {
+        "ja": "高岡駅から徒歩約20分、または高岡駅発のバスで「金屋」下車、徒歩約1分。",
+        "en": "About 20 minutes on foot from Takaoka Station, or about one minute from the Kanaya bus stop."
+      },
+      "visitSummary": {
+        "ja": "高岡・金屋町の本店でオリジナルのkohachiro錫アクセサリーを扱います。",
+        "en": "The Kanayamachi maker shop carries the original kohachiro tin accessories."
+      },
+      "stockNote": {
+        "ja": "掲載のネックレスの店頭在庫は訪問前に要確認。",
+        "en": "Confirm in-store availability of this necklace before visiting."
+      },
+      "mapQuery": "大寺幸八郎商店 富山県高岡市金屋町6-9",
+      "sourceIds": [
+        "ootera-takaoka-ancient-fragment-tin-necklace-visit-20261208",
+        "ootera-takaoka-ancient-fragment-tin-necklace-collection-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "matsuhisa-eisuke-mino-washi-shop",
+      "name": {
+        "ja": "松久永助紙店",
+        "en": "Matsuhisa Eisuke Kamiten"
+      },
+      "address": {
+        "ja": "〒501-3728 岐阜県美濃市本住町1929",
+        "en": "1929 Motozumi-cho, Mino, Gifu 501-3728, Japan"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://www.kumojyo.co.jp/",
+      "officialStoreUrl": "https://kumojyo.myshopify.com/",
+      "hours": {
+        "ja": "公式案内の閉店時間が異なるため、来店前に店舗へご確認ください。",
+        "en": "The maker’s pages show different closing times. Confirm opening hours before visiting."
+      },
+      "closedDays": {
+        "ja": "土・日・祝。臨時休業は公式案内をご確認ください。",
+        "en": "Weekends and public holidays; check for exceptions."
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "美濃のうだつの上がる町並みにある、和紙や紙糸を取り扱う店です。",
+        "en": "A paper and paper-yarn shop in Mino’s Udatsu townscape."
+      },
+      "stockNote": {
+        "ja": "美濃市うだつの上がる町並みに、和紙や紙糸を扱う松久永助紙店があります。色香ネックレスの展示や店頭在庫は訪問前にお店へご確認ください。",
+        "en": "Matsuhisa has a paper and paper-yarn shop in Mino’s Udatsu townscape. Ask before visiting whether the Iroka necklace can be seen and whether it is in stock."
+      },
+      "mapQuery": "松久永助紙店 岐阜県美濃市本住町1929",
+      "sourceIds": [
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-origin",
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-shop",
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-store-history"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "tsubura-kochi-studio-shop",
+      "name": {
+        "ja": "TSUBURA ART WORKS 高知工房・店舗",
+        "en": "TSUBURA ART WORKS Kochi Studio Shop"
+      },
+      "address": {
+        "ja": "〒780-0021 高知県高知市中秦泉寺43 パストラルKL 1F",
+        "en": "Pastoral KL 1F, 43 Nakajinzenji, Kochi, Kochi 780-0021, Japan"
+      },
+      "kind": "maker",
+      "officialUrl": "https://www.tsubura.jp/about.php",
+      "officialStoreUrl": "https://www.tsubura.jp/about.php",
+      "hours": {
+        "ja": "12:00–19:00（公式案内）",
+        "en": "12:00–19:00 according to the studio guide"
+      },
+      "closedDays": {
+        "ja": "火曜・水曜",
+        "en": "Tuesday and Wednesday"
+      },
+      "access": {
+        "ja": "高知ICから車で約5分。",
+        "en": "About five minutes by car from Kochi IC."
+      },
+      "visitSummary": {
+        "ja": "銀細工を手がけるTSUBURA ART WORKSの高知工房・店舗。",
+        "en": "The Kochi City studio and shop of silverworking maker TSUBURA ART WORKS."
+      },
+      "stockNote": {
+        "ja": "高知市のTSUBURA ART WORKSは銀のペンダントなどを扱う作り手の実店舗です。掲載の一点物AT-22600の店頭在庫や試着可否は、訪問前に店舗へご確認ください。",
+        "en": "TSUBURA ART WORKS is the maker’s silver jewelry shop in Kochi. Before visiting, ask whether the one-off AT-22600 can be seen there."
+      },
+      "mapQuery": "TSUBURA ART WORKS 高知市中秦泉寺43",
+      "sourceIds": [
+        "tsubura-kochi-bisbee-paper-scroll-silver-pendant-top-shop-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "atelier-dantan-kobe-sakaemachi-shop",
+      "kind": "maker",
+      "name": {
+        "ja": "Atelier d’antan 神戸店",
+        "en": "Atelier d’antan Kobe"
+      },
+      "address": {
+        "ja": "兵庫県神戸市中央区栄町通2-1-13",
+        "en": "2-1-13 Sakaemachidori, Chuo-ku, Kobe, Hyogo, Japan"
+      },
+      "officialUrl": "https://def-company.co.jp/dantan",
+      "officialStoreUrl": "https://def-company.co.jp/dantan",
+      "hours": {
+        "ja": "平日12:00–19:00、土日祝11:00–19:00",
+        "en": "Weekdays 12:00–19:00, weekends and holidays 11:00–19:00"
+      },
+      "closedDays": {
+        "ja": "水曜",
+        "en": "Wednesday"
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "栄町にあるアトリエ・ダンタンの直営店。ジュエリーのコレクションを扱います。",
+        "en": "The Atelier d’antan flagship in Sakaemachi carries the brand’s jewelry collection."
+      },
+      "stockNote": {
+        "ja": "神戸・栄町の直営店ではアトリエ・ダンタンのジュエリーを扱います。掲載の10号の店頭在庫や試着可否は訪問前に確認してください。",
+        "en": "The Kobe Sakaemachi flagship carries Atelier d’antan jewelry. Ask ahead whether this exact size-10 piece is on the shop floor and available to try."
+      },
+      "mapQuery": "Atelier d’antan 神戸市中央区栄町通2-1-13",
+      "sourceIds": [
+        "dantan-kobe-jardin-milgrain-18k-gold-ring-10-shop-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "tomigin-tateyama-nago-workshop",
+      "kind": "maker-shop",
+      "name": {
+        "ja": "冨銀 那古の彫金工房",
+        "en": "Tomigin Nago workshop"
+      },
+      "address": {
+        "ja": "千葉県館山市那古925-26",
+        "en": "925-26 Nago, Tateyama, Chiba"
+      },
+      "officialUrl": "https://tomigin.com/",
+      "officialStoreUrl": "https://tomigin.com/",
+      "hours": null,
+      "closedDays": null,
+      "access": null,
+      "visitSummary": {
+        "ja": "館山の海辺でオリジナルジュエリーを制作し、来訪者を案内する工房。",
+        "en": "A coastal workshop that makes original jewellery and welcomes visitors."
+      },
+      "stockNote": {
+        "ja": "来店日時と掲載品の現物の有無は、工房へ事前にご確認ください。",
+        "en": "Ask the maker about visiting times and availability of the piece before you go."
+      },
+      "mapQuery": "冨銀 彫金工房 千葉県館山市那古925-26",
+      "sourceIds": [
+        "tomigin-tateyama-hibiki-engraved-whistle-ring-15-workshop"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "colon-kakizaki-joetsu-workshop-shop",
+      "name": {
+        "ja": "ジュエリー工房 COLON 柿崎の工房",
+        "en": "COLON Kakizaki Workshop"
+      },
+      "address": {
+        "ja": "新潟県上越市柿崎区川井1264-1",
+        "en": "1264-1 Kawai, Kakizaki-ku, Joetsu, Niigata"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://colon-design.com/#access",
+      "officialStoreUrl": "https://colon-design.com/#access",
+      "hours": {
+        "ja": "9:00〜17:30。来店は事前問い合わせ。",
+        "en": "9:00–17:30. Contact the workshop before visiting."
+      },
+      "closedDays": {
+        "ja": "月曜、不定休あり",
+        "en": "Closed Mondays and on irregular dates"
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "彫金の制作とジュエリーのオーダー相談を行う上越の工房です。来店前にお問い合わせください。",
+        "en": "A Joetsu metalworking studio that receives custom jewellery consultations by prior inquiry."
+      },
+      "stockNote": {
+        "ja": "掲載の20号が見られるか、取り寄せ・受取が可能かを事前にご確認ください。",
+        "en": "Check whether the size 20 ring can be viewed, ordered or collected before visiting."
+      },
+      "mapQuery": "ジュエリー工房 COLON 新潟県上越市柿崎区川井1264-1",
+      "sourceIds": [
+        "colon-joetsu-repousse-oxidised-silver-ring-20-visit-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "caravella-nagoya-higashisakura-workshop",
+      "kind": "maker-shop",
+      "name": {
+        "ja": "Caravella 名古屋 工房併設店",
+        "en": "Caravella Nagoya workshop shop"
+      },
+      "address": {
+        "ja": "〒461-0005 愛知県名古屋市東区東桜1-10-40 鈴木ビル2F",
+        "en": "Suzuki Building 2F, 1-10-40 Higashisakura, Higashi Ward, Nagoya 461-0005"
+      },
+      "officialUrl": "https://www.caravella.jp/",
+      "officialStoreUrl": "https://www.caravella.jp/shop/",
+      "hours": {
+        "ja": "11:00〜20:00",
+        "en": "11:00–20:00"
+      },
+      "closedDays": {
+        "ja": "水曜",
+        "en": "Wednesday"
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "中部電力MIRAI TOWER近くの工房併設店。オリジナル銀装身具を販売します。",
+        "en": "A workshop shop by the MIRAI TOWER with in-house silver jewellery."
+      },
+      "stockNote": {
+        "ja": "受注制作のペアです。店頭で見られる見本と希望サイズは事前に確認してください。",
+        "en": "This pair is made to order. Ask the shop about samples and sizes before visiting."
+      },
+      "mapQuery": "Caravella カラベラ 愛知県名古屋市東区東桜1-10-40",
+      "sourceIds": [
+        "caravella-nagoya-arabesque-silver-pair-rings-11-15-workshop"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "glass-works-negy-tottori-studio-shop",
+      "kind": "maker",
+      "name": {
+        "ja": "Glass works negy 鳥取 工房ショップ",
+        "en": "Glass works negy Tottori Studio Shop"
+      },
+      "address": {
+        "ja": "〒680-0861 鳥取県鳥取市新34-3 石井ビル1F",
+        "en": "Ishii Building 1F, 34-3 Shin, Tottori, Tottori 680-0861, Japan"
+      },
+      "officialUrl": "https://www.glassworksnegy.com/index.html",
+      "officialStoreUrl": "https://www.glassworksnegy.com/koubou.html",
+      "hours": {
+        "ja": "10:00–19:00",
+        "en": "10:00–19:00"
+      },
+      "closedDays": {
+        "ja": "不定休",
+        "en": "Irregular closing days"
+      },
+      "access": {
+        "ja": "鳥取駅方面から袋川を渡り、大杙入口交差点を右折。駐車場2台。",
+        "en": "From Tottori Station, cross the Fukuro River and turn right at the Ogui entrance junction. Two parking spaces."
+      },
+      "visitSummary": {
+        "ja": "鳥取の海や星空を着想源とするガラス作品を扱う工房ショップ。",
+        "en": "A workshop shop selling glass inspired by the coast and sky of Tottori."
+      },
+      "stockNote": {
+        "ja": "商品の在庫と当日の営業は訪問前に工房へご確認ください。",
+        "en": "Ask the studio about opening and availability of the exact design before visiting."
+      },
+      "mapQuery": "Glass works negy 鳥取市新34-3",
+      "sourceIds": [
+        "negy-tottori-blue-wave-glass-pendant-shop-20261208",
+        "negy-tottori-blue-wave-glass-pendant-maker-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "utsuwa-no-shigoto-shigaraki-nagano-gallery",
+      "name": {
+        "ja": "もうひとつの器のしごと",
+        "en": "Another Utsuwa no Shigoto gallery"
+      },
+      "address": {
+        "ja": "〒529-1851 滋賀県甲賀市信楽町長野1318",
+        "en": "1318 Nagano, Shigaraki-cho, Koka, Shiga 529-1851"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://utsuwa-shigoto.jp/atelier/",
+      "officialStoreUrl": "https://utsuwa-shigoto.jp/atelier/",
+      "hours": {
+        "ja": "11:00〜18:00（公式案内）",
+        "en": "11:00–18:00 (maker’s listing)"
+      },
+      "closedDays": {
+        "ja": "日曜営業、平日は不定休",
+        "en": "Open Sundays; irregular weekday closures"
+      },
+      "access": null,
+      "visitSummary": {
+        "ja": "信楽の作り手が運営し、陶製アクセサリーや器の作品を扱う直営ギャラリー。",
+        "en": "An atelier gallery run by the makers in Shigaraki, carrying their ceramic accessories and tableware."
+      },
+      "stockNote": {
+        "ja": "掲載のアカゲラが店頭にあるかは、来店前にご確認ください。",
+        "en": "Ask whether the woodpecker design is available in store before visiting."
+      },
+      "mapQuery": "もうひとつの器のしごと 滋賀県甲賀市信楽町長野1318",
+      "sourceIds": [
+        "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch-visit-20261208"
+      ],
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "taneya-la-collina-omihachiman-main-shop",
+      "kind": "retailer",
+      "name": {
+        "ja": "ラ コリーナ近江八幡 メインショップ たねや",
+        "en": "Taneya Main Shop, La Collina Omihachiman"
+      },
+      "address": {
+        "ja": "〒523-8533 滋賀県近江八幡市北之庄町615-1",
+        "en": "615-1 Kitanoshocho, Omihachiman, Shiga 523-8533, Japan"
+      },
+      "officialUrl": "https://taneya.jp/la_collina/shopinfo/mainshop_taneya/",
+      "officialStoreUrl": "https://taneya.jp/la_collina/shopinfo/mainshop_taneya/",
+      "hours": {
+        "ja": "9:00–18:00",
+        "en": "9:00–18:00"
+      },
+      "closedDays": {
+        "ja": "臨時の営業時間・休業は公式案内で確認",
+        "en": "Check the official guide for exceptional hours or closures"
+      },
+      "access": {
+        "ja": "JR近江八幡駅北口6番乗り場からバスで約10分。「北之庄 ラコリーナ前」下車。",
+        "en": "About ten minutes by bus from stop 6 at the north exit of JR Omihachiman Station. Get off at Kitanosho La Collina Mae."
+      },
+      "visitSummary": {
+        "ja": "たねやの近江國傳承シリーズを販売する近江八幡の店舗。栗の端材が出たバス停待合所が敷地前にあります。",
+        "en": "The Omihachiman shop selling Taneya’s Omi heritage collection. The bus shelter that yielded the chestnut offcuts is out front."
+      },
+      "stockNote": {
+        "ja": "たねやが栗・10mmの販売先としてラ コリーナ近江八幡メインショップを案内しています。来店日の棚在庫は現地店へご確認ください。",
+        "en": "Taneya names the La Collina Omihachiman Main Shop as the seller of this bracelet line, including the 10 mm chestnut version. Ask the shop about display stock for the date you plan to visit."
+      },
+      "mapQuery": "ラ コリーナ近江八幡 メインショップ たねや 近江八幡市北之庄町615-1",
+      "sourceIds": [
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-shop-20261208",
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-tax-20261208",
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-access-20261208"
       ],
       "checkedAt": "2026-12-08"
     }
@@ -11584,6 +12263,495 @@
         "each-of-life-kiryu-official-shop",
         "each-of-life-sakaso-kutani-kiryu-earrings",
         "each-of-life-kiryu-stocked-brands"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "to-labo-kofu-haku-rectangle-gold-leaf-necklace",
+      "storeIds": [
+        "to-labo-kofu-shop-studio"
+      ],
+      "officialHomeUrl": "https://tolabo.myshopify.com/pages/about-us",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "to-labo-kofu-haku-gold-necklace-055-offer",
+        "to-labo-kofu-haku-gold-necklace-055-about",
+        "to-labo-kofu-haku-gold-necklace-055-store",
+        "to-labo-kofu-haku-gold-necklace-055-variant-json"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "nanayosha-mino-lantern-jade-lily-of-the-valley-earrings",
+      "storeIds": [
+        "nanayosha-suzuki-tile-tajimi"
+      ],
+      "officialHomeUrl": "https://nanayosha.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "nanayosha-mino-lantern-jade-earrings-055-offer",
+        "nanayosha-mino-lantern-jade-earrings-055-store"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "sakata-kibitsu-punching-silver950-ring-17",
+      "storeIds": [
+        "sakata-kibitsu-metalwork-studio"
+      ],
+      "officialHomeUrl": "https://sakatanet.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "sakata-kibitsu-punching-silver950-ring-17-offer-20261208",
+        "sakata-kibitsu-punching-silver950-ring-17-shop-20261208",
+        "sakata-kibitsu-punching-silver950-ring-17-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "reve-minabe-diagonal-lines-silver-plate-necklace",
+      "storeIds": [
+        "silver-reve-minabe-studio-shop"
+      ],
+      "officialHomeUrl": "https://silver-acce-reve.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "reve-minabe-diagonal-lines-silver-plate-necklace-offer-20261208",
+        "reve-minabe-diagonal-lines-silver-plate-necklace-shop-20261208",
+        "reve-minabe-diagonal-lines-silver-plate-necklace-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "hogaraka-tomo-pink-mokume-gane-ring-13",
+      "storeIds": [],
+      "officialHomeUrl": "https://atelierhogaraka.com/atelier/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "hogaraka-tomo-pink-mokume-gane-ring-13-offer-20261208",
+        "hogaraka-tomo-pink-mokume-gane-ring-13-visit-20261208"
+      ],
+      "fallback": {
+        "ja": "川口市の工房は完全予約制で、素材やサンプルを見ながらオーダーの相談ができます。Tomo Pinkの現物や現地受取については予約時にご確認ください。詳しい住所は予約確定後の案内です。",
+        "en": "The maker offers in-person jewellery consultations with materials and samples at the appointment-only Kawaguchi workshop. Ask when booking whether this design can be seen or collected there. The address is shared with confirmed bookings."
+      },
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "purantan-takaoka-pole-ball-silver-necklace-37",
+      "storeIds": [
+        "purantan-takaoka-workshop"
+      ],
+      "officialHomeUrl": "https://printemps10.buyshop.jp/about",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "purantan-takaoka-pole-ball-silver-necklace-37-offer-20261208",
+        "purantan-takaoka-pole-ball-silver-necklace-37-visit-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "gemcafe-yamagata-gassan-agate-wawawa-necklace",
+      "storeIds": [
+        "atelier-gemcafe-yamagata-shop"
+      ],
+      "officialHomeUrl": "https://www.gemcafe.shop/infomation",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "gemcafe-yamagata-gassan-agate-wawawa-necklace-offer-20261208",
+        "gemcafe-yamagata-gassan-agate-wawawa-necklace-visit-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "hogaraka-kawaguchi-stone-scape-silver-necklace-45",
+      "storeIds": [],
+      "officialHomeUrl": "https://atelierhogaraka.com/atelier/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "hogaraka-kawaguchi-stone-scape-silver-necklace-45-offer-20261208",
+        "hogaraka-kawaguchi-stone-scape-silver-necklace-45-visit-20261208"
+      ],
+      "fallback": {
+        "ja": "川口の完全予約制アトリエは、素材やサンプルを見ながら相談できる窓口です。STONE SCAPEの現物や現地受取は予約前に工房へご確認ください。住所は予約確定後に案内されます。",
+        "en": "The appointment-only Kawaguchi atelier offers consultations with samples. Ask about this Stone Scape necklace and the possibility of local pickup before booking. Directions are supplied with a confirmed appointment."
+      },
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+      "storeIds": [
+        "atelier-ozaki-naramachi"
+      ],
+      "officialHomeUrl": "https://atelierozaki.theshop.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15-offer",
+        "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15-retail"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35",
+      "storeIds": [
+        "oyama-pearl-ise-main"
+      ],
+      "officialHomeUrl": "https://oyamapearl.co.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-offer",
+        "oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-local",
+        "oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-tax"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "kino-kumamoto-higo-inlay-goldfish-leather-necklace",
+      "storeIds": [
+        "kino-art-studio-kumamoto"
+      ],
+      "officialHomeUrl": "https://kinoshitayouko.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "kino-kumamoto-higo-inlay-goldfish-leather-necklace-offer",
+        "kino-kumamoto-higo-inlay-goldfish-leather-necklace-shop",
+        "kino-kumamoto-higo-inlay-goldfish-leather-necklace-creema"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "applause-naruto-jam62-indigo-pearl-white-coral-necklace",
+      "storeIds": [
+        "applause-naruto-main"
+      ],
+      "officialHomeUrl": "https://ai-pearl.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "applause-naruto-jam62-indigo-pearl-white-coral-necklace-offer-20261208",
+        "applause-naruto-jam62-indigo-pearl-white-coral-necklace-shop-20261208",
+        "applause-naruto-jam62-indigo-pearl-white-coral-necklace-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "leger-sanjo-potide-titanium-pearl-ring-10",
+      "storeIds": [
+        "leger-tsubame-sanjo-products-hall"
+      ],
+      "officialHomeUrl": "https://corp.leger.co.jp/company/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "leger-sanjo-potide-titanium-pearl-ring-10-offer-20261208",
+        "leger-sanjo-potide-titanium-pearl-ring-10-visit-20261208",
+        "leger-sanjo-potide-titanium-pearl-ring-10-retailer-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "nagasawa-shimizu-kawara-rectangle-chain-pearl-pierced-earrings",
+      "storeIds": [
+        "nagasawa-kawara-shimizu-workshop-shop"
+      ],
+      "officialHomeUrl": "https://nagasawaroof.buyshop.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "nagasawa-shimizu-kawara-rectangle-chain-pearl-pierced-earrings-offer-20261208",
+        "nagasawa-shimizu-kawara-rectangle-chain-pearl-pierced-earrings-visit-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "magische-vissen-matsumoto-beak-silver-ring-11",
+      "storeIds": [
+        "magische-vissen-matsumoto-workshop-shop"
+      ],
+      "officialHomeUrl": "https://www.magischevissen.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "magische-vissen-matsumoto-beak-silver-ring-11-offer-20261208",
+        "magische-vissen-matsumoto-beak-silver-ring-11-visit-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "ootera-takaoka-ancient-fragment-tin-necklace",
+      "storeIds": [
+        "ootera-kohachiro-kanayamachi-shop"
+      ],
+      "officialHomeUrl": "https://ootera.com/collections/kohachiro",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "ootera-takaoka-ancient-fragment-tin-necklace-offer-20261208",
+        "ootera-takaoka-ancient-fragment-tin-necklace-visit-20261208",
+        "ootera-takaoka-ancient-fragment-tin-necklace-collection-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "to-labo-kofu-118-crystal-dome-diamond-ring",
+      "storeIds": [
+        "to-labo-kofu-shop-studio"
+      ],
+      "officialHomeUrl": "https://tolabo.myshopify.com/pages/about-us",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "to-labo-kofu-118-crystal-dome-diamond-ring-offer",
+        "to-labo-kofu-118-crystal-dome-diamond-ring-shop",
+        "to-labo-kofu-118-crystal-dome-diamond-ring-sku"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "matsuhisa-mino-kamito-iroka-paper-yarn-necklace",
+      "storeIds": [
+        "matsuhisa-eisuke-mino-washi-shop"
+      ],
+      "officialHomeUrl": "https://www.kumojyo.co.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-offer",
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-origin",
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-shop",
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-store-history",
+        "matsuhisa-mino-kamito-iroka-paper-yarn-necklace-sku"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "hirai-iga-kumihimo-koshu-crystal-bracelet-gold-black-8",
+      "storeIds": [
+        "hirai-ise-naiku-mae-shop"
+      ],
+      "officialHomeUrl": "https://www.dentohirai.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "hirai-iga-kumihimo-koshu-crystal-bracelet-gold-black-8-offer",
+        "hirai-iga-kumihimo-koshu-crystal-bracelet-gold-black-8-shop"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "tsubura-kochi-bisbee-paper-scroll-silver-pendant-top",
+      "storeIds": [
+        "tsubura-kochi-studio-shop"
+      ],
+      "officialHomeUrl": "https://www.tsubura.jp/about.php",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "tsubura-kochi-bisbee-paper-scroll-silver-pendant-top-offer-20261208",
+        "tsubura-kochi-bisbee-paper-scroll-silver-pendant-top-shop-20261208",
+        "tsubura-kochi-bisbee-paper-scroll-silver-pendant-top-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "noichi-shunan-negaitama-pink-snowflake-glass-bracelet-s",
+      "storeIds": [
+        "noichi-tokuyama-main"
+      ],
+      "officialHomeUrl": "https://noichi.shop/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "noichi-shunan-negaitama-pink-snowflake-glass-bracelet-s-offer-20261208",
+        "noichi-shunan-negaitama-pink-snowflake-glass-bracelet-s-shop-20261208",
+        "noichi-shunan-negaitama-pink-snowflake-glass-bracelet-s-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "dantan-kobe-jardin-milgrain-18k-gold-ring-10",
+      "storeIds": [
+        "atelier-dantan-kobe-sakaemachi-shop"
+      ],
+      "officialHomeUrl": "https://atelierdantan.jp/jewelry/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "dantan-kobe-jardin-milgrain-18k-gold-ring-10-offer-20261208",
+        "dantan-kobe-jardin-milgrain-18k-gold-ring-10-shop-20261208",
+        "dantan-kobe-jardin-milgrain-18k-gold-ring-10-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "tomigin-tateyama-hibiki-engraved-whistle-ring-15",
+      "storeIds": [
+        "tomigin-tateyama-nago-workshop"
+      ],
+      "officialHomeUrl": "https://tomigin.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "tomigin-tateyama-hibiki-engraved-whistle-ring-15-official-offer",
+        "tomigin-tateyama-hibiki-engraved-whistle-ring-15-workshop"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "azur-osaka-solar-quartz-teardrop-silver-necklace",
+      "storeIds": [],
+      "officialHomeUrl": "https://azur-jewelry.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "azur-osaka-solar-quartz-teardrop-silver-necklace-official-offer",
+        "azur-osaka-solar-quartz-teardrop-silver-necklace-workshop"
+      ],
+      "fallback": {
+        "ja": "大阪市住之江区のアトリエで、事前相談のうえ作り手の作品を見られます。詳しい所在地は予約後の案内です。本品を見られるかは予約時に確認してください。",
+        "en": "The maker offers visits by arrangement at its Suminoe, Osaka atelier and sends the address after booking. Ask whether this piece will be available to view."
+      },
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "mitsusuke-higo-zogan-green-urushi-camellia-brooch-b05",
+      "storeIds": [
+        "mitsusuke-kumamoto-main"
+      ],
+      "officialHomeUrl": "https://mitsusuke.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "mitsusuke-higo-zogan-green-urushi-camellia-brooch-b05-offer",
+        "mitsusuke-higo-zogan-green-urushi-camellia-brooch-b05-shop"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "colon-joetsu-repousse-oxidised-silver-ring-20",
+      "storeIds": [
+        "colon-kakizaki-joetsu-workshop-shop"
+      ],
+      "officialHomeUrl": "https://colon-design.com/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "colon-joetsu-repousse-oxidised-silver-ring-20-offer-20261208",
+        "colon-joetsu-repousse-oxidised-silver-ring-20-visit-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "caravella-nagoya-arabesque-silver-pair-rings-11-15",
+      "storeIds": [
+        "caravella-nagoya-higashisakura-workshop"
+      ],
+      "officialHomeUrl": "https://www.caravella.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "caravella-nagoya-arabesque-silver-pair-rings-11-15-official-offer",
+        "caravella-nagoya-arabesque-silver-pair-rings-11-15-workshop"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "negy-tottori-blue-wave-glass-pendant",
+      "storeIds": [
+        "glass-works-negy-tottori-studio-shop"
+      ],
+      "officialHomeUrl": "https://www.glassworksnegy.com/index.html",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "negy-tottori-blue-wave-glass-pendant-offer-20261208",
+        "negy-tottori-blue-wave-glass-pendant-shop-20261208",
+        "negy-tottori-blue-wave-glass-pendant-maker-20261208",
+        "negy-tottori-blue-wave-glass-pendant-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "corico-shodoshima-chamomile-sphere-studs-m",
+      "storeIds": [
+        "corico-shodoshima-olive-park-shop"
+      ],
+      "officialHomeUrl": "https://www.olive-pk.jp/map/corico.html",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "corico-shodoshima-chamomile-studs-055-offer",
+        "corico-shodoshima-chamomile-studs-055-store",
+        "corico-shodoshima-chamomile-studs-055-hours"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "kawashima-oki-obsidian-10mm-bead-bracelet",
+      "storeIds": [
+        "kawashima-agate-matsue-main"
+      ],
+      "officialHomeUrl": "https://1877.co.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "kawashima-oki-obsidian-10mm-bead-bracelet-offer-20261208",
+        "kawashima-oki-obsidian-10mm-bead-bracelet-shop-20261208",
+        "kawashima-oki-obsidian-10mm-bead-bracelet-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+      "storeIds": [
+        "utsuwa-no-shigoto-shigaraki-nagano-gallery"
+      ],
+      "officialHomeUrl": "https://utsuwa-shigoto.jp/",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch-offer-20261208",
+        "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch-visit-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "negy-tottori-petit-galaxy-dichroic-glass-pendant",
+      "storeIds": [
+        "glass-works-negy-tottori-studio-shop"
+      ],
+      "officialHomeUrl": "https://www.glassworksnegy.com/index.html",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "negy-tottori-petit-galaxy-dichroic-glass-pendant-offer-20261208",
+        "negy-tottori-petit-galaxy-dichroic-glass-pendant-shop-20261208",
+        "negy-tottori-petit-galaxy-dichroic-glass-pendant-maker-20261208",
+        "negy-tottori-petit-galaxy-dichroic-glass-pendant-tax-20261208"
+      ],
+      "fallback": null,
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "productId": "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet",
+      "storeIds": [
+        "taneya-la-collina-omihachiman-main-shop"
+      ],
+      "officialHomeUrl": "https://taneya.jp/sustainability/about/attempt/detail/509",
+      "officialHomeRole": "maker",
+      "sourceIds": [
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-offer-20261208",
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-shop-20261208",
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-tax-20261208",
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-access-20261208"
       ],
       "fallback": null,
       "checkedAt": "2026-12-08"
