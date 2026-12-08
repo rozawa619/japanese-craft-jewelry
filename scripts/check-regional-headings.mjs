@@ -76,8 +76,8 @@ try{
      const href=new URL(await link.getAttribute('href'),page.url());assert.equal(href.origin,origin);assert.equal(href.pathname,base+locale+'/objects/');assert.equal(href.searchParams.get('prefecture'),region);assert.equal(href.searchParams.get('type'),type);assert.equal(href.hash,'#all-jewelry');
      await link.click();await page.waitForURL(url=>url.pathname===href.pathname&&url.searchParams.get('type')===type&&url.searchParams.get('prefecture')===region);
      const wanted=items.map(item=>item.id);
-     await page.waitForFunction(ids=>JSON.stringify([...document.querySelectorAll('#object-results [data-product-card]:not([hidden])')].map(node=>node.dataset.productId))===JSON.stringify(ids),wanted,{timeout:7000});
-     const actualIds=await page.locator('#object-results [data-product-card]:not([hidden])').evaluateAll(nodes=>nodes.map(node=>node.dataset.productId));assert.deepEqual(actualIds,wanted);
+     await page.waitForFunction(ids=>JSON.stringify([...document.querySelectorAll('#object-results [data-product-card]:not([hidden])')].map(node=>node.dataset.productId))===JSON.stringify(ids),wanted.slice(0,8),{timeout:7000});
+     const actualIds=await page.locator('#object-results [data-product-card]:not([hidden])').evaluateAll(nodes=>nodes.map(node=>node.dataset.productId));assert.deepEqual(actualIds,wanted.slice(0,8));
      await page.goBack({waitUntil:'load'});assert.equal(page.url(),route(locale,region));
      typeChecks.push({type,representative:representative.id,priceRange:expectedRange,ids:actualIds});report.thumbChecks++;report.queryRoundtrips++;
     }

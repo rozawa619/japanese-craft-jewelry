@@ -1,6 +1,6 @@
-# Google Flow プロンプト標準テンプレート — SORA v2.5（サイト掲載原本優先）
+# Google Flow プロンプト標準テンプレート — SORA v2.6（Flow・Gemini両対応／サイト掲載原本優先）
 
-2026-12-04更新。[制作仕様 v1.14](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
+2026-12-07更新。[制作仕様 v1.15](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
 
 **重要**：以前の長文テンプレートで重複した手首が防げなかったため、開始画像を検査して**短い1シーン/1動作**の指示に変更。Google公式は画像→動画で「画像が示す人物/風景を再説明せず動きに集中」を推奨する。「No / Don't」の長い否定命令も排除。これらは再現性の改善を狙う運用仮説で、重複ゼロを保証するものではない。
 
@@ -71,3 +71,29 @@ Avoid: heavy skin smoothing, duplicated jewelry, extra limbs, distorted hands, c
 ## 投稿文（Flowとは別）
 
 TikTokキャプションは「問いかけ → 地域・商品 → 視聴者への質問 → AI注記 → 少数ハッシュタグ」。商品の事実と現行URLはサイトの台帳から確認。字幕・BGMは編集段階で追加する。
+
+## D. Gemini アプリ代替生成（2026-12-07）
+
+FlowとGeminiはクレジット状況に応じて選べる並列の生成手段とする。ユーザーがGeminiで生成した青森第3話は20秒となり後半で髪型・服装が変化した。原因は未確定。通常の新規生成と動画延長を区別する。
+
+[Google公式 Gemini 動画生成ヘルプ](https://support.google.com/gemini/answer/16126339?hl=ja)（2026-12-07確認）：通常3〜10秒、Ultraは最大15秒、同一チャットでの動画編集、最大10秒の延長、アスペクト比選択（参照素材と同じ比率が初期値となる場合あり）。
+
+各動画は新規チャットで、サイト原本1枚のみ添付。動画作成と縦9:16を選択できる場合はUIでも選択し、以前の動画は添付しない。Flow固有のIngredients/Frames用語は使わない。5秒以内に自然な発話を一度だけ、残りは無言。設定・生成尺・出力数を確認し、実際に検品できた事項だけ記録する。対策の有効性は未検証。Flowの従来テンプレートは維持する。
+
+```text
+Create ONE new standalone 10-second video from the attached still image only. Vertical 9:16, single continuous take, fixed eye-level camera, boyfriend POV in [LOCATION], Japan. This is a fresh video, not an edit or extension of an earlier video.
+
+Use a centered, slightly wider portrait from the first frame, keeping her entire head, both eyes, whole mouth and [ACCESSORY] fully visible with comfortable margins throughout. Preserve the original woman's face, hairstyle, outfit, and the exact jewelry shape, pattern, size, position and visible count. Clear luminous skin with natural fine texture and a sweet, relaxed smile. Her hands remain outside the frame.
+
+She looks at the viewer and says exactly once in natural conversational Japanese:
+
+[JAPANESE LINE]
+
+Finish the single sentence naturally within the first five seconds, with natural pitch accent and accurate lip sync. Then she closes her lips and smiles silently until the end. Clean, dry, close-miked voice only; no echo, reverb, other voices, ambient sound or music.
+
+One scene, one woman, one take. No extension, concatenation, repetition, camera movement, additional jewelry, subtitles or logos.
+```
+
+## E. 毎回の両ツール向け指示文（2026-12-07 ユーザー指定）
+
+生成ツールの事前指定は不要。「次の動画を作ろう」では同じ商品・女性原本・セリフ・演出で、Flow版とGemini版の英語指示文を独立したコピペ用ブロックで毎回両方提示する。クレジット状況に応じてユーザーが選ぶ。両方とも縦9:16、選択可能なら10秒、固定カメラ、自然な日本語の一言を5秒以内に一度だけ、その後は無言。Flowは開始プレビューに応じたIngredients/Frames、Geminiは新規チャットで原本1枚のみ、新規の独立した1クリップ（延長・連結なし）。両方の指示文を該当episodeに保存し、生成ツール・モデル・設定は確認できた場合のみ記録する。未申告でも検品・紹介文作成を進め、ツールは未確認とする。

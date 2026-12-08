@@ -158,3 +158,33 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #小樽 #ガラスアクセサリー #Hokkaido #JapaneseJewelry
 ```
+
+## 添付動画確認（2026-12-06）
+
+2026-12-06 JST: Inspected attached authenticated_video_7e57f18001d90f491dac5e3422b144fe325fbc37134249ae845510f8469b2cbe(1).mp4 (512×910, 300 frames, 30 fps, 10.0 s; stereo AAC 48 kHz). Extracted and visually compared ten frames at 0, 0.5, 1, 2, 3.5, 5, 6.5, 8, 9 and 9.8 s with exact GitHub site original (blob f99bd0c2134eb1ec3e1cec9d886ded883c94e919). Dark low ponytail, navy top and single visible red glass drop at screen left match the original styling. Head, both eyes, mouth and visible earring fit at sampled times; a gentle smile is present after 3.5 s. No conspicuous added dark facial mark or duplicate earring at contact-sheet scale. Exact internal swirl, fitting and full intervening visual continuity remain unverified. Audio stream presence verified but actual speech, repetition, pronunciation, reverb, natural delivery and lip sync not independently auditioned or verified. Prompt version used is unknown; prior repetition issue cannot be marked resolved. Retain revision_needed and currentPromptVersion v4-ready. Caption is editorial, not verified dialogue. Instagram draft only; no publication verified.
+
+## Instagramリール紹介文
+
+2026-12-06 JST・下書き。実投稿URL未確認。
+
+```text
+Meet me in Otaru, Hokkaido. ❤️
+
+A soft smile, an elegant navy outfit, and a touch of crimson glass inspired by Yukie Glass’s Rouge Veil.
+
+A beautiful moment to remember.
+
+北海道、小樽で待ち合わせ。
+
+落ち着いたネイビーの装いに、耳元で輝く鮮やかな紅色。
+
+今日のアクセサリーは、小樽のガラス工房・幸愛硝子の「Rouge Veil｜紅の薄衣」。
+
+透き通るガラスと深い赤のコントラストが、ふたりの時間を少し特別に。
+
+今日も一緒に過ごせて嬉しかった。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #小樽 #ガラスアクセサリー #Otaru #JapaneseJewelry
+```

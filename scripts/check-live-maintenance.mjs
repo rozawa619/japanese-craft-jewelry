@@ -1,7 +1,6 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
-import {resolve} from 'node:path';
 const output='artifacts/maintenance';
 await mkdir(output,{recursive:true});
 const origin='https://rozawa619.github.io',base='/japanese-craft-jewelry/';

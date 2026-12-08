@@ -3,6 +3,7 @@ import {render} from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import OfficialPreview from '../../../components/OfficialPreview.astro';
 import EditorialImage from '../../../components/EditorialImage.astro';
+import {wearingVideosFor} from '../../../lib/video-jewelry';
 import {productImageFor} from '../../../lib/editorial-images';
 import {storyFor} from '../../../lib/product-stories';
 import Disclosure from '../../../components/Disclosure.astro';
@@ -43,6 +44,7 @@ const craftNotes=(await contentFor('craftNotes',locale)).filter(note=>p.craftIds
 const earJewelry=p.productType.some(type=>['pierced-earrings','clip-on-earrings','ear-cuff'].includes(type));
 const specs=[[t(locale,'Type','種類'),labels('productTypes',p.productType,locale)],[t(locale,'Materials','素材'),labels('materials',p.materialIds,locale)],[t(locale,'Size','サイズ'),p.size||t(locale,'Not listed in the official information','公式情報に記載なし')],[t(locale,'Weight','重さ'),p.weightPerPieceGrams===null?(earJewelry?t(locale,'Per-ear weight not confirmed','片耳の重さは未確認'):t(locale,'Weight not confirmed','重さは未確認')):p.weightPerPieceGrams+(earJewelry?t(locale,' g per piece','g（片側）'):t(locale,' g','g'))],[t(locale,'Hardware','金具素材'),p.findings||t(locale,'Not listed in the official information','公式情報に記載なし')],[t(locale,'Fastening','留め方'),p.fastening||t(locale,'Not listed in the official information','公式情報に記載なし')]].filter(([label])=>earJewelry||p.weightPerPieceGrams!==null||label!==t(locale,'Weight','重さ'));
 const image=productImageFor(p.id);
+const wearingVideos=wearingVideosFor(p);
 const detailImage=productDetailImageFor(p.id);
 const search=productSearchMetadata(p,locale,labels('crafts',p.craftIds,locale));
 const searchBreadcrumbs=site.url?[{name:t(locale,'The selection','商品セレクト'),url:new URL(href('objects/'),site.url).href},{name:p.title,url:new URL(href('objects/'+p.slug+'/'),site.url).href}]:undefined;
@@ -70,7 +72,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
  <section class="purchase-hero" data-product-intro>
   <header class="purchase-intro"><p class="eyebrow">{labels('crafts',p.craftIds,locale)} / {labels('productTypes',p.productType,locale)}</p><p class="purchase-product-name">{p.title}</p><h1>{story.headline}</h1></header>
-  <div class="purchase-visual">{image?<EditorialImage image={image} locale={locale} priority/>:<OfficialPreview product={p} locale={locale}/>}{hasDestination&&<a class="official-visual-link" href={markets.japanLinks[0]?.url} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'See the actual design and details on the official page','実物のデザイン・詳細を公式ページで見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}</div>
+  <div class="purchase-visual">{image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}{hasDestination&&<a class="official-visual-link" href={markets.japanLinks[0]?.url} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'See the actual design and details on the official page','実物のデザイン・詳細を公式ページで見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}</div>
   <div class="purchase-buy"><p class="purchase-standfirst">{story.standfirst}</p>
    <Disclosure productIds={[p.id,...related.map(v=>v.id)]} locale={locale} linkIds={visibleMarketLinkIds} compact/>
    <div class="purchase-market-block" data-market-section="japan">
