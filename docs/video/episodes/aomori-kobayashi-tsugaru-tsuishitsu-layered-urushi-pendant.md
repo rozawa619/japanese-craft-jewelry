@@ -1,6 +1,6 @@
 # SORA 青森編 第5話｜小林漆器 ネックレス 堆漆
 
-2026-12-07 JST。指示文準備済み。動画生成・公開未確認。
+2026-12-08 JST。動画生成済み・サンプル検品済み（原本との髪型・服の差異のため要修正、音声未確認）。Instagram紹介文下書き済み・公開未確認。
 
 - 商品ID: `kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant`
 - 画像ID: `ai-styling-jp-kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant-v47`
@@ -34,6 +34,35 @@ Use normal conversational speed, natural Japanese pitch accent and accurate lip 
 One clean, dry, close-miked voice only. No echo, reverb, doubled voices, room ambience, environmental sounds or music. Keep her head and shoulders relaxed and the camera fixed. No extra jewelry, captions or logos.
 ```
 
+## 2026-12-08 添付動画の検品
+
+2026-12-08 JST: Inspected uploaded authenticated_video_7067b0fa68235278fbe78a125591ca69c3c83dbd994ba1026b0de80b65db8b0f(1).mp4, 10.000 s, 512×910, 30 fps, audio stream present. Compared exact site original v47. The gray top, fine chain, round dark pendant and three golden circular motifs support matching Aomori episode 5. Visual samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s: head, eyes, mouth, both visible chain sides and pendant fit with margins, one visible pendant and three motifs remain, natural smile, no obvious newly added dark spots at sample resolution; eyes naturally close in mid-clip. Hair/outfit stay stable across samples, but the generated woman has side-swept bangs unlike the original center-parted swept-back hair, and the gray top is darker with a different apparent texture. Original hairstyle/outfit fidelity requires revision. Exact identity and full frame-by-frame continuity not guaranteed. Audio not listened to; pronunciation, repetition, reverb, exact speech, lip sync and completion time unverified. Tool/model and prompt actually used unverified. Caption quote uses planned line, not a transcription. Publication unverified.
+
+## Instagramリール紹介文
+
+2026-12-08 JST。下書き・公開未確認。セリフは指示文に基づく演出で、実音声の書き起こしではない。
+
+```text
+Meet me in Hirosaki, Aomori.
+
+Stay a little closer to me. 🤍
+
+A quiet moment together, with a beautiful layered lacquer necklace by Kobayashi Shikki. Its warm golden-toned patterns add a little elegance to an everyday outfit, celebrating the timeless beauty of Japanese craftsmanship.
+
+青森・弘前で待ち合わせ。
+
+「もうちょっと、そばにいて。」
+
+今日のアクセサリーは、小林漆器の堆漆ネックレス。
+漆を重ねて生まれる奥深い模様と、落ち着いた色合いが素敵。
+
+こんな穏やかな時間を、あなたと過ごせたらいいな。🤍
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #弘前 #津軽塗 #Hirosaki #JapaneseCraft
+```
+
 ## 次の作業
 
-Generate Aomori episode 5 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original three circular motifs and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.
+Regenerate or review original-reference fidelity with the exact site still, especially original center-parted hair without new bangs and original gray top; retain the wider framing and single pendant. Listen to actual audio and verify exact line, pace, no repeats or reverb, lip sync and duration. Instagram caption drafted; no public URL verified. Preserve current episode 6.
