@@ -1,0 +1,310 @@
+{
+  "checkedAt": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "scope": "Sixteen published product and store URLs flagged by the v0.38.0 external audit",
+  "method": "Read-only live Chrome and HTTPS GET, with supplemental official-index and retail evidence. No purchase or login submitted. The website response alone does not establish stock.",
+  "counts": {
+    "order-reconfirmed": 4,
+    "store-reconfirmed": 2,
+    "unresolved": 10
+  },
+  "results": [
+    {
+      "url": "https://www.beams.co.jp/item/beams_japan/accessory/56420298390/",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 200,
+      "productIds": [
+        "yadome-akita-rice-silver-pierced-earrings"
+      ],
+      "storeIds": [],
+      "decision": "order-reconfirmed",
+      "reason": "BEAMS公式商品ページ本文を直接取得。ONE SIZEの数量表示と注文ボタンを確認。",
+      "sources": [],
+      "stock": "残り1点",
+      "priceJPY": 16500
+    },
+    {
+      "url": "https://www.beams.co.jp/item/beams_japan/accessory/56420300390/",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 200,
+      "productIds": [
+        "yadome-akita-iburigakko-filigree-necklace"
+      ],
+      "storeIds": [],
+      "decision": "order-reconfirmed",
+      "reason": "BEAMS公式商品ページ本文を直接取得。GOLD／ONE SIZEの在庫表示と注文ボタンを確認。",
+      "sources": [],
+      "stock": "在庫あり",
+      "priceJPY": 12100
+    },
+    {
+      "url": "https://tokyo-shippou.com/products/detail/124",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "hatakeyama-sterling-shine-mini-earrings"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "畠山の公式商品ページは403。公式の取得済み本文で同じ商品名を照合した。現行の注文受付は未確認。",
+      "sources": [
+        {
+          "title": "畠山七宝製作所の商品ページ",
+          "url": "https://tokyo-shippou.com/products/detail/124"
+        }
+      ]
+    },
+    {
+      "url": "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "fujimura-tombodama-silver-brooch"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "工房公式通販の直接アクセスは403。工房公式の商品一覧の取得済み表示で44,000円の同名品を確認し、現行の注文受付は未確認。",
+      "sources": [
+        {
+          "title": "藤村トンボ玉工房の商品一覧",
+          "url": "https://fujimuratombo.stores.jp/items"
+        }
+      ]
+    },
+    {
+      "url": "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "fujimura-tombodama-ruri-blue-earrings"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "工房公式通販の直接アクセスは403。取得済みの公式一覧の7,700円のルリ色ピアスを照合した。別販売者の瑠璃に白花も見つかったが、同じ仕様の現行注文は未確認。",
+      "sources": [
+        {
+          "title": "藤村トンボ玉工房の商品一覧",
+          "url": "https://fujimuratombo.stores.jp/items"
+        },
+        {
+          "title": "取扱店の商品一覧",
+          "url": "https://cotodemo.stores.jp/items"
+        }
+      ]
+    },
+    {
+      "url": "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "hakata-japan-hosokenjo-tie-pin-brooch"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "ブランド公式通販の直接アクセスは403。取得済みの公式本文では細献上・白黒の選択肢に価格・残数・カート表示があった。当日の数量・注文受付は未確認。",
+      "sources": [
+        {
+          "title": "公式商品ページ",
+          "url": "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+        }
+      ]
+    },
+    {
+      "url": "https://www.beams.co.jp/item/beams_japan/accessory/56420297390/?color=90",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 200,
+      "productIds": [
+        "yadome-akita-three-rice-grain-silver-filigree-necklace"
+      ],
+      "storeIds": [],
+      "decision": "order-reconfirmed",
+      "reason": "BEAMS公式商品ページ本文を直接取得。銀色／ONE SIZEの残り表示と注文ボタンを確認。",
+      "sources": [],
+      "stock": "残りわずか",
+      "priceJPY": 14300
+    },
+    {
+      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430004",
+      "statusBefore": 503,
+      "statusBrowser": 503,
+      "statusDirect": 503,
+      "productIds": [
+        "kisuiki-yamagata-zao-okama-brass-necklace"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "モンベルの対象商品と通販トップが503でメンテナンス画面を表示。以前の販売者一覧で品番0430004を照合し、作り手のQ1店舗を確認。現行通販は未確認。",
+      "sources": [
+        {
+          "title": "汽水域のQ1店舗",
+          "url": "https://www.kisui-iki.com/1f-shop"
+        },
+        {
+          "title": "モンベルの通販トップ",
+          "url": "https://webshop.montbell.jp/"
+        }
+      ]
+    },
+    {
+      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430002",
+      "statusBefore": 503,
+      "statusBrowser": 503,
+      "statusDirect": 503,
+      "productIds": [
+        "kisuiki-yamagata-chokai-brass-mountain-necklace"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "モンベルの対象商品と通販トップが503でメンテナンス画面を表示。以前の販売者一覧で品番0430002を照合し、作り手のQ1店舗を確認。現行通販は未確認。",
+      "sources": [
+        {
+          "title": "汽水域のQ1店舗",
+          "url": "https://www.kisui-iki.com/1f-shop"
+        },
+        {
+          "title": "モンベルの通販トップ",
+          "url": "https://webshop.montbell.jp/"
+        }
+      ]
+    },
+    {
+      "url": "https://notojofu.shop/items/66e434a96c5f9e05525665b4",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "公式通販の直接アクセスは403。公式ブローチ一覧の取得済み表示で「四角 亀甲 白」3,520円を照合した。対象の現行カート状態は未確認。",
+      "sources": [
+        {
+          "title": "能登上布のブローチ一覧",
+          "url": "https://notojofu.shop/categories/6062accfbaeb3a374debf390"
+        }
+      ]
+    },
+    {
+      "url": "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "tsushima-pearl-three-akoya-7mm-necklace"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "公式通販の直接アクセスは403。取得済みの公式商品本文で3粒・7mm・42cmの選択肢を照合した。当日の数量と対象仕様の注文受付は未確認。",
+      "sources": [
+        {
+          "title": "対馬真珠の公式商品ページ",
+          "url": "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+        }
+      ]
+    },
+    {
+      "url": "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "chichibu-meisen-hall-embroidered-silk-leaf-brooch"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "銘仙館の公式通販は403。公式施設案内でちちぶ銘仙館を照合した。葉のブローチに紐づく現行注文は確認できていない。",
+      "sources": [
+        {
+          "title": "ちちぶ銘仙館の案内",
+          "url": "https://www.meisenkan.com/about/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mistore.jp/moodmark/product/MM-0420882008213.html",
+      "statusBefore": null,
+      "statusBrowser": null,
+      "statusDirect": 200,
+      "productIds": [
+        "blue-hanna-amakusa-porcelain-bird-flower-brooch"
+      ],
+      "storeIds": [],
+      "decision": "order-reconfirmed",
+      "reason": "伊勢丹の公式商品本文を直接取得。品番MM-0420882008213の価格・残数表示・カートボタンを確認。作り手直販側は同じ作品がSOLD OUTなので伊勢丹の販売リンクを維持。",
+      "sources": [
+        {
+          "title": "作り手の公式通販",
+          "url": "https://bluehanna.thebase.in/items/43164156"
+        }
+      ],
+      "stock": "在庫数2点",
+      "priceJPY": 4300
+    },
+    {
+      "url": "https://fujimuratombo.stores.jp/items/643cd06ad8e56a0032267d80",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 403,
+      "productIds": [
+        "fujimura-tombodama-dangle-clip-ons"
+      ],
+      "storeIds": [],
+      "decision": "unresolved",
+      "reason": "工房公式通販の直接アクセスは403。取得済みの公式商品本文で16,500円とカート表示を照合した。当日の注文受付は未確認。",
+      "sources": [
+        {
+          "title": "藤村トンボ玉工房の公式商品ページ",
+          "url": "https://fujimuratombo.stores.jp/items/643cd06ad8e56a0032267d80"
+        }
+      ]
+    },
+    {
+      "url": "https://www.beams.co.jp/shop/jk/",
+      "statusBefore": 403,
+      "statusBrowser": 403,
+      "statusDirect": 200,
+      "productIds": [],
+      "storeIds": [
+        "beams-japan-kyoto-kazarino"
+      ],
+      "decision": "store-reconfirmed",
+      "reason": "販売店の公式本文を直接取得。新風館1階、11:00〜20:00、不定休。施設の公式案内と錺之の取扱店案内も照合した。該当商品の店頭在庫は未確認。",
+      "sources": [
+        {
+          "title": "新風館の公式店舗案内",
+          "url": "https://shinpuhkan.jp/shops_restaurants/beams-japan/"
+        },
+        {
+          "title": "錺之の公式取扱店案内",
+          "url": "https://www.kazarino.com/womens"
+        }
+      ]
+    },
+    {
+      "url": "https://www.okaya.ne.jp/okayashop",
+      "statusBefore": null,
+      "statusBrowser": 200,
+      "statusDirect": 200,
+      "productIds": [],
+      "storeIds": [
+        "okaya-mokugei-izumo-main"
+      ],
+      "decision": "store-reconfirmed",
+      "reason": "おかや木芸の公式本文を直接取得。斐川町直江4844-1。10:00〜18:30、木曜・10月1日・年末年始休。公式通販の店舗案内とも一致した。個別商品の店頭在庫は未確認。",
+      "sources": [
+        {
+          "title": "おかや木芸の公式通販・店舗情報",
+          "url": "https://okayamokugei.shop/pages/about"
+        }
+      ]
+    }
+  ]
+}
