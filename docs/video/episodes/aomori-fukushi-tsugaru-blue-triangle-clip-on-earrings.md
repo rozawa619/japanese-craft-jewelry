@@ -53,3 +53,36 @@ One clean, dry, close-miked voice only, without echo, reverb, doubled voices, ro
 ## 次の作業
 
 Generate Aomori episode 6 from exact original using either Flow Ingredients v1 or Gemini standalone v1, based on available credits. Check 0, 0.5 and 1 s, speech and later frames for head, eyes, mouth, full single visible triangular earring, lacquer pattern, skin, natural Japanese, no repetition or reverb, lip sync and single-clip duration. Tool/model unknown until confirmed. Preserve prior episode statuses.
+
+## 添付動画の検品（2026-12-08 JST）
+
+2026-12-08 JST: Inspected uploaded authenticated_video_cb5a33e121c2d8cd2fe8e674272a135557eece6a0270a2c622aad1b7d35caf4e.mp4: 10.000 s, 512×910, 30 fps, audio stream present. Latest main catalog, editorial images, production ledger, publication registry and exact v27 original (blob c4568e3979231ca740743ed9b1f359de325b6981) checked; previous episode product/image records considered. The single visible blue triangular earring, dark bob and light shirt support episode 6 as the closest match. Sampled 0, 0.5, 1, 2.5, 4.5, 7, 9.85 s and full-resolution 1 s: entire head, both eyes, mouth and visible earring fit with margins; natural smile and no obvious isolated dark spots at sample resolution. One visible earring remains at screen left. However, original long narrow vivid blue triangle is now a shorter wider muted blue trapezoid/triangle with a visible metal hook/link, changed mottling and edge; hair is longer and flares at ends, shirt has a band collar instead of original pointed collar. Source fidelity requires revision. Audio not listened to: actual dialogue, pace, pronunciation, repetition, echo/reverb and lip sync unverified. Full frame-by-frame continuity and exact visual identity unverified; tool/model unverified. Caption opening is scene-based, not transcript. Publication unverified.
+
+## TikTok紹介文（下書き・2026-12-08 JST）
+
+```text
+今日のイヤリング、似合ってる？💙
+
+青森で待ち合わせ。
+白いシャツに、深い青のアクセサリーを合わせて。
+
+今日のアクセサリーは、福士工房の「津軽塗三角イヤリング」。
+青森の伝統工芸、津軽塗ならではの美しい色合いが魅力です。
+
+こんな彼女と青森を旅してみませんか？
+
+Do you like my earrings today? 💙
+
+A little date in Aomori, Japan.
+Deep blue triangular earrings by Fukushi Workshop, celebrating the beauty of traditional Tsugaru lacquerware.
+
+Would you explore Aomori with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #青森 #津軽塗 #Aomori #JapaneseCraft
+```
+
+## 次の作業（2026-12-08 更新）
+
+Regenerate or review episode 6 with exact original v27: retain wide framing and natural smile, restore short tucked bob, pointed ivory shirt collar and original long narrow vivid blue triangular clip-on with its exact pattern, size, attachment and position. Verify full continuity and actual speech, pronunciation, pace, repetition, reverb and lip sync. TikTok draft saved; no public URL verified. Keep prior episodes unchanged.
