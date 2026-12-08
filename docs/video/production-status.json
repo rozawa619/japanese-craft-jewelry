@@ -7,7 +7,7 @@
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
   "currentEpisodeId": "akita-ruri-yokote-red-white-ichimatsu-glass-necklace",
-  "nextAction": "Generate Akita episode 2 using exact original with Flow first when credits allow (Frames only if actual 9:16 preview fits entire head, eyes, mouth, visible cord and bead with margins; otherwise Ingredients), or Gemini fresh standalone v1. Inspect 0, 0.5, 1 s, speech, later and final frames for unchanged checkerboard count/layout/orientation, single glass bead, original black cord, skin, hair, outfit, duration, single natural Japanese line within five seconds, no repetition/reverb and lip sync. Reject any design drift; audio unverified until auditioned. Preserve prior statuses.",
+  "nextAction": "Regenerate from exact source. Flow v1 remains available and preferred, Frames only if actual 9:16 preview fits eyes, mouth, crown, cord and bead with margins; otherwise Ingredients. Gemini v2 explicitly locks source expression, lighting/color balance, relative bead size, gloss and bare ears. No extra jewelry; reject any design/color drift. Check opening, speech, later and final frames against source; actual audio/lip sync and publication unverified. Preserve earlier statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1334,19 +1334,19 @@
       "productIds": [
         "ruri-yokote-red-white-ichimatsu-glass-necklace"
       ],
-      "status": "prompt_ready",
+      "status": "revision_needed",
       "summary": "Selected newly published RURI KOBO checkerboard glass necklace from nine unused Akita products; prepared exact original and dual v1 product-fidelity prompts.",
       "femaleImageAssetId": "ai-styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54",
       "femaleImagePath": "public/images/styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54.webp",
       "femaleImageDimensions": "1122x1402",
       "episodePath": "docs/video/episodes/akita-ruri-yokote-red-white-ichimatsu-glass-necklace.md",
       "startFrameStatus": "Centered 9:16 estimate fits eyes, mouth, cord and bead, but crown margin is tight. Frames only after actual preview confirmation, otherwise Ingredients.",
-      "currentPromptVersion": "v1-ready",
+      "currentPromptVersion": "v2-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "2026-12-09 JST: Re-fetched latest main handoff, production ledger, spec v1.16, template v2.7, catalog, editorial images, publication registry and Kyoto plan. Ten published Akita products, one existing episode and nine unused candidates. Compared four candidate source images, prioritizing central portrait framing and visually inspectable design. Selected Atelier RURI KOBO red-white checkerboard glass necklace. Original WebP blob 04916a8bfa07d06be21f3eee52a1696dce22af86, 1122x1402. Estimated centered 789x1402 vertical window x=166–955 contains both eyes, mouth, entire visible black cord and bead (approx x=524–602, y=1098–1185); head width fits but crown is close to source top. Recommend slightly wider portrait if actual preview has insufficient margins. No product ID, asset ID or path match in ledger/publication registry/Kyoto plan or existing Akita episode text. Prior Akita Flow take had better design fidelity than two rejected takes, so prioritize Flow when credits allow. Actual model/mode unknown. No source edit. Current SNS grids, exhaustive cross-region identity comparison, deployed page and image, official product-to-AI image pixel fidelity, actual Flow preview, video generation, audio and publication not independently verified.",
-      "nextAction": "Generate Akita episode 2 using exact original with Flow first when credits allow (Frames only if actual 9:16 preview fits entire head, eyes, mouth, visible cord and bead with margins; otherwise Ingredients), or Gemini fresh standalone v1. Inspect 0, 0.5, 1 s, speech, later and final frames for unchanged checkerboard count/layout/orientation, single glass bead, original black cord, skin, hair, outfit, duration, single natural Japanese line within five seconds, no repetition/reverb and lip sync. Reject any design drift; audio unverified until auditioned. Preserve prior statuses.",
-      "statusReason": "Both tool prompts prepared; generation, captions, audio and publication unverified."
+      "verification": "2026-12-09 JST: Re-fetched latest main handoff, production ledger, spec v1.16, template v2.7, catalog, editorial images, publication registry and Kyoto plan. Ten published Akita products, one existing episode and nine unused candidates. Compared four candidate source images, prioritizing central portrait framing and visually inspectable design. Selected Atelier RURI KOBO red-white checkerboard glass necklace. Original WebP blob 04916a8bfa07d06be21f3eee52a1696dce22af86, 1122x1402. Estimated centered 789x1402 vertical window x=166–955 contains both eyes, mouth, entire visible black cord and bead (approx x=524–602, y=1098–1185); head width fits but crown is close to source top. Recommend slightly wider portrait if actual preview has insufficient margins. No product ID, asset ID or path match in ledger/publication registry/Kyoto plan or existing Akita episode text. Prior Akita Flow take had better design fidelity than two rejected takes, so prioritize Flow when credits allow. Actual model/mode unknown. No source edit. Current SNS grids, exhaustive cross-region identity comparison, deployed page and image, official product-to-AI image pixel fidelity, actual Flow preview, video generation, audio and publication not independently verified.\n2026-12-09 JST: User identified supplied authenticated_video_7b6e6fb8a6835c532a2dd2646ce06cad9623fce9df0bb684fa3a7a51056efec5.mp4 as Gemini-generated and reported reduced attractiveness and poor accessory colors. Re-fetched exact original site WebP and compared eight video samples at 0, 0.5, 1, 2.5, 4, 5.5, 7.5, 9.967 s. ffprobe confirms 10.000 s, 512x910, 30 fps, audio track present. Sampled frames show both eyes, mouth, full visible necklace; hands outside frame. Compared with original bright warm-neutral portrait, video has dimmer grayish illumination, less luminous skin, altered facial appearance/expression, changed background and blouse neckline/pleating. Single checkerboard bead remains recognizable but appears smaller relative to face, with subdued red/white contrast and glass highlights; exact checker geometry not certified at this resolution. Additional dangling blue/silver-tone earrings appear on both ears from opening, absent from source. Reject take for unauthorized jewelry and source/color drift. Audio actual words, pronunciation, repetition, echo and lip sync not auditioned; full continuity, actual Gemini model/setting and prompt version, publication unverified.",
+      "nextAction": "Regenerate from exact source. Flow v1 remains available and preferred, Frames only if actual 9:16 preview fits eyes, mouth, crown, cord and bead with margins; otherwise Ingredients. Gemini v2 explicitly locks source expression, lighting/color balance, relative bead size, gloss and bare ears. No extra jewelry; reject any design/color drift. Check opening, speech, later and final frames against source; actual audio/lip sync and publication unverified. Preserve earlier statuses.",
+      "statusReason": "User-confirmed Gemini take rejected: added dangling earrings, muted color/gloss, smaller bead and face/clothing drift. Gemini v2 prepared; Flow v1 retained."
     }
   ],
   "observedLinks": [
@@ -1977,6 +1977,10 @@
     {
       "date": "2026-12-09",
       "summary": "Saved Akita episode 1 Instagram draft and eight-frame review of uploaded Flow candidate; preserve concurrent updates and current episode."
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "Reviewed Akita episode 2 Gemini take and rejected it due to extra earrings, source color/appearance and bead scale drift. Saved Gemini v2 source-fidelity prompt; retained Flow v1. Audio and publication unverified."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
