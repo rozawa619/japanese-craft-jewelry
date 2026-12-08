@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T07:32:55.223Z",
+  "updatedAt": "2026-12-08T07:35:10.732Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -14,13 +14,23 @@
   "handoff": {
     "specification": "055-eight-prefecture-expansion",
     "status": "ready",
-    "basedOnDocumentationCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
+    "basedOnDocumentationCommit": "e89b55137176cffdb2e20136d254b1687c0b47dc",
     "activeSiteImplementationTask": null,
-    "nextAction": "Use the prefecture evidence table to prioritize the fifteen nine-product prefectures, revisit the ten unresolved purchase links, and verify exact options, local retail scope, and asset provenance before publishing.",
+    "nextAction": "Use the prefecture evidence table to prioritize prefectures that still have nine products, starting with the fifteen from this batch, revisit the ten unresolved purchase links, and verify exact options, local retail scope, and asset provenance before publishing.",
     "currentGitHeadCommand": "git rev-parse HEAD",
     "verificationReport": "specs/055-eight-prefecture-expansion/validation.md",
-    "validatedSourceCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
-    "cleanRunnerVerification": null,
+    "validatedSourceCommit": "e89b55137176cffdb2e20136d254b1687c0b47dc",
+    "cleanRunnerVerification": {
+      "status": "passed",
+      "runId": 48011767852,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48011767852",
+      "sourceCommit": "e89b55137176cffdb2e20136d254b1687c0b47dc",
+      "applicationCommit": "5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3",
+      "checkedAt": "2026-12-08T07:35:10.732Z",
+      "files": 2634,
+      "allSha256Match": true,
+      "proof": "docs/verified-national-v39-git-handoff.json"
+    },
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -974,7 +984,9 @@
     "catalogOriginals": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.39.0-part-1.zip",
     "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010463209",
     "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010463144",
-    "externalRecheckPublicView": "docs/verified-national-v39-link-recheck.json"
+    "externalRecheckPublicView": "docs/verified-national-v39-link-recheck.json",
+    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48011767852",
+    "gitOnlyEvidence": "docs/verified-national-v39-git-handoff.json"
   },
   "snapshotVersion": "0.39.0",
   "mapCoverage": {
