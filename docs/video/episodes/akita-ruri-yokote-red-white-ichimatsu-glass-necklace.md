@@ -7,8 +7,8 @@
 - 女性画像ID：`ai-styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54`
 - 原本：`public/images/styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54.webp`（1122×1402）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-ruri-yokote-red-white-ichimatsu-glass-necklace-v54.webp
-- 指示文：v2-ready（Flow v1継続／Gemini v2、原本の色調・表情・装身具固定）
-- セリフ：「今日、どこに行こうか？」（生成用：きょう、どこにいこうか？、想定2〜3秒、実音声未確認）
+- 指示文：v3-ready（Flow／Gemini両版、原本の魅力と自然な日本語の一言）
+- セリフ：v3「ねえ、これ、私に似合ってる？」（漢字・かな混じり、想定3秒程度、実音声未確認）。v1/v2「今日、どこに行こうか？」は履歴に保持。
 - 状態：revision_needed。Gemini添付動画は原本にないピアス・色調等の変化により不採用。再生成・公開未確認。
 
 ## 縦画角・重複確認
@@ -85,3 +85,49 @@ Regenerate from exact source. Flow v1 remains available and preferred, Frames on
 ## 日本語表記の比較案（2026-12-09 JST）
 
 2026-12-09 JST: User asked whether natural kanji/kana dialogue is preferable to hiragana-only for intonation. Proposed a controlled speech-only test with ordinary Japanese spelling (今日、どこに行こうか？) and native standard Japanese pitch accent, natural conversational rhythm, gentle rising question ending, exact utterance once within five seconds and silence afterward. Google's video prompting guidance describes speaker/action and dialogue, including colon notation to reduce on-screen text (https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice?hl=en); no verified official comparison of kanji versus hiragana for Japanese intonation. This is a test hypothesis, not a confirmed improvement. Keep existing Flow v1/Gemini v2 visual constraints, original still, episode status and publication fields unchanged; no new generation or audio review.
+
+## ファン獲得を意識した演出変更（2026-12-09 JST）
+
+User requested a charming appearance within the source photo and attractive dialogue to grow fans. Adopted spec v1.17 / template v2.8; both tools share the new line 「ねえ、これ、私に似合ってる？」, chosen to invite an affectionate viewer response while drawing attention to the accessory. Ordinary Japanese spelling, natural question intonation, source-faithful smile and color. New line and effect are untested; no new generation or audio verification. Previous prompts and failed take retained as history.
+
+## Flow指示文 v3
+
+原本1枚。実プレビューで余白が足りればFrames、未確認・見切れ時はIngredients。
+
+```text
+Animate the attached original site styling image, not a newly designed portrait. Create one continuous vertical 9:16 boyfriend-POV video, 10 seconds if supported, fixed eye-level camera.
+
+Exact source fidelity is the highest priority. Preserve her original face, soft charming smile, eye shape, cheek contours, natural pink lips, tied-back dark hair, wispy bangs, ivory scoop-neck blouse and beige background. Match the original bright, soft, warm-neutral illumination and clear luminous skin with natural fine texture. Keep the original exposure, white balance and color saturation. No dark cinematic grading, gray cast, beauty-filter distortion, new moles or isolated dark spots.
+
+Keep the exact original necklace: one glossy red-and-white checkerboard glass bead and the same black multi-strand cord, with the original bead-to-face size ratio, vivid red squares, clean bright white squares, exact pattern geometry and glass highlights. Preserve its position and orientation. Her ears remain bare as in the reference. The necklace is the only jewelry. No earrings, additional ornaments, recoloring, resizing or redesign.
+
+From frame zero, retain a close head-and-upper-chest portrait with both eyes, full mouth, visible cord and bead comfortably in frame. Keep her head and shoulders nearly still, with natural blinking, soft affectionate eye contact and a charming, slightly shy smile that stays true to the source face. Hands stay outside the frame.
+
+She says exactly once in natural conversational Japanese:
+ねえ、これ、私に似合ってる？
+
+Use a warm, playful but understated conversational tone, with native Japanese pitch accent, a natural light lift at the end of the question and accurate lip sync. Finish naturally within five seconds. Then close her lips and smile silently. Clean, dry, close-miked voice only; no echo, reverb, extra words, repeats, ambient sound or music. No cuts, camera movement, subtitles or logos.
+```
+
+## Gemini指示文 v3
+
+新規チャット、原本1枚のみ。
+
+```text
+Animate the attached original site styling image, not a newly designed portrait. Create ONE standalone 10-second vertical 9:16 boyfriend-POV video, fixed eye-level camera, one continuous take.
+
+Exact source fidelity is the highest priority. Preserve her original face, soft charming smile, eye shape, cheek contours, natural pink lips, tied-back dark hair, wispy bangs, ivory scoop-neck blouse and beige background. Match the original bright, soft, warm-neutral illumination and clear luminous skin with natural fine texture. Keep the original exposure, white balance and color saturation. No dark cinematic grading, gray cast, beauty-filter distortion, new moles or isolated dark spots.
+
+Keep the exact original necklace: one glossy red-and-white checkerboard glass bead and the same black multi-strand cord, with the original bead-to-face size ratio, vivid red squares, clean bright white squares, exact pattern geometry and glass highlights. Preserve its position and orientation. Her ears remain bare as in the reference. The necklace is the only jewelry. No earrings, additional ornaments, recoloring, resizing or redesign.
+
+From frame zero, retain a close head-and-upper-chest portrait with both eyes, full mouth, visible cord and bead comfortably in frame. Keep her head and shoulders nearly still, with natural blinking, soft affectionate eye contact and a charming, slightly shy smile that stays true to the source face. Hands stay outside the frame.
+
+She says exactly once in natural conversational Japanese:
+ねえ、これ、私に似合ってる？
+
+Use a warm, playful but understated conversational tone, with native Japanese pitch accent, a natural light lift at the end of the question and accurate lip sync. Finish naturally within five seconds. Then close her lips and smile silently. Clean, dry, close-miked voice only; no echo, reverb, extra words, repeats, ambient sound or music. No extension, concatenation, second scene, camera movement, subtitles or logos.
+```
+
+## 更新後の次の作業（v3）
+
+Regenerate from the unchanged source using Flow v3 first when credits allow (Frames only if actual 9:16 preview fits entire head, eyes, mouth, visible cord and bead with margins; otherwise Ingredients), or Gemini v3 in a fresh chat. Preserve exact source face, light/colors and sole necklace, bare ears. New shared Japanese line: ねえ、これ、私に似合ってる？ with warm natural conversational delivery once within five seconds. Verify opening, speech, later and final frames, exact product pattern/size/gloss/color, face/skin/attire, actual dialogue and lip sync; no publication claim until verified. Prior failed take remains rejected.
