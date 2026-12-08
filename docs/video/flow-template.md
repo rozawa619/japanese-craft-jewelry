@@ -1,6 +1,6 @@
-# Google Flow プロンプト標準テンプレート — SORA v2.7（Flow・Gemini両対応／サイト掲載原本優先）
+# Google Flow プロンプト標準テンプレート — SORA v2.8（Flow・Gemini両対応／サイト掲載原本優先）
 
-2026-12-09更新。[制作仕様 v1.16](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
+2026-12-09更新。[制作仕様 v1.17](spec.md)、[新チャット引継ぎ](NEW_CHAT_HANDOFF.md)と[Google公式調査](research/flow-veo-prompting-2026-11-21.md)を先に読む。
 
 **重要**：以前の長文テンプレートで重複した手首が防げなかったため、開始画像を検査して**短い1シーン/1動作**の指示に変更。Google公式は画像→動画で「画像が示す人物/風景を再説明せず動きに集中」を推奨する。「No / Don't」の長い否定命令も排除。これらは再現性の改善を狙う運用仮説で、重複ゼロを保証するものではない。
 
@@ -27,13 +27,13 @@ Keep her original facial features, hair, clothing and [ACCESSORY] as shown.
 Soft, even light preserves her natural skin tone and fine texture. Both cheeks, the skin around her mouth and her chin stay free of visible moles and isolated dark spots throughout.
 [POSITIVE COMPOSITION: for a bracelet, a close portrait with the single bracelet-wearing wrist visible near her torso and her other arm outside the composition.]
 
-Motion: [ONE SMALL ACTION: she meets the viewer's gaze with a small, warm smile. Her bracelet wrist stays relaxed and still].
+Motion: [ONE SMALL ACTION: she meets the viewer's gaze with a charming, gentle, natural smile. Her bracelet wrist stays relaxed and still].
 Camera: locked-off, natural eye level.
 Audio: one clean, dry, close-miked female voice, natural conversational volume. The room is visual only. No echo, reverb, doubled voice, delayed repeats, room ambience, background conversation or music.
 
 The woman says exactly once in natural, conversational standard Japanese:
-[ONE SHORT JAPANESE SENTENCE IN HIRAGANA AS NEEDED]
-Her voice ends cleanly with no reverberation tail or extra words. She smiles quietly with accurate lip sync during the line.
+[ONE SHORT CHARMING JAPANESE SENTENCE IN NATURAL KANJI/KANA SPELLING]
+Use an affectionate but understated conversational tone, native Japanese pitch accent and sentence-appropriate intonation. Finish naturally within five seconds. Her voice ends cleanly with no reverberation tail or extra words. She smiles quietly with accurate lip sync during the line.
 
 Avoid: heavy skin smoothing, duplicated jewelry, extra limbs, distorted hands, captions, logos, jump cuts.
 ```
@@ -83,13 +83,13 @@ FlowとGeminiはクレジット状況に応じて選べる並列の生成手段�
 ```text
 Create ONE new standalone 10-second video from the attached still image only. Vertical 9:16, single continuous take, fixed eye-level camera, boyfriend POV in [LOCATION], Japan. This is a fresh video, not an edit or extension of an earlier video.
 
-Use a centered, slightly wider portrait from the first frame, keeping her entire head, both eyes, whole mouth and [ACCESSORY] fully visible with comfortable margins throughout. Preserve the original woman's face, hairstyle, outfit, and the exact jewelry shape, pattern, size, position and visible count. Clear luminous skin with natural fine texture and a sweet, relaxed smile. Her hands remain outside the frame.
+Use a centered, slightly wider portrait from the first frame, keeping her entire head, both eyes, whole mouth and [ACCESSORY] fully visible with comfortable margins throughout. Preserve the original woman's face, hairstyle, outfit, and the exact jewelry shape, pattern, size, position and visible count. Match the source exposure, white balance and jewelry colors. Clear luminous skin with natural fine texture and a charming, relaxed smile; preserve her facial identity. Her hands remain outside the frame.
 
 She looks at the viewer and says exactly once in natural conversational Japanese:
 
 [JAPANESE LINE]
 
-Finish the single sentence naturally within the first five seconds, with natural pitch accent and accurate lip sync. Then she closes her lips and smiles silently until the end. Clean, dry, close-miked voice only; no echo, reverb, other voices, ambient sound or music.
+Finish the single sentence naturally within the first five seconds, with native Japanese pitch accent, sentence-appropriate intonation, a warm understated conversational tone and accurate lip sync. Then she closes her lips and smiles silently until the end. Clean, dry, close-miked voice only; no echo, reverb, other voices, ambient sound or music.
 
 One scene, one woman, one take. No extension, concatenation, repetition, camera movement, additional jewelry, subtitles or logos.
 ```
@@ -105,3 +105,12 @@ One scene, one woman, one take. No extension, concatenation, repetition, camera 
 - 原本と生成動画の装身具部分を拡大して、0秒・0.5秒・1秒・発話中・後半・終了付近で比較する。意匠の明確な違いは1フレームでも revision_needed、採用・公開を推奨しない。解像度不足などで模様を判別できない場合は未確認とし、一致済みとしない。
 - 商品の意匠を具体的に記述する際は元画像を唯一の視覚的正本とする。曖昧な形容で別モチーフを誘発しない。人物と装身具の動きを最小限にし、実際の開始プレビューが収まればFrames、未確認・見切れ時はIngredients。繰り返し変形する場合は原本を保持する非生成的な合成・配置などをユーザー承認の上で検討する。生成指示だけで厳密一致を保証しない。
 - 実商品自体との忠実性はサイトのAI着用原本との一致とは別の確認事項。公式商品資料と照合していない場合は実物と完全一致したと断定しない。
+
+
+## ファン獲得を意識した原本忠実な演出（2026-12-09 ユーザー指示）
+
+- 商品紹介だけでなく、視聴者が「また会いたい」「次の動画も見たい」と感じる一人称デートを目指す。ファン獲得の効果は未検証で、実績として扱わない。
+- 成人女性の顔立ち、年齢感、髪型、服装、装身具を原本の範囲内に厳密に保つ。別人化、若返り、顔の造形変更、過剰な美肌加工を行わない。柔らかく明るい原本の光・色調、透明感のある自然な肌のキメ、優しい目元、自然な瞬き、親しみのある微笑み、恋人を見るような視線で魅力を引き出す。アクセサリーの意匠・色・光沢・相対サイズは最優先で維持する。
+- 各話のセリフは、商品、場面、女性の雰囲気に合わせ、視聴者に直接話しかける、温かい・可愛らしい・少し親密な一言を選ぶ。過去の制作記録と照合し、同一表現や同じ趣旨の連発を避ける。商品説明の棒読み、過剰な甘さ、演技調を避け、自然な速度で5秒以内に一度だけ話し、その後は無言で微笑む。
+- 日本語のセリフは通常の漢字・ひらがな・必要なカタカナ混じりの自然な表記を原則とする。読み間違いが起きた語に限ってひらがな表記または自然な言い換えを試す。表記によるイントネーション改善は未検証。セリフごとに自然な日本語の高低アクセント、会話のリズム、語尾の抑揚を指定し、可愛らしく上品な自然な成人女性の声とする。英訳や別表記を併記せず、実際の発話文字列を1回だけ置く。近接マイク風・無残響・環境音なしを維持する。
+- 検品では商品意匠・色調の厳密一致に加え、原本の顔立ち・肌・表情、視線、発話の自然さ・魅力を確認する。音声未聴取なら未確認。Flowを優先候補とするが、Gemini版も毎回用意し、同じセリフと視覚条件を適用する。
