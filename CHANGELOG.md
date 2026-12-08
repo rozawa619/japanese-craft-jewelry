@@ -1,5 +1,9 @@
 # 更新履歴
 
+## 0.38.0 — 2026-12-08
+
+- 21都道府県に23点を追加し、全国414点を掲載しました。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。 [公開検証](specs/054-verified-national-jewelry/validation.md)
+
 ## 0.37.0 — 2026-12-08
 
 - 26都道府県に26点追加しました。 [公開検証](specs/053-catalog-expansion-publication/validation.md)

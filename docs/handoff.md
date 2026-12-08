@@ -49,15 +49,15 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.37.0**、アプリSHA `9b4131d12e85f496e973b5b318322e91a8bf7af9`。2026-12-08 14:53 JSTに配信。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.38.0**、アプリSHA `556a8bb07a674fc2a8d6431e22f81b55a0f1a517`。2026-12-08 15:40 JSTに配信。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
-| 内容 | 公開391／登録400商品。秋田は7点、ほかの46都道府県は各8点以上です。店舗案内付き317商品 |
-| 画像 | AI画像780枚（着用389・商品単体391）。人物は架空の日本人成人女性 |
+| 内容 | 公開414／登録423商品。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。店舗案内付き339商品 |
+| 画像 | AI画像826枚（着用412・商品単体414）。人物は架空の日本人成人女性 |
 | AI画像の確認案内 | v0.22.1で日英の商品詳細と着用AI画像付きのカードに表示。実物の色・模様・形・金具は販売元の商品情報へ案内する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 販売元の選択名と販売単位 | v0.22.2で10商品の日英購入導線に選択名・カタログ掲載名を表示。凛然 星華 琥珀の国内・海外価格に1組の販売単位を表示。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | 動画で紹介した商品 | v0.23.1の日英 `/sora/` で、公開14投稿に対応する京都4・神奈川7商品へ案内。神奈川7商品の購入案内を公式情報と再照合。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 全国掲載と旅先検索 | v0.24.0から47都道府県・88商品。注文受付を確認した19県の19商品を追加し、日英で地方・県・訪問エリアから商品に案内。v0.24.1でスマートフォンの初期画面に検索への通常リンクを追加し、選択後の商品プレビューのリンクの高さを44px以上に修正。 [仕様035](../specs/035-national-travel-discovery/spec.md) · [一次情報](research/national-listings-2026-11-24.md) |
-| 直近の産地別商品追加 | 26都道府県に26点追加しました。 [一次情報](research/catalog-expansion-2026-12-08.md) · [公開検証](../specs/053-catalog-expansion-publication/validation.md) |
+| 直近の産地別商品追加 | 21都道府県に23点を追加し、全国414点を掲載しました。 [一次情報](research/akita-and-national-jewelry-2026-12-08.md) · [公開検証](../specs/054-verified-national-jewelry/validation.md) |
 | 完了した023の変更 | 22人物を新生成・採用・公開、既存36人物と単体60を保持。新22枚は25〜30歳、かわいい系11/綺麗な系統11 |
 | 退役画像 | 48画像を配信対象から外した。京都の動画原本3枚を既存URLで参照できる |
 | 収益化 | AdSense off、実提携未申請、商品リンクは通常URL。広告resolverとPrivacyの土台は実装済み |
@@ -87,6 +87,8 @@
 - 店舗Mapsは初回明示許可後30日自動表示、オフで全停止。未選択/拒否/期限切れはGoogle通信0。Google帰属・外部fallback・最小Storageを保ちます。地図設定maps-v17と広告Privacy v14/広告CMPは別です。
 
 ## 公開版の検証記録
+
+2026-12-08 15:40 JSTにv0.38.0を公開。21都道府県に23点を追加し、全国414点を掲載しました。全2468ファイルの公開後照合が成功しました。 [検証](../specs/054-verified-national-jewelry/validation.md)
 
 2026-12-08 14:53 JSTにv0.37.0を公開。26都道府県に26点追加しました。公開後、全2352ファイルのSHA-256が一致しました。 [検証](../specs/053-catalog-expansion-publication/validation.md)
 

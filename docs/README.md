@@ -9,9 +9,9 @@
 | 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
-| 直近の公開検証 | [全国の工芸ジュエリーを追加](../specs/053-catalog-expansion-publication/validation.md) |
+| 直近の公開検証 | [秋田と全国の商品追加](../specs/054-verified-national-jewelry/validation.md) |
 | 直近の地図更新 | [仕様048](../specs/048-prefecture-region-maps/spec.md)・[境界データと出典](../docs/research/prefecture-map-boundaries-2026-12-03.md)・[公開検証](../specs/048-prefecture-region-maps/validation.md) |
-| 直近の商品追加と一次情報 | [仕様053](../specs/053-catalog-expansion-publication/spec.md)・[27商品の確認](research/catalog-expansion-2026-12-08.md)・[県内地図の未掲載エリア](research/empty-area-status-2026-12-03.json) |
+| 直近の商品追加と一次情報 | [仕様054](../specs/054-verified-national-jewelry/spec.md)・[商品別の確認](research/akita-and-national-jewelry-2026-12-08.md) |
 | 起動/build/env/公開/復旧/ZIP | [setup](setup.md) |
 | 編集箇所と更新単位 | [editing-guide](editing-guide.md)・[src/data](../src/data/README.md) |
 | 構造・データの流れ | [architecture](architecture.md)・[src](../src/README.md) |
@@ -21,7 +21,7 @@
 
 ## 人物画像の方針
 
-新規26枚の着用画像は架空の日本人成人女性22〜30歳の設定です。 [着用画像の生成記録](image-generation-styling-v53.json) · [単体画像の生成記録](image-generation-solo-v53.json) · [原本と編集入力](handoff-assets.md#商品追加053の採用原本と編集入力)
+新規23枚の着用画像は架空の成人日本人女性の設定です。 [着用画像の生成記録](image-generation-styling-v54.json) · [単体画像の生成記録](image-generation-solo-v54.json) · [原本](handoff-assets.md#商品追加054の採用原本)
 
 仕様023では25〜33歳の設定で22枚を差し替えました。 [画像ガイド](japanese-model-styling-v21.md) · [生成記録](image-generation-japanese-v23.json)
 
@@ -35,7 +35,7 @@
 
 ## 検証と未完了条件
 
-- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)・[最新の公開検証](../specs/053-catalog-expansion-publication/validation.md)を参照します。過去の結果は[検証履歴](verification.md)にあります。
+- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)と[最新の公開検証](../specs/054-verified-national-jewelry/validation.md)で確認できます。
 - サイト保守と運営の残条件：[残タスク](remaining-task-audit-v17.md)・[申請前](pre-application-checklist.md)・[提携準備](affiliate-readiness.md)・[提携設定](affiliate-operations.md)。
 - 法務/hosting：[法務再確認](legal-review-v17.md)・[商用ホスト移行準備](commercial-host-migration-v17.md)。実契約/本人情報/アカウント設定は未確認のまま完了にしません。
 

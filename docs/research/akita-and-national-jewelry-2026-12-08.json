@@ -2267,7 +2267,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "hokkaido",
@@ -2334,7 +2334,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "hiroshima",
@@ -2368,7 +2368,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "tottori",
@@ -2410,7 +2410,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "aomori",
@@ -2526,7 +2526,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "niigata",
@@ -2566,7 +2566,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "hyogo",
@@ -2576,7 +2576,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "wakayama",
@@ -2586,7 +2586,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "okayama",
@@ -2596,7 +2596,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "yamaguchi",
@@ -2606,7 +2606,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "kagawa",
@@ -2638,7 +2638,7 @@
       "added": 0,
       "publishedIds": [],
       "toTen": 2,
-      "screening": "catalog-count-only"
+      "screening": "candidate-screening"
     },
     {
       "id": "nagasaki",
@@ -2785,6 +2785,305 @@
       "title": "Euony-Glass SMALL Flower Drop",
       "reason": "販売元の公式一覧で売り切れを確認。",
       "url": "https://bloom-matsuzaki.com/ja-jp/collections/euonyglass"
+    }
+  ],
+  "followupCandidates": [
+    {
+      "prefectureId": "yamanashi",
+      "title": "TO LABO bisoa HAKU NECKLACE RECTANGLE／ゴールド（金箔＋銀箔）",
+      "url": "https://tolabo.myshopify.com/products/bisoa-haku-necklace-rectangle?variant=42647464902794",
+      "region": "甲府の貴石彫刻オオヨリ／TO LABOが手がける水晶研磨ジュエリー。素材の水晶が山梨産とは確認していない。",
+      "online": "公式 products.json と商品.js の対象ゴールドvariantが available:true。完成まで約2か月の受注制作。即納在庫とは扱わない。税区分と最終注文画面は未確認。",
+      "local": "公式Aboutが直営店での展示販売を明記。対象デザインの当日現品と店頭価格は未確認。",
+      "reason": "有力な次回候補。未掲載URLであることを照合済み。受注期間・税区分・現物目視・画像の公開gate確認が残る。",
+      "sources": [
+        {
+          "url": "https://tolabo.myshopify.com/products/bisoa-haku-necklace-rectangle.js",
+          "title": "Official live variant data",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Gold variant 42647464902794 is available; JPY 34,100. Approximately two months to manufacture.",
+            "Crystal with gold and silver leaf; gold-plated silver 925 adjustable chain."
+          ]
+        },
+        {
+          "url": "https://tolabo.myshopify.com/pages/about-us",
+          "title": "TO LABO official About",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Kofu gem-carving origin and TO LABO shop&studio retail address."
+          ],
+          "limitations": "Exact design shelf stock and shop price unconfirmed."
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "gifu",
+      "title": "七窯社 ランタン すずらん ピアス・イヤリング",
+      "url": "https://nanayosha.theshop.jp/items/151572620",
+      "region": "多治見発の美濃焼タイルアクセサリーブランド。商品は陶磁器製。",
+      "online": "現行公式HTMLは4,950円税込、色・金具選択と購入操作を掲載。色/ピアス/イヤリングごとの在庫は今回確定せず、ページ共通のSOLD OUTテンプレートを全品欠品とは判定しない。",
+      "local": "七窯社 鈴木タイル店の直営店案内を現行確認。対象色/金具の店頭在庫は未確認。",
+      "reason": "variantを1つ確定してから候補化。今回は調査情報のみ。",
+      "sources": [
+        {
+          "url": "https://nanayosha.theshop.jp/items/151572620",
+          "title": "Official Lantern Suzuran offer",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "JPY 4,950 tax included; ceramic body; multiple color and finding choices."
+          ],
+          "limitations": "Specific orderable color/finding combination not verified."
+        },
+        {
+          "url": "https://nanayosha.com/taikenkoubouten/",
+          "title": "Official Tajimi direct shop",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Suzuki Tile shop, 8-106 Takada-cho, Tajimi. Mon–Sat 10:00–17:00; closed Sundays and public holidays."
+          ]
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "tokushima",
+      "title": "ジュエリー・アプローズ 藍染 淡水パール 白珊瑚 ネックレス jam62",
+      "url": "https://applause.base.ec/items/167274193",
+      "region": "徳島・鳴門の藍パールブランド。藍染淡水真珠と白珊瑚の商品。",
+      "online": "現行公式HTMLは35,000円表示、数量1の選択・購入操作あり。公式特商法の販売価格条項は消費税別を明記するため、税込と表示しない。実在庫数と最終合計は未確認。",
+      "local": "現行公式店舗案内と特商法で鳴門店を確認。対象jam62の棚在庫・店頭価格は未確認。",
+      "reason": "比較的強い未掲載候補。税別表記・正確な選択状態のUI確認・現物目視を済ませてから制作する。",
+      "sources": [
+        {
+          "url": "https://applause.base.ec/items/167274193",
+          "title": "Official jam62 necklace offer",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "JPY 35,000 displayed, quantity control and purchase button."
+          ]
+        },
+        {
+          "url": "https://applause.base.ec/law",
+          "title": "Official seller and tax policy",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Displayed price excludes consumption tax; Naruto seller address."
+          ]
+        },
+        {
+          "url": "https://ai-pearl.com/shop.html",
+          "title": "Official Naruto shop guide",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Naruto physical shop at 30-2 Ebisu-mae-higashi, Minamihama, Muya-cho."
+          ]
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "shimane",
+      "title": "野津めのう店 雲玉 h841d 島根県産 出雲めのう（碧玉）ブレスレット10mm",
+      "url": "https://ungyoku.base.shop/items/153452998",
+      "region": "商品本文が松江市郊外の花仙山産の出雲めのうを明記。野津めのう店の松江店が所在する。",
+      "online": "現行公式一覧および対象商品がSOLD OUTを明記。注文可能とは扱わない。",
+      "local": "公式松江本店案内を現行確認。店舗があることは対象の入手可能性を意味しない。",
+      "reason": "明示欠品で今回は見送り。復帰は同じh841dの現行注文根拠が必要。",
+      "sources": [
+        {
+          "url": "https://ungyoku.base.shop/items/153452998",
+          "title": "Official h841d jasper bracelet offer",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "JPY 64,800 display and SOLD OUT.",
+            "Shimane Hanazenyama jasper origin stated for this bracelet."
+          ]
+        },
+        {
+          "url": "https://ungyoku.ocnk.me/page/honten",
+          "title": "Official Matsue main shop",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Main shop at 407 Tonomachi, Matsue."
+          ]
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "saitama",
+      "title": "Cyprès d’or MONA LISA CAT ロジウムメッキ ペンダントトップ／樹脂加工タイプ",
+      "url": "https://atelierdor.thebase.in/items/163819221",
+      "region": "公式店舗案内は川口の工房でデザイン・制作し、浦和の直営店でオリジナルジュエリーを販売することを明記。",
+      "online": "公式ページは予約商品として2027年2月下旬から発送予定。一方、商品本文に2〜5営業日発送との記載があり矛盾する。トップ単体でチェーン別売。即納とは扱わない。",
+      "local": "公式が浦和直営店と川口制作を明示。対象加工タイプの現品在庫・店頭価格は未確認。",
+      "reason": "納期の矛盾が解消するまで保留。既掲載のピンクゴールド小型hinaと異なる商品URL。",
+      "sources": [
+        {
+          "url": "https://atelierdor.thebase.in/items/163819221",
+          "title": "Official rhodium MONA LISA CAT preorder",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "JPY 59,400 tax included, February 2027 preorder message.",
+            "Pendant top only; chain/choker sold separately."
+          ],
+          "limitations": "Body also says dispatch in 2–5 working days; do not promise either schedule."
+        },
+        {
+          "url": "https://atelierdor.jp/access-contact-urawa/",
+          "title": "Official Kawaguchi workshop / Urawa retail guide",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Kawaguchi design and production; maker-operated Urawa jewelry shop."
+          ]
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "shiga",
+      "title": "ふぉーちゅなる 信楽焼と錫 至高の蒼玉ネックレス（95009996）",
+      "url": "https://fortunal.base.shop/items/95009996",
+      "region": "公式は信楽焼陶器と錫のアクセサリーを明記。作り手紹介も信楽との関係を説明するが、現地販売先は別途確認が必要。",
+      "online": "現行公式HTMLは22,800円税込・購入操作あり。麻の葉/さくら/七宝のチャームと金具の必須選択があるため、exact option別の注文状態は未確認。",
+      "local": "現行Aboutと商品本文から県内の恒常的な実店舗・取扱先を今回確認できず。事業者住所を来店可能店舗に読み替えない。",
+      "reason": "現地販売先と正確なオプションを確認するまで保留。既掲載31715578とは異なる公式URL。",
+      "sources": [
+        {
+          "url": "https://fortunal.base.shop/items/95009996",
+          "title": "Official tin-and-Shigaraki Sogyoku necklace offer",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "JPY 22,800 tax included; tin and Shigaraki ceramic; mandatory charm and finding choices."
+          ],
+          "limitations": "Exact option availability, retail stock and local stockist unconfirmed."
+        },
+        {
+          "url": "https://fortunal.base.shop/about",
+          "title": "Official Fortunal About",
+          "checkedAt": "2026-12-08",
+          "access": "direct_live_HTTP_200",
+          "supports": [
+            "Shigaraki craft background."
+          ],
+          "limitations": "No permanent in-prefecture retail stockist verified in this short check."
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "hyogo",
+      "title": "Pearl Pearl Kobe 淡水真珠ピンク・グラデーションブレスレット18.5cm",
+      "url": "https://www.pkobe.jp/product/1075",
+      "region": "神戸・三宮の真珠専門店での取扱い。淡水真珠の産地や個別の加工地は今回未確認。",
+      "online": "商品ページHTTP200、JPY19800税込、数量1・enabledカート。残数の数値なし（△表示）。注文未送信。",
+      "local": "三宮ショールームで真珠ジュエリー取扱い・試着可能。希望品は事前連絡で用意する旨。exactブレスレットの当日棚在庫未確認。",
+      "reason": "実物外観・販売単位・国際配送条件・加工地を確認してから選定。画像未作成。",
+      "sources": [
+        {
+          "url": "https://www.pkobe.jp/page/40"
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "wakayama",
+      "title": "REVE ダイアゴナルライン・プレートネックレス",
+      "url": "https://revenet.base.shop/items/144234960",
+      "region": "みなべ町の作り手ショップ。商品本文が手仕事の新作銀ペンダントを説明。",
+      "online": "商品ページHTTP200、JPY18700、残り1点、enabledカート、追加variantなし。注文未送信。税区分は今回未読。",
+      "local": "みなべ町北道160-31の店舗でリング・ネックレスほか自作アクセサリーを扱うと公式記載。exactSKU棚在庫は未確認。",
+      "reason": "税込/納期・外観の確認。店頭営業時間は同一公式ページ内で土日祝18時/19時が混在するため確認。画像未作成。",
+      "sources": [
+        {
+          "url": "https://silver-acce-reve.com/shop/"
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "okayama",
+      "title": "坂田制作室 Punching Silver ring",
+      "url": "https://sakatawork.base.shop/items/58534374",
+      "region": "岡山吉備津の作り手。地金から1個ずつ穴あけするSV950リング、幅11mm・厚2mm、MADE IN JAPAN/HANDMADE。",
+      "online": "HTTP200、JPY24000、native variant modalで#17/#18/#21が各残り1点・enabledカート。実店舗と在庫共有、売切れ時キャンセルの注意あり。注文未送信。税区分は今回未読。",
+      "local": "岡山市北区吉備津1003-33の店舗公式確認。商品ページ自体が実店舗との在庫共有を明示。当日棚在庫は保証不可。来店前電話案内あり。",
+      "reason": "税込/サイズ選択の最終再確認、外観・画像・発送時期。",
+      "sources": [
+        {
+          "url": "https://sakatanet.com/information/"
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "yamaguchi",
+      "title": "Noichi 願魂 とんぼ玉＆天然石ブレスレットS 結晶ピンク",
+      "url": "https://noichi.shop/products/ngi-br-s-01?variant=41490379505815",
+      "region": "山口県内Noichi店舗で扱うブランド候補。今回ガラスや石の原産地・個別製造地は未確認で、山口製としない。",
+      "online": "HTTP200、JPY5280税込、enabledカート、公式product.jsで41490379505815 available:true、無包装5280。注文未送信。",
+      "local": "公式homeが徳山駅前店（周南市銀座1-17）ほか県内店舗を案内し、願魂商品も掲載。exactSKUの店頭在庫は未確認。",
+      "reason": "メーカー/製造地・外観・サイズ160mmの意味を確認。原文の開運/身体機能等の効能表現は紹介文に採用しない。画像未作成。",
+      "sources": [
+        {
+          "url": "https://noichi.shop/"
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "kochi",
+      "title": "PN07 深海サンゴ玉菊ペンダント",
+      "url": "https://www.kochi-sango.com/shop/pendant/PN_07.html",
+      "online": "在庫なし",
+      "local": "桟橋通4-7-1の工房併設店舗・珊瑚細工制作販売は公式確認。新SKUの注文可否とは別。",
+      "reason": "短時間に確認した未掲載2SKUはいずれも在庫なし。注文可能な新候補としては引き継がない。",
+      "sources": [
+        {
+          "url": "https://www.kochi-sango.com/koubou/"
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "prefectureId": "kochi",
+      "title": "PR18 深海サンゴ8.8mm珠ピアス",
+      "url": "https://www.kochi-sango.com/shop/pierce/PR_18.html",
+      "online": "在庫なし",
+      "local": "桟橋通4-7-1の工房併設店舗・珊瑚細工制作販売は公式確認。新SKUの注文可否とは別。",
+      "reason": "短時間に確認した未掲載2SKUはいずれも在庫なし。注文可能な新候補としては引き継がない。",
+      "sources": [
+        {
+          "url": "https://www.kochi-sango.com/koubou/"
+        }
+      ],
+      "status": "unpublished-research",
+      "checkedAt": "2026-12-08"
     }
   ]
 }
