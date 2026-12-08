@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "project": "SORA｜旅先で待ち合わせ",
   "scope": "TikTok / Google Flow AI POV date clips and Instagram Reels captions; site content source is separate",
   "specPath": "docs/video/spec.md",
@@ -1238,8 +1238,8 @@
       "productIds": [
         "kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant"
       ],
-      "status": "prompt_ready",
-      "summary": "Prepared exact Kobayashi layered urushi pendant portrait and wider centered Ingredients prompt with single natural Japanese utterance within five seconds.",
+      "status": "revision_needed",
+      "summary": "Aomori episode 5 10-second clip visually matched by necklace and styling; original hairstyle and gray top differ; Instagram draft saved, audio and publication unverified.",
       "femaleImageAssetId": "ai-styling-jp-kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant-v47",
       "femaleImagePath": "public/images/styling-jp-kobayashi-tsugaru-tsuishitsu-layered-urushi-pendant-v47.webp",
       "femaleImageDimensions": "1536x1024",
@@ -1248,9 +1248,13 @@
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "2026-12-07 JST: Latest main published catalog, editorial image registry, production ledger, TikTok publication registry, Kyoto plan, video spec and Flow template checked. Seven published Aomori products; three unused candidates after episodes 1–4. All three original images fetched and visually compared. Selected exact Kobayashi layered urushi pendant original (blob 07973e8de8a2201375e00687b5be30e5d71fae0c, 1536×1024) for clear skin, gentle smile and centered face/necklace. No product ID, asset ID or path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 includes both eyes, mouth and full visible necklace (chain approximately x=650–950, pendant x=781–836, y=906–960); crown has about 20 px headroom and pendant has about 64 px below it, side hair margins tight. Recommend wider centered Ingredients framing with generous headroom, lateral and lower margins; actual Flow preview unverified. Live deployed page/image bytes, current SNS grids, exhaustive cross-episode facial identity comparison, generated video and audio unverified.",
-      "nextAction": "Generate Aomori episode 5 using exact original still in Flow Ingredients v1. Check 0, 0.5 and 1 s, speech and later frames for entire head, eyes, mouth, complete chain and pendant, original three circular motifs and jewelry count, skin, natural Japanese, no repetition or reverb and lip sync. Preserve prior episode statuses.",
-      "statusReason": "Original and prompt prepared; generation and publication unverified."
+      "verification": "2026-12-07 JST: Latest main published catalog, editorial image registry, production ledger, TikTok publication registry, Kyoto plan, video spec and Flow template checked. Seven published Aomori products; three unused candidates after episodes 1–4. All three original images fetched and visually compared. Selected exact Kobayashi layered urushi pendant original (blob 07973e8de8a2201375e00687b5be30e5d71fae0c, 1536×1024) for clear skin, gentle smile and centered face/necklace. No product ID, asset ID or path matches in checked production/publication/plan records. Central 576×1024 window x=480–1056 includes both eyes, mouth and full visible necklace (chain approximately x=650–950, pendant x=781–836, y=906–960); crown has about 20 px headroom and pendant has about 64 px below it, side hair margins tight. Recommend wider centered Ingredients framing with generous headroom, lateral and lower margins; actual Flow preview unverified. Live deployed page/image bytes, current SNS grids, exhaustive cross-episode facial identity comparison, generated video and audio unverified.\n2026-12-08 JST: Inspected uploaded authenticated_video_7067b0fa68235278fbe78a125591ca69c3c83dbd994ba1026b0de80b65db8b0f(1).mp4, 10.000 s, 512×910, 30 fps, audio stream present. Compared exact site original v47. The gray top, fine chain, round dark pendant and three golden circular motifs support matching Aomori episode 5. Visual samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s: head, eyes, mouth, both visible chain sides and pendant fit with margins, one visible pendant and three motifs remain, natural smile, no obvious newly added dark spots at sample resolution; eyes naturally close in mid-clip. Hair/outfit stay stable across samples, but the generated woman has side-swept bangs unlike the original center-parted swept-back hair, and the gray top is darker with a different apparent texture. Original hairstyle/outfit fidelity requires revision. Exact identity and full frame-by-frame continuity not guaranteed. Audio not listened to; pronunciation, repetition, reverb, exact speech, lip sync and completion time unverified. Tool/model and prompt actually used unverified. Caption quote uses planned line, not a transcription. Publication unverified.",
+      "nextAction": "Regenerate or review original-reference fidelity with the exact site still, especially original center-parted hair without new bangs and original gray top; retain the wider framing and single pendant. Listen to actual audio and verify exact line, pace, no repeats or reverb, lip sync and duration. Instagram caption drafted; no public URL verified. Preserve current episode 6.",
+      "statusReason": "Generated clip has new side-swept bangs and altered gray top relative to original; audio and publication unverified.",
+      "instagramCaption": {
+        "status": "draft",
+        "postUrl": null
+      }
     },
     {
       "id": "aomori-fukushi-tsugaru-blue-triangle-clip-on-earrings",
@@ -1861,6 +1865,10 @@
     {
       "date": "2026-12-07",
       "summary": "Prepared Aomori episode 6 for Fukushi blue triangular clip-on after comparing both remaining unused originals. Saved separate Flow and Gemini v1 prompts per dual-tool standard, with identical dialogue and visual constraints. Prior statuses unchanged."
+    },
+    {
+      "date": "2026-12-08",
+      "summary": "Aomori episode 5 video sample review and Instagram draft recorded; original hair/top differ, audio unverified; episode 6 remains current."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
