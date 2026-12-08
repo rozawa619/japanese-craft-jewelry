@@ -6,7 +6,7 @@
 
 ### 最近のサイト変更
 
-公開版は **v0.38.0** です。21都道府県に23点を追加し、全国414点を掲載しました。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。県内地図は全271エリアで、155エリアが未掲載です。 [公開記録](docs/deployment-results.json) · [検証](specs/054-verified-national-jewelry/validation.md) · [商品別の確認](docs/research/akita-and-national-jewelry-2026-12-08.md)
+公開版は **v0.39.0** です。24県に33点を追加し、全国447点を掲載しました。全47都道府県が各9点以上で、19都道府県が10点以上です。県内地図は全271エリアで、152エリアが未掲載です。 [公開記録](docs/deployment-results.json) · [検証](specs/055-eight-prefecture-expansion/validation.md) · [商品別の確認](docs/research/eight-prefecture-expansion-2026-12-08.md)
 
 v0.36.1で日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [公開検証](specs/052-compact-product-pagination/validation.md)
 
@@ -79,7 +79,7 @@ pnpm dev
 
 ## 画像原本・過去の納品物
 
-[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。原本が必要な画像編集時だけダウンロードしてください。v0.38.0の新規画像原本は[画像の引継ぎ資料](docs/handoff-assets.md#商品追加054の採用原本)から取得できます。公開中のAI画像826枚（着用412・商品単体414）は`public/images/`にあります。
+[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。原本が必要な画像編集時だけダウンロードしてください。v0.39.0の新規画像原本は[画像の引継ぎ資料](docs/handoff-assets.md#商品追加055の採用原本)から取得できます。公開中のAI画像892枚（着用445・商品単体447）は`public/images/`にあります。
 
 023の`apply-japanese-model-styling.mjs`は完了済み22枚の移行専用、`check-japanese-model-preservation.mjs`は旧画像を残した当時のcheckout専用です。fresh cloneの起動や通常編集の必須手順にはしません。新しい画像変更は新しい仕様/manifestで記録し、023の固定集合・過去の証拠を書き換えて通しません。
 

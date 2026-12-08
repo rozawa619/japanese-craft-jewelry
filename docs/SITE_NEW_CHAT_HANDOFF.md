@@ -22,12 +22,12 @@
 
 | 項目 | 2026-12-08（JST）確認時点 |
 | --- | --- |
-| アプリ | **v0.38.0**、アプリSHA `556a8bb07a674fc2a8d6431e22f81b55a0f1a517` |
-| 配信 | GitHub Pages。2026-12-08 15:40 JSTに配信。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48003951628) |
-| 照合 | [公開検証](../specs/054-verified-national-jewelry/validation.md)・[公開記録](deployment-results.json) |
-| 商品・地域 | 登録423点、公開414点、下書き9点。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。県内地図は全271エリアで、155エリアが未掲載です。 |
-| 工芸・購入先 | 公開技法160件、出典1789件。135店舗、店舗案内付き339商品。購入根拠は通販404、予約問い合わせ1、店舗とカタログ9点。 |
-| 画像 | AI画像826枚（着用412・商品単体414）。 [追加分の原本](handoff-assets.md#商品追加054の採用原本) |
+| アプリ | **v0.39.0**、アプリSHA `5b5f00ef51a527b34c7bc64bb6054b71f72eb0b3` |
+| 配信 | GitHub Pages。2026-12-08 16:29 JSTに配信。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48010969629) |
+| 照合 | [公開検証](../specs/055-eight-prefecture-expansion/validation.md)・[公開記録](deployment-results.json) |
+| 商品・地域 | 登録456点、公開447点、下書き9点。全47都道府県が各9点以上で、19都道府県が10点以上です。県内地図は全271エリアで、152エリアが未掲載です。 |
+| 工芸・購入先 | 公開技法178件、出典1919件。153店舗、店舗案内付き369商品。購入根拠は通販437点、予約問い合わせ1点、店舗とカタログ9点。 |
+| 画像 | AI画像892枚（着用445・商品単体447）。 [追加分の原本](handoff-assets.md#商品追加055の採用原本) |
 | 広告 | 実アフィリエイトは未申請で通常の公式リンクを使用。AdSenseはオフ。 [提携準備](affiliate-readiness.md)・[運営上の残条件](remaining-task-audit-v17.md) |
 
 Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図から産地を選び、商品一覧の絞り込み、工芸・素材のページ、商品詳細へ進めます。商品詳細には価格、公式通販または取扱店の案内、出典を掲載します。店舗のGoogle Mapsは利用者の許可に応じて表示します。サイトの運営範囲は紹介と外部の販売先への案内です。 [技術構成](architecture.md)
@@ -58,6 +58,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | [046](../specs/046-four-per-prefecture/spec.md) | 掲載3点の県を優先して37点を追加。47都道府県すべてが各4点以上になりました。 |
 | [047](../specs/047-seven-per-prefecture/spec.md) | 掲載4点の県に111点を追加。47都道府県すべてが各7点以上です。 |
 | [048](../specs/048-prefecture-region-maps/spec.md) | 47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 |
+| [055](../specs/055-eight-prefecture-expansion/spec.md) | 24県に33点を追加し、全国447点を掲載しました。 [商品別の確認](research/eight-prefecture-expansion-2026-12-08.md)・[16リンクの再確認](research/external-recheck-16-2026-12-08.md) |
 | [054](../specs/054-verified-national-jewelry/spec.md) | 21都道府県に23点を追加し、全国414点を掲載しました。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。 [商品別の確認](research/akita-and-national-jewelry-2026-12-08.md) |
 | [053](../specs/053-catalog-expansion-publication/spec.md) | 公式通販を確認して26都道府県に26点追加し、着用・単体画像を揃えました。 [商品別の調査](research/catalog-expansion-2026-12-08.md) |
 | [052](../specs/052-compact-product-pagination/spec.md) | 日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [スマートフォンの検証](../specs/052-compact-product-pagination/validation.md) |
@@ -94,9 +95,9 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | 検索流入の準備 | 公開側のcanonical・hreflang・サイトマップを確認。Search Consoleの対象プロパティは確認時のGoogleアカウントで閲覧権限なし。Googleの登録状況と実績の確認には、権限のあるアカウントが必要。 [検証ガイド](verification-guide.md) |
 | 動画から商品への案内 | TikTok公開14投稿から京都4・神奈川7商品へ案内。今後の公開投稿と商品IDを照合できた分を台帳へ追加。Instagramの個別投稿との対応と、プロフィール欄の掲載・実流入は確認待ち。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 購入時の情報差を減らす | 神奈川の動画掲載7商品を再照合済み。他の商品は同じ商品・色・金具・市場・販売単位で、販売元の情報と照合する。 [仕様028](../specs/028-purchase-routes/spec.md)・[仕様032](../specs/032-purchase-selections/spec.md) |
-| 全国版の継続更新 | 47都道府県版は配信済み。商品の追加・差し替えを依頼された場合は、商品・選択名・販売単位・確認日を一次情報と照合し、該当仕様の検証と公開記録を更新する。最新の商品追加は[054の検証](../specs/054-verified-national-jewelry/validation.md)と[調査台帳](research/akita-and-national-jewelry-2026-12-08.md)。 |
+| 全国版の継続更新 | 47都道府県版は配信済み。商品の追加・差し替えを依頼された場合は、商品・選択名・販売単位・確認日を一次情報と照合し、該当仕様の検証と公開記録を更新する。最新の商品追加は[055の検証](../specs/055-eight-prefecture-expansion/validation.md)と[調査台帳](research/eight-prefecture-expansion-2026-12-08.md)。 |
 | 収益化の準備 | 商用ホストの適合、BECOS等の提携条件、実アカウントの承認、広告の同意管理や画像使用条件を確認。 [申請前の確認](pre-application-checklist.md) |
-| 運用と端末の検証 | 現行版の実URLとエミュレーションは[公開検証](../specs/054-verified-national-jewelry/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
+| 運用と端末の検証 | 現行版の実URLとエミュレーションは[公開検証](../specs/055-eight-prefecture-expansion/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
 
 ## 実装を再開するとき
 
@@ -120,7 +121,7 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/SITE_NEW_CHAT
 日本語 https://rozawa619.github.io/japanese-craft-jewelry/ja/
 英語 https://rozawa619.github.io/japanese-craft-jewelry/en/
 
-まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.38.0。21都道府県に23点を追加し、全国414点を掲載しました。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。県別の掲載数と確認待ち候補は商品別の調査台帳で確認します。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
+まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.39.0。24県に33点を追加し、全国447点を掲載しました。全47都道府県が各9点以上で、19都道府県が10点以上です。県内地図は全271エリアで、152エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
 
 最初はコードと公開設定を変更せず、現在地、確認できたことと未確認事項、次の優先候補とおすすめの1件を報告してください。各候補に効果、変更対象、依存条件、検証方法を添えてください。次の作業はこちらで指定します。
 
