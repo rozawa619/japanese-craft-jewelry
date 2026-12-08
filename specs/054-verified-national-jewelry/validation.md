@@ -23,3 +23,7 @@ GitHub Actionsでは、掲載商品の販売先と店舗の計555件を検査し
 ## 原本と引継ぎ
 
 46枚の採用原本と編集入力をGitHub Releaseに保存しました。ZIPの取得時と展開前のSHA-256確認手順は画像資料にあります。 [画像資料](../../docs/handoff-assets.md) · [引継ぎの入口](../../START_HERE.md)
+
+## GitHubからの再現検証
+
+新しいGitHub Actions環境でソースを取得し、依存関係をロックファイルから復元して再ビルドしました。全2,468ファイルのSHA-256が公開マニフェストと一致しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48004526051) · [再現結果](../../docs/verified-national-v38-git-handoff.json)

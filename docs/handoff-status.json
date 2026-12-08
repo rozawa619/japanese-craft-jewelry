@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:41:41.159Z",
+  "updatedAt": "2026-12-08T06:44:02.304Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -14,13 +14,23 @@
   "handoff": {
     "specification": "054-verified-national-jewelry",
     "status": "ready",
-    "basedOnDocumentationCommit": "556a8bb07a674fc2a8d6431e22f81b55a0f1a517",
+    "basedOnDocumentationCommit": "e1864c77ecdc08b1ead44629102388b2ffd25c6b",
     "activeSiteImplementationTask": null,
     "nextAction": "Keep the ten-listing target aspirational. Use the per-prefecture research table to find gaps and verify the exact current offer, regional connection, and local retail scope before adding a piece.",
     "currentGitHeadCommand": "git rev-parse HEAD",
     "verificationReport": "specs/054-verified-national-jewelry/validation.md",
-    "validatedSourceCommit": "556a8bb07a674fc2a8d6431e22f81b55a0f1a517",
-    "cleanRunnerVerification": null,
+    "validatedSourceCommit": "e1864c77ecdc08b1ead44629102388b2ffd25c6b",
+    "cleanRunnerVerification": {
+      "status": "passed",
+      "runId": 48004526051,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48004526051",
+      "sourceCommit": "e1864c77ecdc08b1ead44629102388b2ffd25c6b",
+      "applicationCommit": "556a8bb07a674fc2a8d6431e22f81b55a0f1a517",
+      "checkedAt": "2026-12-08T06:44:02.304Z",
+      "files": 2468,
+      "allSha256Match": true,
+      "proof": "docs/verified-national-v38-git-handoff.json"
+    },
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -963,7 +973,9 @@
     "catalogExpansionMobile": "docs/verified-national-v38-mobile.json",
     "catalogOriginals": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.38.0.zip",
     "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48003499492",
-    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48003499395"
+    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48003499395",
+    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48004526051",
+    "gitOnlyEvidence": "docs/verified-national-v38-git-handoff.json"
   },
   "snapshotVersion": "0.38.0",
   "mapCoverage": {
