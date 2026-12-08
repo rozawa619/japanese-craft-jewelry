@@ -2,10 +2,11 @@
 
 現在の編集元はGitHubの`main`です。通常の起動・ビルドに必要なソースと公開画像はGitにあります。公開版と画像数は[引継ぎ状態](handoff-status.json)を参照してください。以下の資料は画像編集や過去の納品内容の照合に使えます。
 
-[引継ぎ用GitHub Release](https://github.com/rozawa619/japanese-craft-jewelry/releases/tag/ai-handoff-2026-11-17)に8ファイルを保存しました。URL・容量・SHA256は[handoff-assets.json](handoff-assets.json)が正本です。GitHubのDownload source codeと、この独立した配布assetを混同しません。
+[引継ぎ用GitHub Release](https://github.com/rozawa619/japanese-craft-jewelry/releases/tag/ai-handoff-2026-11-17)に原本と検証資料を保存しました。URL・容量・SHA256は[handoff-assets.json](handoff-assets.json)が正本です。GitHubのDownload source codeと、この独立した配布assetを混同しません。
 
 | ID | 内容 |
 | --- | --- |
+| originals-0.37.0 | 公式通販を確認して追加した26点の採用PNG52枚、最終編集に使った自作AIの中間PNG3枚、ファイル別SHA-256一覧 |
 | originals-0.18.0 | 今回の日本人モデル22枚の元PNG、編集参照だった旧自作AI WebP22枚、全prompt/採用記録など47ファイル |
 | originals-0.16.0 | 全国追加時の元PNG23枚（採用20/棄却3）と生成・採用記録、26ファイル |
 | originals-0.14.0 | 以前の人物/単体AI画像の原本ZIP。過去の設定・候補も含む履歴資料 |
@@ -33,6 +34,10 @@ node scripts/fetch-handoff-asset.mjs originals-0.18.0
 [着用5枚の生成記録](image-generation-styling-v41.json)と[単体1枚の生成記録](image-generation-solo-v41.json)で、`reference.projectAssetId` は編集の起点となった旧画像のID、`reference.gitUrl` はそのWebPを開く固定コミットのリンクです。取得したファイルのSHA-256を、着用は `replaces.sha256`、単体は `supersedes.sha256` と照合できます。
 
 `reference.finalEditInput` が `project-asset` の2件は旧画像を参照した記録です。`initial-edit-png` の4件は初回編集を経ており、`initialEdit` に指示文と出力PNGのSHA-256があります。中間PNG本体の保管先は確認できていません。別の環境で画像の履歴を確認するときは、まずGitで取得できる起点のWebPと生成記録を参照してください。 [照合結果](../specs/041-image-quality-corrections/validation.md#編集元の追跡)
+
+## 商品追加053の採用原本と編集入力
+
+v0.37.0の原本は `node scripts/fetch-handoff-asset.mjs originals-0.37.0` で取得できます。ZIP内の `manifest.json` のSHA-256を、[着用画像](image-generation-styling-v53.json)と[単体画像](image-generation-solo-v53.json)の `sourceArchivePath` および `sourceSha256` と照合してください。3枚の再生成では `reference.editInputs` に実際の入力PNGを記録しています。 [アップロードとZIPの照合記録](catalog-expansion-v37-originals-verification.json)
 
 ## 元PNGが必要なとき
 

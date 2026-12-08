@@ -92,7 +92,11 @@ try{
     const figure=info.locator('figure[data-'+kind+'-asset="'+registry.assetId+'"]').first();
     await figure.scrollIntoViewIfNeeded();
     const img=figure.locator('img');
-    await img.evaluate(image=>image.decode());
+    // WebKit can start a lazy image on the next frame after the scroll.
+    const image = await img.elementHandle();
+    await page.waitForFunction(image => image.complete && image.naturalWidth > 0, image);
+    assert.equal(new URL(await img.evaluate(image => image.currentSrc)).pathname,
+      new URL(registry.path, base).pathname);
     assert.equal(await img.getAttribute('alt'),registry.alt[locale]);
     assert.match(await figure.locator('figcaption').textContent(),/AI/);
     const dimensions=await img.evaluate(image=>[image.naturalWidth,image.naturalHeight]);
