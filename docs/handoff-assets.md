@@ -8,6 +8,8 @@
 | --- | --- |
 | originals-0.39.0-part-1 | 採用PNG46枚、実際の編集入力PNG4枚、ファイル別SHA-256一覧 |
 | originals-0.39.0-part-2 | 採用PNG20枚、実際の編集入力PNG0枚、ファイル別SHA-256一覧 |
+| originals-0.40.0-part-1 | 採用PNG48枚、実際の編集入力PNG0枚、ファイル別SHA-256一覧 |
+| originals-0.40.0-part-2 | 採用PNG8枚、実際の編集入力PNG0枚、ファイル別SHA-256一覧 |
 | originals-0.38.0 | 採用PNG46枚、実際の編集入力PNG2枚、ファイル別SHA-256一覧 |
 | originals-0.37.0 | 公式通販を確認して追加した26点の採用PNG52枚、最終編集に使った自作AIの中間PNG3枚、ファイル別SHA-256一覧 |
 | originals-0.18.0 | 今回の日本人モデル22枚の元PNG、編集参照だった旧自作AI WebP22枚、全prompt/採用記録など47ファイル |
@@ -53,6 +55,15 @@ v0.39.0の画像原本は、対応するIDで取得できます。画像ごと�
 ~~~sh
 node scripts/fetch-handoff-asset.mjs originals-0.39.0-part-1
 node scripts/fetch-handoff-asset.mjs originals-0.39.0-part-2
+~~~
+
+## 商品追加056の採用原本
+
+v0.40.0の画像原本は、対応するIDで取得できます。画像ごとの `sourceArchiveId` を[着用画像](image-generation-styling-v56.json)または[単体画像](image-generation-solo-v56.json)で確認し、ZIPの `manifest.json` とパス・SHA-256を照合します。実際に使った編集入力は `reference.editInputs` です。 [Releaseとファイル別の照合記録](verified-national-v40-originals.json)
+
+~~~sh
+node scripts/fetch-handoff-asset.mjs originals-0.40.0-part-1
+node scripts/fetch-handoff-asset.mjs originals-0.40.0-part-2
 ~~~
 
 ## 元PNGが必要なとき
