@@ -6,6 +6,7 @@
 
 | ID | 内容 |
 | --- | --- |
+| originals-0.38.0 | 採用PNG46枚、実際の編集入力PNG2枚、ファイル別SHA-256一覧 |
 | originals-0.37.0 | 公式通販を確認して追加した26点の採用PNG52枚、最終編集に使った自作AIの中間PNG3枚、ファイル別SHA-256一覧 |
 | originals-0.18.0 | 今回の日本人モデル22枚の元PNG、編集参照だった旧自作AI WebP22枚、全prompt/採用記録など47ファイル |
 | originals-0.16.0 | 全国追加時の元PNG23枚（採用20/棄却3）と生成・採用記録、26ファイル |
@@ -38,6 +39,10 @@ node scripts/fetch-handoff-asset.mjs originals-0.18.0
 ## 商品追加053の採用原本と編集入力
 
 v0.37.0の原本は `node scripts/fetch-handoff-asset.mjs originals-0.37.0` で取得できます。ZIP内の `manifest.json` のSHA-256を、[着用画像](image-generation-styling-v53.json)と[単体画像](image-generation-solo-v53.json)の `sourceArchivePath` および `sourceSha256` と照合してください。3枚の再生成では `reference.editInputs` に実際の入力PNGを記録しています。 [アップロードとZIPの照合記録](catalog-expansion-v37-originals-verification.json)
+
+## 商品追加054の採用原本
+
+v0.38.0の着用・単体画像の原本は `node scripts/fetch-handoff-asset.mjs originals-0.38.0` で取得できます。ZIP内の `manifest.json` と、[着用画像](image-generation-styling-v54.json)・[単体画像](image-generation-solo-v54.json)のパスとSHA-256を照合できます。再編集に使用した入力は `reference.editInputs` に記録しています。 [原本ZIPとReleaseの照合記録](verified-national-v38-originals.json)
 
 ## 元PNGが必要なとき
 
