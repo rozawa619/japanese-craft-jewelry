@@ -25,3 +25,7 @@ PR #16で公開済みのWebP 731枚も、同じパスとSHA-256で保持され�
 52枚の採用原本と実際の編集入力3枚をZIPに保存しました。ZIP内の全56項目と、GitHubから取得したZIPのSHA-256を照合しました。 [画像原本の取得](../../docs/handoff-assets.md#商品追加053の採用原本と編集入力)
 
 [公開前の自動検査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47997249126) · [外部リンクの到達性検査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47997249146)
+
+## GitHubからの再現検証
+
+新しいGitHub Actions環境でソースを取得し、依存関係をロックファイルから復元して再ビルドしました。全2,352ファイルのSHA-256が公開マニフェストと一致しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47998161028) · [再現結果](../../docs/catalog-expansion-v37-git-handoff.json)

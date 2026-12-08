@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:54:36.787Z",
+  "updatedAt": "2026-12-08T05:57:22.240Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -14,13 +14,23 @@
   "handoff": {
     "specification": "053-catalog-expansion-publication",
     "status": "ready",
-    "basedOnDocumentationCommit": "9b4131d12e85f496e973b5b318322e91a8bf7af9",
+    "basedOnDocumentationCommit": "8d631327088e953e389cf93f2eb2ddffb7a39caa",
     "activeSiteImplementationTask": null,
     "nextAction": "Review the Akita silver filigree listing when direct access is possible. Reconfirm the exact order option or find an officially documented replacement before taking Akita from seven to eight published products.",
     "currentGitHeadCommand": "git rev-parse HEAD",
     "verificationReport": "specs/053-catalog-expansion-publication/validation.md",
-    "validatedSourceCommit": "9b4131d12e85f496e973b5b318322e91a8bf7af9",
-    "cleanRunnerVerification": null,
+    "validatedSourceCommit": "8d631327088e953e389cf93f2eb2ddffb7a39caa",
+    "cleanRunnerVerification": {
+      "status": "passed",
+      "runId": 47998161028,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47998161028",
+      "sourceCommit": "8d631327088e953e389cf93f2eb2ddffb7a39caa",
+      "applicationCommit": "9b4131d12e85f496e973b5b318322e91a8bf7af9",
+      "checkedAt": "2026-12-08T05:57:22.240Z",
+      "files": 2352,
+      "allSha256Match": true,
+      "proof": "docs/catalog-expansion-v37-git-handoff.json"
+    },
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -952,7 +962,9 @@
     "catalogExpansionMobile": "docs/catalog-expansion-v37-mobile-journeys.json",
     "catalogOriginals": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.37.0.zip",
     "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47997249126",
-    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47997249146"
+    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47997249146",
+    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47998161028",
+    "gitOnlyEvidence": "docs/catalog-expansion-v37-git-handoff.json"
   },
   "snapshotVersion": "0.37.0",
   "mapCoverage": {
