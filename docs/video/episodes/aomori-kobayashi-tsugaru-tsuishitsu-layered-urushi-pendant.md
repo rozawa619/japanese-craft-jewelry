@@ -66,3 +66,35 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業
 
 Regenerate or review original-reference fidelity with the exact site still, especially original center-parted hair without new bangs and original gray top; retain the wider framing and single pendant. Listen to actual audio and verify exact line, pace, no repeats or reverb, lip sync and duration. Instagram caption drafted; no public URL verified. Preserve current episode 6.
+
+## TikTok検品追記（2026-12-08 JST）
+
+2026-12-08 JST TikTok review: Inspected 10.000 s 512×910 attachment (audio stream present), visual samples 0, 0.5, 1, 3, 5, 7, 9 s and full-resolution 1 s. Compared latest main exact v47 original and alternatives (blue triangular earring, indigo bead necklace, KABA square necklace). Episode 5 is the closest match by round dark pendant with three golden circles and gray outfit. Framing fits head, eyes, mouth and necklace in samples; smile natural-looking; no obvious isolated dark spots. Original center-parted hair differs from generated bangs; gray outfit differs in tone/texture. At 1 s the three gold circles show internal patterning and a different arrangement from original solid circles. Revision needed. Actual spoken line, pronunciation, repetition, reverb, lip sync, full continuity and tool/model remain unverified; caption opening describes scene, not a transcript. Publication unverified.
+
+## TikTok紹介文（下書き）
+
+```text
+もう少しだけ、ふたりで過ごしたい。🤍
+
+青森・弘前での、穏やかなデート。
+
+今日のアクセサリーは、小林漆器の「堆漆ネックレス」。
+幾重にも重ねた漆が生み出す、奥行きのある色彩が魅力です。
+
+こんなゆったりしたデート、好きですか？
+
+A little more time, just the two of us. 🤍
+
+A quiet date in Hirosaki, Aomori.
+Today's jewelry is a layered lacquer pendant by Kobayashi Shikki, inspired by the beauty of traditional Japanese craftsmanship.
+
+Would you enjoy a date like this?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #青森 #津軽塗 #JapaneseCraft #Aomori
+```
+
+## 次の作業（TikTok追記）
+
+Regenerate/review episode 5 using exact original, preserving center-parted hairstyle, gray top and original round pendant with three solid golden circles in original arrangement. Keep wide framing. Verify full continuity, actual speech, pace, repetition, reverb and lip sync. TikTok and Instagram drafts saved; actual post URLs unverified. Preserve current episode 6.
