@@ -1297,52 +1297,57 @@
   "externalReachability": {
     "id": 48241708292,
     "headSha": "b8f4e53072726e598413caa6e3933a81df16825b",
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48241708292",
     "scope": "Published outbound URLs, HTTP reachability only. The exact product offer was checked separately on seller pages.",
-    "total": null,
-    "summary": null,
+    "total": 747,
+    "summary": {
+      "reachable": 643,
+      "review_timeout": 60,
+      "review_access_restricted": 42,
+      "review_temporary_server_error": 2
+    },
     "newOfficialPurchaseChecks": [
       {
         "productId": "hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272",
         "url": "https://store.shopping.yahoo.co.jp/8jomingei/mk-272.html",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct HTTP 200, ¥1,800 and active cart. Yahoo structured offer was InStock. Pattern A and B each had InStock and a December 11–15 seller dispatch window on 9 December. This page features Pattern B. No order submitted."
       },
       {
         "productId": "jewelbeetle-heguri-elytra-stainless-ring-141319996",
         "url": "https://jewelbeetle.base.shop/items/141319996",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct HTTP 200 for SKU 141319996. Active cart, InStock metadata, ¥6,800. Made to order. Customer tells the maker their requested ring size. No order submitted."
       },
       {
         "productId": "amu-nishinomiya-gyoscal-blue-star-goldfish-pendant-195070179",
         "url": "https://amunishinomiya.shop-pro.jp/?pid=195070179",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct 200 (EUC-JP), exact pid 195070179, current active cart and quantity, no sold-out marker in the exact product purchase block. Separate silver chain pid 155189535 had a cart and selectable silver. No checkout submitted."
       },
       {
         "productId": "sa-flavor-takarazuka-rurikon-lapis-double-necklace-2018s-n-2",
         "url": "https://www.sa-flavor.net/product-page/%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B92",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct 200. Product JSON-LD SKU 2018S-N-2, InStock and JPY 3500; rendered quantity and add-to-cart button aria-disabled=false. Shop listing says prices exclude tax. No order submitted."
       },
       {
         "productId": "sumiumeya-miyoshi-yokai-lantern-clip-on-2761",
         "url": "https://koumeya.ocnk.net/product/2761",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct 200. Option 7, Chochin obake (variant 2217). Native product JS shows three orderable units and the public stock table marks low stock. Active cart form. Made after payment; ¥440 buys one clip. No order submitted."
       },
       {
         "productId": "sunsetwave-fujinomiya-cream-soda-stained-glass-earrings-29391747",
         "url": "https://minne.com/items/29391747",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct page 200, JSON-LD InStock ¥2,500 and rendered quantity one, cart and pierced/clip-on options. The maker’s December post pauses custom orders. The exact ready piece was available separately; no custom request or checkout submitted."
       },
@@ -1356,119 +1361,119 @@
       {
         "productId": "rokugatsu-hamamatsu-silver-inutade-ring-14821322",
         "url": "https://www.creema.jp/item/14821322/detail",
-        "auditStatus": null,
+        "auditStatus": 403,
         "directStatus": 200,
         "orderEvidence": "Direct HTTP 200, current ¥6,600 and 3 order slots, active cart and sizes 7–17 inclusive. Size 11 selectable. Made to order in about 2 weeks, according to the listing. No order submitted."
       },
       {
         "productId": "ohashi-oryoki-ogaki-hinoki-masu-hook-earrings-z2-8",
         "url": "https://www.masuza.co.jp/SHOP/z2-8.html",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct product page rendered JPY 2,970 including consumption tax. The pierced variant z2-8-6498765 reported JPY 2,970 and InStock in the current structured data. The pierced hook is available to order and gift wrapping is an optional surcharge. No order was submitted."
       },
       {
         "productId": "sorairo-ray-iida-mizuhiki-snowflake-lilac-necklace-set-41814528",
         "url": "https://minne.com/items/41814528",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct HTTP 200, product JSON-LD InStock and ¥5,000, one unit remained, rendered cart. SKU slug 41814528 identifies the lilac necklace and clip-on set. No order or seller message submitted."
       },
       {
         "productId": "catton-arao-white-shell-cat-face-necklace-ct050-sv",
         "url": "https://shop.catton.jp/c/necklace/CT050-sv",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct HTTP 200, exact CT050-sv product past the order gate with active cart, quantity field and ¥22,000 including tax. Product body gives dispatch in 20 working days to about one month. No order submitted."
       },
       {
         "productId": "mikkeru-yamaga-lantern-dancer-gold-pink-brooch",
         "url": "https://store.yamaga-yamanote.com/items/144911030",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct GET 200. The listing had two variants and the exact 金×ピンク selection had an enabled add-to-cart control and 在庫あり. The seller listed ¥3,000. No order was submitted."
       },
       {
         "productId": "calme-tome-hammered-brass-ring",
         "url": "https://calmee.base.shop/items/87402605",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct GET 200. The maker’s product page exposed an active unvaried add-to-cart button and ¥4,000, with sizes 1–28 described as the maker’s range. It asks shoppers to check stock and made-to-order needs through the contact link. No order was submitted."
       },
       {
         "productId": "maridama-wakayama-kishu-purple-temari-clip-ons",
         "url": "https://www.creema.jp/item/16173010/detail",
-        "auditStatus": null,
+        "auditStatus": 403,
         "directStatus": 200,
         "orderEvidence": "Direct GET 200. The live item data for Creema ID 16173010 had is_soldout:false, is_accepted_order:true, status:display, country:JP and JPY 9000. The seller’s active display confirms the Kishu Purple clip-on pair. No order was placed."
       },
       {
         "productId": "nakamoto-koyasan-reclaimed-cedar-crystal-bracelet",
         "url": "https://www.koya3.com/product/205",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct GET 200 for product 205, SKU 3-3211. Live response showed 在庫4個 and an enabled お買い物カゴに追加 control. The current price is ¥1,600 including Japanese tax under the seller’s terms. No order was submitted."
       },
       {
         "productId": "poonys-soka-momiji-openwork-silver-ring",
         "url": "https://poonys.base.shop/items/120516909",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct GET 200 for the silver finish, BASE product 120516909. Live display price JPY 12000 and enabled カートに入れる. This is made to order; shop notes an 8–10 business day dispatch window. No purchase was made."
       },
       {
         "productId": "g-iron-kazo-revolve-sterling-pendant-top",
         "url": "https://www.g-iron.com/?pid=81897805",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Direct GET 200. The EUC-JP merchant response contained the active add-to-cart submit button for the GBF19 product form. Price ¥66,000 including ¥6,000 tax. The product is made to order in about two to three weeks. No order was submitted."
       },
       {
         "productId": "amulee-mitoyo-chichibugahama-sunset-necklace",
         "url": "https://shop.amulee-stone.com/items/37594169",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Live GET HTTP 200, visible price and meta price JPY 3,500, two enabled cart forms for item 37594169, no variant options or sold-out control. No order submitted."
       },
       {
         "productId": "ebisuya-owase-hinoki-star-clip-ons",
         "url": "https://minne.com/items/14805874",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Live maker-listed minne item returned 200, InStock and active cart controls. Japanese price is ¥2,500. Modelled option is 樹脂イヤリング, a non-pierced resin clip shown in the listing. No order placed."
       },
       {
         "productId": "mukku-hikone-lake-biwa-pearl-chain-ring",
         "url": "https://mukkunomise.base.shop/items/144412502",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Live maker listing HTTP 200, JPY 3,900 in rendered HTML and structured InStock data, one remaining and enabled ordinary cart. Product photo uses Japanese size 12, while the maker accepts size requests. No purchase submitted."
       },
       {
         "productId": "crystal-earth-takanabe-two-quartz-macrame-pendant-03",
         "url": "https://cemyzk.thebase.in/items/118742199",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "The maker-operated listing returned HTTP 200. Chrome rendered the enabled add-to-cart control, quantity 1, JPY 15,700 and a delivery estimate. No order was submitted."
       },
       {
         "productId": "titan-kimura-sakai-sayagata-titanium-ring-sa1",
         "url": "https://www.titankobo.co.jp/view/item/000000000294",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Chrome rendered the exact item at JPY 33,000 with the Add Cart button, size-entry input, and no-engraving/no-gift options. The maker’s instructions say enter Japanese size 10–30 in whole sizes. The current announcement lists order timing separately. No order was sent."
       },
       {
         "productId": "sora-ono-deep-sea-blue-cloisonne-ring-45132877",
         "url": "https://minne.com/items/45132877",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "Chrome on the maker-linked exact listing showed JPY 5,500, one left, one per customer and an enabled add-to-cart button. Order was not submitted."
       },
       {
         "productId": "gungendo-iwami-tin-annular-eclipse-necklace-25584001",
         "url": "https://www.gungendo.co.jp/c/clothing/25584001",
-        "auditStatus": null,
+        "auditStatus": 200,
         "directStatus": 200,
         "orderEvidence": "The retailer’s exact live page returned HTTP 200 and Chrome displayed the JPY 16,500 price, the sole 日食 selection and an enabled cart control. The detail panel links to the retailer’s in-store try-on service. Neither an online order nor an in-store request was sent."
       }
@@ -1601,5 +1606,16 @@
     "decisionLog": "docs/research/remaining-travel-area-jewelry-2026-12-09.md",
     "researchData": "docs/research/remaining-travel-area-jewelry-2026-12-09.json",
     "originals": "docs/empty-area-v430-originals.json"
+  },
+  "handoffVerification": {
+    "status": "passed",
+    "runId": 48242740231,
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48242740231",
+    "sourceCommit": "d423879533b39189b3beeaacdc13623a27202216",
+    "applicationCommit": "559327b62c996e175933cadda614235832b7fb42",
+    "checkedAt": "2026-12-09T06:19:46.324Z",
+    "files": 3118,
+    "allSha256Match": true,
+    "proof": "docs/empty-area-v430-git-handoff.json"
   }
 }
