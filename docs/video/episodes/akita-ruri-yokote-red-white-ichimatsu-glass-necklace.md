@@ -131,3 +131,38 @@ Use a warm, playful but understated conversational tone, with native Japanese pi
 ## 更新後の次の作業（v3）
 
 Regenerate from the unchanged source using Flow v3 first when credits allow (Frames only if actual 9:16 preview fits entire head, eyes, mouth, visible cord and bead with margins; otherwise Ingredients), or Gemini v3 in a fresh chat. Preserve exact source face, light/colors and sole necklace, bare ears. New shared Japanese line: ねえ、これ、私に似合ってる？ with warm natural conversational delivery once within five seconds. Verify opening, speech, later and final frames, exact product pattern/size/gloss/color, face/skin/attire, actual dialogue and lip sync; no publication claim until verified. Prior failed take remains rejected.
+
+## TikTok添付動画の検品（2026-12-09 JST）
+
+2026-12-09 JST: Inspected actual attached authenticated_video_212fa0e66f608a6ddbf9fc0cc2914e59749d43d76215c70bb31f134b1bcf641d.mp4, ffprobe duration 10.000 s, 512×910, 30 fps, audio stream present. Visual samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.9 s plus full-size 1 s compared with freshly fetched exact site original v54 (blob 04916a8bfa07d06be21f3eee52a1696dce22af86), latest episode and production/publication records. Red-white checkerboard bead, black cord, tied dark hair and ivory blouse identify episode 2. Head, both eyes, mouth and full necklace fit with margins; natural smile, bare ears (previous unwanted earrings absent), no obvious isolated dark spots in reviewed frames. Compared with original, bead is smaller relative to face and cord has new black side knots/fittings; exact checker arrangement/scale differs or cannot be certified, neckline is gathered rather than original smooth scoop-neck. Retain revision_needed under strict product-fidelity criterion. Full continuous review, audio actual words, pronunciation, pace, repetition, reverb and lip sync not verified. Tool/model/prompt actually used unknown. Caption opening is based on v3 planned line, not transcript. Latest catalog.json and editorial-images.json returned 404; product name/location taken from latest episode and prior confirmed catalog; exact source image and latest ledger fetched successfully. No publication URL verified. Tags follow latest handoff: brand, one Japanese region tag, three English tags.
+
+## TikTok紹介文（下書き・2026-12-09 JST）
+
+```text
+ねえ、これ、私に似合ってる？❤️
+
+秋田・横手で待ち合わせ。
+
+白いブラウスに、紅白の小さなアクセント。
+今日のアクセサリーは、Atelier RURI KOBOの「紅白市松模様のとんぼ玉・ネックレス」。
+
+日本らしい市松模様と、ガラスならではの美しい色彩が魅力です。
+
+こんな彼女と秋田を旅してみませんか？
+
+Hey, do you think this necklace suits me? ❤️
+
+A little date in Yokote, Akita, Japan.
+
+Today's jewelry is a red-and-white checkerboard glass necklace by Atelier RURI KOBO, blending traditional Japanese patterns with beautiful glass craftsmanship.
+
+Would you choose this necklace for someone special?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田 #Akita #JapaneseJewelry #GlassJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Review/regenerate episode 2 from unchanged v54 source, retaining improved bare ears, smile and wide framing while restoring original bead-to-face ratio, exact checker layout, original cord without added side knots, and blouse neckline. Check fine design continuity and actual audio/lip sync. TikTok draft saved; publication unverified. Preserve current episode and other statuses.
