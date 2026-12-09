@@ -125,6 +125,42 @@ test('all prefecture selections reconcile unique mapped pieces and fallback with
  assert.deepEqual([...allSelected].sort(),productsFor('en').map(product=>product.id).sort(),'Every published piece remains available through a prefecture selection');
 });
 
+test('area selections distinguish confirmed makers and a gallery from the original craft or material connection',()=>{
+ const makers=[
+  ['kocchi-ibaraki-purple-tsumami-zaiku-brooch','ibaraki','central-ibaraki'],
+  ['chevalier-kasumigaura-pearl-14k-earrings','kanagawa','yokohama-kawasaki','ibaraki'],
+  ['hirose-edo-embroidery-pink-flower-studs','chiba','northwestern-chiba','tokyo'],
+  ['popolo-yukiiro-white-mino-square-tile-ring-straight','aichi','western-mikawa','gifu'],
+  ['engrace-hagi-shounzan-blue-pottery-flower-ball-pierced-earrings','kyoto','kyoto-city','yamaguchi'],
+ ] as const;
+ const jade=[
+  'kotaki-itoigawa-white-jade-necklace',
+  'kotaki-itoigawa-dark-green-jade-ring-yb0435',
+  'kotaki-itoigawa-lavender-jade-tube-necklace-ne0032',
+  'kotaki-itoigawa-pale-green-jade-tube-necklace-yne0025',
+ ];
+ for(const locale of ['ja','en'] as const){
+  for(const [productId,prefectureId,regionId,materialPrefecture] of makers){
+   const map=prefectureMapFor(prefectureId,placeSelection(prefectureId,locale));
+   const item=map?.regions.find(region=>region.id===regionId)?.products.find(entry=>entry.product.id===productId);
+   assert.ok(item?.hasMaker&&!item.hasVisit,`${locale} ${productId}`);
+   if(materialPrefecture){
+    const original=prefectureMapFor(materialPrefecture,placeSelection(materialPrefecture,locale));
+    assert.ok(original?.withoutRegion.some(product=>product.id===productId),productId);
+   }
+  }
+  const nagano=placeSelection('nagano',locale);
+  assert.deepEqual(nagano.retailer.map(product=>product.id).sort(),[...jade].sort());
+  const matsumoto=prefectureMapFor('nagano',nagano)?.regions.find(region=>region.id==='matsumoto-area');
+  const niigata=prefectureMapFor('niigata',placeSelection('niigata',locale));
+  for(const productId of jade){
+   const item=matsumoto?.products.find(entry=>entry.product.id===productId);
+   assert.ok(item?.hasVisit&&!item.hasMaker,productId);
+   assert.ok(niigata?.withoutRegion.some(product=>product.id===productId),productId);
+  }
+ }
+});
+
  test('the map and its fallback account for both local and retailer-only selections',()=>{
  const products=productsFor('ja');
  const local=products.filter(product=>product.prefectureIds.includes('yamagata'));

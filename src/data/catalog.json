@@ -3234,13 +3234,15 @@
     {
       "id": "chevalier-jewelry",
       "name": "Chevalier",
-      "location": "Kasumigaura, Ibaraki (pearl origin)",
-      "productionNote": "Uses freshwater pearls from Ibaraki’s Kasumigaura",
+      "location": "Yokohama, Kanagawa (Chevalier’s base); Kasumigaura, Ibaraki (pearl origin)",
+      "productionNote": "Chevalier is based in Motomachi, Yokohama. Its matching product listing identifies freshwater pearls from Kasumigaura, Ibaraki.",
       "url": "https://www.creema.jp/creator/10842689",
       "sourceIds": [
         "chevalier-kasumigaura-pearl-14k-earrings-offer",
         "chevalier-kasumigaura-pearl-14k-earrings-maker",
-        "chevalier-kasumigaura-pearl-14k-earrings-region"
+        "chevalier-kasumigaura-pearl-14k-earrings-region",
+        "chevalier-yokohama-base-20261209",
+        "chevalier-kasumigaura-model-match-20261209"
       ]
     },
     {
@@ -3583,12 +3585,13 @@
     {
       "id": "kocchi",
       "name": "Kocchi",
-      "location": "Ibaraki (maker’s main area of activity)",
-      "productionNote": "Kocchi describes working primarily in Ibaraki and making each folded-cloth ornament. The precise production municipality is unconfirmed.",
+      "location": "Mito, Ibaraki (maker’s base)",
+      "productionNote": "Kocchi creates folded-cloth accessories and identifies Mito as the city where the maker works.",
       "url": "https://kocchi.base.shop/",
       "sourceIds": [
         "kocchi-ibaraki-purple-tsumami-zaiku-brooch-maker",
-        "kocchi-ibaraki-purple-tsumami-zaiku-brooch-offer"
+        "kocchi-ibaraki-purple-tsumami-zaiku-brooch-offer",
+        "kocchi-mito-maker-base-20261209"
       ]
     },
     {
@@ -3880,12 +3883,13 @@
     {
       "id": "engrace",
       "name": "engrace",
-      "location": "Hagi, Yamaguchi (ceramic source)",
-      "productionNote": "Engrace makes these earrings using ceramic fragments from the verified Shounzan kiln in Hagi. The assembly location of this pair is not stated.",
+      "location": "Fushimi, Kyoto City (maker’s studio); Hagi, Yamaguchi (ceramic source)",
+      "productionNote": "engrace works from its studio in Fushimi, Kyoto. These earrings use ceramic fragments from the Shounzan kiln in Hagi, Yamaguchi.",
       "url": "https://engrace-japan.myshopify.com/",
       "sourceIds": [
         "engrace-hagi-shounzan-blue-pottery-flower-ball-pierced-earrings-maker",
-        "engrace-hagi-shounzan-blue-pottery-flower-ball-pierced-earrings-offer"
+        "engrace-hagi-shounzan-blue-pottery-flower-ball-pierced-earrings-offer",
+        "engrace-fushimi-maker-base-20261209"
       ]
     },
     {
@@ -3902,12 +3906,13 @@
     {
       "id": "popolo-mino-tile",
       "name": "popolo (jewelry); unnamed Tajimi kiln (tile)",
-      "location": "Tajimi, Gifu (ceramic tile production); jewelry assembly location unlisted",
-      "productionNote": "The maker states that its Mino tiles are sourced directly from a kiln in Tajimi. popolo assembles the accessories by hand. The exact kiln name and jewelry assembly location are not published.",
+      "location": "Nishio, Aichi (assembly); Tajimi, Gifu (tiles)",
+      "productionNote": "popolo sources Mino tiles from a kiln in Tajimi. It assembles the tiles with jewelry findings and checks each piece at an employment-support facility in Nishio.",
       "url": "https://minne.com/@popolo369",
       "sourceIds": [
         "popolo-yukiiro-white-mino-square-tile-ring-straight-maker",
-        "popolo-yukiiro-white-mino-square-tile-ring-straight-offer"
+        "popolo-yukiiro-white-mino-square-tile-ring-straight-offer",
+        "popolo-nishio-assembly-20261209"
       ]
     },
     {
@@ -3970,12 +3975,13 @@
     {
       "id": "hirose-embroidery",
       "name": "Hirose Embroidery",
-      "location": "Tokyo",
-      "productionNote": "The Tokyo craft program identifies Sachiko Hirose’s Edo embroidery. The retailer credits the small flower earrings to her studio.",
+      "location": "Narashino, Chiba (studio); Tokyo (Edo embroidery tradition)",
+      "productionNote": "The Tokyo Metropolitan Government’s November 2026 artisan profile locates Hirose Embroidery in Narashino. Koikiya credits the studio with this pair of Edo embroidery earrings.",
       "url": "https://item.rakuten.co.jp/koikiya-tokyo/437/",
       "sourceIds": [
         "hirose-edo-embroidery-pink-flower-studs-maker",
-        "hirose-edo-embroidery-pink-flower-studs-offer"
+        "hirose-edo-embroidery-pink-flower-studs-offer",
+        "hirose-narashino-maker-base-20261209"
       ]
     },
     {
@@ -18766,7 +18772,8 @@
         "pierced-earrings"
       ],
       "prefectureIds": [
-        "ibaraki"
+        "ibaraki",
+        "kanagawa"
       ],
       "craftIds": [
         "kasumigaura-freshwater-pearls"
@@ -23910,7 +23917,8 @@
         "pierced-earrings"
       ],
       "prefectureIds": [
-        "yamaguchi"
+        "yamaguchi",
+        "kyoto"
       ],
       "craftIds": [
         "hagi-reworked-pottery-jewelry"
@@ -24024,7 +24032,8 @@
         "ring"
       ],
       "prefectureIds": [
-        "gifu"
+        "gifu",
+        "aichi"
       ],
       "craftIds": [
         "mino-ceramic-jewelry"
@@ -24668,7 +24677,8 @@
         "pierced-earrings"
       ],
       "prefectureIds": [
-        "tokyo"
+        "tokyo",
+        "chiba"
       ],
       "craftIds": [
         "edo-embroidery"

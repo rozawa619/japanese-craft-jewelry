@@ -45,7 +45,7 @@ const region=travelRegions.find(region=>region.prefectures.includes(prefecture.i
    <PaginatedProductGrid items={local} locale={locale} id="regional-jewelry-grid" pageKey="page" uniformImageFrame/>
    {retailer.length>0&&<section class="maker-block">
     <h2>{t(locale,'From a regional retailer.','地域の販売店が扱う商品。')}</h2>
-    <p>{t(locale,'The retailer is in this region. The maker and manufacturing location of each piece remain unconfirmed.','この地域の販売店が扱う商品です。個別の作り手と製造地は未確認のため、工房との関連とは区別しています。')}</p>
+    <p>{t(locale,'These pieces are listed here because the seller is in this prefecture. See the product pages for where the pieces come from and how to plan a visit.','この県に販売店がある商品です。作品の産地や訪問方法は、商品ページで確認できます。')}</p>
     <PaginatedProductGrid items={retailer} locale={locale} id="retailer-jewelry-grid" pageKey="retailer-page" startIndex={local.length} uniformImageFrame/>
    </section>}
   </div>
