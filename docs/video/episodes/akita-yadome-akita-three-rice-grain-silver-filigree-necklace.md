@@ -142,3 +142,37 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram用添付動画確認（2026-12-10 JST）
 
 2026-12-10 JST: Inspected actual uploaded authenticated_video_eb8d03b733758cbf0bf84f112974331793b4864fac6fd2a3996d74c570fdb4dd(2).mp4 using ffprobe and OpenCV samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.85 s. 300 frames at 30 fps, 512x910, 10 s, AAC audio stream duration 9.981667 s. Fetched and viewed exact main source WebP blob 426dc47d25604b6cf653c683ab260e8b639d0614. Single silver three-rice-grain-like pendant and lavender blouse with tied-back hair match episode 3. Full head, both eyes, mouth, visible chain and full pendant fit with margins in sampled frames; natural smile, stable hair/outfit within the samples, no obvious additional jewelry or new isolated dark spots at sample resolution. Pendant remains clearly oversized relative to source face and the three motifs appear differently arranged; fine filigree fidelity cannot be certified. Source shallow boat neckline differs from generated V-neck with central fold; bangs, background and lighting also differ. This is consistent with prior rejected take and prior approximate 2.2x relative scale estimate; current file byte identity and independent numeric ratio not established. Retain revision_needed. Mouth movement visible at 2 and 3.5 s; audio not auditioned, exact words, pronunciation, echo, repetition, completion time and lip sync unverified. Tool/model/mode and prompt used unknown; full frame-by-frame continuity and publication unverified. Caption is a creative draft inspired by intended product and planned dialogue, not a transcription or proof of exact product reproduction; posting not recommended until design fidelity passes. Latest catalog.json and editorial-images.json fetches returned 404; latest main episode, ledger and exact source image checked. Latest Instagram template requires three English tags.
+
+## TikTok添付動画の再確認（2026-12-10 JST）
+
+2026-12-10 JST: Opened actual attachment authenticated_video_eb8d03b733758cbf0bf84f112974331793b4864fac6fd2a3996d74c570fdb4dd(1).mp4. ffprobe/OpenCV confirm 10.000 s, 512x910, 30 fps, audio stream present. Inspected samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s plus full-size 1 s frame. Compared newly fetched exact source v46 (blob 426dc47d25604b6cf653c683ab260e8b639d0614), latest episode, production ledger and SNS registry. Silver three-rice-grain filigree pendant, lavender blouse and tied-back hair support episode 3, not previous red-white glass necklace. Entire head, eyes, mouth and necklace fit sampled frames; gentle smile, no obvious additional jewelry. Pendant visibly oversized relative to source, consistent with prior episode review; V-neck/front seam differs from original shallow boat neck. Fine filigree details and exact identity unresolved; maintain revision_needed and prior rejection. Actual speech, pronunciation, echo, repetition and lip sync not auditioned; full continuous review and generation settings unverified. Caption uses planned line, not transcript, and describes the original product rather than claiming exact reproduction. Catalog and editorial-image JSON endpoints returned 404; product title and location confirmed from latest episode and prior catalog verification recorded there. No SNS post URL verified. Tags follow latest handoff (brand, one Japanese craft tag, three English tags).
+
+## TikTok紹介文（下書き・2026-12-10 JST）
+
+```text
+今日は、いっぱい笑おうね。💜
+
+秋田で待ち合わせ。
+
+淡いラベンダー色のブラウスに、繊細な銀の輝きを添えて。
+
+今日のアクセサリーは、矢留彫金工房の「あきた米3粒」ネックレス。
+
+お米をモチーフにしたデザインと、秋田の伝統工芸「銀線細工」の美しさが魅力です。
+
+こんな彼女と、笑顔いっぱいの一日を過ごしてみませんか？
+
+Let's share lots of smiles today. 💜
+
+A sweet little date in Akita, Japan.
+
+Today's jewelry is a silver filigree necklace by Yadome, inspired by three grains of Akita rice. Delicate silverwork brings the beauty of Japanese craftsmanship to everyday fashion.
+
+Would you spend a day in Akita with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田銀線細工 #Akita #JapaneseJewelry #SilverJewelry
+```
+
+投稿前にv2での修正・再検品を推奨。公開未確認。
