@@ -4,6 +4,7 @@
  * Run against a stable preview; never build while this check is running.
  * CHECK_BASE_URL must be an origin, PUBLIC_BASE_PATH must match that build.
  */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium} from '@playwright/test';
 import {createHash} from 'node:crypto';

@@ -1,24 +1,25 @@
 {
   "name": "japanese-craft-jewelry",
-  "version": "0.43.0",
+  "version": "0.44.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@11.25.0",
+  "packageManager": "pnpm@11.29.0",
   "engines": {
     "node": ">=24.22.3"
   },
   "scripts": {
     "dev": "node scripts/astro.mjs dev --host 127.0.0.1",
     "check": "node scripts/astro.mjs check && node --experimental-strip-types scripts/validate.ts && node --experimental-strip-types scripts/validate-visits.ts && node --experimental-strip-types scripts/validate-selection.ts",
-    "test": "node --experimental-strip-types --test tests/*.test.ts",
-    "build": "node --experimental-strip-types scripts/validate.ts && node --experimental-strip-types scripts/validate-visits.ts && node --experimental-strip-types scripts/validate-selection.ts && node scripts/astro.mjs build && node scripts/prune-retired-images.mjs",
+    "test": "node scripts/lib/site-data-ready.mjs && node --experimental-strip-types --test tests/*.test.ts",
+    "build": "node --import ./scripts/lib/site-data-ready.mjs --experimental-strip-types scripts/validate.ts && node --experimental-strip-types scripts/validate-visits.ts && node --experimental-strip-types scripts/validate-selection.ts && node scripts/astro.mjs build && node scripts/prune-retired-images.mjs",
     "preview": "node scripts/astro.mjs preview --host 127.0.0.1",
     "verify": "pnpm check && pnpm test && pnpm build && node scripts/check-built.mjs && pnpm check:images && pnpm check:privacy && pnpm check:detail-images",
-    "readiness": "node --experimental-strip-types scripts/readiness.ts",
+    "readiness": "node --import ./scripts/lib/site-data-ready.mjs --experimental-strip-types scripts/readiness.ts",
     "check:links": "node scripts/check-external.mjs",
     "check:browser": "node scripts/check-bilingual.mjs",
     "check:travel": "node scripts/check-national-travel-discovery.mjs",
     "check:prefecture-maps": "node scripts/check-prefecture-region-maps.mjs",
+    "check:prefecture": "node --experimental-strip-types scripts/check-prefecture-data.ts",
     "check:ads": "node scripts/check-ad-build.mjs",
     "package": "node scripts/package-source.mjs",
     "check:prices": "node scripts/check-market-prices.mjs",
@@ -37,7 +38,7 @@
     "check:docs": "node scripts/check-docs.mjs"
   },
   "dependencies": {
-    "astro": "7.4.12",
+    "astro": "7.4.14",
     "zod": "^4.0.0"
   },
   "devDependencies": {

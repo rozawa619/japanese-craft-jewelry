@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium,devices,webkit} from '@playwright/test';
 import {readFileSync} from 'node:fs';
@@ -9,7 +10,26 @@ const engine=process.env.CHECK_PAGINATION_ENGINE||'chrome';
 assert.ok(['chrome','webkit'].includes(engine));
 const browser=await (engine==='webkit'?webkit.launch():chromium.launch({channel:'chrome',headless:true}));
 const viewportFor=width=>({...width<500?devices['iPhone 15']:{},viewport:{width,height:844},reducedMotion:'reduce'});
-const activate=(target,touch)=>touch?target.tap():target.click();
+async function activate(target,touch=false,clickOptions){
+ await target.scrollIntoViewIfNeeded();
+ // WebKit can still be applying the scroll when the automation sends pointerdown.
+ // Require the real control to occupy the pointer position for consecutive frames.
+ await target.evaluate(async element=>{
+  let previous='',stableFrames=0;
+  const limit=performance.now()+5000;
+  while(performance.now()<limit){
+   await new Promise(requestAnimationFrame);
+   const {x,y,width,height}=element.getBoundingClientRect();
+   const position=[x,y,width,height].join(',');
+   const hit=document.elementFromPoint(x+width/2,y+height/2);
+   stableFrames=position===previous&&element.contains(hit)?stableFrames+1:0;
+   if(stableFrames===2)return;
+   previous=position;
+  }
+  throw new Error('The pagination or language control did not settle in the viewport');
+ });
+ await (touch?target.tap():target.click(clickOptions));
+}
 async function checkControlSizes(pager){
  const sizes=await pager.locator('button, select').evaluateAll(nodes=>nodes.map(node=>({
   type:node.localName,height:node.getBoundingClientRect().height,width:node.getBoundingClientRect().width,font:parseFloat(getComputedStyle(node).fontSize)
@@ -42,7 +62,7 @@ try{
    assert.equal(await page.locator(top('object-results')+' [data-page-prev]').isDisabled(),true);
    assert.equal(await page.locator(bottom('object-results')+' [data-page-next]').isVisible(),true);
    await activate(page.locator(bottom('object-results')+' [data-page-next]'),width<500);
-   assert.equal(new URL(page.url()).searchParams.get('page'),'2');
+   await page.waitForURL(url=>url.searchParams.get('page')==='2');
    assert.equal(await cards(page).count(),size);
    assert.equal((await ids(cards(page))).some(id=>initial.includes(id)),false);
    await page.goBack();await page.locator(list+'[data-current-page="1"]').waitFor();
@@ -64,21 +84,36 @@ try{
    const all=await page.locator(list+' > [data-product-card]').evaluateAll(nodes=>nodes.filter(n=>n.dataset.type.split(' ').includes('pierced-earrings')).map(n=>({id:n.dataset.productId,price:n.dataset.japanPrice===undefined?Infinity:Number(n.dataset.japanPrice)})));
    assert.deepEqual(await ids(cards(page)),all.slice(0,size).map(n=>n.id));
    assert.ok(all.every((n,i)=>i===0||n.price>=all[i-1].price));
-   await page.locator(top('object-results')+' [data-page-next]').click();
-   await page.locator('.language-switch').click();
+   const language=page.locator('.language-switch');
+   const otherLocale=locale==='ja'?'en':'ja';
+   const translatedUrl=()=>route(otherLocale,'objects/'+new URL(page.url()).search+'#all-jewelry');
+   if(width===1440){
+    await activate(language,false,{button:'right'});
+    assert.equal(await language.evaluate(link=>link.href),translatedUrl(),'Language link preserves the current search and anchor when copied');
+   }
+   await activate(page.locator(top('object-results')+' [data-page-next]'),width<500);
+   if(width===1440&&engine==='chrome'){
+    const [newTab]=await Promise.all([page.context().waitForEvent('page'),activate(language,false,{button:'middle'})]);
+    try{
+     await newTab.waitForURL(translatedUrl());
+     await newTab.locator(list+'[data-current-page="2"]').waitFor();
+     assert.deepEqual(await ids(cards(newTab)),all.slice(size,2*size).map(n=>n.id));
+    }finally{await newTab.close()}
+   }
+   await activate(language,width<500);
    await page.locator(list+'[data-current-page="2"]').waitFor();
    assert.equal(new URL(page.url()).searchParams.get('type'),'pierced-earrings');
    assert.equal(new URL(page.url()).searchParams.get('sort'),'price-asc');
    assert.deepEqual(await ids(cards(page)),all.slice(size,2*size).map(n=>n.id));
-   await page.locator('#object-filters button[type="reset"]').click();
+   await activate(page.locator('#object-filters button[type="reset"]'),width<500);
    assert.equal(await cards(page).count(),size);
    assert.equal(await page.locator(list).getAttribute('data-total-results'),String(published.length));
    assert.equal(await page.locator('.comparison-fold').evaluate(n=>n.open),false);
    await activate(page.locator('.comparison-fold summary'),width<500);
    await checkControlSizes(page.locator(top('comparison-results')));
    assert.equal(await page.locator('#comparison-results > tr:visible').count(),size);
-   await page.locator(top('comparison-results')+' [data-page-next]').click();
-   assert.equal(new URL(page.url()).searchParams.get('compare-page'),'2');
+   await activate(page.locator(top('comparison-results')+' [data-page-next]'),width<500);
+   await page.waitForURL(url=>url.searchParams.get('compare-page')==='2');
    assert.equal(await cards(page).count(),size);
    const dims=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
    assert.ok(dims.scroll<=dims.width+1,JSON.stringify(dims));
@@ -96,7 +131,7 @@ try{
      await grid.waitFor();
      const id=await grid.getAttribute('id'),total=await grid.locator(':scope > [data-product-card]').count();
      assert.equal(await grid.locator(':scope > [data-product-card]:visible').count(),Math.min(total,size));
-     if(total>size){await page.locator(top(id)+' [data-page-next]').click();assert.equal(await grid.locator(':scope > [data-product-card]:visible').count(),Math.min(total-size,size));}
+     if(total>size){await activate(page.locator(top(id)+' [data-page-next]'),true);assert.equal(await grid.locator(':scope > [data-product-card]:visible').count(),Math.min(total-size,size));}
      checks.push({locale,kind:path,total});
     }
    }

@@ -67,7 +67,7 @@
 ## 次のAIが始めること
 
 1. 今回のユーザー依頼を確認し、`git status --short`と`git rev-parse HEAD`で他者の差分を保護します。023は完了済みなので、22画像差し替えを新しい指示として再開しません。
-2. [setup](setup.md)でNode>=24.22.3、pnpm11.25.0、必要ならChromeを揃えます。`pnpm install --frozen-lockfile`→`pnpm dev`で起動できます。.envなしの初期状態はルート配置/noindexプレビューです。
+2. [setup](setup.md)でNode>=24.22.3、pnpm11.29.0、必要ならChromeを揃えます。`pnpm install --frozen-lockfile`→`pnpm dev`で起動できます。.envなしの初期状態はルート配置/noindexプレビューです。
 3. [architecture](architecture.md)と[editing-guide](editing-guide.md)から正本を特定します。商品/価格/URL、訳文、本文、比較、出典、購入根拠、店舗、人物/単体画像、広告、部品を分離したまま変更します。
 4. 該当する仕様とタスクを作成・更新し、[verification-guide](verification-guide.md)の影響別検査を行います。公開設定/base/originを合わせ、安定した一つのdistを検査します。
 5. 実行した結果と未実行範囲を記録し、必要なら公開後のSHA/Actions/実URLを確認します。仕様・handoff-status・関係文書を更新します。

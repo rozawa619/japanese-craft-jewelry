@@ -40,7 +40,7 @@ AdSenseはoff、実アフィリエイトは未申請/通常リンクです。実
 
 ## まず起動する
 
-サポート中のNode（最低24.22.3）、pnpm11.25.0を用意します。
+サポート中のNodeと、`package.json`で指定されたpnpmを用意します。導入手順は[セットアップ](docs/setup.md)を参照してください。
 
 ~~~sh
 git clone https://github.com/rozawa619/japanese-craft-jewelry.git
@@ -60,9 +60,9 @@ pnpm dev
 
 | 内容 | 正本 |
 | --- | --- |
-| 事実/商品/工房/分類/国内・海外別の価格/広告リンク | `src/data/catalog.json` |
-| 日本語/本文/紹介・比較/Q&A | `src/data/translations/ja.json`、`src/content/products/`、`product-stories.json`、`selection-notes.json`、`product-buying-guides.json` |
-| 購入根拠/店舗とGoogle Maps | `src/data/purchase-evidence.json`、`src/data/visits.json`、`src/lib/store-map-embeds.ts` |
+| 商品の事実・国内と海外の価格・購入URL・日英の紹介 | [県内の商品データ](src/data/README.md)と日英の`src/content/products/` |
+| 県内エリア・工房・店舗 | `src/data/prefectures/<県ID>/`。Google Mapsの埋め込みは`src/lib/store-map-embeds.ts` |
+| 共通の分類・販売者・広告プログラム | [共通データ](src/data/shared/catalog.json) |
 | 人物画像/単体画像/用途・権利/生成指示 | `src/data/editorial-images.json`、`product-detail-images.json`、`docs/assets.json`、[人物manifest](docs/image-generation-japanese-v23.json) |
 | 調査・出典と確認日 | `docs/research/sources.json`・[research](docs/research/) |
 | Hero/地図/写真サイズ | `RegionHero.astro`、`JapanJewelryMap.astro`、`RegionSelection.astro`・[編集ガイド](docs/editing-guide.md) |

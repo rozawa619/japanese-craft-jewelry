@@ -1,5 +1,6 @@
 /** Read-only geographic browsing regression. Use a stable build; never build
  * while this runs. The small SVG shapes have equivalent 44px+ select/list UI. */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';

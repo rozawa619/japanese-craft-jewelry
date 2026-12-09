@@ -1,4 +1,5 @@
 // Reusable maintenance check; run from the repository root. See docs/verification-guide.md.
+import './lib/site-data-ready.mjs';
 import {chromium} from '@playwright/test';
 import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';

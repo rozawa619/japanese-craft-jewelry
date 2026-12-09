@@ -231,7 +231,7 @@ html[lang=ja] .purchase-story h2,html[lang=ja] .purchase-next h2{letter-spacing:
  .filters label select,#price-sort{font-size:16px;min-height:48px;line-height:1.5}
 }
 @media(max-width:720px){
- html{scroll-padding-block:20px 136px}
+ html{scroll-padding-block:20px max(136px,var(--sticky-cta-clearance,0px))}
  a,button,summary,select{scroll-margin-block:12px}
  .site-header .language-switch{min-width:88px;min-height:44px;font-size:12px;padding:9px;gap:6px}
  .site-header .mobile-nav summary{min-height:44px;font-size:12px;display:flex;align-items:center;gap:6px;padding:10px 0}
@@ -264,6 +264,10 @@ html[lang=ja] .purchase-story h2,html[lang=ja] .purchase-next h2{letter-spacing:
  #all-jewelry .results-bar>p:last-child{max-width:none;text-align:left}
  html[lang=ja] .page-heading h1{font-size:clamp(28px,8.5vw,34px);text-wrap:pretty}
  .site-header .brand-tag{display:none}
+}
+@media(max-width:720px) and (min-height:501px){
+ /* Measure the fixed bar before users scroll to it, while keeping it hidden and unfocusable. */
+ .product-sticky-cta[data-sticky-measurable][hidden]{display:flex!important;visibility:hidden}
 }
 @media(max-width:720px) and (max-height:500px){
  .product-sticky-cta{display:none}

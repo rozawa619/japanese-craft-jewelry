@@ -1,4 +1,5 @@
 /** Release 023 browser coverage: verify rendered assets, never infer identity from pixels. */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium} from '@playwright/test';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';

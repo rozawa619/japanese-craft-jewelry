@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium} from '@playwright/test';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
@@ -27,7 +28,7 @@ try{
   const key=storeId+'-'+locale+'-'+width;
   try{
    const response=await page.goto(new URL(base+locale+'/objects/'+product.slug+'/',origin).href,{waitUntil:'networkidle',timeout:30000});assert.equal(response.status(),200);
-   const csp=await page.locator('meta[http-equiv="Content-Security-Policy" i]').getAttribute('content');assert.match(csp,/frame-src https:\/\/www\.google\.com(?:;|$)/);
+   const csp=await page.locator('meta[http-equiv="Content-Security-Policy" i]').getAttribute('content');assert.match(csp,/frame-src https:\/\/www\.google\.com\/maps\/embed(?:;|$)/);
    const panel=page.locator('[data-store-id="'+storeId+'"] [data-inline-map]');assert.equal(await panel.count(),1);
    assert.equal(await panel.locator('iframe').count(),0);assert.equal(requests.length,0,'No Google request is allowed before the map action.');
    assert.equal(await panel.locator('[data-load-map]').isVisible(),true);assert.equal(await panel.locator('[data-close-map]').isHidden(),true);

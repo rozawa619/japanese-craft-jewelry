@@ -1,4 +1,5 @@
 import{chromium}from'@playwright/test';
+import './lib/site-data-ready.mjs';
 import AxeBuilder from'@axe-core/playwright';
 import assert from'node:assert/strict';
 import{readFile,writeFile,mkdir}from'node:fs/promises';

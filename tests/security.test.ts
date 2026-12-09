@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isAllowedDestination, policyForLink, resolveRetailerLink, safeHttps } from '../src/lib/affiliate.ts';
+import { isAllowedDestination, isVerifiedAffiliateDate, policyForLink, resolveRetailerLink, safeHttps } from '../src/lib/affiliate.ts';
 import { catalogSchema, type RetailerLink } from '../src/lib/schema.ts';
 import { collectValidationErrors, loadProjectData } from '../scripts/validate.ts';
 import { serializeJsonLd } from '../src/lib/structured-data.ts';
@@ -32,8 +32,16 @@ test('an off-merchant ordinary destination is hidden, not rendered as a fallback
   assert.equal(resolveRetailerLink({...fixture,applicationStatus:'paused',officialProductUrl:'https://evil.test/one'},'approved',policy),null);
 });
 
-test('an invalid calendar verification date cannot enable sponsored navigation', () => {
-  for (const affiliateLinkVerifiedAt of ['2026-02-31','yesterday','2026-13-01']) assert.equal(resolveRetailerLink({...fixture,affiliateLinkVerifiedAt},'approved',policy)?.sponsored,false);
+test('an invalid or future verification date cannot enable sponsored navigation', () => {
+  for (const affiliateLinkVerifiedAt of ['2026-02-31','yesterday','2026-13-01','9999-12-31']) {
+    assert.equal(resolveRetailerLink({...fixture,affiliateLinkVerifiedAt},'approved',policy)?.href,fixture.officialProductUrl);
+  }
+  const japanMidnight = Date.parse('2026-12-08T15:00:00Z');
+  assert.equal(isVerifiedAffiliateDate('2026-12-09',japanMidnight-1),false);
+  assert.equal(isVerifiedAffiliateDate('2026-12-09',japanMidnight),true);
+  const data=structuredClone(loadProjectData());
+  data.catalog.links[0].affiliateLinkVerifiedAt='9999-12-31';
+  assert.ok(collectValidationErrors(data).some(error=>error.includes('affiliateLinkVerifiedAt must be a valid calendar date on or before today in Japan')));
 });
 
 test('the production catalog has no automatic permission for any future affiliate host', () => {

@@ -1,6 +1,7 @@
 /** Read-only responsive photo checks for the shared TOP10 and DISCOVER shelf.
  * Run against a stable build. Uses raw source records as independent expectations;
  * never visits retailers, submits forms or activates an external map. */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {dirname} from 'node:path';

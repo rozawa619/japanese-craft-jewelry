@@ -3,6 +3,7 @@
  * The committed JSON baseline contains hashes, not private dependencies. The
  * optional old CSS files in artifacts only add diagnostic snippets.
  * This verifies preservation, not browser layout or runtime behavior. */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile,readdir,writeFile,mkdir} from 'node:fs/promises';

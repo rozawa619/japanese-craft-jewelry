@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
@@ -5,6 +6,7 @@ import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {dirname} from 'node:path';
 import {selection} from '../src/config/selection.ts';
+import {listPageSize} from '../src/lib/list-pagination.ts';
 
 const origin=new URL(process.env.CHECK_BASE_URL||'http://127.0.0.1:4322').origin;
 const baseParts=(process.env.PUBLIC_BASE_PATH||'japanese-craft-jewelry').split('/').filter(Boolean);
@@ -90,10 +92,20 @@ try{
       const m=await touch(select,'Filter/sort',view.width<=1000?48:44);if(view.width<=1000)assert.ok(m.font>=16,'Filter text16px');
      }
      if(view.width<=420){const rects=await page.locator('.filters select').evaluateAll(es=>es.map(e=>e.getBoundingClientRect().x));assert.ok(rects.every(x=>Math.abs(x-rects[0])<1),'Narrow filters use one readable column');}
+     const results=page.locator('#object-results');
+     const visibleIds=()=>results.locator('[data-product-card]:visible').evaluateAll(nodes=>nodes.map(node=>node.dataset.productId));
+     const initial=await visibleIds();
      await page.locator('select[name=prefecture]').selectOption('kanagawa');await page.locator('select[name=type]').selectOption('pierced-earrings');
      const expected=published.filter(p=>p.prefectureIds.includes('kanagawa')&&p.productType.includes('pierced-earrings')).map(p=>p.id).sort();
-     assert.deepEqual((await page.locator('[data-product-card]:visible').evaluateAll(es=>es.map(e=>e.dataset.productId))).sort(),expected);
-     await page.locator('.reset-button').first().focus();await page.keyboard.press('Space');assert.equal(await page.locator('[data-product-card]:visible').count(),published.length);
+     assert.equal(await results.getAttribute('data-total-results'),String(expected.length));
+     const filtered=await visibleIds();
+     assert.equal(filtered.length,Math.min(expected.length,listPageSize));
+     assert.ok(filtered.every(id=>expected.includes(id)),'Only the selected region and jewelry type are displayed');
+     await page.locator('.reset-button').first().focus();await page.keyboard.press('Space');
+     assert.equal(await results.getAttribute('data-total-results'),String(published.length));
+     assert.equal(await results.getAttribute('data-current-page'),'1');
+     assert.equal(initial.length,Math.min(published.length,listPageSize));
+     assert.deepEqual(await visibleIds(),initial);
      await page.locator('#object-filters').evaluate(e=>e.scrollIntoView({block:'start',behavior:'instant'}));
      if(view.width===320||view.width===768&&view.height===430)await capture(page,key+'-filters');
     }

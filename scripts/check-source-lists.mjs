@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium} from '@playwright/test';
 import {readFile,writeFile} from 'node:fs/promises';

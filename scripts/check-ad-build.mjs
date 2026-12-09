@@ -1,3 +1,5 @@
+import './lib/site-data-ready.mjs';
+import { readProductRecords, writeSiteJson } from './lib/site-data.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, symlinkSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, isAbsolute, relative, resolve, sep } from 'node:path';
@@ -61,6 +63,28 @@ function fixture(name) {
   writeFileSync(resolve(directory, 'src/content/products/test-only-draft-object.md'), '---\nproductId: test-only-draft-object\npublishStatus: draft\n---\n\nTest fixture. Never publish.\n');
   writeFileSync(resolve(directory, 'src/content/guides/test-only-draft-guide.md'), '---\ntitle: "TEST ONLY draft guide"\ndescription: "Isolated draft exclusion fixture."\nlocale: "en"\npublishStatus: "draft"\nupdatedAt: "2026-11-16"\nsourceIds: []\ncategory: "Test fixture"\nreadMinutes: 1\nproductIds: ["test-only-draft-object"]\n---\n\nTest fixture. Never publish.\n');
   return { directory, catalog };
+}
+function writeFixtureCatalog(directory, catalog) {
+  const data = resolve(directory, 'src/data');
+  const shared = resolve(data, 'shared');
+  const sharedCatalog = readJson(resolve(shared, 'catalog.json'));
+  sharedCatalog.programs = catalog.programs;
+  writeSiteJson(resolve(shared, 'catalog.json'), sharedCatalog);
+  const products = new Map(catalog.products.map(product => [product.id, product]));
+  for (const prefecture of [undefined, ...catalog.prefectures.map(entry => entry.id)]) {
+    const folder = prefecture ? resolve(data, 'prefectures', prefecture) : shared;
+    for (const { path, bundle } of readProductRecords(folder, prefecture)) {
+      const id = bundle.product.id;
+      const links = catalog.links.filter(link => link.productId === id);
+      writeSiteJson(path, { ...bundle, product: products.get(id), links: links.length ? links : undefined });
+      products.delete(id);
+    }
+  }
+  for (const product of products.values()) {
+    const owner = product.prefectureIds[0];
+    const folder = owner ? resolve(data, 'prefectures', owner) : shared;
+    writeSiteJson(resolve(folder, 'products', product.id + '.json'), { product });
+  }
 }
 function approve(catalog, id) {
   const link = catalog.links.find(link => link.productId === id && (!link.locale || link.locale === 'en'));
@@ -162,7 +186,7 @@ try {
     results.scenarios.push(result); progress();
     const { directory, catalog } = fixture(scenario.name);
     scenario.mutate(catalog);
-    writeJson(resolve(directory, 'src/data/catalog.json'), catalog);
+    writeFixtureCatalog(directory, catalog);
     result.fixture = relative(root, directory).replaceAll(sep, '/');
     const astroPackage = readJson(resolve(directory, 'node_modules/astro/package.json'));
     const astroBin = typeof astroPackage.bin === 'string' ? astroPackage.bin : astroPackage.bin.astro;

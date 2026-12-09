@@ -95,7 +95,7 @@ Source248はHTMLの保持/初期状態を調べる。JavaScriptの操作競合�
 
 ## 実行前に揃えるもの
 
-- Node>=24.22.3のサポート中の修正版、pnpm11.25.0、必要な場合はChrome channel。`node scripts/check-runtime.mjs`、`node --version`、`pnpm --version`を確認する。pnpmの版は組込Nodeの証明ではないので、standalone版でもpnpm JS CLIをpatched Nodeで起動する構成へ揃える。READMEのセットアップ手順を使う。
+- `package.json`の基準を満たすサポート中の修正版Nodeと固定版pnpmを使う。ブラウザ検査はChrome channelを使う。`node scripts/check-runtime.mjs`、`node --version`、`pnpm --version`を確認する。pnpmの版は組込Nodeの証明ではないので、standalone版でもpnpm JS CLIをpatched Nodeで起動する構成へ揃える。[セットアップ](setup.md)を参照する。
 - Git checkoutでは`git status --short`、ZIPだけなら元ZIP/proofと作業用コピーの差分で変更を把握し、使うapp/入力/buildを凍結する。共有distのビルドは一系列。ブラウザ実行中にapp・入力JSON・distを変えない。
 - 古い成功/失敗を上書きしない。以下の`change-local`は新しい作業名の例で、実際は変更IDや日付を付ける。フォルダーが必要なら先に作る。
 - .envは納品/Gitに入れず、値をログへdumpしない。PUBLIC_の値は公開情報であり秘密値を入れない。Node CLIの.env読込実装は一様ではないため、検証に使う環境変数は同じterminalで明示する。

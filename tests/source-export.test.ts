@@ -5,6 +5,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { assertDeliveryTargets, deliveryPaths, preflightExport, repositoryFiles, verifySourceExport } from '../scripts/lib/source-export.mjs';
+import { generatedViews } from '../scripts/lib/site-data-layout.mjs';
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const fixturesRoot = join(projectRoot, 'artifacts', 'source-export-fixtures');
@@ -42,10 +43,17 @@ function fixture(t: TestContext) {
 test('the common export policy excludes explicit private/generated paths and retired images', t => {
   const f = fixture(t);
   for (const name of ['.env', '.env.local', 'nested/.env.example', '.npmrc', 'nested/.NETRC', '.git-credentials', 'cert.PEM', 'nested/sign.key', 'nested/cert.pfx', 'cert.p12', 'dist/page.html', 'nested/node_modules/x.js', 'artifacts/x.json', 'build.log', 'public/images/retired.webp']) f.put(name);
+  for (const name of generatedViews) f.put('src/data/' + name);
+  f.put('src/data/catalog.json.13f00d67-8686-41d1-afda-0107638d2836.tmp');
   f.put('.env.example', 'PUBLIC_OPERATOR_NAME=');
   f.put('public/images/current.webp');
+  f.put('src/data/prefectures/osaka/products/example.json', '{}');
+  f.put('src/data/shared/catalog.json', '{}');
   f.put('docs/assets.json', JSON.stringify({ assets: [{ status: 'retired', localRetiredPath: 'public/images/retired.webp' }] }));
-  assert.deepEqual(repositoryFiles(f.root), ['.env.example', 'docs/assets.json', 'package.json', 'public/images/current.webp', 'src/example.ts']);
+  assert.deepEqual(repositoryFiles(f.root), [
+    '.env.example', 'docs/assets.json', 'package.json', 'public/images/current.webp',
+    'src/data/prefectures/osaka/products/example.json', 'src/data/shared/catalog.json', 'src/example.ts',
+  ]);
 });
 
 test('matching source/export file sets and every SHA pass with dynamic file counts', t => {
@@ -128,15 +136,19 @@ test('an unsafe version cannot choose an evidence directory outside delivery', t
 
 test('normal source packaging uses the shared policy and preserves the previous export', t => {
   const f = fixture(t);
-  for (const name of ['scripts/package-source.mjs', 'scripts/lib/source-export.mjs']) f.put(name, readFileSync(join(projectRoot, name), 'utf8'));
+  for (const name of ['scripts/package-source.mjs', 'scripts/lib/source-export.mjs', 'scripts/lib/site-data-layout.mjs']) f.put(name, readFileSync(join(projectRoot, name), 'utf8'));
   f.put('.env', 'not-exported');
   f.put('private.KEY', 'not-exported');
+  f.put('src/data/catalog.json', '{"compiled":true}');
+  f.put('src/data/prefectures/osaka/products/example.json', '{}');
   execFileSync(process.execPath, [join(f.root, 'scripts/package-source.mjs')], { encoding: 'utf8' });
   assert.equal(existsSync(join(f.source, '.env')), false);
   assert.equal(existsSync(join(f.source, 'private.KEY')), false);
+  assert.equal(existsSync(join(f.source, 'src/data/catalog.json')), false);
+  assert.equal(readFileSync(join(f.source, 'src/data/prefectures/osaka/products/example.json'), 'utf8'), '{}');
   f.put('src/new-helper.ts', 'new source');
   execFileSync(process.execPath, [join(f.root, 'scripts/package-source.mjs')], { encoding: 'utf8' });
   assert.equal(existsSync(join(f.source, 'src/new-helper.ts')), true);
   assert.equal(readdirSync(f.delivery).filter(name => name.startsWith('source-backup-')).length, 1);
-  assert.equal(verifySourceExport(f.root).files.length, 6);
+  assert.equal(verifySourceExport(f.root).files.length, 8);
 });

@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 import {existsSync,readFileSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';

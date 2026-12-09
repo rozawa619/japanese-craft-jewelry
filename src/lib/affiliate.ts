@@ -40,7 +40,13 @@ export function policyForLink(link: RetailerLink, catalog: Pick<Catalog, 'mercha
   };
 }
 
-const validDate = (value: string | null) => !!value && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value + 'T00:00:00Z')) && new Date(value + 'T00:00:00Z').toISOString().slice(0, 10) === value;
+/** Verification is recorded as a calendar date in Japan Standard Time. */
+export function isVerifiedAffiliateDate(value: string | null, now = Date.now()): boolean {
+  if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const utcMidnight = Date.parse(value + 'T00:00:00Z');
+  const japanMidnight = Date.parse(value + 'T00:00:00+09:00');
+  return japanMidnight <= now && new Date(utcMidnight).toISOString().slice(0, 10) === value;
+}
 
 /** Callers select the intended locale/market before resolving a link. This is
  * the final sponsored-link gate: approval never authorizes an arbitrary host.
@@ -48,7 +54,7 @@ const validDate = (value: string | null) => !!value && /^\d{4}-\d{2}-\d{2}$/.tes
 export function resolveRetailerLink(link: RetailerLink | undefined, programStatus?: string, policy?: RetailerLinkPolicy) {
   if (!link || !policy || policy.merchantId !== link.merchantId) return null;
   const affiliate = isAllowedDestination(link.affiliateUrl, policy.affiliateHosts);
-  const approved = link.applicationStatus === 'approved' && programStatus === 'approved' && !!link.programId && validDate(link.affiliateLinkVerifiedAt) && policy.programMerchantIds.includes(link.merchantId);
+  const approved = link.applicationStatus === 'approved' && programStatus === 'approved' && !!link.programId && isVerifiedAffiliateDate(link.affiliateLinkVerifiedAt) && policy.programMerchantIds.includes(link.merchantId);
   if (approved && affiliate) return { href: affiliate, sponsored: true, rel: 'sponsored noopener noreferrer' };
   const official = isAllowedDestination(link.officialProductUrl, policy.officialHosts);
   return official ? { href: official, sponsored: false, rel: 'noopener noreferrer' } : null;

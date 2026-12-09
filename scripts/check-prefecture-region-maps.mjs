@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
@@ -77,7 +78,10 @@ async function verifyPage(page,locale,prefecture){
   id:a.getAttribute('data-prefecture-map-shape'),href:a.getAttribute('href'),paths:a.querySelectorAll('path').length,text:a.getAttribute('aria-label'),
  })));
  assert.deepEqual(shapes.map(row=>row.id),expected);
- assert.ok(shapes.every(row=>row.href==='#region-'+row.id&&row.paths>0&&row.text?.trim()));
+ for(const [index,row] of shapes.entries()){
+  assert.ok(row.href==='#region-'+row.id&&row.paths>0,prefecture+' / '+row.id);
+  assert.ok(row.text?.startsWith((index+1)+'. '),'The accessible map name includes its visible number: '+prefecture+' / '+row.id);
+ }
  const overview=map.locator('[data-prefecture-map-overview]');
  const listed=links.filter(link=>link.count>0);
  assert.equal(await overview.locator('a[href="#prefecture-jewelry"]').count(),1);

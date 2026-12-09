@@ -1,13 +1,14 @@
 # セキュリティと残る運用範囲
 
-確認日：2026-11-17。最新の調査・修正・検証は`docs/security-review-v15.md`と同名JSONを参照してください。Japanese Craft JewelryはAstroの静的サイトです。サイト内にアカウント、管理画面、投稿受付、決済、注文、独自API、データベース、解析タグはありません。価格・記事・広告設定はGitのレビュー対象となるファイルで管理し、ブラウザから編集しません。
+Japanese Craft JewelryはAstroの静的サイトです。価格・紹介文・広告設定はGitで管理します。2026-11-17時点の調査結果は[セキュリティ調査の記録](security-review-v15.md)にあります。
 
 ## 実装した境界
 
-- 通常の販売店リンクは登録されたmerchantのURLと同じホスト名だけを許可。広告先はprogramの`affiliateAllowedHosts`に列挙した完全一致ホストだけを許可します。サブドメインや似たドメインを暗黙に許可せず、プログラムと商品リンクの承認、対象merchant、実在する確認日のすべてが必要です。欠落・停止・不正な広告URLでは通常リンクへ戻し、通常URLも不正ならボタンを出しません。
+- 通常の販売店リンクは登録されたmerchantのURLと同じホスト名だけを許可します。広告先はprogramの`affiliateAllowedHosts`に完全一致するホストに限定します。プログラムと商品リンクの承認、対象merchant、日本時間で当日以前の有効な確認日が必要です。条件を満たさなければ有効な通常リンクへ戻し、通常URLも無効な場合はボタンを出しません。
 - 公開URLはHTTPS、認証情報なし、通常の公開ドメインを要求。ローカル名・IPアドレス・非標準ポート・バックスラッシュ・空白や制御文字を拒否します。この検査はサーバー側のURL取得機能ではなく、外部ナビゲーションの設定ミスを防ぐためのものです。
 - JSON-LDは`<`、`>`、`&`などをエスケープしてscript終了タグの混入を防ぎます。Astroの通常テキスト補間を使い、記事等をブラウザで`innerHTML`へ渡しません。Markdownとコードの書込権限は信頼する編集者に限定する前提です。
-- Astro標準CSPで生成したスクリプト・スタイルのhashと同じサイトのリソースを許可します。`unsafe-inline`・`unsafe-eval`、親ページからの外部connect、object、form送信、base差替えを許可しません。iframeは`https://www.google.com`のみをCSPで許可し、さらに表示部品で公開Maps埋込みの固定パス/queryを検証します。余白指定もCSSへ移し、style属性は使いません。新しい広告コードを貼っても自動では実行されません。
+- Astro標準CSPで生成したスクリプト・スタイルのhashと同じサイトのリソースを許可します。`unsafe-inline`・`unsafe-eval`、親ページからの外部connect、object、form送信、base差替えを許可しません。iframeの最初の接続先はCSPで`https://www.google.com/maps/embed`に限定し、表示部品でも登録済みShare URLのパスとクエリを検証します。ブラウザはリダイレクト後にCSPのパス部分を照合しないため、登録済みURLの検証も維持します。[W3C CSP仕様](https://www.w3.org/TR/CSP3/#paths-and-redirects)
+- Google マップは表示を許可した場合に読み込みます。許可とオフの選択、版、日時を端末に30日間保存します。履歴キャッシュに退避する際はiframeを外し、戻ったときに有効な許可を読み直します。保存領域は同じオリジンのページで共有されるため、公開先と同じオリジンに置く別サイトも同じ信頼境界に入ります。[ブラウザの履歴キャッシュ](https://web.dev/articles/bfcache)
 - 着用イメージはローカルの画像だけを許可。公式写真の無断ホットリンク、外部スクリプト、Webフォント配信、第三者の自動翻訳、Cookie保存は追加していません。referrerは`strict-origin-when-cross-origin`、外部販売店ボタンは`noopener noreferrer`を付けます。
 - `.env*`はGitから除外（設定名のみの`.env.example`を除く）。`PUBLIC_`値は公開情報として扱い、広告APIキー等を入れません。GitHub公開ソースと静的HTMLに秘密を置かない構成です。
 
@@ -15,7 +16,11 @@
 
 広告リンクのみの利用は外部scriptを必要としません。広告ネットワークのscript、アクセス解析、フォーム、会員機能を追加する場合は、目的・外部送信・Cookie・CSP・プライバシー表記を別の仕様として見直します。CSPを一括で無効にして対応しません。詳しい承認後の作業は`docs/affiliate-operations.md`。
 
-Nodeの最低版はsecurity releaseの24.22.3です。Astro起動前とCIでpackage.jsonの最低版を検査し、CIは24系列の最新patchを取得します。依存関係とGitHub Actionsは固定バージョン/lockfileと更新通知で管理し、CIで`pnpm audit --audit-level=low`も実行します。監査結果は`docs/dependency-audit-results.json`、実際の公開・ブラウザ検証は`docs/deployment-results.json`と最新のブラウザ結果を参照してください。更新通知だけで自動マージはしません。
+Nodeの最低版と開発時のpnpmの固定版は`package.json`で管理します。Astro起動前とCIでNodeの最低版を検査し、CIはNode 24系列の最新版を取得します。依存はlockfileで固定し、npmの既知の脆弱性はローカルと公開ビルドの`pnpm audit --audit-level=low`で確認します。Astroとpnpm自体のアドバイザリは、各プロジェクトの公開情報も確認してください。[セットアップ](setup.md) · [公開結果](deployment-results.json)
+
+2026-12-09の点検でAstroを7.4.14、開発時のpnpmの固定版を11.29.0に更新しました。AstroのXSSとActions認可処理が修正され、開発時のpnpmにはインストール時の安全性と文字列IDの監査結果の修正が入っています。既存のActionsが導入するpnpmは11.25.0です。CIの更新と、県別データを対象にするリンク監査の起動条件の更新は保留しています。[Astroセキュリティ情報](https://github.com/withastro/astro/security/advisories) · [pnpm 11.29.0](https://github.com/pnpm/pnpm/releases/tag/v11.29.0) · [pnpm 11.28.13](https://github.com/pnpm/pnpm/releases/tag/v11.28.13)
+
+GitHub Actionsは完全なコミットSHAで固定し、checkout先に認証情報を残さない設定です。PRは読み取り権限で実行し、PagesとOIDCの書き込み権限は公開ジョブに限ります。2026-12-09時点の`github-pages`環境は`main`のみを配信対象にしています。公開APIで確認した`main`のブランチ保護・ルールセットは未設定でした。[GitHub Actionsの安全な利用](https://docs.github.com/en/actions/reference/security/secure-use)
 
 ## 制約と運営者の責任
 
@@ -36,4 +41,4 @@ GitHub Pagesでは任意のHTTPレスポンスヘッダーをこのソースか�
 0.7: link.localeで通常/広告リンクと開示を同じ言語へ限定する。BECOS英語プログラムの承認を日本語ストアへ流用しない。日本語の価格は確認済locale別事実としてcatalogだけに置き、換算しない。共通入口はnavigator.languageで選択順序を変えるだけで、Cookie・強制転送・外部翻訳scriptは使わない。AI表示はユーザー指示に従い短い注記へ。画像の正確な実物仕様・着用実績を示すものとして内部管理しない。
 
 
-0.8時点はMaps外部リンクだけでした。0.14/015で、明示ボタン後にだけ読み込む小型Google Maps iframeへ更新しています。APIキー/位置情報取得/地図画像やレビューの転載はありません。初回Google接続なし、閉じるとiframeを削除、再読込でoff、選択を自サイトCookie/Storageへ保存しない構成です。これは広告CMPとは別のMaps表示選択です。公式商品直URLはmerchantの完全一致hostを検証し、広告CTAとは別の通常リンクとして維持します。詳細は`docs/inline-maps-v14.md`。
+0.8ではMaps外部リンクだけを掲載していました。0.14/0.15では明示操作後に読み込む埋め込み地図を追加しました。0.17以降は地図の表示設定を端末に保存します。APIキー、現在地の取得、地図画像やレビューの転載はありません。実装の経緯は[0.14の地図埋め込み記録](inline-maps-v14.md)にあります。

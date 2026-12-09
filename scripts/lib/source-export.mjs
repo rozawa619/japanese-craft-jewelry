@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { lstatSync, readFileSync, readdirSync, realpathSync } from 'node:fs';
 import { dirname, isAbsolute, parse, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { generatedViews } from './site-data-layout.mjs';
 
 const generatedDirectories = new Set(['node_modules', 'dist', '.git', '.astro', 'artifacts', 'test-results', 'playwright-report']);
 const credentialNames = new Set(['.npmrc', '.netrc', '_netrc', '.pypirc', '.git-credentials']);
@@ -43,6 +44,8 @@ export function deliveryPaths(repositoryRoot) {
 }
 
 function excluded(relativePath) {
+  if (relativePath.startsWith('src/data/') &&
+    (generatedViews.has(relativePath.slice('src/data/'.length)) || /\.json\.[a-f0-9-]+\.tmp$/.test(relativePath))) return true;
   const parts = relativePath.split('/');
   const name = parts.at(-1);
   return parts.some(part => generatedDirectories.has(part.toLowerCase()) || credentialNames.has(part.toLowerCase())) ||
