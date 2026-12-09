@@ -31,6 +31,7 @@ active.push('specs/055-eight-prefecture-expansion/spec.md','specs/055-eight-pref
 active.push('specs/057-prefecture-area-results/spec.md','specs/057-prefecture-area-results/validation.md');
 active.push('specs/058-verified-area-locations/spec.md','specs/058-verified-area-locations/validation.md','docs/research/prefecture-area-locations-2026-12-09.md');
 active.push('specs/059-empty-area-jewelry/spec.md','specs/059-empty-area-jewelry/validation.md','docs/research/empty-area-jewelry-2026-12-09.md');
+active.push('specs/060-tourism-area-jewelry/spec.md','specs/060-tourism-area-jewelry/validation.md','docs/research/tourism-priority-jewelry-2026-12-09.md');
 const pkg=JSON.parse(await readFile(resolve(root,'package.json'),'utf8'));
 const builtins=new Set(['install','exec','audit','run','help','add','remove','update','list','why']);
 const contentCache=new Map();

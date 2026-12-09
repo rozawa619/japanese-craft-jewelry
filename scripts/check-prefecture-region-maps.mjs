@@ -7,6 +7,7 @@ const readJson=async file=>JSON.parse(await readFile(file,'utf8'));
 const regions={...await readJson('src/data/prefecture-regions-east.json'),...await readJson('src/data/prefecture-regions-west.json')};
 const catalog=(await readJson('src/data/catalog.json')).products.filter(product=>product.publishStatus==='published');
 const expansion=(await readJson('docs/research/empty-area-jewelry-2026-12-09.json')).products;
+const images=await readJson('src/data/editorial-images.json');
 const locations=await readJson('src/data/prefecture-map-locations.json');
 const storesByProduct=new Map((await readJson('src/data/visits.json')).products.map(visit=>[visit.productId,visit.storeIds]));
 const origin=new URL(process.env.CHECK_BASE_URL||'http://127.0.0.1:4328').origin;
@@ -166,12 +167,17 @@ async function verifyEveryArea(page){
    await new Promise(resolve=>requestAnimationFrame(resolve));
    const panels=Array.from(document.querySelectorAll('[data-prefecture-region-result]')).filter(panel=>panel.getClientRects().length);
    const products=panels.flatMap(panel=>Array.from(panel.querySelectorAll('[data-prefecture-region-product]')));
-   const thumbnails=products.map(product=>product.querySelector('[data-type-choice-image]').getBoundingClientRect());
+   const thumbnails=products.map(product=>{
+    const image=product.querySelector('[data-type-choice-image]');
+    const {width,height}=image.getBoundingClientRect();
+    return {id:product.dataset.prefectureRegionProduct,kind:product.dataset.areaImageKind,
+     asset:image.closest('[data-type-choice-asset]').dataset.typeChoiceAsset,width,height};
+   });
    rows.push({
     expected:link.dataset.prefectureRegionLink,expectedCount:Number(link.dataset.pieceCount),
     actual:panels.map(panel=>panel.dataset.prefectureRegionResult),
     count:products.filter(product=>product.getClientRects().length).length,
-    thumbnails:thumbnails.every(({width,height})=>width>=44&&Math.abs(width-height)<=1),
+    thumbnails,
     fullVisible:Boolean(document.querySelector('[data-prefecture-wide-results]').getClientRects().length),
    });
   }
@@ -180,7 +186,13 @@ async function verifyEveryArea(page){
  for(const state of states){
   assert.deepEqual(state.actual,[state.expected]);
   assert.equal(state.count,state.expectedCount,state.expected);
-  assert.equal(state.thumbnails,true,state.expected+' thumbnail size');
+  for(const photo of state.thumbnails){
+   assert.ok(photo.width>=80&&Math.abs(photo.width-photo.height)<=1,state.expected+' thumbnail size for '+photo.id);
+   if(images[photo.id]){
+    assert.equal(photo.kind,'styling',state.expected+' should show the wearing image for '+photo.id);
+    assert.equal(photo.asset,images[photo.id].assetId);
+   }
+  }
   assert.equal(state.fullVisible,false,state.expected);
  }
  await page.locator('[data-prefecture-region-result]:visible a[href="#prefecture-jewelry"]').click();
@@ -280,9 +292,20 @@ try{
    await touchOrClick(directory(page,'osaka-city'),touch);
    await expectRegion(page,'osaka-city');
    assert.equal(await result(page,'osaka-city').locator('[data-prefecture-region-product]:visible').count(),5);
+   const cityPhoto=result(page,'osaka-city').locator('[data-prefecture-region-product] img').first();
+   await cityPhoto.scrollIntoViewIfNeeded();
+   await page.waitForFunction(img=>img.complete&&img.naturalWidth>0,await cityPhoto.elementHandle());
    await touchOrClick(directory(page,'senboku'),touch);
    await expectRegion(page,'senboku');
    assert.equal(await result(page,'senboku').locator('[data-prefecture-region-product]:visible').count(),2);
+   await touchOrClick(directory(page,'sennan'),touch);
+   await expectRegion(page,'sennan');
+   const sennanPhoto=result(page,'sennan').locator('[data-prefecture-region-product] img');
+   await sennanPhoto.scrollIntoViewIfNeeded();
+   await page.waitForFunction(img=>img.complete&&img.naturalWidth>0,await sennanPhoto.elementHandle());
+   assert.equal(await sennanPhoto.locator('..').getAttribute('data-type-choice-asset'),images['hisako-hara-kishiwada-tombodama-necklace-hh2110'].assetId);
+   await page.goBack();
+   await expectRegion(page,'senboku',{checkScroll:false});
    await page.goBack();
    await expectRegion(page,'osaka-city',{checkScroll:false});
    await touchOrClick(result(page,'osaka-city').locator('a[href="#prefecture-jewelry"]'),touch);
