@@ -1,10 +1,19 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
+import {fileURLToPath} from 'node:url';
+import {readMarkdownRecord} from '../scripts/validate.ts';
 import locations from '../src/data/prefecture-map-locations.json' with {type:'json'};
 import {catalog,productsFor} from '../src/lib/catalog.ts';
 import {prefectureMapCredit,prefectureMapFor,prefectureRegionMaps,prefectureRegions} from '../src/lib/prefecture-regions.ts';
 import {productsForTravelPlace} from '../src/lib/travel-areas.ts';
 import {visits} from '../src/lib/visits.ts';
+
+function placeSelection(prefectureId:string,locale:'ja'|'en'){
+ const file=new URL('../src/content/places/'+(locale==='ja'?'ja/':'')+prefectureId+'.md',import.meta.url);
+ const related=readMarkdownRecord(fileURLToPath(file)).metadata.relatedMerchantIds;
+ assert.ok(Array.isArray(related),'Related merchants must be an array: '+file.pathname);
+ return productsForTravelPlace(productsFor(locale),prefectureId,related);
+}
 
 test('every prefecture has distinct municipal areas and matching, selectable map geometry',()=>{
  const prefectures=catalog.prefectures.map(prefecture=>prefecture.id).sort();
@@ -59,6 +68,61 @@ test('Oriori is linked to Shonai by maker base and Okitama by its visit address'
  assert.ok(shonai?.hasMaker&&!shonai.hasVisit);
  assert.ok(okitama?.hasVisit&&!okitama.hasMaker);
  assert.ok(yamagata.regions.every(region=>new Set(region.products.map(item=>item.product.id)).size===region.products.length));
+});
+
+test('Osaka accounts for ten pieces as five in Osaka City, two in Senboku and three without a confirmed area',()=>{
+ for(const locale of ['ja','en'] as const){
+  const selection=placeSelection('osaka',locale),data=prefectureMapFor('osaka',selection);
+  assert.ok(data);
+  assert.equal(selection.local.length,10);
+  assert.equal(selection.retailer.length,0);
+  assert.equal(data.total,10);
+  assert.equal(data.mappedCount,7);
+  assert.deepEqual(data.regions.filter(region=>region.products.length).map(region=>[region.id,region.products.length]),[['osaka-city',5],['senboku',2]]);
+  assert.deepEqual(data.regions.find(region=>region.id==='osaka-city')!.products.map(item=>item.product.id).sort(),[
+   'azur-osaka-solar-quartz-teardrop-silver-necklace',
+   'fujimura-tombodama-dangle-clip-ons',
+   'fujimura-tombodama-ruri-blue-earrings',
+   'fujimura-tombodama-silver-brooch',
+   'ops-osaka-silver-tone-dragonfly-necklace-4936rp',
+  ].sort());
+  assert.deepEqual(data.regions.find(region=>region.id==='senboku')!.products.map(item=>item.product.id).sort(),[
+   'sangetsu-irodori-tombodama-earrings','sangetsu-irodori-tombodama-necklace',
+  ].sort());
+  assert.deepEqual(data.withoutRegion.map(product=>product.id).sort(),[
+   'premium-pearl-senshu-eternal-harmony-station-necklace','senshu-pearl-stud-earrings','senshu-pearl-swing-earrings',
+  ].sort());
+ }
+});
+
+test('all prefecture selections reconcile unique mapped pieces and fallback with identical Japanese and English membership',()=>{
+ const allSelected=new Set<string>();
+ for(const {id:prefectureId} of catalog.prefectures){
+  const snapshots=[];
+  for(const locale of ['ja','en'] as const){
+   const selection=placeSelection(prefectureId,locale),data=prefectureMapFor(prefectureId,selection);
+   assert.ok(data,prefectureId);
+   const selected=[...selection.local,...selection.retailer].map(product=>product.id);
+   assert.equal(new Set(selected).size,selected.length,prefectureId+' selected twice');
+   const mapped=new Set(data.regions.flatMap(region=>region.products.map(item=>item.product.id)));
+   const missing=data.withoutRegion.map(product=>product.id);
+   assert.equal(new Set(missing).size,missing.length,prefectureId+' fallback duplicated');
+   for(const region of data.regions){
+    const ids=region.products.map(item=>item.product.id);
+    assert.equal(new Set(ids).size,ids.length,prefectureId+'/'+region.id+' duplicated within an area');
+   }
+   assert.ok(missing.every(id=>!mapped.has(id)),prefectureId+' mapped/fallback overlap');
+   assert.equal(data.total,selected.length,prefectureId+' total');
+   assert.equal(data.mappedCount,mapped.size,prefectureId+' unique mapped count');
+   assert.equal(data.mappedCount+missing.length,data.total,prefectureId+' reconciliation');
+   // A piece may legitimately belong to several areas via its maker and visit addresses.
+   assert.deepEqual([...mapped,...missing].sort(),[...selected].sort(),prefectureId+' missing or unexpected piece');
+   snapshots.push({local:selection.local.map(p=>p.id).sort(),retailer:selection.retailer.map(p=>p.id).sort(),missing:missing.sort(),regions:data.regions.map(region=>({id:region.id,products:region.products.map(item=>({id:item.product.id,maker:item.hasMaker,visit:item.hasVisit})).sort((a,b)=>a.id.localeCompare(b.id))}))});
+   for(const id of selected)allSelected.add(id);
+  }
+  assert.deepEqual(snapshots[0],snapshots[1],prefectureId+' locale membership');
+ }
+ assert.deepEqual([...allSelected].sort(),productsFor('en').map(product=>product.id).sort(),'Every published piece remains available through a prefecture selection');
 });
 
  test('the map and its fallback account for both local and retailer-only selections',()=>{

@@ -3,12 +3,12 @@ import ProductCard from './ProductCard.astro';
 import PagerControls from './PagerControls.astro';
 import {t,type Locale} from '../lib/i18n';
 import type {Product} from '../lib/schema';
-interface Props{items:Product[];locale:Locale;id:string;pageKey?:string;startIndex?:number;showNumber?:boolean}
-const {items,locale,id,pageKey=id+'-page',startIndex=0,showNumber=true}=Astro.props;
+interface Props{items:Product[];locale:Locale;id:string;pageKey?:string;startIndex?:number;showNumber?:boolean;uniformImageFrame?:boolean}
+const {items,locale,id,pageKey=id+'-page',startIndex=0,showNumber=true,uniformImageFrame=false}=Astro.props;
 ---
 <PagerControls target={id} locale={locale} position="top"/>
 <div class="product-grid" id={id} data-paginated-list data-page-key={pageKey} data-page-locale={locale} tabindex="-1" aria-label={t(locale,'Jewelry results','掲載商品')}>
- {items.map((product,index)=><ProductCard product={product} index={startIndex+index} locale={locale} showNumber={showNumber}/>)}
+ {items.map((product,index)=><ProductCard product={product} index={startIndex+index} locale={locale} showNumber={showNumber} uniformImageFrame={uniformImageFrame}/>)}
 </div>
 <PagerControls target={id} locale={locale}/>
 <script>

@@ -6,7 +6,7 @@
 
 1. [START_HERE.md](START_HERE.md)を読む。次に[引継ぎ状態](docs/handoff-status.json)と[公開アプリの記録](docs/deployment-results.json)を確認する。
 2. `git status --short`と`git rev-parse HEAD`で作業対象・未保存変更を確認する。公開appのSHA、現在のGit HEAD、過去の納品ZIPを区別する。他者の変更を上書きしない。
-3. 最新の商品追加と既存リンクの再確認は[仕様056](specs/056-nine-prefecture-expansion/spec.md)。県内地図の未掲載エリアを対象とした追加は[仕様049](specs/049-empty-area-jewelry/spec.md)。地図自体の設計は[仕様048](specs/048-prefecture-region-maps/spec.md)、都道府県別の拡充は[047](specs/047-seven-per-prefecture/spec.md)、Git引継ぎの仕組みは[024](specs/024-git-ai-handoff/spec.md)、購入導線は[028](specs/028-purchase-routes/spec.md)。次の実装対象はユーザーの今回の依頼から決める。
+3. 県内エリア選択、件数、一覧画像は[仕様057](specs/057-prefecture-area-results/spec.md)。最新の商品追加と既存リンクの再確認は[仕様056](specs/056-nine-prefecture-expansion/spec.md)。県内地図の未掲載エリアを対象とした追加は[仕様049](specs/049-empty-area-jewelry/spec.md)。地図自体の設計は[仕様048](specs/048-prefecture-region-maps/spec.md)、Git引継ぎの仕組みは[024](specs/024-git-ai-handoff/spec.md)、購入導線は[028](specs/028-purchase-routes/spec.md)。次の実装対象はユーザーの今回の依頼から決める。
 4. [setup](docs/setup.md)でNode・pnpm・env・base・Chromeを揃え、[architecture](docs/architecture.md)と[editing-guide](docs/editing-guide.md)で変更する正本を特定する。`docs/`のJSONもbuild入力なので削除しない。
 5. [verification-guide](docs/verification-guide.md)から影響に合う検査を選び、仕様・実装・検証・引継ぎを対応させる。全旧版を通読したり過去の検査を全再実行したりすることは開始条件ではない。
 
