@@ -29,6 +29,7 @@ active.push('specs/052-compact-product-pagination/validation.md','specs/053-cata
 active.push('specs/054-verified-national-jewelry/spec.md','specs/054-verified-national-jewelry/validation.md','docs/research/akita-and-national-jewelry-2026-12-08.md');
 active.push('specs/055-eight-prefecture-expansion/spec.md','specs/055-eight-prefecture-expansion/validation.md','docs/research/eight-prefecture-expansion-2026-12-08.md','docs/research/external-recheck-16-2026-12-08.md');
 active.push('specs/057-prefecture-area-results/spec.md','specs/057-prefecture-area-results/validation.md');
+active.push('specs/058-verified-area-locations/spec.md','specs/058-verified-area-locations/validation.md','docs/research/prefecture-area-locations-2026-12-09.md');
 const pkg=JSON.parse(await readFile(resolve(root,'package.json'),'utf8'));
 const builtins=new Set(['install','exec','audit','run','help','add','remove','update','list','why']);
 const contentCache=new Map();

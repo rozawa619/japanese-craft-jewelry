@@ -6448,6 +6448,46 @@
         "ja": "石井町の直営店「森のくまさん」は藍染木玉のアクセサリーを扱います。「凛」の在庫と試着可否は来店前に窓口へ確認してください。",
         "en": "Ozaki Kogei’s Mori no Kuma-san shop in Ishii sells its indigo wood-bead jewelry. Ask about the Rin’s stock and whether you can try it on."
       }
+    },
+    {
+      "id": "kotaki-matsumoto-gallery",
+      "name": {
+        "ja": "糸魚川翡翠工房こたき ギャラリー",
+        "en": "Itoigawa Jade Studio Kotaki Gallery"
+      },
+      "address": {
+        "ja": "〒390-0874 長野県松本市大手2-2-5 ティールーム コイデ内",
+        "en": "Inside Tea Room Koide, 2-2-5 Ote, Matsumoto, Nagano 390-0874, Japan"
+      },
+      "kind": "maker-shop",
+      "officialUrl": "https://www.itoigawahisui.jp/",
+      "officialStoreUrl": "https://www.itoigawahisui.jp/f/shop",
+      "hours": {
+        "ja": "月・火・木・金 10:00〜15:00（公式の店舗案内）",
+        "en": "Monday, Tuesday, Thursday and Friday 10:00–15:00, as listed on the official shop page."
+      },
+      "closedDays": {
+        "ja": "水・土・日。祝日や臨時休業は事前にご確認ください。",
+        "en": "Wednesday, Saturday and Sunday. Check ahead for public holidays and occasional closures."
+      },
+      "access": {
+        "ja": "松本駅のお城口から徒歩約10分。",
+        "en": "About 10 minutes on foot from Matsumoto Station’s Castle Exit."
+      },
+      "visitSummary": {
+        "ja": "松本の喫茶店に併設した、こたきの直営ギャラリーです。現地で購入する場合は現金払いのみです。",
+        "en": "Kotaki’s gallery is inside a café in Matsumoto. The gallery accepts cash for in-person purchases."
+      },
+      "stockNote": {
+        "ja": "通販作品は常設陳列していません。来店前日までに商品番号を伝えて、用意できるかと訪問日時を確認してください。",
+        "en": "Online pieces are prepared on request. Send the product number by the day before your visit and confirm both availability and your appointment."
+      },
+      "mapQuery": "糸魚川翡翠工房こたき ギャラリー ティールームコイデ 長野県松本市大手2-2-5",
+      "sourceIds": [
+        "kotaki-matsumoto-gallery-visit-20261209",
+        "kotaki-matsumoto-gallery-sku-20261209"
+      ],
+      "checkedAt": "2026-12-09"
     }
   ],
   "products": [
@@ -7569,19 +7609,20 @@
     },
     {
       "productId": "kotaki-itoigawa-white-jade-necklace",
-      "storeIds": [],
+      "storeIds": [
+        "kotaki-matsumoto-gallery"
+      ],
       "officialHomeUrl": "https://www.itoigawahisui.jp/",
       "officialHomeRole": "maker",
       "sourceIds": [
         "kotaki-itoigawa-white-jade-necklace-offer",
         "kotaki-itoigawa-white-jade-necklace-maker",
-        "kotaki-itoigawa-white-jade-necklace-region"
+        "kotaki-itoigawa-white-jade-necklace-region",
+        "kotaki-matsumoto-gallery-visit-20261209",
+        "kotaki-matsumoto-gallery-sku-20261209"
       ],
-      "fallback": {
-        "en": "For this selection the verified route is the online listing. Ask the maker or seller about a visit before travelling.",
-        "ja": "この商品で確認できた購入先は通販です。訪問を予定している場合は、事前に作り手や販売店にご確認ください。"
-      },
-      "checkedAt": "2026-11-20"
+      "fallback": null,
+      "checkedAt": "2026-12-09"
     },
     {
       "productId": "maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings",
@@ -8214,18 +8255,19 @@
     },
     {
       "productId": "kotaki-itoigawa-dark-green-jade-ring-yb0435",
-      "storeIds": [],
+      "storeIds": [
+        "kotaki-matsumoto-gallery"
+      ],
       "officialHomeUrl": "https://www.itoigawahisui.jp/",
       "officialHomeRole": "maker",
       "sourceIds": [
         "kotaki-itoigawa-dark-green-jade-ring-yb0435-maker",
-        "kotaki-itoigawa-dark-green-jade-ring-yb0435-offer"
+        "kotaki-itoigawa-dark-green-jade-ring-yb0435-offer",
+        "kotaki-matsumoto-gallery-visit-20261209",
+        "kotaki-matsumoto-gallery-sku-20261209"
       ],
-      "fallback": {
-        "en": "The exact ring is listed online by Kotaki. The maker’s appointment-based gallery is in Matsumoto, Nagano, and asks for the product code in advance. A sales location in Niigata for YB0435 is unconfirmed.",
-        "ja": "YB0435はこたきの公式通販で確認できます。予約制ギャラリーは長野県松本市にあり、訪問時は事前に商品番号をお伝えください。この指輪を買える新潟県内の実店舗は未確認です。"
-      },
-      "checkedAt": "2026-11-24"
+      "fallback": null,
+      "checkedAt": "2026-12-09"
     },
     {
       "productId": "osafune-habaki-mito-pure-silver-necklace",
@@ -8926,18 +8968,19 @@
     },
     {
       "productId": "kotaki-itoigawa-lavender-jade-tube-necklace-ne0032",
-      "storeIds": [],
+      "storeIds": [
+        "kotaki-matsumoto-gallery"
+      ],
       "officialHomeUrl": "https://www.itoigawahisui.jp/",
       "officialHomeRole": "maker",
       "sourceIds": [
         "kotaki-itoigawa-lavender-jade-tube-necklace-ne0032-maker",
-        "kotaki-itoigawa-lavender-jade-tube-necklace-ne0032-offer"
+        "kotaki-itoigawa-lavender-jade-tube-necklace-ne0032-offer",
+        "kotaki-matsumoto-gallery-visit-20261209",
+        "kotaki-matsumoto-gallery-sku-20261209"
       ],
-      "fallback": {
-        "en": "A Niigata stockist for NE0032 is not verified. The maker lists its gallery in Matsumoto, Nagano; ask through the official site before planning a visit.",
-        "ja": "NE0032の新潟県内の取扱店は未確認です。作り手のギャラリーは長野県松本市。訪問は公式サイトから事前にご相談ください。"
-      },
-      "checkedAt": "2026-11-24"
+      "fallback": null,
+      "checkedAt": "2026-12-09"
     },
     {
       "productId": "shoryu-takaoka-tin-raden-blue-drop-necklace-45",
@@ -12229,18 +12272,19 @@
     },
     {
       "productId": "kotaki-itoigawa-pale-green-jade-tube-necklace-yne0025",
-      "storeIds": [],
+      "storeIds": [
+        "kotaki-matsumoto-gallery"
+      ],
       "officialHomeUrl": "https://www.itoigawahisui.jp/",
       "officialHomeRole": "maker",
       "sourceIds": [
         "kotaki-itoigawa-pale-green-jade-tube-necklace-yne0025-live-offer-20261208",
-        "kotaki-itoigawa-pale-green-jade-tube-necklace-yne0025-local-20261208"
+        "kotaki-itoigawa-pale-green-jade-tube-necklace-yne0025-local-20261208",
+        "kotaki-matsumoto-gallery-visit-20261209",
+        "kotaki-matsumoto-gallery-sku-20261209"
       ],
-      "fallback": {
-        "ja": "新潟県内の販売店舗は公開情報では未確認。公式ギャラリーは長野県松本市。通販作品は常設陳列せず、事前連絡で用意すると案内。",
-        "en": "No Niigata retail location verified. The official gallery is in Matsumoto, Nagano; online works are not normally displayed and must be requested in advance."
-      },
-      "checkedAt": "2026-12-08"
+      "fallback": null,
+      "checkedAt": "2026-12-09"
     },
     {
       "productId": "simprich-kofu-k10-agate-crystal-hoop-single",
