@@ -3,16 +3,17 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {createReadStream, createWriteStream} from 'node:fs';
-import {mkdir, readFile, rename, stat, writeFile} from 'node:fs/promises';
-import {dirname, resolve} from 'node:path';
+import {mkdir, readFile, rename, stat} from 'node:fs/promises';
+import {resolve} from 'node:path';
 import {Readable} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
 import {fileURLToPath} from 'node:url';
 import {parseArgs} from 'node:util';
+import {writeSiteJson} from './lib/site-data.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const cachePath = 'artifacts/prefecture-maps-048/archives';
-const outputPath = 'src/data/prefecture-region-maps.json';
+const mapCreditPath = 'src/data/shared/map-credit.json';
 const mlitSource = 'https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html';
 const archivesUrl = 'https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/';
 const AS_OF = '2026-01-01';
@@ -32,12 +33,11 @@ const designatedCities = {
   '27100': '大阪市', '27140': '堺市', '28100': '神戸市', '33100': '岡山市',
   '34100': '広島市', '40100': '北九州市', '40130': '福岡市', '43100': '熊本市',
 };
-const pathsForGroups = ['src/data/prefecture-regions-east.json', 'src/data/prefecture-regions-west.json'];
 
 const {values: args} = parseArgs({options: {
   cache: {type: 'string', default: cachePath},
   output: {type: 'string'},
-  group: {type: 'string', multiple: true, default: pathsForGroups},
+  group: {type: 'string', multiple: true},
   prefecture: {type: 'string'},
   download: {type: 'boolean', default: false},
   'index-only': {type: 'boolean', default: false},
@@ -48,12 +48,15 @@ const load = async path => JSON.parse(await readFile(resolve(root, path), 'utf8'
 const prefectures = (await load('src/data/japan-map-geometry.json')).prefectures;
 const selected = prefectures.filter(prefecture => !args.prefecture || prefecture.id === args.prefecture);
 assert.ok(selected.length, 'Unknown prefecture ' + args.prefecture);
-if (args.prefecture) assert.ok(args.output, '--prefecture requires an explicit --output');
-const groups = args['index-only'] ? {} : Object.assign({}, ...await Promise.all(args.group.map(load)));
+assert.ok(!args.group || args.output, 'Custom --group files require a separate --output');
+const regionDirectory = id => 'src/data/prefectures/' + id;
+const groups = args['index-only'] ? {} : args.group
+  ? Object.assign({}, ...await Promise.all(args.group.map(load)))
+  : Object.fromEntries(await Promise.all(selected.map(async ({id}) => [id, (await load(regionDirectory(id)+'/region.json')).areas])));
 if (!args['index-only'] && !args.prefecture) {
   assert.deepEqual(Object.keys(groups).sort(), prefectures.map(prefecture => prefecture.id).sort());
 }
-const destination = resolve(root, args.output || (args['index-only'] ? 'artifacts/prefecture-maps-048/official-municipality-index.json' : outputPath));
+const explicitOutput = args.output || (args['index-only'] ? 'artifacts/prefecture-maps-048/official-municipality-index.json' : undefined);
 const cache = resolve(root, args.cache);
 const maps = {}, archives = {}, municipalities = [];
 
@@ -398,13 +401,21 @@ const asset = args['index-only'] ? municipalities.sort((a,b) => a.code.localeCom
   archiveChecksums: archives,
   maps,
 };
-const contents = JSON.stringify(asset,null,2) + '\n';
-if (args.check) {
-  const expected = createHash('sha256').update(contents).digest('hex');
-  assert.equal(await recordHash(destination),expected,'Generated geometry differs from the recorded file');
+async function finish(relativePath, record) {
+  const destination = resolve(root, relativePath);
+  if (args.check) assert.deepEqual(await load(relativePath), record, 'Generated geometry differs: ' + relativePath);
+  else writeSiteJson(destination, record);
+  console.log((args.check ? 'Verified ' : 'Wrote ') + relativePath);
 }
-else {
-  await mkdir(dirname(destination),{recursive:true});
-  await writeFile(destination,contents,'utf8');
+if (explicitOutput) {
+  await finish(explicitOutput, asset);
+} else {
+  const {maps: regionalMaps, ...credit} = asset;
+  if (args.prefecture) {
+    const recorded = await load(mapCreditPath);
+    const code = selected[0].code.slice(-2);
+    assert.deepEqual(credit, {...recorded, archiveChecksums: {[code]: recorded.archiveChecksums[code]}}, 'Boundary source changed; rebuild all maps together');
+  }
+  for (const [id, map] of Object.entries(regionalMaps)) await finish(regionDirectory(id)+'/map.json', map);
+  if (!args.prefecture) await finish(mapCreditPath, credit);
 }
-console.log((args.check ? 'Verified ' : 'Wrote ') + destination + ' (' + Buffer.byteLength(contents) + ' bytes)');

@@ -25,7 +25,7 @@ docs/handoff.mdを読み、現在のGit HEAD・未保存変更・公開appのSHA
 未確認の仕様・在庫・価格・レビュー・許諾や、未提供の連絡先を作らないでください。
 AdSense off・実提携未申請/通常リンクを維持し、申請/契約/アカウント設定を勝手に始めないでください。
 
-Node>=24.22.3とpnpm11.25.0を確認し、docs/setup.mdの手順で準備してください。
+Nodeとpnpmのバージョンを`package.json`で確認し、[セットアップ](setup.md)の手順で準備してください。
 通常の起動/buildには、前任PCのartifacts・元PNG・外部proofは不要です。
 元画像の編集・歴史的照合だけが必要ならdocs/handoff-assets.mdから資料を取得してください。
 過去の023専用apply/preservation helperを起動準備として再実行しないでください。

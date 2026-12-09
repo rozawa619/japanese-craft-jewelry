@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import {chromium} from '@playwright/test';
 import {assertVisitGuide} from './visit-assertions.mjs';
 import {assertRegionSelection} from './region-selection-assertions.mjs';
@@ -59,7 +60,8 @@ try{
     const locale=location.includes('/ja/')?'ja':'en';
     for(const caption of [...html.matchAll(/<figure\b[^>]*data-editorial-asset[^>]*>([\s\S]*?)<\/figure>/gi)].map(match=>match[1].match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1].replace(/<[^>]+>/g,'').trim()))assert.equal(caption,locale==='ja'?'AIイメージ':'AI image');
     const csp=metas.find(m=>m['http-equiv']?.toLowerCase()==='content-security-policy')?.content||'';
-    for(const directive of ["default-src 'self'","object-src 'none'","base-uri 'none'","form-action 'none'","frame-src https://www.google.com","connect-src 'none'"])assert.ok(csp.includes(directive),location+' '+directive);
+    const directives=csp.split(';').map(value=>value.trim());
+    for(const directive of ["default-src 'self'","object-src 'none'","base-uri 'none'","form-action 'none'","frame-src https://www.google.com/maps/embed","connect-src 'none'"])assert.ok(directives.includes(directive),location+' '+directive);
     assert.equal(/script-src[^;]*(?:unsafe-inline|unsafe-eval)/.test(csp),false);
     let scriptHashes=0,jsonBlocks=0;
     for(const script of html.matchAll(/<script\b((?:"[^"]*"|'[^']*'|[^'">])*)>([\s\S]*?)<\/script\s*>/gi)){

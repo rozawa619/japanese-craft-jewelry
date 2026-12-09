@@ -4,9 +4,11 @@ import{MAP_PREFERENCE_KEY,createMapPreference,restoreMapPreference,parseMapPrefe
 function storage(){try{return window.localStorage;}catch{return null;}}
 let preference=restoreMapPreference(storage());
 let saved=true;
+let waitingForPageShow=false;
 let expiryTimer:ReturnType<typeof setTimeout>|undefined;
 function restore(){preference=!saved&&preference?parseMapPreference(JSON.stringify(preference)):restoreMapPreference(storage());render();}
 function render(){
+ if(waitingForPageShow)return;
  const choice=preference?.choice||'unselected';
  for(const panel of document.querySelectorAll<HTMLElement>('[data-inline-map]')){
   const canvas=panel.querySelector<HTMLElement>('[data-map-canvas]');
@@ -46,6 +48,15 @@ document.addEventListener('click',event=>{
  if(target)choose(target.matches('[data-load-map],[data-map-allow-all]')?'allowed':'denied',target);
 });
 window.addEventListener('storage',event=>{if(event.key===MAP_PREFERENCE_KEY||event.key===null){preference=restoreMapPreference(storage());saved=true;render();}});
-window.addEventListener('pageshow',restore);
+window.addEventListener('pagehide',event=>{
+ if(!event.persisted)return;
+ // Remove external frames before this document can be restored from history.
+ // A storage change may arrive only after the page becomes active again.
+ waitingForPageShow=true;
+ if(expiryTimer)clearTimeout(expiryTimer);
+ if(!saved&&preference?.choice==='allowed')preference=null;
+ for(const frame of document.querySelectorAll('[data-inline-map] [data-inline-map-frame]'))frame.remove();
+});
+window.addEventListener('pageshow',()=>{waitingForPageShow=false;restore();});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')restore();});
 render();

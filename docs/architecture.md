@@ -1,20 +1,5 @@
 # 構成とデータの流れ
 
-対象は公開版0.18.0・日本人女性の着用画像023、文書の入口は保守改訂017を継承。確認日2026-11-17。
-
-<!-- PUBLIC_V23 -->
-0.18.0（仕様023）公開済み。人物は架空の日本人成人女性25〜33歳という生成設定へ統一。新22枚（25〜30歳、かわいい11/綺麗11）を採用、既存36枚と単体60枚を保持。app `f2bb423f4c4cf476e449d8ec37837243f764cfee`、[Actions44089370227](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/44089370227) completed/success。実URLでHero・TOP10/DISCOVER・日英/スマホ・全商品画像・旧22URL非配信を検証済み。詳細はdeployment-results.json。
-
-0.18.0の全sourceは1198ファイル・公開画像118枚。repository/export/ZIPの集合と全SHAを照合済み。全source ZIPはjapanese-craft-jewelry-source-0.18.0-models-023.zip、外部proofはpackage-verification-0.18.0-models-023.json、原本ZIPはjapanese-craft-jewelry-originals-0.18.0.zip（47ファイル）。完了記録を含め最終再梱包し、ZIP hashは自己参照を避け外部proofへ保存する。正本はdeployment-results.jsonのsourceDelivery。
-
-023で人物着用画像を、架空の日本人成人女性という生成設定へ統一しました。58人物画像/60商品参照のうち22枚を新生成・採用・公開し、日本人設定の36枚を保持しました。新規は25〜30歳（25歳6枚）、全体は25〜33歳、かわいい系11/綺麗な系統11です。実在人物の国籍・年齢を見た目から認定しません。生成logはdocs/image-generation-japanese-v23.json、readerはscripts/lib/styling-generation-manifests.mjs、専用QAはscripts/check-japanese-model-styling.mjs。旧22画像はbytesを上書きせずretired/Git追跡解除/ignoreとし、dist/ZIPから除外。v12baseline・保持36人物・単体60・商品facts/レイアウト/広告off/Google Maps同意を維持しました。新元PNG22枚と旧自作AI参照22枚・全prompt/目視記録を別原本ZIPへ保存しました。
-
-旧版の公開記録：0.17.3（仕様022）公開済み。app `ef8ae160e7fc7d2b41cdce1063094313b719df6e`、[Actions44081729750](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/44081729750) completed/success。実URLで一覧地図241・Hero77・mobile92・Sources328・補足24を確認。地図枠縮小/一覧沖縄別枠とトップ写真の自然比率を反映。確定値はdeployment-results/verificationを参照。 0.17.3の全sourceは1155ファイルを照合済み。これは023の生成/検証/公開/納品結果ではありません。
-
-旧版の公開記録：0.17.2（仕様021）公開済み。app `19f066ee20f4aa8eb1b441a4178dc92ffcb25ae7`、[Actions44072612768](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/44072612768) completed/success。実URLの写真37・mobile92・Sources328・補足24が成功。Top10とDISCOVER3の写真を全3ページで統一。確定値はdeployment-results/verificationを参照。 0.17.2の全sourceは1118ファイルを照合済み。これは022の実測/公開/納品結果ではありません。
-
-ホーム先頭のRegionHeroはPCで左に人物AI画像、右に日本地図を並べます。022では写真をheight:autoの元比率・containで表示し、画像/figure/AIcaption前後に人工的な上下letterboxを残さない設計です。顔・耳・ジュエリーとAIcaptionを保ち、スマホも自然高で表示します。Heroはclick/tap/Enter/Spaceの明示県選択で女性画像・商品/国内参考価格・CTAを切り替え、公開idだけのregion queryと他query/hash・戻る・言語切替を維持します。Heroの沖縄拡大枠はPC200px/スマホ80pxを継承。別の一覧地図は外枠をコンパクトにし、本州〜北海道の主図と沖縄の独立拡大枠（設計PC144px/スマホ80px）から、通常hrefのclick/tap/Enterで産地へ直接進みます。preview/select・zoom/内部scroll・noJSも保持します。TOP10/DISCOVER3県の共通写真はPC最大300×200px・スマホ最大222×148pxのままです。実装寸法と最終検証は022 guide/validationを参照し、旧021の37/92や旧020の217/77を今回の成功に加算しません。
-
 このサイトは、日本各地の工芸ジュエリーを日英で紹介するAstroの静的サイトです。商品や価格をファイルで編集し、検証してHTMLを生成します。公開先にNodeのアプリサーバー、DB、管理画面、注文・決済APIはありません。Nodeは開発・検証・静的生成のために使います。
 
 この文書は「どこを直し、何を別管理のまま保つか」を説明します。起動は[setup](setup.md)、実際の変更は[編集手順](editing-guide.md)、確認の組合せは[検証手順](verification-guide.md)、AIへの引継ぎは[ai-handoff](ai-handoff.md)を参照してください。現在の公開commit・件数・検証結果は[deployment-results.json](deployment-results.json)と[verification](verification.md)が正本です。文中の構成説明を公開成功や提携承認の証拠にしません。
@@ -23,7 +8,9 @@
 
 ```mermaid
 flowchart LR
-  A["商品JSON・日英Markdown・出典/画像台帳"] --> B["validators / lib / Astro templates"]
+  A["県別商品JSON・全国共通JSON"] --> R["生成JSON"]
+  R --> B["validators / lib / Astro templates"]
+  P["日英Markdown・出典/画像台帳"] --> B
   B --> C["dist: 生成HTML・画像・robots・sitemap"]
   C --> D["静的preview / GitHub Pages"]
   D --> E["ブラウザー: 絞込・言語・出典開閉"]
@@ -34,7 +21,8 @@ buildは商品の最新在庫を外部サイトから取得しません。購入
 
 ```text
 src/
-  data/              商品・翻訳・紹介・広告・根拠・画像の正本
+  data/prefectures/  47県の地域・地図・工房・店舗と商品別ファイル
+  data/shared/       全国共通の分類・広告・並びと所在地未確定の情報
   content/           日英Markdownの本文、産地/工芸/方針
   config/            公開URL/base、編集順、産地の表示設定
   lib/               データの読込/検証、表示用導出、URL/市場/広告のgate
@@ -55,29 +43,33 @@ specs/               仕様・設計・タスク・検証の対応
 
 | 情報 | 編集する正本 | 読込・導出・表示 |
 | --- | --- | --- |
-| 商品ID/slug、素材、産地、工房、金具、価格、リンク、広告program | `src/data/catalog.json` | `schema.ts`で形式検証、`catalog.ts`で読込。`ProductCard`・商品template等へ |
-| 日本語の商品名・説明・寸法等の表現 | `src/data/translations/ja.json` | `catalogFor('ja')`が日本語表示用のviewを作る |
-| 商品ページの見出し・要点・装い・選ぶ条件 | `product-stories.json` | `product-stories.ts`、`SelectionDecision`、商品template |
-| 商品を深める本文 | `src/content/products/`と`ja/` | `productNotes` collectionをproductId/localeで対応させる |
-| 公開候補どうしの違い | `selection-notes.json` | `selection-notes.ts`、`ChoiceDetails` |
-| 各商品の質問3問×日英 | `product-buying-guides.json` | `product-buying-guides.ts`、`ProductBuyingGuide` |
-| 国内通販/小売＋カタログの購入根拠 | `purchase-evidence.json` | `purchase-evidence.ts`、`PurchaseEvidence`、validator |
-| 店舗、商品との対応、公式home、訪問の注意 | `visits.json` | `visits.ts`、`VisitGuide` |
-| 出典URL・タイトル・実確認日・閲覧状態 | `docs/research/sources.json` | `catalog.ts`が直接importし、`Sources`が表示する |
-| 023人物の生成/採用設定 | docs/image-generation-japanese-v23.json・editorial-images.json・docs/assets.json | scripts/lib/styling-generation-manifests.mjs・scripts/check-japanese-model-styling.mjsでactive assetIdと明示設定を照合。旧logは保持 |
-| 人物AIイメージ / 単体AIイメージ | `editorial-images.json` / `product-detail-images.json` | 各画像helper、`EditorialImage` / `ProductDetailImage` / `TypeChoiceImage` |
+| 商品ID/slug、仕様、価格、所属、リンク | `prefectures/<県ID>/products/<商品ID>.json`の`product`、`links` | `catalog.ts`と`schema.ts`、商品カードと詳細 |
+| 日本語の商品名・説明・仕様の表現 | 同じファイルの`ja` | `catalogFor('ja')` |
+| 見出し・要点・装い・選ぶ条件 | 同じファイルの`story` | `product-stories.ts`、商品詳細 |
+| 商品の本文 | `src/content/products/`と`ja/`の日英ペア | `productNotes` collection |
+| 比較と日英各3問答 | 商品ファイルの`selectionNotes`、`buyingGuide` | `ChoiceDetails`、`ProductBuyingGuide` |
+| 公式購入の根拠と訪問先との対応 | 同じファイルの`purchaseEvidence`、`visit` | `PurchaseEvidence`、`VisitGuide` |
+| 県とエリアの区分・形状 | 県フォルダーの`region.json`、`map.json` | 県別地図とエリア選択 |
+| 作り手・店舗と所在地 | 県フォルダーの`makers.json`、`stores.json`の`record`と`municipalityCode` | 商品との安定ID参照、地図の掲載対象 |
+| 全国共通の技法・素材・種別・販売店・広告プログラム | `shared/catalog.json`、`shared/ja.json` | `catalog.ts`と広告・表示の判定 |
+| 出典URL・名称・確認日・閲覧状態 | [docs/research/sources.json](research/sources.json) | `catalog.ts`、`Sources` |
+| 人物AIイメージ／単体AIイメージ | 商品ファイルの`editorialImage`、`detailImage` | `EditorialImage`、`ProductDetailImage`、`TypeChoiceImage` |
 | 画像bytes・alt・用途/退役の根拠 | `public/images/`、`docs/assets.json`、生成記録JSON | image validator、WebP/XMP/SHA確認、退役ファイルの除外 |
-| 編集順、観光訪問率の表示、産地の代表 | `config/selection.ts`、`config/region-selection.ts`、`region-choice-notes.json` | `RegionSelection`、`RegionalChoiceGuide`、`type-choices.ts` |
+| 編集順、観光訪問率の表示、産地の代表 | `config/selection.ts`、`config/region-selection.ts`、各県の`region.json`の`choiceNotes` | `RegionSelection`、`RegionalChoiceGuide`、`type-choices.ts` |
 | Google地図の取得済み埋込みURL | `lib/store-map-embeds.ts` | `map-embed-url.ts`が許可URLを判定し`VisitGuide`へ |
 | 日本地図/3県 | data/japan-map-geometry.json・config/japan-map.ts | CC0の47県path、JapanJewelryMapが公開商品/地域本文から選択県/代表を導出 |
 | 地図の30日設定 | lib/map-preferences.ts・map-preferences-client.ts | 最小Storageと版/期限の検証、全iframe表示/停止、MapPreferencesの状態を共通化 |
 | Google広告の現在状態 | `advertising-privacy.json` | `advertising-privacy.ts`の固定off schema、`AdvertisingPrivacyStatus`、`Base` |
 
-表で`src/data/`を省略したJSONは同ディレクトリにあります。本文やQ&Aへ価格・販売URLを複製すると更新先が二つになります。Q&Aの`{size}`・`{findings}`・`{fastening}`は、表示する言語のcatalog値から展開します。不明な値でtokenを埋めたり、AI画像から仕様を補ったりしません。
+表の`prefectures/`と`shared/`は`src/data/`配下です。複数県に属する商品は`product.prefectureIds`の先頭の県に置きます。県がない商品と市町村未確認の作り手・店舗は`shared/`の該当ファイルで扱います。これらに未確認の地名やコードを補う必要はありません。
+
+`scripts/lib/site-data.mjs`が47県と全国共通の正本を読み込み、ID・県フォルダー・商品ファイル名・エリアの図形IDを検証して、`catalog.json`、`translations/ja.json`、`visits.json`など計14ファイルを同じ入力から生成します。Astroの起動・開発中の編集・検証コマンドで更新されるため、これらの生成ファイルを編集・コミットする必要はありません。`shared/catalog-order.json`は集約時の既存順を保持し、表示順は`config/selection.ts`で決めます。県単位の初期確認は`pnpm check:prefecture yamagata`です。
+
+本文やQ&Aでは価格・販売URLを重複記載せず、確認済みの仕様を展開する`{size}`、`{findings}`、`{fastening}`を使えます。不明な仕様は空欄にし、AI画像から補いません。
 
 `docs/`は全部が任意の説明資料というわけではありません。出典JSON、画像台帳、画像生成記録などをコードとvalidatorが読みます。fresh cloneやソースZIPから起動する場合も、同梱docsを保持します。一方、`dist/`・`.astro/`・`node_modules/`は再生成/再取得する派生物です。`artifacts/`は私的な検証ログ・画面等で、公開アプリや通常buildの入力ではありません。外部のPNG原本アーカイブも通常のbuildには不要です。
 
-### 0.16の画像生成ログを増やす方法
+### 0.16の画像生成ログの記録
 
 人物の新規10点は[image-generation-v16.json](image-generation-v16.json)、単体の新規10点は[image-generation-solo-v16.json](image-generation-solo-v16.json)へ分離しました。旧98画像と旧生成ログは変更せず、新規23PNGの採用20・棄却3を各ログの`images`/`rejectedCandidates`へ記録しています。人物と単体の対応表・権利台帳・採否記録は別の役割です。
 
@@ -136,7 +128,7 @@ specs/               仕様・設計・タスク・検証の対応
 
 ## 全国地図と現在の入口
 
-ホーム先頭のHeroとは別に、産地一覧はTOP10→コンパクトな日本地図→DISCOVER3県の順です。47県のCC0原形を主図46＋沖縄別枠1へ分け、実商品/産地本文がある掲載24県だけを通常リンクにします。沖縄は島path・枠・labelを押せる拡大表示とし、県のclick/tap/Enterで産地の商品一覧へ直接進みます。pointerenter/focus/selectの代表単体画像/商品/国内参考価格preview、100/150/200/300%のzoom・内部scroll・全体表示、地方別の初期closed details・地図ジャンプ・JSなしのhrefを継承します。外枠/主図/沖縄枠の設計値と実測は最新022の説明で区別します。
+ホーム先頭のHeroとは別に、産地一覧はTOP10→コンパクトな日本地図→DISCOVER3県の順です。47県のCC0原形を主図46＋沖縄別枠1へ分け、商品・本文のある県を通常リンクにします。沖縄は島path・枠・labelを押せる拡大表示とし、県のclick/tap/Enterで産地の商品一覧へ直接進みます。pointerenter/focus/selectの代表単体画像/商品/国内参考価格preview、100/150/200/300%のzoom・内部scroll・全体表示、地方別の初期closed details・地図ジャンプ・JSなしのhrefを継承します。外枠/主図/沖縄枠の設計値と実測は最新022の説明で区別します。
 
 日本地図はsrc/data/japan-map-geometry.json（CC0出典/47県形状）、src/config/japan-map.ts（地方とDISCOVER3県）、JapanJewelryMap.astro（native直接リンク・代表preview・ローカルzoom）。店舗の地図はmap-preferences.ts（30日/版/最小値検証）、map-preferences-client.ts（全表示/全停止）、MapPreferences.astro（Privacyの設定UI）へ分離します。外部JS/タイル/API/現在地/Storageは全国SVG地図では使いません。店舗Googleマップは別機能です。[日本地図の直接選択](japan-map-direct-v18.md)・[残タスク](remaining-task-audit-v17.md)・[法務再確認](legal-review-v17.md)・[商用ホスト移行準備](commercial-host-migration-v17.md)を参照してください。022の地図更新では新bitmap生成なし。023の人物画像更新は別に記録します。
 
@@ -154,15 +146,15 @@ specs/               仕様・設計・タスク・検証の対応
 
 生成物は`dist`、正確な公開結果はActionsと公開後report、ソース/ZIPの集合とbytesは納品proofで確認します。これらの成功は別々の出来事です。詳細な起動・更新・検証・書出しの操作は、それぞれのrunbookを参照してください。
 
-## 継承する021共通の産地写真
+## 旧版の画面・画像検証
 
 RegionSelection.astroのgroup共通styleでTop10とDISCOVER3県を統一。画像列clamp(150px,23vw,300px)、自然高/PC最大200px、スマホ幅最大222px/高148px、行padding18/15px。ranked限定へ戻すとDISCOVERだけ巨大化するので、写真サイズを変更するときはcheck-region-photosで両groupを測ります。前段階021ではstyle外byteと全1453script不変を保全検査で確認しました。022のHero/一覧地図の変更と新しい保持検査は別に記録します。
 
-## 022 コンパクトな一覧地図と自然高Hero
+### 022 コンパクトな一覧地図と自然高Hero
 
 JapanJewelryMapは外枠/段組を抑え、本州〜北海道の主図と沖縄独立拡大枠へ47原形を分離します。掲載24controlsとnative直接遷移・preview/select/zoom/noJSを継承。RegionHero写真は固定高を廃止し自然比率で配置し、全24県の写真/商品/queryの同期を維持します。実装寸法/測定は[022ガイド](compact-layout-v20.md)とvalidationへ。021のRegionSelection共通写真と、Google店舗Mapsの同意機構は変更しません。
 
 
-## 日本人女性の人物画像023
+### 日本人女性の人物画像023
 
 0.18.0の人物生成/編集・監査・退役と検証の方針は[023ガイド](japanese-model-styling-v21.md)・[仕様と検証](../specs/023-japanese-model-styling/)を確認します。新規22枚の生成/採用/公開と全source ZIPの照合は完了し、最終件数・app/Actions・集合/全SHAはdeployment-resultsと外部proofが正本です。旧生成logのUS/UK等は歴史として残し、現在のactive registryに対応する生成設定だけを監査します。023の新画像を、旧022の241/77/92や旧「全画像不変」の成功へ加算しません。

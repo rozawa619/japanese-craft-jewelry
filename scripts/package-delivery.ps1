@@ -41,10 +41,12 @@ try {
     $exportPackage = Read-Json (Join-Path $sourceRoot 'package.json')
     $version = [string]$package.version
     if ($version -notmatch '^\d+\.\d+\.\d+(?:-[a-z0-9.-]+)?$' -or $exportPackage.version -ne $version) { throw 'Invalid or stale exported version' }
-    $catalog = Read-Json (Join-Path $sourceRoot 'src/data/catalog.json')
+    & node scripts/lib/site-data-ready.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Could not compile prefecture source records' }
+    $catalog = Read-Json (Join-Path $repoRoot 'src/data/catalog.json')
     $published = @($catalog.products | Where-Object publishStatus -eq 'published')
-    $hero = Read-Json (Join-Path $sourceRoot 'src/data/editorial-images.json')
-    $detail = Read-Json (Join-Path $sourceRoot 'src/data/product-detail-images.json')
+    $hero = Read-Json (Join-Path $repoRoot 'src/data/editorial-images.json')
+    $detail = Read-Json (Join-Path $repoRoot 'src/data/product-detail-images.json')
     foreach ($product in $published) {
         foreach ($registry in @($hero, $detail)) {
             $entry = $registry.PSObject.Properties[$product.id].Value

@@ -121,10 +121,25 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','å…¬å¼
  const primary=document.querySelector<HTMLElement>('[data-product-primary-cta]');
  const footer=document.querySelector<HTMLElement>('.site-footer');
  if(sticky&&primary){
+  const mobile=matchMedia('(max-width: 720px) and (min-height: 501px)');
+  const documentStyle=document.documentElement.style;
+  sticky.dataset.stickyMeasurable='';
+  const reserveClearance=()=>{
+   if(!mobile.matches){
+    documentStyle.removeProperty('--sticky-cta-clearance');
+    return;
+   }
+   const clearance=Math.ceil(innerHeight-sticky.getBoundingClientRect().top);
+   documentStyle.setProperty('--sticky-cta-clearance',clearance+'px');
+  };
+  new ResizeObserver(reserveClearance).observe(sticky);
   let queued=false;
-  const update=()=>{sticky.hidden=!matchMedia('(max-width: 720px)').matches||primary.getBoundingClientRect().bottom>=0||!!(footer&&footer.getBoundingClientRect().top<innerHeight)};
+  const update=()=>{sticky.hidden=!mobile.matches||primary.getBoundingClientRect().bottom>=0||!!(footer&&footer.getBoundingClientRect().top<innerHeight)};
   addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;update()})}},{passive:true});
-  addEventListener('resize',update);document.addEventListener('toggle',update,true);update();
+  addEventListener('resize',()=>{reserveClearance();update()});
+  document.addEventListener('toggle',update,true);
+  reserveClearance();
+  update();
  }
 </script>
 <style>

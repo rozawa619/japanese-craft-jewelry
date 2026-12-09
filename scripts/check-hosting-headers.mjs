@@ -1,6 +1,7 @@
 /** Read-only migration rehearsal. Emulates a compatible static host's _headers
  * on127.0.0.1 only; never builds, deploys or contacts Google. This is NOT an
  * observation that GitHub Pages applies _headers or has these response headers. */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {createServer,request as httpRequest} from 'node:http';
 import {readFile,writeFile,mkdir,readdir,realpath,stat} from 'node:fs/promises';
@@ -106,7 +107,7 @@ try{
   const name=locale+'-own-page-map-permitted',{context,page}=await contextPage(name);
   try{const url=origin+base+locale+'/objects/'+candidate.product.slug+'/';const response=await page.goto(url,{waitUntil:'networkidle'});assert.equal(response?.status(),200);
    assert.equal(await page.locator('iframe[data-inline-map-frame]').count(),0);assert.equal(report.externalAttempts.filter(a=>a.case===name).length,0);
-   const meta=await page.locator('meta[http-equiv="Content-Security-Policy" i]').getAttribute('content');assert.ok(meta);assert.match(meta,/frame-src https:\/\/www\.google\.com/);assert.match(meta,/script-src[^;]*sha256-/);assert.match(meta,/connect-src 'none'/);report.metaObservations.push({locale,url,content:meta,httpFrameAncestors:response.headers()['content-security-policy']});
+   const meta=await page.locator('meta[http-equiv="Content-Security-Policy" i]').getAttribute('content');assert.ok(meta);assert.match(meta,/frame-src https:\/\/www\.google\.com\/maps\/embed(?:;|$)/);assert.match(meta,/script-src[^;]*sha256-/);assert.match(meta,/connect-src 'none'/);report.metaObservations.push({locale,url,content:meta,httpFrameAncestors:response.headers()['content-security-policy']});
    await page.locator('[data-load-map]').first().click();const frame=page.locator('iframe[data-inline-map-frame]').first();await expect(frame).toBeAttached();await frame.scrollIntoViewIfNeeded();await expect.poll(()=>report.externalAttempts.filter(a=>a.case===name&&a.reviewedGoogleEmbed&&a.resourceType==='document').length,{timeout:15000}).toBeGreaterThan(0);
    assert.equal(await frame.getAttribute('src'),reviewedStoreMapEmbeds[candidate.stores[0]][locale]);assert.notEqual(await frame.getAttribute('allowfullscreen'),null);
    const attempts=report.externalAttempts.filter(a=>a.case===name);assert.ok(attempts.every(a=>a.reviewedGoogleEmbed));

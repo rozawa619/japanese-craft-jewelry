@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T06:19:46.324Z",
+  "updatedAt": "2026-12-09T06:59:02.786Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,12 +12,12 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "061-remaining-travel-area-jewelry",
+    "specification": "062-prefecture-maintenance",
     "status": "ready",
     "activeSiteImplementationTask": null,
-    "nextAction": "Use the decisions and coverage.remainingEmpty in the current area ledger for any future review. The 92-area initial product research is complete. Recheck seller availability, store relation, and the evidence behind each hold before publishing.",
+    "nextAction": "For prefecture work, identify the county folder and product ID, read only the needed record and evidence, and run pnpm check:prefecture <id>. Use the latest area research ledger for new candidates. Recheck current availability and location before publication.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/061-remaining-travel-area-jewelry/validation.md",
+    "verificationReport": "specs/062-prefecture-maintenance/validation.md",
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -978,7 +978,7 @@
   },
   "setup": {
     "nodeMinimum": "24.22.3",
-    "pnpm": "11.25.0",
+    "pnpm": "11.29.0",
     "commandGuide": "docs/setup.md",
     "regularBuildNeedsOriginals": false,
     "regularBuildNeedsLocalArtifacts": false,
@@ -994,15 +994,9 @@
     "latestVerifiedOriginals": "docs/empty-area-v430-originals.json"
   },
   "sourceOfTruth": {
-    "sharedFacts": "src/data/catalog.json",
-    "japanese": "src/data/translations/ja.json",
     "copy": "src/content/products/",
-    "stylingRegistry": "src/data/editorial-images.json",
-    "standaloneRegistry": "src/data/product-detail-images.json",
     "imageRights": "docs/assets.json",
     "research": "docs/research/sources.json",
-    "purchase": "src/data/purchase-evidence.json",
-    "visits": "src/data/visits.json",
     "advertising": "src/data/advertising-privacy.json",
     "hero": "src/components/RegionHero.astro",
     "directoryMap": "src/components/JapanJewelryMap.astro",
@@ -1016,9 +1010,6 @@
     "nationalPurchaseResearch": "docs/research/national-listings-2026-11-24.md",
     "latestRegionalPurchaseResearch": "docs/research/nine-prefecture-expansion-2026-12-08.md",
     "prefectureMaps": "src/components/PrefectureRegionMap.astro",
-    "prefectureMapEast": "src/data/prefecture-regions-east.json",
-    "prefectureMapWest": "src/data/prefecture-regions-west.json",
-    "prefectureMapLocations": "src/data/prefecture-map-locations.json",
     "prefectureBoundarySource": "docs/research/prefecture-map-boundaries-2026-12-03.md",
     "unlistedAreaResearchLedger": "docs/research/empty-area-status-2026-12-03.json",
     "catalogExpansionEvidence": "docs/research/nine-prefecture-expansion-2026-12-08.json",
@@ -1027,7 +1018,13 @@
     "externalLinkRecheck": "docs/research/external-recheck-10-2026-12-08.json",
     "currentAreaLocationReview": "docs/research/prefecture-area-locations-2026-12-09.md",
     "currentEmptyAreaResearch": "docs/research/remaining-travel-area-jewelry-2026-12-09.json",
-    "latestImageOriginals": "docs/empty-area-v430-originals.json"
+    "latestImageOriginals": "docs/empty-area-v430-originals.json",
+    "sharedFacts": "src/data/shared/catalog.json",
+    "sharedJapanese": "src/data/shared/ja.json",
+    "prefectureData": "src/data/prefectures/",
+    "prefectureEditing": "src/data/README.md",
+    "prefectureCompiler": "scripts/lib/site-data.mjs",
+    "currentSpecification": "specs/062-prefecture-maintenance/spec.md"
   },
   "completedSpecifications": [
     "018-national-jewelry-expansion",
@@ -1072,7 +1069,8 @@
     "058-verified-area-locations",
     "059-empty-area-jewelry",
     "060-tourism-area-jewelry",
-    "061-remaining-travel-area-jewelry"
+    "061-remaining-travel-area-jewelry",
+    "062-prefecture-maintenance"
   ],
   "historicalOnlyScripts": [
     {

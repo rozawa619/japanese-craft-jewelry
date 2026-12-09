@@ -36,6 +36,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 
 | 仕様 | 公開した変更 |
 | --- | --- |
+| [062](../specs/062-prefecture-maintenance/spec.md) | 県別編集の正本、依存関係・外部接続の安全性、スマホとアクセシビリティの修正 |
 | [027](../specs/027-regional-craft-picks/spec.md) | 青森・岩手・山形・大分の4県4商品を追加 |
 | [028](../specs/028-purchase-routes/spec.md) | 公式通販とカタログ・取扱店の購入案内を明示 |
 | [029](../specs/029-sora-profile-links/spec.md) | SORAの日英プロフィール用ページと京都・神奈川への案内 |
@@ -75,14 +76,16 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | 内容 | 読むファイル |
 | --- | --- |
 | 技術構成、編集、起動、検証 | [README.md](../README.md)・[技術構成](architecture.md)・[編集ガイド](editing-guide.md)・[セットアップ](setup.md)・[検証ガイド](verification-guide.md) |
-| 商品、日英の表示、公開状態 | [catalog.json](../src/data/catalog.json)・[日本語データ](../src/data/translations/ja.json)・[`src/content/products/`](../src/content/products/) |
-| 出典、購入根拠、訪問案内 | [sources.json](research/sources.json)・[purchase-evidence.json](../src/data/purchase-evidence.json)・[visits.json](../src/data/visits.json) |
-| 着用画像、商品単体画像、権利 | [editorial-images.json](../src/data/editorial-images.json)・[product-detail-images.json](../src/data/product-detail-images.json)・[画像台帳](assets.json)・[原本資料](handoff-assets.md) |
+| 商品、日英の表示、公開状態、リンク、購入根拠、画像参照 | [県別の商品レコード](../src/data/README.md)・[`src/content/products/`](../src/content/products/) |
+| 県内地図・工房・訪問先 | [県別ディレクトリ](../src/data/prefectures/)・[出典台帳](research/sources.json) |
+| 共通の分類、販売者、広告プログラム、画像権利 | [共通データ](../src/data/shared/catalog.json)・[画像台帳](assets.json)・[原本資料](handoff-assets.md) |
 | 041の画像6枚の編集元 | [編集元のたどり方](handoff-assets.md#041の修正画像の編集元をたどる)・[着用](image-generation-styling-v41.json)・[単体](image-generation-solo-v41.json) |
 | 代表商品とSNSページ | [selection.ts](../src/config/selection.ts)・[tiktok-publication-registry.json](video/tiktok-publication-registry.json) |
 | 公開履歴と保守 | [公開記録](deployment-results.json)・[引継ぎ状態](handoff-status.json)・[保守の引継ぎ](handoff.md)・[CHANGELOG.md](../CHANGELOG.md) |
 
 ## 次の候補と残条件
+
+県を指定された変更では、まず `src/data/prefectures/<県ID>/` を開きます。商品ごとの事実と各表示項目は`products/<商品ID>.json`にあります。山形の変更は`pnpm check:prefecture yamagata`から検証を始められます。 [変更の種類ごとの手順](editing-guide.md) · [仕様と検証](../specs/062-prefecture-maintenance/spec.md)
 
 ### 全国掲載と旅先検索（035〜040）
 
@@ -107,7 +110,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 
 ## 実装を再開するとき
 
-- Nodeは `24.22.3` 以上、pnpmは `11.25.0` が現行の基準です。クリーンな作業用チェックアウトで `pnpm install --frozen-lockfile` を実行し、`pnpm dev` でプレビューします。本番相当の環境変数は[セットアップ](setup.md#本番同等のローカル検査)を参照します。
+- Nodeとpnpmは`package.json`の指定を使います。クリーンな作業用チェックアウトで `pnpm install --frozen-lockfile` を実行し、`pnpm dev` でプレビューします。本番相当の環境変数は[セットアップ](setup.md#本番同等のローカル検査)を参照します。
 - 既存コード・商品・画像・出典を保ち、変更する正本と仕様を特定します。実物、価格、販売単位、在庫、許諾は裏付けのある範囲で扱い、公式写真や動画素材の利用条件を確認します。完了済みの画像移行023は再実行しません。 [AGENTS.md](../AGENTS.md)
 - 文書の確認は `pnpm check:docs`、アプリ・データの変更は `pnpm verify` を使い、影響範囲に応じてSEO・日英・スマートフォンなどを追加検証します。
 - 公開する変更は、[既存のActions](../.github/workflows/deploy.yml)の成功と実URLまで確認します。実施済みと未確認を記録し、関連する仕様・検証・引継ぎ資料を更新します。

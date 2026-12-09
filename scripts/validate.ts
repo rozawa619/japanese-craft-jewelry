@@ -4,7 +4,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { catalogSchema } from '../src/lib/schema.ts';
 import { selection } from '../src/config/selection.ts';
 import type { Catalog } from '../src/lib/schema.ts';
-import { safeHttps, isAllowedDestination, policyForLink } from '../src/lib/affiliate.ts';
+import { safeHttps, isAllowedDestination, isVerifiedAffiliateDate, policyForLink } from '../src/lib/affiliate.ts';
 
 export const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 export type SourceRecord = { id: string; url: string; checkedAt: string; [key: string]: unknown };
@@ -163,7 +163,7 @@ export function collectValidationErrors(data: ProjectData): string[] {
     const policy = policyForLink(link, catalog);
     if (link.officialProductUrl && !isAllowedDestination(link.officialProductUrl, policy.officialHosts)) errors.push(`link ${link.id}: official URL host must match the merchant URL host`);
     if (link.applicationStatus === 'approved' && program?.applicationStatus === 'approved' && link.affiliateUrl && !isAllowedDestination(link.affiliateUrl, policy.affiliateHosts)) errors.push(`link ${link.id}: approved affiliate URL host is not in verified affiliateAllowedHosts`);
-    checkDate(`link ${link.id}`, link.affiliateLinkVerifiedAt);
+    if (link.affiliateLinkVerifiedAt && !isVerifiedAffiliateDate(link.affiliateLinkVerifiedAt)) errors.push(`link ${link.id}: affiliateLinkVerifiedAt must be a valid calendar date on or before today in Japan`);
   }
   for (const note of data.notes) {
     references(`note ${note.file}`, 'products', [String(note.metadata.productId || '')]);

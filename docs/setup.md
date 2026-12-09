@@ -6,7 +6,7 @@
 
 | 用途 | 要件 |
 | --- | --- |
-| 起動/build/unit | サポート中の修正版Node。現在の最低版はpackage.jsonの24.22.3、pnpm11.25.0 |
+| 起動/build/unit | サポート中の修正版Nodeと固定版pnpm。バージョンは`package.json`の`engines.node`と`packageManager`を参照 |
 | browser検査 | Google Chrome本体。scriptsはchannel:chromeを使うため、Chromiumだけのインストールとは別 |
 | 版管理/公開 | Git。既存remoteはREADMEのrepo。pushには利用者自身の正しい権限が必要 |
 | 納品ZIPの自動作成/全SHA | PowerShell7（pwsh）。Node/pnpmだけで行うsource directory書出しも別途可能 |
@@ -17,10 +17,10 @@ pnpm --version
 pnpm install --frozen-lockfile
 ~~~
 
-pnpmが未導入なら、Nodeを用意した上で利用者の環境にpnpm11.25.0を用意します。CIで使っている導入コマンドは次です。管理権限等はそのPCの方針に従ってください。
+pnpmが未導入なら、Nodeを用意した上で`package.json`が指定する固定版を入れます。管理権限等はそのPCの方針に従ってください。
 
 ~~~sh
-npm install --global pnpm@11.25.0
+npm install --global pnpm@11.29.0
 ~~~
 
 この資料整備でOSglobalのNodeやChromeをインストールしたという意味ではありません。依存の再現にはlockfileを使い、エラーを消すために削除したりauditの無視条件を足したりしません。
@@ -135,6 +135,8 @@ pnpm --versionはpnpm自体が使うNode版の証明ではなく、pnpm exec nod
 ## 公開と復旧
 
 実アプリの公開設定は[deploy.yml](../.github/workflows/deploy.yml)です。mainへのpushで依存監査/readiness/verify/SEO→artifact→Pages deploymentを実行します。Gitへ保存しただけ、build成功だけ、公開成功を分け、該当commitのActions conclusion=successと実URLを確認します。
+
+CI設定の更新は保留中で、既存のActionsはpnpm 11.25.0を導入します。開発とローカル監査では`package.json`に固定した11.29.0を使います。県別データだけを変更した場合は既存の外部リンク監査の自動起動条件に含まれないため、必要なときは`pnpm check:links`かActionsの手動実行で確認します。
 
 公開後は最終distとのHTML/画像SHA、日英・スマホ・対象操作を別reportで確認します。新規ドメイン/課金/CMP/本人情報の登録はこのrunbookの実行対象に含めず、[残作業](handoff.md#未完了判断が必要な事項)で判断します。
 

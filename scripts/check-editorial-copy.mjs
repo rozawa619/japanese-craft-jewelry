@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';

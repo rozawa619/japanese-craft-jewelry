@@ -1,6 +1,7 @@
 /** Read-only native-browser checks for the geographic styling hero, natural
  * photograph proportions and destination controls. Run only against a stable
  * build. No retailer/cart/form is submitted. */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';

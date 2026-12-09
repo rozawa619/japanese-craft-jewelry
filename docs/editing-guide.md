@@ -2,11 +2,13 @@
 
 プログラムを書かない運営者と、引継ぎ先のAIのための手引きです。まず[README](../README.md)で起動し、詳しい判断は[引継ぎ](handoff.md)・[共通原則](constitution.md)・[運用](operations.md)へ戻ってください。
 
-現在の公開件数とバージョンは[引継ぎ台帳](handoff-status.json)で確認できます。県単位で直すときは、`catalog.json` の `prefectureIds` で絞って商品IDを取得し、そのIDで下の表にある正本を検索します。047で追加した商品の購入先・店頭取扱いは[県別の一次情報](research/seven-per-prefecture-2026-12-02.md)、生成画像は[着用台帳](image-generation-styling-v47.json)と[単体台帳](image-generation-solo-v47.json)を参照してください。
+現在の公開件数とバージョンは[引継ぎ台帳](handoff-status.json)で確認できます。県内の商品・店舗を編集する時は`src/data/prefectures/<県ID>/`を開きます。商品名が分かる場合は、その県の`products/`だけを検索します。複数県に掲載している商品は`product.prefectureIds`の先頭の県にあり、県IDがない商品は`src/data/shared/products/`にあります。
 
 ## 県内の地図とエリアを更新する
 
-該当県のエリアと市町村コードは[東日本の区分](../src/data/prefecture-regions-east.json)・[西日本の区分](../src/data/prefecture-regions-west.json)にあります。作品の作り手IDや店舗IDは[所在地データ](../src/data/prefecture-map-locations.json)に登録します。作り手の所在地と訪問先の情報を分け、県より細かい所在地を確認できない品は県全体の一覧で扱います。区分を変えた場合は[境界データの手順](research/prefecture-map-boundaries-2026-12-03.md)で地図を再生成し、地図のチェックを実行します。 [仕様048](../specs/048-prefecture-region-maps/spec.md)
+山形県を例にすると、庄内・最上・村山・置賜の区分は[yamagata/region.json](../src/data/prefectures/yamagata/region.json)の`areas.regions`、地図の図形は同じフォルダーの`map.json`です。エリアIDと図形IDを揃えます。区分を変更した場合は、[境界データの手順](research/prefecture-map-boundaries-2026-12-03.md)を参照して国土交通省の元データを用意し、`node scripts/build-prefecture-region-maps.mjs --prefecture yamagata`で対象県の図形を更新します。プレビュー上の操作は`pnpm check:prefecture-maps`で確認します。
+
+作り手の市町村は`makers.json`、訪問先は`stores.json`で、公式資料と合う5桁の`municipalityCode`を登録します。市町村の根拠を確認できるまで県内エリアに割り当てず、県全体一覧で扱います。市町村コードがない工房・店舗は`src/data/shared/`内の同名ファイルを探します。作品の産地と店舗の所在地はそれぞれの資料で確認します。 [仕様048](../specs/048-prefecture-region-maps/spec.md)
 
 ## 旧版の記録
 
@@ -39,32 +41,32 @@
 
 | 直したい内容 | 主な編集先 |
 | --- | --- |
-| 英語の商品名・仕様・所属・価格 | [catalog.json](../src/data/catalog.json)の`products`配列 |
-| 日本語の商品名・仕様文・カード紹介 | [translations/ja.json](../src/data/translations/ja.json)の`products.商品ID` |
-| 大見出し・導入文・装い・選ぶ人 | [product-stories.json](../src/data/product-stories.json)の`商品ID.en / ja` |
+| 英語の商品名・仕様・所属・価格 | 県別の商品ファイルの`product` |
+| 日本語の商品名・仕様文・カード紹介 | 同じファイルの`ja` |
+| 大見出し・導入文・装い・選ぶ人 | 同じファイルの`story.en`、`story.ja` |
 | 「惹かれる、その理由。」の本文 | [products/](../src/content/products/)と、その中の`ja/` |
-| 比較候補と違い | [selection-notes.json](../src/data/selection-notes.json) |
-| 選び方の3問答 | [product-buying-guides.json](../src/data/product-buying-guides.json) |
-| 公式URL・広告候補・提携状態 | `catalog.json`の`links / merchants / programs` |
+| 比較候補と違い | 商品ファイルの`selectionNotes` |
+| 選び方の3問答 | 同じファイルの`buyingGuide` |
+| 商品の公式URL・広告リンク | 同じファイルの`links`。販売店・プログラムは`src/data/shared/catalog.json`の`merchants`、`programs` |
 | 出典URL・確認日・確認できたこと | [research/sources.json](research/sources.json) |
-| 買えることを確認した根拠 | [purchase-evidence.json](../src/data/purchase-evidence.json) |
-| 公式ページで選ぶ色・金具やカタログの掲載名 | [purchase-evidence.json](../src/data/purchase-evidence.json)の`listingSelection`。国内購入リンクに対応する一次出典と表示名を日英で記録する。 [仕様032](../specs/032-purchase-selections/spec.md) |
-| 店舗・訪問案内・工房公式サイト | [visits.json](../src/data/visits.json) |
-| 人物の着用AI画像／単体AI画像 | [editorial-images.json](../src/data/editorial-images.json)／[product-detail-images.json](../src/data/product-detail-images.json) |
+| 買えることを確認した根拠 | 商品ファイルの`purchaseEvidence` |
+| 公式ページで選ぶ色・金具やカタログの掲載名 | 同じファイルの`purchaseEvidence.listingSelection`。国内購入リンクの出典と表示名を日英で記録する。 [仕様032](../specs/032-purchase-selections/spec.md) |
+| 店舗・訪問案内・工房公式サイト | 県フォルダーの`stores.json`と商品ファイルの`visit` |
+| 人物の着用AI画像／単体AI画像 | 商品ファイルの`editorialImage`、`detailImage` |
 | 画像の権利・退役・生成記録 | [assets.json](assets.json)・[旧単体v14](image-generation-solo-v14.json)・[人物v16](image-generation-v16.json)・[単体v16](image-generation-solo-v16.json) |
 | 商品の編集順／産地代表 | [selection.ts](../src/config/selection.ts)／[region-selection.ts](../src/config/region-selection.ts) |
 | ガラスと木の素材ページの説明 | [material-collections.ts](../src/lib/material-collections.ts)。紹介例の掲載状態は商品台帳で確認する |
 | AI画像から実物の確認へ進む案内 | [ProductImageNote.astro](../src/components/ProductImageNote.astro)。日英の文面を共有し、商品詳細の主購入リンク、単体画像、固定購入欄、AI着用画像付きのカードで表示する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | SORAの動画で紹介した商品への案内 | [TikTok公開照合台帳](video/tiktok-publication-registry.json)の `knownPostLinks`。公開状態と商品・画像の対応を確認して更新する。日英のページでは同じ商品に対して1枚のカードを表示する。 [仕様033](../specs/033-sora-video-jewelry/spec.md) |
-| 地域紹介・種類を選ぶ前の一言 | [places/](../src/content/places/)の日英・[region-choice-notes.json](../src/data/region-choice-notes.json) |
+| 地域紹介・種類を選ぶ前の一言 | [places/](../src/content/places/)の日英・県フォルダーの`region.json`の`choiceNotes` |
 | 色・共通レイアウト | [global.css](../src/styles/global.css)。部品内の`<style>`にも個別設定あり |
 
-`catalog.json`の商品は配列ですが、文章・画像の対応表は商品IDをキーにしたオブジェクトです。入れ場所を取り違えないでください。
+生成JSONの`src/data/catalog.json`、`visits.json`、`translations/ja.json`などは起動・検証時に更新されます。商品ファイルは`<商品ID>.json`、中の`product.id`は同じIDです。
 トップのコピーは[index.astro](../src/pages/[lang]/index.astro)、共通ナビは[Base.astro](../src/layouts/Base.astro)の` t(locale, '英語', '日本語') `も確認します。タグや括弧を残し、表示文は日英を組で直します。
 
 ## 1. 商品名と紹介文を変える
 
-浜松屋の実例では、内部IDとURL末尾が違います。
+浜松屋の実例は[神奈川の商品ファイル](../src/data/prefectures/kanagawa/products/hamamatsuya-catch-pierced.json)にあります。`product`の内部IDとURL末尾は次のとおりです。
 ```json
 {
   "id": "hamamatsuya-catch-pierced",
@@ -74,10 +76,10 @@
 }
 ```
 
-英語の表示名は`title`、公式の元表記は`originalTitle`。日本語の表示名は`translations/ja.json → products → hamamatsuya-catch-pierced → title`です。
-商品詳細の大きな見出しは商品名ではなく、`product-stories.json → 商品ID → en / ja → headline`から出ます。
+英語の表示名は`title`、公式の元表記は`originalTitle`。日本語の表示名は同じファイルの`ja.title`です。
+商品詳細の大きな見出しは商品名ではなく、同じファイルの`story.en.headline`、`story.ja.headline`から出ます。
 同じ場所の`standfirst`が導入文、`highlights`は3項目、`outfit`は`title / body`、`decision`は`bestFor / consider`です。
-カードの短い紹介は`catalog.json → editorialSummary`と、その日本語訳も確認します。全部を同じ一文に揃える必要はありません。
+カードの短い紹介は`product.editorialSummary`、`ja.editorialSummary`も確認します。全部を同じ一文に揃える必要はありません。
 検索用の商品タイトルと説明は[seo.ts](../src/lib/seo.ts)が商品名・`editorialSummary`の最初の文・技法名から生成します。画面の大見出しとは編集先が違います。
 実物を使っていない状態で「軽くて疲れない」「アレルギーが出ない」「愛用した」などの体験・性能を書き足しません。
 
@@ -95,7 +97,7 @@ publishStatus: published
 
 ## 2. 日本向け参考価格と海外価格を更新する
 
-価格の正本は`catalog.json`です。文章・Q&A・画像説明へ同じ金額を再入力しません。
+価格は商品ファイルの`product`にあります。文章・Q&A・画像説明へ同じ金額を再入力しません。
 日英どちらのページでも主価格は「日本向け通販の参考価格」。店頭価格、為替換算額とは別です。
 凛然・星華の既存記録は次の構造で、USD 288とJPY 26,400は別ストアの実表示価格です。
 ```json
@@ -126,10 +128,10 @@ publishStatus: published
 
 ## 3. 公式URLと出典を更新する
 
-商品URLは`catalog.json → links`の該当商品です。表示名を変えても`link.id / productId / merchantId`の対応は維持します。
+商品URLは商品ファイルの`links`にあります。表示名を変えても`link.id / productId / merchantId`の対応は維持します。
 `officialProductUrl`が通常の公式URL、`affiliateUrl`が承認後の広告URLです。工房ホームと商品ページを混ぜません。
 `locale: "ja"`と`locale: "en"`は行き先の言語を分ける値です。UIが英語だから国内リンクを海外URLへ差し替える必要はありません。
-対応する販売店は`merchants`、広告プログラムは`programs`に置きます。許可した公式ホストとの一致も検査されます。
+対応する販売店の`merchants`と広告プログラムの`programs`は`src/data/shared/catalog.json`に置きます。許可した公式ホストとの一致も検査されます。
 
 出典台帳の既存例です。確認した内容を`supports`に記録します。
 ```json
@@ -148,9 +150,9 @@ publishStatus: published
 
 ## 4. 比較とQ&Aを直す
 
-`selection-notes.json → 商品ID`には`sourceIds`、`compareWith`、`en / ja`を置きます。
+商品ファイルの`selectionNotes`には`sourceIds`、`compareWith`、`en / ja`を置きます。
 `compareWith`は自分以外の公開商品IDを2〜3件。`en / ja`の中は`difference / chooseFor`です。比較相手の仕様は相手の商品台帳から表示されます。
-`product-buying-guides.json → 商品ID`は`sourceIds`と、日英それぞれ`questions`の3件です。1件の中は`question / answer`です。
+商品ファイルの`buyingGuide`は`sourceIds`と、日英それぞれ`questions`の3件です。1件の中は`question / answer`です。
 寸法・金具を繰り返し数値で書くかわりに、確認済みの値だけ`{size}`・`{findings}`・`{fastening}`で差し込みます。
 例：浜松屋の日本語回答は`金具の案内は「{findings}」。`で始まります。値は日英の商品台帳から展開されます。
 元の値が`null`なら、そのトークンは使えません。「実際の一組の縦横を手持ちと比べる」など、未知のまま判断に役立つ案内にします。
@@ -158,7 +160,7 @@ Q&Aへ価格・URLを埋め込んだり、別商品の回答全文をコピー�
 
 ## 5. 新商品を準備して公開する
 
-最初から`published`へ変えず、まず`catalog.json → products`に`draft`で準備します。既存IDの重複を避け、未知の仕様は`null`にします。
+県フォルダーの`products/`に商品IDと同名のJSONを作り、`product.publishStatus`を`draft`にして準備します。既存IDの重複を避け、未知の仕様は`null`にします。
 下記を一組として揃えてから、日英の本文と台帳の公開状態を切り替えます。
 
 1. 実際の公式本文を読み、商品・金具・価格・確認日・出典を記録する。
@@ -166,9 +168,9 @@ Q&Aへ価格・URLを埋め込んだり、別商品の回答全文をコピー�
 3. 正しい商品／価格付きカタログURLと購入経路を確認する。写真ギャラリーだけでは公開根拠にしない。
 4. 日英の商品名・短い紹介・大見出し等の紹介データ・本文2本を用意する。
 5. 比較候補と日英3問答を用意し、それぞれ商品の出典へ結びつける。
-6. `purchase-evidence.json`と`visits.json`の公開商品用対応を揃える。
+6. 商品ファイルの`purchaseEvidence`と`visit`を揃える。
 7. 人物と単体のAI画像を実見し、対応表・台帳・生成記録・実ファイルを揃える。
-8. 新地域なら日英の地域本文と`region-choice-notes.json`も用意する。空地域ページを作らない。
+8. 新地域なら日英の地域本文と県フォルダーの`region.json`の`choiceNotes`も用意する。空地域ページを作らない。
 9. 検査と日英PC/スマホ確認を終え、変更一覧と確認結果を残してから公開する。
 
 下書き中の準備メモは公開商品専用の対応表に混ぜず、公開切替時にまとめて登録します。作業途中の未完状態を公開しません。
@@ -186,15 +188,13 @@ Q&Aへ価格・URLを埋め込んだり、別商品の回答全文をコピー�
 
 ## 7. 画像を差し替える
 
-023の人物更新では[日本人女性の画像ガイド](japanese-model-styling-v21.md)を先に読みます。新logはdocs/image-generation-japanese-v23.json、readerはscripts/lib/styling-generation-manifests.mjs。対象22だけを例外にし、保持36人物/単体60/v12baselineを変更しません。旧22は同名上書きせずledgerのretired/localRetiredPathとGitignore/追跡解除・dist/ZIP除外を揃え、旧原本を保ちます。Git操作は今回rootが担当します。
+人物画像は架空の日本人成人女性として生成し、採用した設定を生成記録へ残します。altにはAIイメージであることと見える装い・装身具を書きます。置き換え時は新しいassetIdと画像ファイル名を付け、旧画像の退役を台帳・Git・配信物へ反映し、原本を保管します。023で使用したファイル名と原本の保管先は[日本人女性の画像ガイド](japanese-model-styling-v21.md)に記録しています。
 
-新WebPはstyling-jp-<productId>-v23.webp、元PNGは納品先generated-originals/0.18.0/へ。人物は架空の日本人成人25〜33歳の設定で、25歳を含めます。altはAIと見える装い/装身具を説明し、画像から国籍/年齢を認定しません。過去logのUS/UK等を削除せず、現在のactive assetIdに対応する採用設定を新QAで確認します。
-
-人物用とジュエリー単体用は別の対応表です。同じ商品IDで結び、`public/images/`に実ファイルを置きます。
+商品ファイルの`editorialImage`は人物着用、`detailImage`はジュエリー単体です。`public/images/`に実ファイルを置きます。
 単体画像の既存例では、`path`に`public/`を付けません。
 ```json
 {
-  "hamamatsuya-catch-pierced": {
+  "detailImage": {
     "assetId": "ai-solo-hamamatsuya-catch-pierced-v14",
     "path": "images/solo-hamamatsuya-catch-pierced-v14.webp",
     "width": 1254,
@@ -226,20 +226,20 @@ WebPへ変換しても原本PNGを保管し、AI由来のIPTC XMPを維持しま
 公開済み・該当種別・地域行なら該当都道府県、という条件を満たす商品の**編集順の先頭**が代表です。独立した手動画像リストはありません。
 したがって商品順や所属を変えると、種類の代表画像も変わります。画像は単体用対応表から読み、件数・国内価格帯は同じ候補集合から計算します。
 ホームの5種類の表示名・順は[index.astro](../src/pages/[lang]/index.astro)の`kinds`、地域行は[RegionalChoiceGuide](../src/components/RegionalChoiceGuide.astro)です。
-新しい種別や所属は`catalog.json`と日本語名称に登録してから使います。商品を増やしただけではホームの種類項目は自動追加されません。
+新しい種別は`src/data/shared/catalog.json`と`src/data/shared/ja.json`に登録してから使います。商品の県の所属は`product.prefectureIds`に記録します。商品を増やしただけではホームの種類項目は自動追加されません。
 観光TOP10は販売人気順ではありません。順位の年・訪問率・一次資料は[地域設定](../src/config/region-selection.ts)と[調査記録](research/tourism-top10-v9.json)を組で更新します。
 
 ### 継承する022のホームHero・一覧地図を更新する
 
-ホーム先頭のHeroとは別に、産地一覧はTOP10→コンパクトな日本地図→DISCOVER3県の順です。47県のCC0原形を主図46＋沖縄別枠1へ分け、実商品/産地本文がある掲載24県だけを通常リンクにします。沖縄は島path・枠・labelを押せる拡大表示とし、県のclick/tap/Enterで産地の商品一覧へ直接進みます。pointerenter/focus/selectの代表単体画像/商品/国内参考価格preview、100/150/200/300%のzoom・内部scroll・全体表示、地方別の初期closed details・地図ジャンプ・JSなしのhrefを継承します。外枠/主図/沖縄枠の設計値と実測は最新022の説明で区別します。
+ホーム先頭のHeroとは別に、産地一覧はTOP10→コンパクトな日本地図→DISCOVER3県の順です。47県のCC0原形を主図46＋沖縄別枠1へ分け、公開商品と産地本文のある県を通常リンクにします。沖縄は島path・枠・labelを押せる拡大表示とし、県のclick/tap/Enterで産地の商品一覧へ直接進みます。pointerenter/focus/selectの代表単体画像/商品/国内参考価格preview、100/150/200/300%のzoom・内部scroll・全体表示、地方別の初期closed details・地図ジャンプ・JSなしのhrefを継承します。外枠/主図/沖縄枠の設計値と実測は最新022の説明で区別します。
 
 日本地図はsrc/data/japan-map-geometry.json（CC0出典/47県形状）、src/config/japan-map.ts（地方とDISCOVER3県）、JapanJewelryMap.astro（native直接リンク・代表preview・ローカルzoom）。店舗の地図はmap-preferences.ts（30日/版/最小値検証）、map-preferences-client.ts（全表示/全停止）、MapPreferences.astro（Privacyの設定UI）へ分離します。商品価格や画像URLを地理JSONへ複製せず、未掲載県へ空URLを作りません。小さな県形状そのものを44pxとは呼ばず、select/地方別リンクを代替にします。[旧版の出典と加工](japan-map-v17.md)を保持し、[現在の直接選択](japan-map-direct-v18.md)を確認してください。県のclickをpreventDefaultで横取りしてpreviewだけに戻さず、href/Enter/修飾clickの通常動作を維持します。小さな県は拡大後に実際の形状内を選べるか確認し、地図内のoverflowとページ全体の横はみ出しを区別します。022の地図更新では新bitmapを生成していません。023の人物画像更新は別に記録します。
 
-ホーム先頭は[RegionHero.astro](../src/components/RegionHero.astro)、一覧地図は[JapanJewelryMap.astro](../src/components/JapanJewelryMap.astro)、TOP10＋DISCOVER共通の行/画像寸法（PC300×200px・スマホ222×148px）は[RegionSelection.astro](../src/components/RegionSelection.astro)です。Heroでclickを選択として扱う処理を、直接遷移する一覧地図へコピーしません。Heroの24県の小さな商品カードは共通MarketPriceでserver生成し、選択県だけを表示します。画像figureのasset/preserveRatio・imgのsrc/alt/寸法と、表示中カードのURL/title/価格metadata/単位/産地CTAを揃えます。
+ホーム先頭は[RegionHero.astro](../src/components/RegionHero.astro)、一覧地図は[JapanJewelryMap.astro](../src/components/JapanJewelryMap.astro)、TOP10＋DISCOVER共通の行/画像寸法（PC300×200px・スマホ222×148px）は[RegionSelection.astro](../src/components/RegionSelection.astro)です。Heroでclickを選択として扱う処理を、直接遷移する一覧地図へコピーしません。Heroの各県の小さな商品カードは共通MarketPriceでserver生成し、選択県だけを表示します。画像figureのasset/preserveRatio・imgのsrc/alt/寸法と、表示中カードのURL/title/価格metadata/単位/産地CTAを揃えます。
 
 ## 9. 店舗とGoogleマップを更新する
 
-`visits.json → stores`が店舗、`products`が商品との対応です。店名・住所などの文章は`{"ja":"…","en":"…"}`の形です。
+店舗は県フォルダーの`stores.json`、商品との対応は商品ファイルの`visit`です。店舗情報は`stores.json`の各項目の`record`にあります。店名・住所などの文章は`{"ja":"…","en":"…"}`の形です。
 店舗は`id / officialUrl / officialStoreUrl / name / address / kind / visitSummary / stockNote / mapQuery / sourceIds / checkedAt`を記録し、`hours / closedDays / access`は未確認なら`null`。
 商品側は`productId / storeIds / officialHomeUrl / officialHomeRole / sourceIds / fallback / checkedAt`。`officialHomeRole`は`maker`または`retailer`で、URLがないときは両方`null`です。
 店舗未確認は`storeIds: []`と日英の正直な`fallback`を使います。所在地だけから訪問・販売可能とは書きません。
@@ -261,8 +261,8 @@ AdSenseの実アカウント・認定CMP・ホスト適合・Privacy/CSP・配�
 
 ## 11. 編集後に確かめる
 
-Node.js 24.22.3以上、pnpm 11.25.0を使います。初回は`pnpm install --frozen-lockfile`、手元で見るときは`pnpm dev`です。
-内容・データ・画像を変えたら、基本は`pnpm verify`。エラーを無視して公開せず、どのファイル・参照IDが原因かを直します。
+`package.json`に従ってNode.jsとpnpmを用意します。初回は`pnpm install --frozen-lockfile`、手元で見るときは`pnpm dev`です。
+県別の編集直後は`pnpm check:prefecture yamagata`を対象県のIDで実行できます。公開前は`pnpm verify`で県をまたぐ参照も含めて確認します。エラーを無視して公開せず、どのファイル・参照IDが原因かを直します。
 本番生成後はpreviewを起動し、表示URLのoriginだけ（例：http://127.0.0.1:4323）を`CHECK_BASE_URL`へ指定します。repo名のpathは付けず、別ターミナルにもbuildと同じ`PUBLIC_BASE_PATH`を設定します。具体例は[setup](setup.md)を参照してください。
 商品追加や価格変更は影響範囲に応じて`pnpm check:quality`・`pnpm check:prices`・`pnpm check:browser`、本文の比較は`pnpm check:copy`も対象です。
 出典は`pnpm check:sources`、スマホは`pnpm check:mobile`、Q&A/Privacy/単体図は`pnpm check:depth`。全国地図は`node scripts/check-japan-map.mjs`、地図設定は`node scripts/check-map-preferences.mjs`、実Google表示は`node scripts/check-inline-maps.mjs`を使います。

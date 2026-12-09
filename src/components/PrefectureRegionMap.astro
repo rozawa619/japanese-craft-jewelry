@@ -56,8 +56,8 @@ const label=(maker:boolean,visit:boolean)=>maker&&visit
     {data.regions.map(({id,shape,products,name},index)=><a
      href={'#'+regionMapAnchor(id)} class:list={['map-zone',{listed:products.length>0}]}
      data-prefecture-map-shape={id} tabindex="0"
-     aria-label={`${name[locale]} · ${areaCount(products.length)}`}>
-     <title>{name[locale]} · {areaCount(products.length)}</title>
+     aria-label={`${index+1}. ${name[locale]} · ${areaCount(products.length)}`}>
+     <title>{index+1}. {name[locale]} · {areaCount(products.length)}</title>
      {insets.filter(inset=>inset.owner===id).map(inset=><rect class="inset-touch" x={inset.x} y={inset.y} width={inset.width} height={inset.height} data-prefecture-inset-link={inset.id} aria-hidden="true"/>)}
      {shape.paths.map(path=><path class="zone-path" d={path.d} fill-rule="evenodd" vector-effect="non-scaling-stroke"/>)}
      <circle class="zone-marker" cx={shape.label[0]} cy={shape.label[1]} r="14" vector-effect="non-scaling-stroke" aria-hidden="true"/>
@@ -75,7 +75,7 @@ const label=(maker:boolean,visit:boolean)=>maker&&visit
     {data.regions.map(({id,name,hub,products},index)=><li><a
      href={'#'+regionMapAnchor(id)} class:list={{listed:products.length>0}}
      data-prefecture-region-link={id} data-piece-count={products.length}>
-     <span class="list-number" aria-hidden="true">{index+1}</span>
+     <span class="list-number">{index+1}</span>
      <span class="place-name"><strong>{name[locale]}</strong><small>{hub[locale]}</small></span>
      <span class="map-count">{areaCount(products.length)}</span>
     </a></li>)}

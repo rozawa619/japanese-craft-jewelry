@@ -1,21 +1,23 @@
 # データを編集する前に
 
-実例と手順は[編集ガイド](../../docs/editing-guide.md)、設計は[architecture](../../docs/architecture.md)へ。ここは表示部品と分離した正本です。JSONはコメント/末尾カンマを入れず、UTF-8で保存します。
+県内の商品や店舗の変更は`src/data/prefectures/<県ID>/`から始めます。たとえば山形県は[yamagata](prefectures/yamagata/)です。JSONはUTF-8で保存し、表示名だけを直すときは既存のIDとslugを維持します。
 
-| ファイル | 中身 |
+| 編集する内容 | 県フォルダー内のファイル |
 | --- | --- |
-| [catalog.json](catalog.json) | products、makers、merchants、prefectures、crafts、materials、productTypes、programs、linksをIDで関連付ける |
-| [translations/ja.json](translations/ja.json) | 日本語の表示。共有数値/広告状態とは分ける |
-| [product-stories.json](product-stories.json) | 日英の大見出し/導入/選ぶ理由/装い |
-| [selection-notes.json](selection-notes.json) | 選ぶポイントと実在する比較候補 |
-| [product-buying-guides.json](product-buying-guides.json) | 日英各3問。仕様は正本token、出典は対象商品のID |
-| [purchase-evidence.json](purchase-evidence.json) | 対象variantの現行購入根拠 |
-| [visits.json](visits.json) | 確認した実店舗/所在地/日付/商品対応とfallback |
-| [region-choice-notes.json](region-choice-notes.json) | 産地内の選び方の説明。価格や件数を重複入力しない |
-| [editorial-images.json](editorial-images.json) | 人物AI画像の対応/alt/比率 |
-| [product-detail-images.json](product-detail-images.json) | 単体AI図の対応/alt/比率 |
-| [advertising-privacy.json](advertising-privacy.json) | 現状off固定の広告Privacy状態 |
+| 商品・価格・日本語表記・販売リンク | `products/<商品ID>.json`内の`product`、`ja`、`links` |
+| 紹介・比較・日英3問答 | 同じファイルの`story`、`selectionNotes`、`buyingGuide` |
+| 公式通販の根拠・訪問先との対応 | 同じファイルの`purchaseEvidence`、`visit` |
+| 着用と単体それぞれのAI画像 | 同じファイルの`editorialImage`、`detailImage` |
+| 県名・説明・県内エリア・選び方 | `region.json` |
+| 県内エリアの図形 | `map.json` |
+| 作り手・実店舗・市町村コード | `makers.json`、`stores.json` |
 
-source/権利はdocs側にも正本があります：[出典](../../docs/research/sources.json)・[画像台帳](../../docs/assets.json)。商品本文はcontent/products、掲載順はconfig/selection.ts。画像/広告/不明値のgateを弱めてエラーを消さず、対応するデータを確認します。
+商品ファイル名は`product.id`に合わせます。複数県に掲載する商品は`product.prefectureIds`の先頭の県だけに置きます。作り手と訪問先は別のレコードです。公式情報で確認した所在地を5桁の`municipalityCode`で記録します。市町村の根拠が確認できない工房・店舗と、県IDがない商品は[shared](shared/)内の対応するファイルで管理します。
 
-現在の入口は[START_HERE](../../START_HERE.md)、機械可読の状態は[handoff-status](../../docs/handoff-status.json)です。人物画像は架空の日本人成人女性25〜33歳・かわいい/綺麗なタイプで統一済み。画像変更はassetId/path/寸法/日英altと台帳・[生成記録](../../docs/image-generation-japanese-v23.json)を対応させます。PNG原本は[GitHubから任意取得](../../docs/handoff-assets.md)でき、通常buildの依存ではありません。事実・価格・在庫は画像から推定しません。
+全国共通の技法・素材・種別・販売店・広告プログラムと日本語名は`shared/catalog.json`、`shared/ja.json`にあります。`shared/catalog-order.json`は読み込み時の既存順を保ちます。画面の表示順を指定するときは[selection.ts](../config/selection.ts)を確認します。
+
+一次情報の確認日とURLは[出典台帳](../../docs/research/sources.json)、掲載画像の権利と採否は[画像台帳](../../docs/assets.json)に記録します。日英の商品本文は[content/products](../content/products/)にあります。商品IDで正本と関連付けます。
+
+県別の変更後は`pnpm check:prefecture yamagata`の県IDを対象に置き換えて実行します。公開前は`pnpm verify`で全体の型・参照・生成ページを確認します。開発・検証時に作られる`catalog.json`、`visits.json`、`translations/ja.json`などの生成JSONはGitの管理対象外です。
+
+詳しい例は[編集ガイド](../../docs/editing-guide.md)、全体構成は[設計](../../docs/architecture.md)、現在の公開状態は[引継ぎ台帳](../../docs/handoff-status.json)を参照してください。

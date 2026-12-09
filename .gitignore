@@ -12,6 +12,23 @@ artifacts/
 
 source-bootstrap.zip
 
+# Build and CLI read models. Edit src/data/prefectures or src/data/shared.
+/src/data/catalog.json
+/src/data/translations/ja.json
+/src/data/visits.json
+/src/data/purchase-evidence.json
+/src/data/editorial-images.json
+/src/data/product-detail-images.json
+/src/data/product-buying-guides.json
+/src/data/product-stories.json
+/src/data/selection-notes.json
+/src/data/region-choice-notes.json
+/src/data/prefecture-regions-east.json
+/src/data/prefecture-regions-west.json
+/src/data/prefecture-region-maps.json
+/src/data/prefecture-map-locations.json
+/src/data/**/*.json.*.tmp
+
 # Retired local AI output; archived under docs and excluded from publication.
 /public/images/kato-green-cloisonne-styling-v1.webp
 

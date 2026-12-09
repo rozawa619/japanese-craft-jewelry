@@ -58,7 +58,7 @@
 - 店舗Google Mapsはregistryの固定Share URLのみ。初回の明示許可後は日英の登録済み地図を30日自動表示し、未選択/拒否/期限切れではGoogle通信0、オフで全iframe停止。確認済みの埋め込みがない店舗は公式案内と外部地図を表示する。地図専用choice/version/savedAt/expiresAtのみ保存し、不正/旧版/期限切れ値は削除。保存不可はページ限り。複数タブ/戻る/再訪で撤回を尊重する。
 - MapsはPC330px/スマホ280pxの枠高を基本とし、Google帰属・fullscreen・公式/外部fallbackを保つ。maps-v17の地図設定と広告Privacy v14/広告CMPは別物である。
 - JSON-LD escape、HTTPS/host/locale gate、限定CSPを維持する。外部検査はsafe-outboundの各hop DNS/公開IP/接続pin/timeoutを使う。負例はmockにし、privateへ実接続しない。
-- Nodeは24.22.3以上のサポート中の修正版、pnpm11.25.0。PUBLIC_は公開値であり秘密を入れない。.env・秘密・依存実体・生成物をGit/ZIPへ混ぜない。
+- Nodeとpnpmは[セットアップ](docs/setup.md)に従い、`package.json`の指定を使う。PUBLIC_は公開値であり秘密を入れない。.env・秘密・依存実体・生成物をGit/ZIPへ混ぜない。
 - HTTPヘッダー、MFA/復旧/branch管理、契約・法令・許諾の未確認を完了扱いにしない。既知audit0と未知も含む全安全を混同しない。[外部条件](docs/remaining-task-audit-v17.md)は画像/UI検査で解消したとしない。
 
 ## 検証・公開・引継ぎ

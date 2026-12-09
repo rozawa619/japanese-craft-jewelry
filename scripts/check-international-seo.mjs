@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import {existsSync,readFileSync,readdirSync,mkdirSync,writeFileSync} from 'node:fs';
 import {dirname,extname,relative,resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';

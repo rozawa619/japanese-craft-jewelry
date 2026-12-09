@@ -1,3 +1,4 @@
+import './lib/site-data-ready.mjs';
 import {chromium} from '@playwright/test';
 import {assertVisitGuide} from './visit-assertions.mjs';
 import assert from 'node:assert/strict';

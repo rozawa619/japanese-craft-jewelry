@@ -3,6 +3,7 @@
  * Most checks abort all external requests. Opt in to live Google separately:
  * CHECK_LIVE_GOOGLE_MAPS=1 (provider documents/tiles may use Google cookies).
  */
+import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
@@ -35,7 +36,7 @@ const productUrl=(locale,item=primary)=>url(locale,'objects/'+item.product.slug+
 const pref=(choice='allowed',time=Date.now())=>({version,choice,savedAt:time,expiresAt:time+ttl});
 const inputPaths=['src/components/VisitGuide.astro','src/components/MapPreferences.astro','src/lib/map-preferences.ts','src/lib/map-preferences-client.ts','src/lib/map-embed-url.ts','src/lib/store-map-embeds.ts','src/data/catalog.json','src/data/visits.json','src/content/policies/privacy.md','src/content/policies/ja/privacy.md'];
 const hashes=async()=>Object.fromEntries(await Promise.all(inputPaths.map(async p=>[p,createHash('sha256').update(await readFile(p)).digest('hex')])));
-const report={checkedAt:new Date().toISOString(),origin,base,expectedChecks:onlyCase?1:live?23:22,selectedCase:onlyCase||null,method:'Fresh Chrome contexts test real map controls, preference persistence across products/languages/reload, global revocation, invalid/expired state, blocked storage, cross-tab synchronization, no-JavaScript fallback, keyboard and responsive accessibility. Normal tests intercept and abort every external request, including Google iframe navigation; expected blocked-resource console messages are recorded separately from application errors.',limits:'Aborted Google requests prove connection intent, not rendered geographical accuracy, tiles, attribution or third-party cookie behavior. Optional live-provider checks are separate and require CHECK_LIVE_GOOGLE_MAPS=1. Chrome emulation is not physical iOS/Safari certification. Browser storage is functional map preference, not an advertising CMP.',sourceInputs:{started:await hashes()},representatives:{primary:{productId:primary.product.id,slug:primary.product.slug,storeIds:primary.stores},secondary:{productId:secondary.product.id,slug:secondary.product.slug,storeIds:secondary.stores}},liveGoogleRequested:live,checks:[],failures:[],axe:[],screenshots:[]};
+const report={checkedAt:new Date().toISOString(),origin,base,expectedChecks:onlyCase?1:live?24:23,selectedCase:onlyCase||null,method:'Fresh Chrome contexts test real map controls, preference persistence across products/languages/reload, global revocation, invalid/expired state, blocked storage, cross-tab synchronization, simulated history-cache events, no-JavaScript fallback, keyboard and responsive accessibility. Normal tests intercept and abort every external request, including Google iframe navigation; expected blocked-resource console messages are recorded separately from application errors.',limits:'Aborted Google requests prove connection intent, not rendered geographical accuracy, tiles, attribution or third-party cookie behavior. Optional live-provider checks are separate and require CHECK_LIVE_GOOGLE_MAPS=1. Chrome emulation is not physical iOS/Safari certification. Browser storage is functional map preference, not an advertising CMP.',sourceInputs:{started:await hashes()},representatives:{primary:{productId:primary.product.id,slug:primary.product.slug,storeIds:primary.stores},secondary:{productId:secondary.product.id,slug:secondary.product.slug,storeIds:secondary.stores}},liveGoogleRequested:live,checks:[],failures:[],axe:[],screenshots:[]};
 await mkdir(dirname(reportPath),{recursive:true});await mkdir('artifacts',{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const google=value=>{const h=new URL(value).hostname;return /(^|\.)(google\.[a-z.]+|gstatic\.com|googleapis\.com|googleusercontent\.com|ggpht\.com)$/.test(h);};
@@ -174,6 +175,26 @@ try{
    await b.evaluate(()=>localStorage.clear());await empty(a);await expect(panels(a).first()).toHaveAttribute('data-map-choice','unselected');
    await b.reload({waitUntil:'networkidle'});await empty(b);await assertClean(test,{externalAllowed:true});return{tabs:2,sharedAcrossLanguages:true,revocationStopsOtherTab:true,privacySettingsStopActiveOtherTab:true,storageClearStopsOtherTab:true};
   }finally{await test.context.close();}
+ });
+
+ await check('history-cached-page-rechecks-consent-before-loading',async()=>{
+  const test=await setup(),{page,context}=test,settings=await context.newPage();
+  const transition=type=>page.evaluate(type=>window.dispatchEvent(new PageTransitionEvent(type,{persisted:true})),type);
+  // Mimic a cached page missing storage events while suspended.
+  await page.addInitScript(()=>window.addEventListener('storage',event=>event.stopImmediatePropagation(),{capture:true}));
+  try{
+   await goto(page,productUrl('ja'));await panels(page).first().locator('[data-load-map]').click();await loaded(page);
+   await transition('pagehide');await empty(page);
+   await transition('pageshow');await loaded(page);
+   await transition('pagehide');await empty(page);
+   await goto(settings,url('en','privacy/#map-preferences'));await settings.locator('[data-map-deny-all]').click();
+   const attemptsBeforeRestore=test.attempts.length;
+   await transition('pageshow');
+   await expect(panels(page).first()).toHaveAttribute('data-map-choice','denied');
+   await empty(page);assert.equal(test.attempts.length,attemptsBeforeRestore);
+   await assertClean(test,{externalAllowed:true});
+   return{simulatedPageTransitions:true,restoredWithPermission:true,revocationWithoutStorageEvent:true,externalAttemptsAfterRevokedRestore:0};
+  }finally{await context.close();}
  });
 
  for(const[name,malicious]of [['other-provider','https://attacker.example/maps/embed?pb=!123456789012345678901234567890'],['script-scheme','javascript:alert(1)'],['extra-api-key','https://www.google.com/maps/embed?pb=!123456789012345678901234567890&key=unreviewed-key']])await check('reject-embed-'+name,async()=>{
