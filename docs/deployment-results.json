@@ -1,21 +1,21 @@
 {
-  "version": "0.43.0",
-  "specification": "061-remaining-travel-area-jewelry",
+  "version": "0.44.0",
+  "specification": "062-prefecture-maintenance",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-09T06:16:26.597Z",
-  "applicationCommit": "559327b62c996e175933cadda614235832b7fb42",
+  "recordedAt": "2026-12-09T07:24:24.384Z",
+  "applicationCommit": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
   "actions": {
-    "id": 48242020744,
-    "headSha": "559327b62c996e175933cadda614235832b7fb42",
+    "id": 48251149946,
+    "headSha": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48242020744",
-    "deploymentCompletedAt": "2026-12-09T06:14:52Z",
-    "observedAt": "2026-12-09T06:16:26.597Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946",
+    "deploymentCompletedAt": "2026-12-09T07:22:03Z",
+    "observedAt": "2026-12-09T07:24:24.384Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/0f733e00eb0dae87b617885c68825235b862ae59/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/469ebaf4f97cfaf6cd825755a4e7fdab4f50ce77/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -676,10 +676,10 @@
     "publicImages": 1064,
     "stylingImages": 531,
     "soloImages": 533,
-    "newProducts": 24,
+    "newProducts": 0,
     "newRegions": 0,
-    "newImageFiles": 48,
-    "existingImageBytesRetained": 1019,
+    "newImageFiles": 0,
+    "existingImageBytesRetained": 1067,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
@@ -746,45 +746,20 @@
     "singleItemPrefectures": 0,
     "twoItemPrefectures": 0,
     "minimumProductsPerPrefecture": 10,
-    "newProductTypes": {
-      "pierced-earrings": 3,
-      "ring": 7,
-      "necklace": 9,
-      "clip-on-earrings": 3,
-      "brooch": 1,
-      "bracelet": 1
-    },
-    "newProductsWithStores": 14,
+    "newProductTypes": {},
+    "newProductsWithStores": 0,
     "tokyoPublishedProducts": 15,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
     "archivedVideoOriginals": 3,
     "reservationInquiryEvidence": 1,
-    "retiredProductImages": 2,
+    "retiredProductImages": 0,
     "osakaPublishedProducts": 16,
     "chibaPublishedProducts": 11,
     "shimanePublishedProducts": 11,
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
-    "expandedPrefectures": [
-      "fukui",
-      "gifu",
-      "hiroshima",
-      "hyogo",
-      "kagawa",
-      "kumamoto",
-      "mie",
-      "miyagi",
-      "miyazaki",
-      "nagano",
-      "nara",
-      "saitama",
-      "shiga",
-      "shimane",
-      "shizuoka",
-      "tokyo",
-      "wakayama"
-    ],
+    "expandedPrefectures": [],
     "fourItemPrefectures": 0,
     "fiveItemPrefectures": 0,
     "sixItemPrefectures": 0,
@@ -846,36 +821,29 @@
     "prefecturesAtEight": 0,
     "prefecturesWithAtLeastNine": 47,
     "prefecturesAtNine": 0,
-    "newMapAreas": 24
+    "newMapAreas": 0
   },
-  "outputManifest": "docs/empty-area-v430-build-manifest.json",
-  "verification": "specs/061-remaining-travel-area-jewelry/validation.md",
+  "outputManifest": "docs/prefecture-maintenance-v44-build-manifest.json",
+  "verification": "specs/062-prefecture-maintenance/validation.md",
   "verificationSummary": {
     "unitTests": 172,
-    "generatedFiles": 3118,
+    "generatedFiles": 3119,
     "generatedHtml": 2036,
     "canonicalUrls": 2020,
-    "matchedPublicResponses": 3118,
-    "preservedPriorWebpFiles": 1019,
-    "addedWebpFiles": 48,
-    "localChromeMapChecks": 117,
-    "publicWebKitMapChecks": 117,
-    "localProductJourneys": 48,
-    "publicProductJourneys": 48,
-    "publicOsakaPictureJourneys": 8,
-    "publicPrefecturePages": 94,
-    "publicAreaSelections": 542,
+    "matchedPublicResponses": 3119,
+    "preservedPriorWebpFiles": 1067,
+    "addedWebpFiles": 0,
     "realIPhoneSafari": "not_tested"
   },
-  "outputManifestStatus": "all_generated_files_matched_live_responses",
-  "previousFullOutputManifest": "docs/empty-area-v420-build-manifest.json",
+  "outputManifestStatus": "all_generated_files_public_sha256_verified",
+  "previousFullOutputManifest": "docs/empty-area-v430-build-manifest.json",
   "buildArtifact": {
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16254726652/zip",
-    "bytes": 120372935,
-    "digest": "sha256:a93d85c94679e06fc6ed2527f01f4d70685582536abc452a643041ce3ac8fcfa",
-    "expiresAt": "2026-12-10T06:14:19Z",
-    "headSha": "559327b62c996e175933cadda614235832b7fb42",
-    "id": 16254726652,
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16259430101/zip",
+    "bytes": 115558054,
+    "digest": "sha256:925a3d0bc16aaa1882849a90d01f2e6709b608977a1f348484147220ffe59668",
+    "expiresAt": "2026-12-10T07:21:41Z",
+    "headSha": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
+    "id": 16259430101,
     "name": "github-pages"
   },
   "mapCoverage": {
@@ -1241,243 +1209,91 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "previousRelease": {
-    "version": "0.42.0",
-    "applicationCommit": "54dba23651588d8af1567b8573b988a11881dfd2",
+    "version": "0.43.0",
+    "applicationCommit": "559327b62c996e175933cadda614235832b7fb42",
     "actions": {
-      "id": 48236823629,
-      "headSha": "54dba23651588d8af1567b8573b988a11881dfd2",
+      "id": 48242020744,
+      "headSha": "559327b62c996e175933cadda614235832b7fb42",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48236823629",
-      "deploymentCompletedAt": "2026-12-09T05:34:07Z",
-      "observedAt": "2026-12-09T05:35:20.764Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48242020744",
+      "deploymentCompletedAt": "2026-12-09T06:14:52Z",
+      "observedAt": "2026-12-09T06:16:26.597Z"
     },
-    "outputManifest": "docs/empty-area-v420-build-manifest.json",
+    "buildArtifact": {
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16254726652/zip",
+      "bytes": 120372935,
+      "digest": "sha256:a93d85c94679e06fc6ed2527f01f4d70685582536abc452a643041ce3ac8fcfa",
+      "expiresAt": "2026-12-10T06:14:19Z",
+      "headSha": "559327b62c996e175933cadda614235832b7fb42",
+      "id": 16254726652,
+      "name": "github-pages"
+    },
+    "outputManifest": "docs/empty-area-v430-build-manifest.json",
     "verificationSummary": {
       "unitTests": 172,
-      "generatedFiles": 2974,
-      "generatedHtml": 1940,
-      "canonicalUrls": 1924,
-      "matchedPublicResponses": 2974,
-      "preservedPriorWebpFiles": 973,
-      "addedWebpFiles": 46,
+      "generatedFiles": 3118,
+      "generatedHtml": 2036,
+      "canonicalUrls": 2020,
+      "matchedPublicResponses": 3118,
+      "preservedPriorWebpFiles": 1019,
+      "addedWebpFiles": 48,
       "localChromeMapChecks": 117,
       "publicWebKitMapChecks": 117,
-      "localProductJourneys": 46,
-      "publicProductJourneys": 46,
+      "localProductJourneys": 48,
+      "publicProductJourneys": 48,
       "publicOsakaPictureJourneys": 8,
       "publicPrefecturePages": 94,
       "publicAreaSelections": 542,
       "realIPhoneSafari": "not_tested"
     },
-    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/0f733e00eb0dae87b617885c68825235b862ae59/docs/deployment-results.json"
+    "handoffVerification": {
+      "status": "passed",
+      "runId": 48242740231,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48242740231",
+      "sourceCommit": "d423879533b39189b3beeaacdc13623a27202216",
+      "applicationCommit": "559327b62c996e175933cadda614235832b7fb42",
+      "checkedAt": "2026-12-09T06:19:46.324Z",
+      "files": 3118,
+      "allSha256Match": true,
+      "proof": "docs/empty-area-v430-git-handoff.json"
+    },
+    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/469ebaf4f97cfaf6cd825755a4e7fdab4f50ce77/docs/deployment-results.json"
   },
-  "contentBasis": "Product-level research completed for the 92 previously unresearched travel areas. 24 verified craft jewelry additions. See emptyAreaExpansion and the linked item evidence.",
+  "contentBasis": "The v0.43.0 product selection, evidence and images were retained. See the original area research and the v0.44.0 data parity verification.",
   "prVerification": {
-    "id": 48241708300,
-    "headSha": "b8f4e53072726e598413caa6e3933a81df16825b",
+    "id": 48250629913,
+    "headSha": "dc1090ecb243a587e146ba07ded70ba8d0234b8e",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48241708300"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629913",
+    "pullRequest": "https://github.com/rozawa619/japanese-craft-jewelry/pull/28"
   },
   "liveVerification": {
-    "recordedAt": "2026-12-09T06:16:26.597Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48242020744",
-    "applicationCommit": "559327b62c996e175933cadda614235832b7fb42",
-    "artifactId": 16254726652,
-    "outputManifest": "docs/empty-area-v430-build-manifest.json",
-    "generatedFiles": 3118,
-    "liveResponsesMatched": 3118,
+    "recordedAt": "2026-12-09T07:24:24.384Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946",
+    "applicationCommit": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
+    "artifactId": 16259430101,
+    "outputManifest": "docs/prefecture-maintenance-v44-build-manifest.json",
+    "generatedFiles": 3119,
+    "liveResponsesMatched": 3119,
     "canonicalUrls": 2020,
-    "prefecturePagesChecked": 94,
-    "areaSelectionsChecked": 542,
-    "productJourneys": 48,
-    "browserReport": "docs/empty-area-v430-browser.json"
+    "browserReport": "docs/prefecture-maintenance-v44-browser.json"
   },
-  "preMergeVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48241708300",
+  "preMergeVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629913",
   "externalReachability": {
-    "id": 48241708292,
-    "headSha": "b8f4e53072726e598413caa6e3933a81df16825b",
+    "id": 48250629737,
+    "headSha": "dc1090ecb243a587e146ba07ded70ba8d0234b8e",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48241708292",
-    "scope": "Published outbound URLs, HTTP reachability only. The exact product offer was checked separately on seller pages.",
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737",
+    "scope": "Published outbound URLs, HTTP reachability only.",
     "total": 747,
     "summary": {
-      "reachable": 643,
-      "review_timeout": 60,
-      "review_access_restricted": 42,
-      "review_temporary_server_error": 2
-    },
-    "newOfficialPurchaseChecks": [
-      {
-        "productId": "hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272",
-        "url": "https://store.shopping.yahoo.co.jp/8jomingei/mk-272.html",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct HTTP 200, ¥1,800 and active cart. Yahoo structured offer was InStock. Pattern A and B each had InStock and a December 11–15 seller dispatch window on 9 December. This page features Pattern B. No order submitted."
-      },
-      {
-        "productId": "jewelbeetle-heguri-elytra-stainless-ring-141319996",
-        "url": "https://jewelbeetle.base.shop/items/141319996",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct HTTP 200 for SKU 141319996. Active cart, InStock metadata, ¥6,800. Made to order. Customer tells the maker their requested ring size. No order submitted."
-      },
-      {
-        "productId": "amu-nishinomiya-gyoscal-blue-star-goldfish-pendant-195070179",
-        "url": "https://amunishinomiya.shop-pro.jp/?pid=195070179",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct 200 (EUC-JP), exact pid 195070179, current active cart and quantity, no sold-out marker in the exact product purchase block. Separate silver chain pid 155189535 had a cart and selectable silver. No checkout submitted."
-      },
-      {
-        "productId": "sa-flavor-takarazuka-rurikon-lapis-double-necklace-2018s-n-2",
-        "url": "https://www.sa-flavor.net/product-page/%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B92",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct 200. Product JSON-LD SKU 2018S-N-2, InStock and JPY 3500; rendered quantity and add-to-cart button aria-disabled=false. Shop listing says prices exclude tax. No order submitted."
-      },
-      {
-        "productId": "sumiumeya-miyoshi-yokai-lantern-clip-on-2761",
-        "url": "https://koumeya.ocnk.net/product/2761",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct 200. Option 7, Chochin obake (variant 2217). Native product JS shows three orderable units and the public stock table marks low stock. Active cart form. Made after payment; ¥440 buys one clip. No order submitted."
-      },
-      {
-        "productId": "sunsetwave-fujinomiya-cream-soda-stained-glass-earrings-29391747",
-        "url": "https://minne.com/items/29391747",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct page 200, JSON-LD InStock ¥2,500 and rendered quantity one, cart and pierced/clip-on options. The maker’s December post pauses custom orders. The exact ready piece was available separately; no custom request or checkout submitted."
-      },
-      {
-        "productId": "galassia-shimada-tonbodama-necklace-no2-786-0003",
-        "url": "https://shop.shikisaido.com/products/detail/380",
-        "auditStatus": null,
-        "directStatus": 200,
-        "orderEvidence": "Direct 200. The ECCUBE script marks choice ② (class category ID 456, product class 42235, base SKU 786-0003) stock_find:true. Product add-cart form and ¥8,800 tax-included are rendered. No order submitted."
-      },
-      {
-        "productId": "rokugatsu-hamamatsu-silver-inutade-ring-14821322",
-        "url": "https://www.creema.jp/item/14821322/detail",
-        "auditStatus": 403,
-        "directStatus": 200,
-        "orderEvidence": "Direct HTTP 200, current ¥6,600 and 3 order slots, active cart and sizes 7–17 inclusive. Size 11 selectable. Made to order in about 2 weeks, according to the listing. No order submitted."
-      },
-      {
-        "productId": "ohashi-oryoki-ogaki-hinoki-masu-hook-earrings-z2-8",
-        "url": "https://www.masuza.co.jp/SHOP/z2-8.html",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct product page rendered JPY 2,970 including consumption tax. The pierced variant z2-8-6498765 reported JPY 2,970 and InStock in the current structured data. The pierced hook is available to order and gift wrapping is an optional surcharge. No order was submitted."
-      },
-      {
-        "productId": "sorairo-ray-iida-mizuhiki-snowflake-lilac-necklace-set-41814528",
-        "url": "https://minne.com/items/41814528",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct HTTP 200, product JSON-LD InStock and ¥5,000, one unit remained, rendered cart. SKU slug 41814528 identifies the lilac necklace and clip-on set. No order or seller message submitted."
-      },
-      {
-        "productId": "catton-arao-white-shell-cat-face-necklace-ct050-sv",
-        "url": "https://shop.catton.jp/c/necklace/CT050-sv",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct HTTP 200, exact CT050-sv product past the order gate with active cart, quantity field and ¥22,000 including tax. Product body gives dispatch in 20 working days to about one month. No order submitted."
-      },
-      {
-        "productId": "mikkeru-yamaga-lantern-dancer-gold-pink-brooch",
-        "url": "https://store.yamaga-yamanote.com/items/144911030",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct GET 200. The listing had two variants and the exact 金×ピンク selection had an enabled add-to-cart control and 在庫あり. The seller listed ¥3,000. No order was submitted."
-      },
-      {
-        "productId": "calme-tome-hammered-brass-ring",
-        "url": "https://calmee.base.shop/items/87402605",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct GET 200. The maker’s product page exposed an active unvaried add-to-cart button and ¥4,000, with sizes 1–28 described as the maker’s range. It asks shoppers to check stock and made-to-order needs through the contact link. No order was submitted."
-      },
-      {
-        "productId": "maridama-wakayama-kishu-purple-temari-clip-ons",
-        "url": "https://www.creema.jp/item/16173010/detail",
-        "auditStatus": 403,
-        "directStatus": 200,
-        "orderEvidence": "Direct GET 200. The live item data for Creema ID 16173010 had is_soldout:false, is_accepted_order:true, status:display, country:JP and JPY 9000. The seller’s active display confirms the Kishu Purple clip-on pair. No order was placed."
-      },
-      {
-        "productId": "nakamoto-koyasan-reclaimed-cedar-crystal-bracelet",
-        "url": "https://www.koya3.com/product/205",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct GET 200 for product 205, SKU 3-3211. Live response showed 在庫4個 and an enabled お買い物カゴに追加 control. The current price is ¥1,600 including Japanese tax under the seller’s terms. No order was submitted."
-      },
-      {
-        "productId": "poonys-soka-momiji-openwork-silver-ring",
-        "url": "https://poonys.base.shop/items/120516909",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct GET 200 for the silver finish, BASE product 120516909. Live display price JPY 12000 and enabled カートに入れる. This is made to order; shop notes an 8–10 business day dispatch window. No purchase was made."
-      },
-      {
-        "productId": "g-iron-kazo-revolve-sterling-pendant-top",
-        "url": "https://www.g-iron.com/?pid=81897805",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Direct GET 200. The EUC-JP merchant response contained the active add-to-cart submit button for the GBF19 product form. Price ¥66,000 including ¥6,000 tax. The product is made to order in about two to three weeks. No order was submitted."
-      },
-      {
-        "productId": "amulee-mitoyo-chichibugahama-sunset-necklace",
-        "url": "https://shop.amulee-stone.com/items/37594169",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Live GET HTTP 200, visible price and meta price JPY 3,500, two enabled cart forms for item 37594169, no variant options or sold-out control. No order submitted."
-      },
-      {
-        "productId": "ebisuya-owase-hinoki-star-clip-ons",
-        "url": "https://minne.com/items/14805874",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Live maker-listed minne item returned 200, InStock and active cart controls. Japanese price is ¥2,500. Modelled option is 樹脂イヤリング, a non-pierced resin clip shown in the listing. No order placed."
-      },
-      {
-        "productId": "mukku-hikone-lake-biwa-pearl-chain-ring",
-        "url": "https://mukkunomise.base.shop/items/144412502",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Live maker listing HTTP 200, JPY 3,900 in rendered HTML and structured InStock data, one remaining and enabled ordinary cart. Product photo uses Japanese size 12, while the maker accepts size requests. No purchase submitted."
-      },
-      {
-        "productId": "crystal-earth-takanabe-two-quartz-macrame-pendant-03",
-        "url": "https://cemyzk.thebase.in/items/118742199",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "The maker-operated listing returned HTTP 200. Chrome rendered the enabled add-to-cart control, quantity 1, JPY 15,700 and a delivery estimate. No order was submitted."
-      },
-      {
-        "productId": "titan-kimura-sakai-sayagata-titanium-ring-sa1",
-        "url": "https://www.titankobo.co.jp/view/item/000000000294",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Chrome rendered the exact item at JPY 33,000 with the Add Cart button, size-entry input, and no-engraving/no-gift options. The maker’s instructions say enter Japanese size 10–30 in whole sizes. The current announcement lists order timing separately. No order was sent."
-      },
-      {
-        "productId": "sora-ono-deep-sea-blue-cloisonne-ring-45132877",
-        "url": "https://minne.com/items/45132877",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "Chrome on the maker-linked exact listing showed JPY 5,500, one left, one per customer and an enabled add-to-cart button. Order was not submitted."
-      },
-      {
-        "productId": "gungendo-iwami-tin-annular-eclipse-necklace-25584001",
-        "url": "https://www.gungendo.co.jp/c/clothing/25584001",
-        "auditStatus": 200,
-        "directStatus": 200,
-        "orderEvidence": "The retailer’s exact live page returned HTTP 200 and Chrome displayed the JPY 16,500 price, the sole 日食 selection and an enabled cart control. The detail panel links to the retailer’s in-store try-on service. Neither an online order nor an in-store request was sent."
-      }
-    ]
+      "reachable": 697,
+      "review_access_restricted": 44,
+      "review_temporary_server_error": 2,
+      "review_timeout": 4
+    }
   },
   "catalogHold": {
     "id": "yadome-akita-filigree-shizuku-earrings-pi-ys03",
@@ -1607,15 +1423,11 @@
     "researchData": "docs/research/remaining-travel-area-jewelry-2026-12-09.json",
     "originals": "docs/empty-area-v430-originals.json"
   },
-  "handoffVerification": {
-    "status": "passed",
-    "runId": 48242740231,
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48242740231",
-    "sourceCommit": "d423879533b39189b3beeaacdc13623a27202216",
-    "applicationCommit": "559327b62c996e175933cadda614235832b7fb42",
-    "checkedAt": "2026-12-09T06:19:46.324Z",
-    "files": 3118,
-    "allSha256Match": true,
-    "proof": "docs/empty-area-v430-git-handoff.json"
+  "ci": {
+    "workflowFilesChanged": 0,
+    "bootstrapPnpm": "11.25.0",
+    "effectivePnpm": "11.29.0",
+    "authentication": "existing authorization",
+    "workflowUpdates": "deferred"
   }
 }

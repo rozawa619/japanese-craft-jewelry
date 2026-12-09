@@ -34,3 +34,13 @@ Gitから取り出した別のフォルダに依存を固定インストール�
 ## 既存CIを使うリリース
 
 GitHubへ反映する変更からワークフローの差分を除いた。既存のActionsが導入するpnpm 11.25.0で、固定ロックファイルによるインストールと監査コマンドが動作することを、独立した作業フォルダで確認した。修正版pnpm 11.29.0でも同じ依存を監査した。CIのpnpm更新と、県別データに対応する外部リンク監査の自動起動条件は保留。
+
+## 公開後の確認
+
+2026-12-09 16:22 JSTにGitHub Pagesへ配信した。既存の認証を使い、ワークフローのファイル差分は0件。配信ログで、pnpm 11.25.0の導入後にプロジェクト指定の11.29.0で依存を導入していることを確認した。 [PR #28](https://github.com/rozawa619/japanese-craft-jewelry/pull/28) · [公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946)
+
+- PagesアーティファクトのZIPをGitHubが記録したSHA-256と照合し、展開した全3119ファイルを公開HTTPS応答と比較した。すべて一致。前版のWebP 1067ファイルも同一のハッシュを確認した。 [全ファイル照合](../../docs/prefecture-maintenance-v44-build-manifest.json)
+- ChromeとWebKitのスマホ相当環境で、首都圏→神奈川→箱根・鎌倉→商品詳細を日英8経路で確認した。カテゴリ・ページ番号を引き継ぐ言語切替、狭い画面での出典、県内地図の検査も公開URLで行った。 [公開ブラウザー検証](../../docs/prefecture-maintenance-v44-browser.json)
+- WebKitでは全47都道府県の日英94ページで地図を確認し、エリア選択542回を含む117項目に合格。ページ送りと言語切替はChrome・WebKitで各16項目に合格。狭い画面での出典操作とAxeを含む18項目も通過した。
+- 外部の購入先・店舗リンク747件のうち697件に到達。44件がアクセス制限、4件がタイムアウト、2件が一時エラーだった。 [外部リンク監査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737)
+- iPhone実機とSNS内ブラウザーは未検証。

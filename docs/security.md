@@ -18,7 +18,7 @@ Japanese Craft JewelryはAstroの静的サイトです。価格・紹介文・�
 
 Nodeの最低版と開発時のpnpmの固定版は`package.json`で管理します。Astro起動前とCIでNodeの最低版を検査し、CIはNode 24系列の最新版を取得します。依存はlockfileで固定し、npmの既知の脆弱性はローカルと公開ビルドの`pnpm audit --audit-level=low`で確認します。Astroとpnpm自体のアドバイザリは、各プロジェクトの公開情報も確認してください。[セットアップ](setup.md) · [公開結果](deployment-results.json)
 
-2026-12-09の点検でAstroを7.4.14、開発時のpnpmの固定版を11.29.0に更新しました。AstroのXSSとActions認可処理が修正され、開発時のpnpmにはインストール時の安全性と文字列IDの監査結果の修正が入っています。既存のActionsが導入するpnpmは11.25.0です。CIの更新と、県別データを対象にするリンク監査の起動条件の更新は保留しています。[Astroセキュリティ情報](https://github.com/withastro/astro/security/advisories) · [pnpm 11.29.0](https://github.com/pnpm/pnpm/releases/tag/v11.29.0) · [pnpm 11.28.13](https://github.com/pnpm/pnpm/releases/tag/v11.28.13)
+2026-12-09の点検でAstroを7.4.14、プロジェクトのpnpmの固定版を11.29.0に更新しました。AstroのXSSとActions認可処理が修正され、pnpmにはインストール時の安全性と文字列IDの監査結果の修正が入っています。既存のActionsは11.25.0を導入し、v0.44.0の実行ではプロジェクト指定の11.29.0へ切り替わりました。CIの初期導入版と、県別データを対象にするリンク監査の起動条件の更新は保留しています。[Astroセキュリティ情報](https://github.com/withastro/astro/security/advisories) · [pnpm 11.29.0](https://github.com/pnpm/pnpm/releases/tag/v11.29.0) · [pnpm 11.28.13](https://github.com/pnpm/pnpm/releases/tag/v11.28.13) · [公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946)
 
 GitHub Actionsは完全なコミットSHAで固定し、checkout先に認証情報を残さない設定です。PRは読み取り権限で実行し、PagesとOIDCの書き込み権限は公開ジョブに限ります。2026-12-09時点の`github-pages`環境は`main`のみを配信対象にしています。公開APIで確認した`main`のブランチ保護・ルールセットは未設定でした。[GitHub Actionsの安全な利用](https://docs.github.com/en/actions/reference/security/secure-use)
 

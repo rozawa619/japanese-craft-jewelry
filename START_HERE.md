@@ -8,7 +8,7 @@
 
 商品・工房・店舗・県内地図を都道府県ごとに編集できるようにしました。今回の保守を引き継ぐ場合は[仕様062](specs/062-prefecture-maintenance/spec.md)と[県別データの編集入口](src/data/README.md)を開いてください。
 
-公開版は **v0.43.0** です。旅行先の未掲載24エリアに各1点を追加し、全国533点を掲載しています。全271エリアのうち90エリアが未掲載です。 [公開記録](docs/deployment-results.json) · [調査台帳](docs/research/remaining-travel-area-jewelry-2026-12-09.md) · [検証](specs/061-remaining-travel-area-jewelry/validation.md)
+公開版は **v0.44.0** です。安全性とスマホの操作を改善し、47都道府県別の構成で編集できます。全国533点を掲載しています。 [公開記録](docs/deployment-results.json) · [公開検証](specs/062-prefecture-maintenance/validation.md)
 
 v0.36.1で日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [公開検証](specs/052-compact-product-pagination/validation.md)
 

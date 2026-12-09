@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-12-09T07:26:16.180Z",
+  "applicationCommit": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
+  "productionUrl": "https://rozawa619.github.io/japanese-craft-jewelry/",
+  "journeys": {
+    "checks": 8,
+    "results": [
+      {
+        "engine": "chrome",
+        "locale": "ja",
+        "area": "hakone",
+        "product": "hamamatsuya-catch-pierced"
+      },
+      {
+        "engine": "chrome",
+        "locale": "ja",
+        "area": "kamakura",
+        "product": "yogado-kamakura-bori-camellia-brooch"
+      },
+      {
+        "engine": "chrome",
+        "locale": "en",
+        "area": "hakone",
+        "product": "hamamatsuya-catch-pierced"
+      },
+      {
+        "engine": "chrome",
+        "locale": "en",
+        "area": "kamakura",
+        "product": "yogado-kamakura-bori-camellia-brooch"
+      },
+      {
+        "engine": "webkit",
+        "locale": "ja",
+        "area": "hakone",
+        "product": "hamamatsuya-catch-pierced"
+      },
+      {
+        "engine": "webkit",
+        "locale": "ja",
+        "area": "kamakura",
+        "product": "yogado-kamakura-bori-camellia-brooch"
+      },
+      {
+        "engine": "webkit",
+        "locale": "en",
+        "area": "hakone",
+        "product": "hamamatsuya-catch-pierced"
+      },
+      {
+        "engine": "webkit",
+        "locale": "en",
+        "area": "kamakura",
+        "product": "yogado-kamakura-bori-camellia-brooch"
+      }
+    ]
+  },
+  "pagination": [
+    {
+      "engine": "chrome",
+      "checks": 16,
+      "failures": 0
+    },
+    {
+      "engine": "webkit",
+      "checks": 16,
+      "failures": 0
+    }
+  ],
+  "prefectureMaps": {
+    "engine": "webkit",
+    "pages": 94,
+    "selections": 542,
+    "checks": 117,
+    "failures": 0
+  },
+  "focusedMobile": {
+    "checks": 18,
+    "stickyAndSourceCases": 16,
+    "axeScans": 2,
+    "axeViolations": 0,
+    "engines": [
+      "chrome",
+      "webkit"
+    ]
+  },
+  "actualIPhone": false,
+  "limitations": [
+    "Mobile interaction used Playwright with an iPhone 15 profile; physical iPhone Safari was not tested.",
+    "Axe checks covered the two Kanagawa language pages at 768 CSS pixels; they do not cover every accessibility requirement.",
+    "The browser suite used representative product and interaction routes."
+  ]
+}
