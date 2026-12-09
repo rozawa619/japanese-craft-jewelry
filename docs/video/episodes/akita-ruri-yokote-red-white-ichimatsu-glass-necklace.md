@@ -166,3 +166,41 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業（TikTok追記）
 
 Review/regenerate episode 2 from unchanged v54 source, retaining improved bare ears, smile and wide framing while restoring original bead-to-face ratio, exact checker layout, original cord without added side knots, and blouse neckline. Check fine design continuity and actual audio/lip sync. TikTok draft saved; publication unverified. Preserve current episode and other statuses.
+
+## Instagram用添付動画確認（2026-12-09 JST）
+
+2026-12-09 JST: Opened actual attachment authenticated_video_212fa0e66f608a6ddbf9fc0cc2914e59749d43d76215c70bb31f134b1bcf641d(1).mp4; ffprobe 10.000 s, 512×910, 30 fps, AAC audio duration 9.981667 s. Inspected frames at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.87 s and enlarged necklace/face crops at 0, 2, 5 and 9.87 s. Fetched exact original WebP from main (blob 04916a8bfa07d06be21f3eee52a1696dce22af86), matched episode by red-white checkerboard bead, black cord, tied-back hair, white blouse and beige background. Head, both eyes, mouth and full visible necklace fit in all samples; one bead, no obvious additional earrings, natural smile and no obvious added isolated dark spots in sampled face crops. Compared with source, bead is smaller relative to face, cord is thinner with new dark round fittings on either side of bead, checkerboard squares/geometry and red saturation differ, and blouse has a gathered neckline not in source. Overall appearance improved over previously rejected take with extra earrings, but strict product/source fidelity not met; retain revision_needed. Full frame-by-frame continuity unverified. Audio not auditioned: exact line, pronunciation, repetition, reverb, speech duration and lip sync unverified; actual generator/model/mode/prompt unknown. Caption uses v3 planned dialogue, not transcript, and three English tags under updated Instagram template. Latest catalog.json and editorial-images.json fetches returned 404; episode ledger, earlier catalog record and actual latest main original confirmed identification. Publication unverified.
+
+## Instagramリール紹介文
+
+2026-12-09 JST。下書き・公開未確認。セリフはv3の予定文で、実音声の書き起こしではない。
+
+```text
+Meet me in Yokote, Akita. ❤️
+
+Hey, do you think this looks good on me?
+
+A little touch of Japanese craftsmanship for our date today.
+
+This charming red-and-white checkerboard glass necklace by Atelier RURI KOBO brings a playful touch of color to a simple white outfit.
+
+Where shall we go together today?
+
+秋田・横手で待ち合わせ。
+
+「ねえ、これ、私に似合ってる？」
+
+今日のアクセサリーは、Atelier RURI KOBOの紅白市松模様のとんぼ玉・ネックレス。
+
+赤と白の可愛らしい模様と、ガラスならではの艶が魅力的。
+
+今日はあなたに会えるから、ちょっとだけおしゃれしてみたの。❤️
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #とんぼ玉 #Akita #JapaneseJewelry #GlassJewelry
+```
+
+## Instagram作成後の次の作業
+
+Retain revision_needed. Review or regenerate using exact original, preserving bead-to-face ratio, checker geometry, vivid red/white contrast, cord thickness and construction without added side fittings, original smooth neckline and bare ears. Keep good framing and smile. Verify actual audio and complete visual continuity before final acceptance. Instagram draft saved; no publication URL verified. Preserve current Akita episode 3.
