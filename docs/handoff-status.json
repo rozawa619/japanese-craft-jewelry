@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:24:24.384Z",
+  "updatedAt": "2026-12-09T07:28:11.709Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -75,6 +75,19 @@
       "files": 3118,
       "allSha256Match": true,
       "proof": "docs/empty-area-v430-git-handoff.json"
+    },
+    "basedOnDocumentationCommit": "7a1a2e93c8f7c322cc0ddd95f12b530827d0edce",
+    "validatedSourceCommit": "7a1a2e93c8f7c322cc0ddd95f12b530827d0edce",
+    "cleanRunnerVerification": {
+      "status": "passed",
+      "runId": 48252098303,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48252098303",
+      "sourceCommit": "7a1a2e93c8f7c322cc0ddd95f12b530827d0edce",
+      "applicationCommit": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
+      "checkedAt": "2026-12-09T07:28:11.709Z",
+      "files": 3119,
+      "allSha256Match": true,
+      "proof": "docs/prefecture-maintenance-v44-git-handoff.json"
     }
   },
   "production": {
@@ -1093,7 +1106,9 @@
     "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629913",
     "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
-    "prefectureAreaBrowser": "docs/prefecture-maintenance-v44-browser.json"
+    "prefectureAreaBrowser": "docs/prefecture-maintenance-v44-browser.json",
+    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48252098303",
+    "gitOnlyEvidence": "docs/prefecture-maintenance-v44-git-handoff.json"
   },
   "snapshotVersion": "0.44.0",
   "mapCoverage": {

@@ -44,3 +44,7 @@ GitHubへ反映する変更からワークフローの差分を除いた。既�
 - WebKitでは全47都道府県の日英94ページで地図を確認し、エリア選択542回を含む117項目に合格。ページ送りと言語切替はChrome・WebKitで各16項目に合格。狭い画面での出典操作とAxeを含む18項目も通過した。
 - 外部の購入先・店舗リンク747件のうち697件に到達。44件がアクセス制限、4件がタイムアウト、2件が一時エラーだった。 [外部リンク監査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737)
 - iPhone実機とSNS内ブラウザーは未検証。
+
+## GitHubでの引継ぎ検証
+
+GitHub Actionsで新規チェックアウトから再ビルドし、公開版の全3119ファイルとSHA-256が一致した。 [再ビルドActions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48252098303) · [検証記録](../../docs/prefecture-maintenance-v44-git-handoff.json)
