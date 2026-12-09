@@ -49,15 +49,15 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.41.0**、アプリSHA `f215194bc4acacacf1e08d54a8ca474643b4c3a6`。2026-12-09 14:01 JSTに配信。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.42.0**、アプリSHA `54dba23651588d8af1567b8573b988a11881dfd2`。2026-12-09 14:34 JSTに配信。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
-| 内容 | 公開486／登録495商品。全47都道府県が各10点以上です。店舗案内付き408商品 |
-| 画像 | AI画像970枚（着用484・商品単体486）。人物は架空の日本人成人女性 |
+| 内容 | 公開509／登録518商品。全47都道府県が各10点以上です。店舗案内付き427商品 |
+| 画像 | AI画像1016枚（着用507・商品単体509）。人物は架空の日本人成人女性 |
 | AI画像の確認案内 | v0.22.1で日英の商品詳細と着用AI画像付きのカードに表示。実物の色・模様・形・金具は販売元の商品情報へ案内する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 販売元の選択名と販売単位 | v0.22.2で10商品の日英購入導線に選択名・カタログ掲載名を表示。凛然 星華 琥珀の国内・海外価格に1組の販売単位を表示。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | 動画で紹介した商品 | v0.23.1の日英 `/sora/` で、公開14投稿に対応する京都4・神奈川7商品へ案内。神奈川7商品の購入案内を公式情報と再照合。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 全国掲載と旅先検索 | v0.24.0から47都道府県・88商品。注文受付を確認した19県の19商品を追加し、日英で地方・県・訪問エリアから商品に案内。v0.24.1でスマートフォンの初期画面に検索への通常リンクを追加し、選択後の商品プレビューのリンクの高さを44px以上に修正。 [仕様035](../specs/035-national-travel-discovery/spec.md) · [一次情報](research/national-listings-2026-11-24.md) |
-| 直近の産地別商品追加 | 大阪・泉南など未掲載11エリアに各1点。 [調査台帳](../docs/research/empty-area-jewelry-2026-12-09.md) · [公開検証](../specs/059-empty-area-jewelry/validation.md) |
+| 直近の産地別商品追加 | 旅行先の未掲載23エリアに各1点。 [調査台帳](../docs/research/tourism-priority-jewelry-2026-12-09.md) · [公開検証](../specs/060-tourism-area-jewelry/validation.md) |
 | 完了した023の変更 | 22人物を新生成・採用・公開、既存36人物と単体60を保持。新22枚は25〜30歳、かわいい系11/綺麗な系統11 |
 | 退役画像 | 48画像を配信対象から外した。京都の動画原本3枚を既存URLで参照できる |
 | 収益化 | AdSense off、実提携未申請、商品リンクは通常URL。広告resolverとPrivacyの土台は実装済み |

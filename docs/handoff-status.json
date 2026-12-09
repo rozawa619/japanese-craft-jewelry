@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T05:05:41.874Z",
+  "updatedAt": "2026-12-09T05:35:20.764Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,12 +12,12 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "059-empty-area-jewelry",
+    "specification": "060-tourism-area-jewelry",
     "status": "ready",
     "activeSiteImplementationTask": null,
     "nextAction": "Use coverage.remainingEmpty in the current area ledger. Recheck exact live ordering and evidence of the maker municipality or stockist. Prioritize one well-supported item per area and keep holds with inconsistent evidence.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/059-empty-area-jewelry/validation.md",
+    "verificationReport": "specs/060-tourism-area-jewelry/validation.md",
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -64,32 +64,19 @@
           "status": 404
         }
       ]
-    },
-    "basedOnDocumentationCommit": "59d7ac28dd6b2a213bc007d3678a4913c02d0668",
-    "validatedSourceCommit": "59d7ac28dd6b2a213bc007d3678a4913c02d0668",
-    "cleanRunnerVerification": {
-      "status": "passed",
-      "runId": 48233269877,
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48233269877",
-      "sourceCommit": "59d7ac28dd6b2a213bc007d3678a4913c02d0668",
-      "applicationCommit": "f215194bc4acacacf1e08d54a8ca474643b4c3a6",
-      "checkedAt": "2026-12-09T05:05:41.874Z",
-      "files": 2836,
-      "allSha256Match": true,
-      "proof": "docs/empty-area-v410-git-handoff.json"
     }
   },
   "production": {
-    "version": "0.41.0",
-    "applicationCommit": "f215194bc4acacacf1e08d54a8ca474643b4c3a6",
+    "version": "0.42.0",
+    "applicationCommit": "54dba23651588d8af1567b8573b988a11881dfd2",
     "actions": {
-      "id": 48232676075,
-      "headSha": "f215194bc4acacacf1e08d54a8ca474643b4c3a6",
+      "id": 48236823629,
+      "headSha": "54dba23651588d8af1567b8573b988a11881dfd2",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232676075",
-      "deploymentCompletedAt": "2026-12-09T05:01:58Z",
-      "observedAt": "2026-12-09T05:02:57.293Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48236823629",
+      "deploymentCompletedAt": "2026-12-09T05:34:07Z",
+      "observedAt": "2026-12-09T05:35:20.764Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -640,46 +627,92 @@
       "atelier-shun-maibara-hayakawa-animal-silver-ring-r191Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/atelier-shun-maibara-hayakawa-animal-silver-ring-r191/",
       "atelier-shun-maibara-hayakawa-animal-silver-ring-r191En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/atelier-shun-maibara-hayakawa-animal-silver-ring-r191/",
       "hizen-jewelry-ureshino-ruri-brilliant-cut-porcelain-necklace-iiJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/hizen-jewelry-ureshino-ruri-brilliant-cut-porcelain-necklace-ii/",
-      "hizen-jewelry-ureshino-ruri-brilliant-cut-porcelain-necklace-iiEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hizen-jewelry-ureshino-ruri-brilliant-cut-porcelain-necklace-ii/"
+      "hizen-jewelry-ureshino-ruri-brilliant-cut-porcelain-necklace-iiEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hizen-jewelry-ureshino-ruri-brilliant-cut-porcelain-necklace-ii/",
+      "hariya-kaga-raden-mother-of-pearl-bar-pendant-ta0223Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/hariya-kaga-raden-mother-of-pearl-bar-pendant-ta0223/",
+      "hariya-kaga-raden-mother-of-pearl-bar-pendant-ta0223En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hariya-kaga-raden-mother-of-pearl-bar-pendant-ta0223/",
+      "tubunone-kiso-kakera-pale-green-optical-glass-necklaceJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/tubunone-kiso-kakera-pale-green-optical-glass-necklace/",
+      "tubunone-kiso-kakera-pale-green-optical-glass-necklaceEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/tubunone-kiso-kakera-pale-green-optical-glass-necklace/",
+      "kochia-haruri-kawagoe-pink-tatting-lace-necklaceJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochia-haruri-kawagoe-pink-tatting-lace-necklace/",
+      "kochia-haruri-kawagoe-pink-tatting-lace-necklaceEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochia-haruri-kawagoe-pink-tatting-lace-necklace/",
+      "nijiiroya-nagano-blue-tsumami-tassel-scarf-broochJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/nijiiroya-nagano-blue-tsumami-tassel-scarf-brooch/",
+      "nijiiroya-nagano-blue-tsumami-tassel-scarf-broochEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/nijiiroya-nagano-blue-tsumami-tassel-scarf-brooch/",
+      "alsomitra-okutama-arabesque-logo-silver-ring-sJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/alsomitra-okutama-arabesque-logo-silver-ring-s/",
+      "alsomitra-okutama-arabesque-logo-silver-ring-sEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/alsomitra-okutama-arabesque-logo-silver-ring-s/",
+      "kens-session-machida-garnet-arabesque-necklace-kh-n-026garJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kens-session-machida-garnet-arabesque-necklace-kh-n-026gar/",
+      "kens-session-machida-garnet-arabesque-necklace-kh-n-026garEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kens-session-machida-garnet-arabesque-necklace-kh-n-026gar/",
+      "italu-ya-tachikawa-hanakarakusa-flower-braceletJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/italu-ya-tachikawa-hanakarakusa-flower-bracelet/",
+      "italu-ya-tachikawa-hanakarakusa-flower-braceletEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/italu-ya-tachikawa-hanakarakusa-flower-bracelet/",
+      "kirakira-glass-hakuba-kesaran-pasaran-short-necklaceJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kirakira-glass-hakuba-kesaran-pasaran-short-necklace/",
+      "kirakira-glass-hakuba-kesaran-pasaran-short-necklaceEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kirakira-glass-hakuba-kesaran-pasaran-short-necklace/",
+      "laforme-hara-eternal-fusion-arrowhead-pendantJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/laforme-hara-eternal-fusion-arrowhead-pendant/",
+      "laforme-hara-eternal-fusion-arrowhead-pendantEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/laforme-hara-eternal-fusion-arrowhead-pendant/",
+      "effect-abe-shari-openwork-wave-ringJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/effect-abe-shari-openwork-wave-ring/",
+      "effect-abe-shari-openwork-wave-ringEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/effect-abe-shari-openwork-wave-ring/",
+      "tetoccio-toyokawa-tsubutsubu-silver-necklaceJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/tetoccio-toyokawa-tsubutsubu-silver-necklace/",
+      "tetoccio-toyokawa-tsubutsubu-silver-necklaceEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/tetoccio-toyokawa-tsubutsubu-silver-necklace/",
+      "en-jewellery-nantan-chalcedony-peridot-open-ringJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/en-jewellery-nantan-chalcedony-peridot-open-ring/",
+      "en-jewellery-nantan-chalcedony-peridot-open-ringEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/en-jewellery-nantan-chalcedony-peridot-open-ring/",
+      "sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/",
+      "sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/",
+      "kaminoshigoto-gifu-crane-sakura-white-washi-clip-onsJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kaminoshigoto-gifu-crane-sakura-white-washi-clip-ons/",
+      "kaminoshigoto-gifu-crane-sakura-white-washi-clip-onsEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kaminoshigoto-gifu-crane-sakura-white-washi-clip-ons/",
+      "meme-kure-hiroshima-fragments-red-oyster-shell-clip-onsJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/meme-kure-hiroshima-fragments-red-oyster-shell-clip-ons/",
+      "meme-kure-hiroshima-fragments-red-oyster-shell-clip-onsEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/meme-kure-hiroshima-fragments-red-oyster-shell-clip-ons/",
+      "eiji-kumamoto-yokkaichi-ceramic-bead-necklace-240530-10Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/eiji-kumamoto-yokkaichi-ceramic-bead-necklace-240530-10/",
+      "eiji-kumamoto-yokkaichi-ceramic-bead-necklace-240530-10En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/eiji-kumamoto-yokkaichi-ceramic-bead-necklace-240530-10/",
+      "jinbo-kikof-otsu-biwa-pearl-solitaire-ringJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/jinbo-kikof-otsu-biwa-pearl-solitaire-ring/",
+      "jinbo-kikof-otsu-biwa-pearl-solitaire-ringEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/jinbo-kikof-otsu-biwa-pearl-solitaire-ring/",
+      "haina-tokashiki-green-turban-shell-necklace-no8Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/haina-tokashiki-green-turban-shell-necklace-no8/",
+      "haina-tokashiki-green-turban-shell-necklace-no8En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/haina-tokashiki-green-turban-shell-necklace-no8/",
+      "soejima-hizen-vidro-terasu-blue-round-necklace-nec002Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/soejima-hizen-vidro-terasu-blue-round-necklace-nec002/",
+      "soejima-hizen-vidro-terasu-blue-round-necklace-nec002En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/soejima-hizen-vidro-terasu-blue-round-necklace-nec002/",
+      "sou-to-wa-hita-hana-no-kaze-ruri-glass-pendantJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/sou-to-wa-hita-hana-no-kaze-ruri-glass-pendant/",
+      "sou-to-wa-hita-hana-no-kaze-ruri-glass-pendantEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/sou-to-wa-hita-hana-no-kaze-ruri-glass-pendant/",
+      "ao-karatsu-chosen-magari-ceramic-clip-onsJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/ao-karatsu-chosen-magari-ceramic-clip-ons/",
+      "ao-karatsu-chosen-magari-ceramic-clip-onsEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/ao-karatsu-chosen-magari-ceramic-clip-ons/",
+      "hard-na-heart-ibusuki-protect-you-silver-ringJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/hard-na-heart-ibusuki-protect-you-silver-ring/",
+      "hard-na-heart-ibusuki-protect-you-silver-ringEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hard-na-heart-ibusuki-protect-you-silver-ring/",
+      "kurate-mizuhiki-plum-knot-earringsJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kurate-mizuhiki-plum-knot-earrings/",
+      "kurate-mizuhiki-plum-knot-earringsEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kurate-mizuhiki-plum-knot-earrings/"
     },
     "report": "docs/deployment-results.json",
-    "verification": "specs/059-empty-area-jewelry/validation.md",
-    "outputManifest": "docs/empty-area-v410-build-manifest.json",
+    "verification": "specs/060-tourism-area-jewelry/validation.md",
+    "outputManifest": "docs/empty-area-v420-build-manifest.json",
     "outputManifestStatus": "all_generated_files_public_sha256_verified",
-    "previousFullOutputManifest": "docs/verified-area-locations-v402-build-manifest.json",
+    "previousFullOutputManifest": "docs/empty-area-v410-build-manifest.json",
     "buildArtifact": {
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16250394131/zip",
-      "bytes": 106683744,
-      "digest": "sha256:6ad7fa512a9db5b61678863455f000d97adb6e173dd6536748eba67e97f44af8",
-      "expiresAt": "2026-12-10T05:01:25Z",
-      "headSha": "f215194bc4acacacf1e08d54a8ca474643b4c3a6",
-      "id": 16250394131,
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16252586861/zip",
+      "bytes": 113209079,
+      "digest": "sha256:1b3f03e320674c0bd3f08056c5fd7e068afa286bca4ba06889e85213fa991d51",
+      "expiresAt": "2026-12-10T05:33:40Z",
+      "headSha": "54dba23651588d8af1567b8573b988a11881dfd2",
+      "id": 16252586861,
       "name": "github-pages"
     }
   },
   "snapshot": {
-    "publishedProducts": 486,
-    "catalogProducts": 495,
+    "publishedProducts": 509,
+    "catalogProducts": 518,
     "draftProducts": 9,
     "regions": 47,
-    "activeCrafts": 200,
-    "catalogCrafts": 203,
-    "sources": 2081,
-    "stores": 175,
-    "productsWithStores": 408,
-    "onlineEvidence": 476,
+    "activeCrafts": 223,
+    "catalogCrafts": 226,
+    "sources": 2182,
+    "stores": 194,
+    "productsWithStores": 427,
+    "onlineEvidence": 499,
     "retailCatalogEvidence": 9,
-    "publicImages": 970,
-    "stylingImages": 484,
-    "soloImages": 486,
-    "newProducts": 11,
+    "publicImages": 1016,
+    "stylingImages": 507,
+    "soloImages": 509,
+    "newProducts": 23,
     "newRegions": 0,
-    "newImageFiles": 22,
-    "existingImageBytesRetained": 951,
+    "newImageFiles": 46,
+    "existingImageBytesRetained": 973,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
-    "productsWithVerifiedListingSelections": 430,
+    "productsWithVerifiedListingSelections": 453,
     "productsInVideoShowcase": 11,
     "matchedPublicVideoPosts": 14,
     "videoShowcaseByPrefecture": {
@@ -691,7 +724,7 @@
       {
         "rank": 1,
         "prefectureId": "tokyo",
-        "count": 11
+        "count": 14
       },
       {
         "rank": 2,
@@ -706,12 +739,12 @@
       {
         "rank": 4,
         "prefectureId": "kyoto",
-        "count": 11
+        "count": 12
       },
       {
         "rank": 5,
         "prefectureId": "fukuoka",
-        "count": 10
+        "count": 11
       },
       {
         "rank": 6,
@@ -721,7 +754,7 @@
       {
         "rank": 7,
         "prefectureId": "nara",
-        "count": 10
+        "count": 11
       },
       {
         "rank": 8,
@@ -731,23 +764,27 @@
       {
         "rank": 9,
         "prefectureId": "hokkaido",
-        "count": 10
+        "count": 11
       },
       {
         "rank": 10,
         "prefectureId": "aichi",
-        "count": 11
+        "count": 12
       }
     ],
     "singleItemPrefectures": 0,
     "twoItemPrefectures": 0,
     "minimumProductsPerPrefecture": 10,
     "newProductTypes": {
-      "necklace": 6,
-      "ring": 5
+      "necklace": 11,
+      "brooch": 1,
+      "ring": 5,
+      "bracelet": 1,
+      "pierced-earrings": 2,
+      "clip-on-earrings": 3
     },
-    "newProductsWithStores": 7,
-    "tokyoPublishedProducts": 11,
+    "newProductsWithStores": 19,
+    "tokyoPublishedProducts": 14,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
     "archivedVideoOriginals": 3,
@@ -759,12 +796,23 @@
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
     "expandedPrefectures": [
-      "kanagawa",
+      "aichi",
+      "fukuoka",
+      "gifu",
+      "hiroshima",
+      "hokkaido",
+      "ishikawa",
+      "kagoshima",
+      "kyoto",
+      "mie",
       "nagano",
-      "osaka",
+      "nara",
+      "oita",
+      "okinawa",
       "saga",
+      "saitama",
       "shiga",
-      "tochigi"
+      "tokyo"
     ],
     "fourItemPrefectures": 0,
     "fiveItemPrefectures": 0,
@@ -773,43 +821,43 @@
     "remainingBelowSeven": {},
     "publishedProductsByPrefecture": {
       "kanagawa": 12,
-      "tokyo": 11,
-      "saga": 11,
-      "ishikawa": 10,
-      "kyoto": 11,
-      "aichi": 11,
+      "tokyo": 14,
+      "saga": 13,
+      "ishikawa": 11,
+      "kyoto": 12,
+      "aichi": 12,
       "chiba": 11,
       "osaka": 16,
-      "nara": 10,
-      "fukuoka": 10,
+      "nara": 11,
+      "fukuoka": 11,
       "yamanashi": 10,
-      "hokkaido": 10,
+      "hokkaido": 11,
       "toyama": 10,
-      "mie": 10,
+      "mie": 11,
       "akita": 10,
       "fukui": 10,
-      "gifu": 10,
-      "hiroshima": 10,
-      "kagoshima": 10,
+      "gifu": 11,
+      "hiroshima": 11,
+      "kagoshima": 11,
       "tokushima": 10,
       "tottori": 10,
-      "okinawa": 10,
+      "okinawa": 11,
       "kumamoto": 10,
       "shimane": 10,
       "aomori": 10,
       "iwate": 10,
       "yamagata": 10,
-      "oita": 10,
+      "oita": 11,
       "miyagi": 10,
       "fukushima": 10,
       "ibaraki": 10,
       "tochigi": 11,
       "gunma": 10,
-      "saitama": 10,
+      "saitama": 11,
       "niigata": 10,
-      "nagano": 11,
+      "nagano": 15,
       "shizuoka": 10,
-      "shiga": 11,
+      "shiga": 12,
       "hyogo": 10,
       "wakayama": 10,
       "okayama": 10,
@@ -827,7 +875,7 @@
     "prefecturesAtEight": 0,
     "prefecturesWithAtLeastNine": 47,
     "prefecturesAtNine": 0,
-    "newMapAreas": 11
+    "newMapAreas": 23
   },
   "currentImagePolicy": {
     "fictionalNationalitySetting": "Japanese",
@@ -880,9 +928,9 @@
   "assets": {
     "manifest": "docs/handoff-assets.json",
     "guide": "docs/handoff-assets.md",
-    "fetchCommand": "node scripts/fetch-handoff-asset.mjs originals-0.40.0-part-1",
+    "fetchCommand": "node scripts/fetch-handoff-asset.mjs originals-0.42.0",
     "historicalSourceSnapshot": "source-models-023",
-    "latestVerifiedOriginals": "docs/verified-national-v40-originals.json"
+    "latestVerifiedOriginals": "docs/empty-area-v420-originals.json"
   },
   "sourceOfTruth": {
     "sharedFacts": "src/data/catalog.json",
@@ -917,8 +965,8 @@
     "releaseMobileJourneys": "docs/verified-national-v40-mobile.json",
     "externalLinkRecheck": "docs/research/external-recheck-10-2026-12-08.json",
     "currentAreaLocationReview": "docs/research/prefecture-area-locations-2026-12-09.md",
-    "currentEmptyAreaResearch": "docs/research/empty-area-jewelry-2026-12-09.json",
-    "latestImageOriginals": "docs/empty-area-v410-originals.json"
+    "currentEmptyAreaResearch": "docs/research/tourism-priority-jewelry-2026-12-09.json",
+    "latestImageOriginals": "docs/empty-area-v420-originals.json"
   },
   "completedSpecifications": [
     "018-national-jewelry-expansion",
@@ -961,7 +1009,8 @@
     "056-nine-prefecture-expansion",
     "057-prefecture-area-results",
     "058-verified-area-locations",
-    "059-empty-area-jewelry"
+    "059-empty-area-jewelry",
+    "060-tourism-area-jewelry"
   ],
   "historicalOnlyScripts": [
     {
@@ -991,29 +1040,27 @@
     }
   ],
   "verification": {
-    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232676075",
-    "local": "specs/059-empty-area-jewelry/validation.md",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48236823629",
+    "local": "specs/060-tourism-area-jewelry/validation.md",
     "assets": "docs/assets.json",
-    "documentation": "specs/059-empty-area-jewelry/validation.md",
-    "summary": "specs/059-empty-area-jewelry/validation.md",
-    "publicResponses": "docs/empty-area-v410-build-manifest.json",
+    "documentation": "specs/060-tourism-area-jewelry/validation.md",
+    "summary": "specs/060-tourism-area-jewelry/validation.md",
+    "publicResponses": "docs/empty-area-v420-build-manifest.json",
     "externalUrlAudit": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
     "maintenance": "docs/research/maintenance-2026-12-04.md",
     "catalogExpansionMobile": "docs/verified-national-v40-mobile.json",
     "catalogOriginals": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.40.0-part-1.zip",
-    "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232180923",
-    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232180933",
+    "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48236223200",
+    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48236223189",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
-    "prefectureAreaBrowser": "docs/empty-area-v410-browser.json",
-    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48233269877",
-    "gitOnlyEvidence": "docs/empty-area-v410-git-handoff.json"
+    "prefectureAreaBrowser": "docs/empty-area-v420-browser.json"
   },
-  "snapshotVersion": "0.41.0",
+  "snapshotVersion": "0.42.0",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
     "areas": 271,
-    "empty": 137,
+    "empty": 114,
     "municipalities": 1741,
     "counts": [
       {
@@ -1026,36 +1073,36 @@
       {
         "id": "tokyo",
         "areas": 6,
-        "empty": 5,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 13,
         "unmapped": 1
       },
       {
         "id": "saga",
         "areas": 5,
-        "empty": 3,
-        "mapped": 11,
+        "empty": 1,
+        "mapped": 13,
         "unmapped": 0
       },
       {
         "id": "ishikawa",
         "areas": 4,
-        "empty": 1,
-        "mapped": 8,
+        "empty": 0,
+        "mapped": 9,
         "unmapped": 2
       },
       {
         "id": "kyoto",
         "areas": 5,
-        "empty": 3,
-        "mapped": 11,
+        "empty": 2,
+        "mapped": 12,
         "unmapped": 0
       },
       {
         "id": "aichi",
         "areas": 6,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 11,
         "unmapped": 1
       },
       {
@@ -1075,15 +1122,15 @@
       {
         "id": "nara",
         "areas": 6,
-        "empty": 4,
-        "mapped": 10,
+        "empty": 3,
+        "mapped": 11,
         "unmapped": 0
       },
       {
         "id": "fukuoka",
         "areas": 4,
-        "empty": 1,
-        "mapped": 10,
+        "empty": 0,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1096,8 +1143,8 @@
       {
         "id": "hokkaido",
         "areas": 6,
-        "empty": 2,
-        "mapped": 10,
+        "empty": 1,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1110,8 +1157,8 @@
       {
         "id": "mie",
         "areas": 5,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1131,22 +1178,22 @@
       {
         "id": "gifu",
         "areas": 5,
-        "empty": 2,
-        "mapped": 9,
+        "empty": 1,
+        "mapped": 10,
         "unmapped": 1
       },
       {
         "id": "hiroshima",
         "areas": 7,
-        "empty": 4,
-        "mapped": 9,
+        "empty": 3,
+        "mapped": 10,
         "unmapped": 1
       },
       {
         "id": "kagoshima",
         "areas": 7,
-        "empty": 2,
-        "mapped": 10,
+        "empty": 1,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1166,8 +1213,8 @@
       {
         "id": "okinawa",
         "areas": 7,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1208,8 +1255,8 @@
       {
         "id": "oita",
         "areas": 6,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1250,8 +1297,8 @@
       {
         "id": "saitama",
         "areas": 10,
-        "empty": 7,
-        "mapped": 7,
+        "empty": 6,
+        "mapped": 8,
         "unmapped": 3
       },
       {
@@ -1264,8 +1311,8 @@
       {
         "id": "nagano",
         "areas": 10,
-        "empty": 6,
-        "mapped": 15,
+        "empty": 2,
+        "mapped": 19,
         "unmapped": 0
       },
       {
@@ -1278,8 +1325,8 @@
       {
         "id": "shiga",
         "areas": 7,
-        "empty": 3,
-        "mapped": 11,
+        "empty": 2,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1372,18 +1419,18 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-09T05:02:57.293Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232676075",
-    "applicationCommit": "f215194bc4acacacf1e08d54a8ca474643b4c3a6",
-    "artifactId": 16250394131,
-    "outputManifest": "docs/empty-area-v410-build-manifest.json",
-    "generatedFiles": 2836,
-    "liveResponsesMatched": 2836,
-    "canonicalUrls": 1832,
+    "recordedAt": "2026-12-09T05:35:20.764Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48236823629",
+    "applicationCommit": "54dba23651588d8af1567b8573b988a11881dfd2",
+    "artifactId": 16252586861,
+    "outputManifest": "docs/empty-area-v420-build-manifest.json",
+    "generatedFiles": 2974,
+    "liveResponsesMatched": 2974,
+    "canonicalUrls": 1924,
     "prefecturePagesChecked": 94,
     "areaSelectionsChecked": 542,
-    "productJourneys": 22,
-    "browserReport": "docs/empty-area-v410-browser.json"
+    "productJourneys": 46,
+    "browserReport": "docs/empty-area-v420-browser.json"
   },
   "areaLocationReview": {
     "reviewedAt": "2026-12-09",
@@ -1405,29 +1452,43 @@
   },
   "emptyAreaExpansion": {
     "checkedAt": "2026-12-09",
-    "addedProducts": 11,
-    "filledPreviouslyEmptyAreas": 11,
+    "addedProducts": 23,
+    "filledPreviouslyEmptyAreas": 23,
     "expandedPrefectures": [
-      "kanagawa",
+      "aichi",
+      "fukuoka",
+      "gifu",
+      "hiroshima",
+      "hokkaido",
+      "ishikawa",
+      "kagoshima",
+      "kyoto",
+      "mie",
       "nagano",
-      "osaka",
+      "nara",
+      "oita",
+      "okinawa",
       "saga",
+      "saitama",
       "shiga",
-      "tochigi"
+      "tokyo"
     ],
-    "priorEmptyAreas": 148,
-    "remainingEmptyAreas": 137,
+    "priorEmptyAreas": 137,
+    "remainingEmptyAreas": 114,
     "prefecturePageTotals": {
       "regions": 271,
-      "empty": 137,
-      "total": 495,
-      "mapped": 475,
+      "empty": 114,
+      "total": 518,
+      "mapped": 498,
       "unmapped": 20,
-      "areaOccurrences": 487
+      "areaOccurrences": 511
     },
-    "withPublicWorkshopOrRetailer": 7,
-    "decisionLog": "docs/research/empty-area-jewelry-2026-12-09.md",
-    "researchData": "docs/research/empty-area-jewelry-2026-12-09.json",
-    "originals": "docs/empty-area-v410-originals.json"
+    "individuallyResearchedAreas": 45,
+    "heldAreas": 22,
+    "pendingAreas": 92,
+    "withPublicWorkshopOrRetailer": 19,
+    "decisionLog": "docs/research/tourism-priority-jewelry-2026-12-09.md",
+    "researchData": "docs/research/tourism-priority-jewelry-2026-12-09.json",
+    "originals": "docs/empty-area-v420-originals.json"
   }
 }
