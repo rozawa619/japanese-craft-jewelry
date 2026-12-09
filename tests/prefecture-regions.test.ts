@@ -3,6 +3,7 @@ import {test} from 'node:test';
 import {fileURLToPath} from 'node:url';
 import {readMarkdownRecord} from '../scripts/validate.ts';
 import areaExpansion from '../docs/research/empty-area-jewelry-2026-12-09.json' with {type:'json'};
+import tourismExpansion from '../docs/research/tourism-priority-jewelry-2026-12-09.json' with {type:'json'};
 import locations from '../src/data/prefecture-map-locations.json' with {type:'json'};
 import {catalog,productsFor} from '../src/lib/catalog.ts';
 import {prefectureMapCredit,prefectureMapFor,prefectureRegionMaps,prefectureRegions} from '../src/lib/prefecture-regions.ts';
@@ -97,7 +98,7 @@ test('Osaka preserves its original city, Senboku and unassigned results while ad
 });
 
 test('each new verified SKU appears by itself in its formerly empty area in both languages',()=>{
- for(const {id,prefectureId,area} of areaExpansion.products){
+ for(const {id,prefectureId,area} of [...areaExpansion.products,...tourismExpansion.products]){
   for(const locale of ['ja','en'] as const){
    const map=prefectureMapFor(prefectureId,placeSelection(prefectureId,locale));
    const region=map?.regions.find(item=>item.id===area);
