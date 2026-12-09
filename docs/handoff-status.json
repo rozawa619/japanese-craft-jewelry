@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T05:02:57.293Z",
+  "updatedAt": "2026-12-09T05:05:41.874Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -64,6 +64,19 @@
           "status": 404
         }
       ]
+    },
+    "basedOnDocumentationCommit": "59d7ac28dd6b2a213bc007d3678a4913c02d0668",
+    "validatedSourceCommit": "59d7ac28dd6b2a213bc007d3678a4913c02d0668",
+    "cleanRunnerVerification": {
+      "status": "passed",
+      "runId": 48233269877,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48233269877",
+      "sourceCommit": "59d7ac28dd6b2a213bc007d3678a4913c02d0668",
+      "applicationCommit": "f215194bc4acacacf1e08d54a8ca474643b4c3a6",
+      "checkedAt": "2026-12-09T05:05:41.874Z",
+      "files": 2836,
+      "allSha256Match": true,
+      "proof": "docs/empty-area-v410-git-handoff.json"
     }
   },
   "production": {
@@ -632,7 +645,7 @@
     "report": "docs/deployment-results.json",
     "verification": "specs/059-empty-area-jewelry/validation.md",
     "outputManifest": "docs/empty-area-v410-build-manifest.json",
-    "outputManifestStatus": "canonical_html_active_images_metadata_verified",
+    "outputManifestStatus": "all_generated_files_public_sha256_verified",
     "previousFullOutputManifest": "docs/verified-area-locations-v402-build-manifest.json",
     "buildArtifact": {
       "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16250394131/zip",
@@ -991,7 +1004,9 @@
     "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232180923",
     "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48232180933",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
-    "prefectureAreaBrowser": "docs/empty-area-v410-browser.json"
+    "prefectureAreaBrowser": "docs/empty-area-v410-browser.json",
+    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48233269877",
+    "gitOnlyEvidence": "docs/empty-area-v410-git-handoff.json"
   },
   "snapshotVersion": "0.41.0",
   "mapCoverage": {

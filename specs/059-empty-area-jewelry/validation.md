@@ -13,3 +13,4 @@
 - 全47都道府県の日英94ページ、計542回のエリア選択を開発環境のChromeと公開環境のWebKitで確認。追加11エリアの日英22導線はスマートフォン幅で地図のマーカーまたはエリア一覧から商品詳細まで操作し、該当する1点だけを表示。公式CTA、価格、画像2枚、出典開閉と店舗案内を照合した。 [ブラウザー検証](../../docs/empty-area-v410-browser.json)
 - Pagesの配信アーティファクトの全2836ファイルを公開HTTPS応答とSHA-256で照合し、全件一致。以前のWebP951枚はハッシュが同一。 [全ファイルの照合結果](../../docs/empty-area-v410-build-manifest.json)
 - 全国の公開商品は486点。県内地図の未掲載エリアは148から137。iPhone実機とSNS内ブラウザーは未検証。
+- GitHub Actionsの新規チェックアウトから再ビルドし、2836ファイルのSHA-256が公開版と一致。 [Git引継ぎ検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48233269877) · [照合記録](../../docs/empty-area-v410-git-handoff.json)
