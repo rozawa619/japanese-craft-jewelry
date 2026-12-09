@@ -106,3 +106,39 @@ Output one 10-second clip only. No extension, concatenation, repeated segment, s
 ## 更新後の次の作業
 
 Regenerate from the exact original using Flow v2 first if credits permit (Frames only when real 9:16 preview fits all required features with margins; otherwise Ingredients) or Gemini v2 fresh chat. Preserve tiny source pendant scale (~one quarter of interpupillary distance in reference view), catalog size 1.1 × 0.9 cm as context only; do not enlarge jewelry for visibility. Keep original chain, lavender wide shallow boat neckline, face, lighting and source colors. Same dialogue. Inspect sampled frames at 0, 0.5, 1 s, speech, later and end; compare jewelry-to-face ratios and exact design. Reject drift; audio and publication unverified. Preserve other statuses.
+
+## Instagramリール紹介文
+
+2026-12-10 JST。下書き・公開未確認。要修正動画のため公開推奨ではない。セリフは制作指示に基づく演出で実音声の書き起こしではない。
+
+```text
+Meet me in Akita, Japan. 💜
+
+Let's share lots of smiles today.
+
+A little sparkle for our special day together.
+
+Today's accessory is a silver filigree necklace by Yadome, inspired by three grains of Akita rice. Its intricate silver-wire design celebrates the delicate beauty of traditional Japanese craftsmanship.
+
+What makes you smile the most?
+
+秋田で待ち合わせ。
+
+「今日は、いっぱい笑おうね。」
+
+今日のアクセサリーは、矢留彫金工房の秋田銀線細工「あきた米3粒」。
+
+秋田のお米をモチーフにした、繊細で美しい銀線のデザインが魅力的。
+
+淡いラベンダー色の服に、優しい銀色の輝きを添えて。
+
+あなたと一緒なら、何気ない一日も特別になりそう。💜
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田銀線細工 #Akita #JapaneseJewelry #SilverFiligree
+```
+
+## Instagram用添付動画確認（2026-12-10 JST）
+
+2026-12-10 JST: Inspected actual uploaded authenticated_video_eb8d03b733758cbf0bf84f112974331793b4864fac6fd2a3996d74c570fdb4dd(2).mp4 using ffprobe and OpenCV samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.85 s. 300 frames at 30 fps, 512x910, 10 s, AAC audio stream duration 9.981667 s. Fetched and viewed exact main source WebP blob 426dc47d25604b6cf653c683ab260e8b639d0614. Single silver three-rice-grain-like pendant and lavender blouse with tied-back hair match episode 3. Full head, both eyes, mouth, visible chain and full pendant fit with margins in sampled frames; natural smile, stable hair/outfit within the samples, no obvious additional jewelry or new isolated dark spots at sample resolution. Pendant remains clearly oversized relative to source face and the three motifs appear differently arranged; fine filigree fidelity cannot be certified. Source shallow boat neckline differs from generated V-neck with central fold; bangs, background and lighting also differ. This is consistent with prior rejected take and prior approximate 2.2x relative scale estimate; current file byte identity and independent numeric ratio not established. Retain revision_needed. Mouth movement visible at 2 and 3.5 s; audio not auditioned, exact words, pronunciation, echo, repetition, completion time and lip sync unverified. Tool/model/mode and prompt used unknown; full frame-by-frame continuity and publication unverified. Caption is a creative draft inspired by intended product and planned dialogue, not a transcription or proof of exact product reproduction; posting not recommended until design fidelity passes. Latest catalog.json and editorial-images.json fetches returned 404; latest main episode, ledger and exact source image checked. Latest Instagram template requires three English tags.
