@@ -14,3 +14,8 @@
 - 大阪市、泉北、泉南を含むエリア結果で商品の着用画像が表示された。大阪市と泉南は日英・320px/390pxで地図を実際にタップし、正しい着用画像だけが読み込まれる8通りを再確認した。別途1440pxのデスクトップ表示も検証した。
 - Pagesの配信アーティファクトの全2974ファイルを公開HTTPS応答とSHA-256で照合し、全件一致。以前のWebP973枚はハッシュが同一。 [全ファイルの照合結果](../../docs/empty-area-v420-build-manifest.json)
 - 全国の公開商品は509点。県内地図の未掲載エリアは137から114。残りのうち22エリアは候補を保留し、92エリアは商品単位の調査が未着手。iPhone実機とSNS内ブラウザーは未検証。
+
+## 引継ぎ検証
+
+- GitHub Actionsの新規チェックアウトから再ビルドし、2974ファイルのSHA-256が公開版と一致。 [Git引継ぎ検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48237418900) · [照合記録](../../docs/empty-area-v420-git-handoff.json)
+- GitHub Releaseから原本ZIPを取得し、アーカイブと収録PNG全46枚のSHA-256が台帳と一致。 [画像原本の台帳](../../docs/empty-area-v420-originals.json)
