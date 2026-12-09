@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "akita-yadome-akita-three-rice-grain-silver-filigree-necklace",
-  "nextAction": "Avoid repeating the unsuccessful scale-lock prompt. Try Flow Frames if actual preview fits original face and entire necklace with margins, otherwise Ingredients, or shorter source-animation instructions with minimal facial/lip motion and unchanged jewelry/clothing. If repeated failure, consider user-approved original-preserving compositing. Audio, model/mode and publication unverified.",
+  "currentEpisodeId": "akita-grain-akita-cobalt-blue-plate-glass-stud-earrings",
+  "nextAction": "Generate Akita episode 4 from unchanged source with Flow v1 first when credits allow, Ingredients unless actual Frames preview fits full head, eyes, mouth and visible stud with margins; or Gemini fresh standalone v1. Compare opening 0, 0.5, 1 s, speech, later and final samples: unchanged single visible cobalt-blue disc, size relative to earlobe/face, hue, rim transparency, shape, highlight and placement; far ear stays hidden, no extra jewelry; original face, shirt, hair, skin and light. Check actual dialogue once within five seconds, no repetition/reverb, lip sync and duration; mark audio unverified until auditioned. Reject clear drift. Preserve earlier revision statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1375,6 +1375,26 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "akita-grain-akita-cobalt-blue-plate-glass-stud-earrings",
+      "place": "Akita City, Akita, Japan",
+      "productIds": [
+        "grain-akita-cobalt-blue-plate-glass-stud-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Prepared Akita episode 4 Glass Jewelry grain cobalt blue Plate studs with exact source, simpler source-animation prompts, original size/color and attractive natural Japanese dialogue.",
+      "femaleImageAssetId": "ai-styling-jp-grain-akita-cobalt-blue-plate-glass-stud-earrings-v54",
+      "femaleImagePath": "public/images/styling-jp-grain-akita-cobalt-blue-plate-glass-stud-earrings-v54.webp",
+      "femaleImageDimensions": "1122x1402",
+      "episodePath": "docs/video/episodes/akita-grain-akita-cobalt-blue-plate-glass-stud-earrings.md",
+      "startFrameStatus": "Central 9:16 estimate tight on screen-right face/hair; right-shifted estimate includes eyes, mouth and visible stud but clips outer hair. Ingredients wider portrait unless actual Frames preview fits with margins.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-10 JST: Read latest main handoff, ledger, spec v1.17, template v2.8, SNS registry, Instagram template, Kyoto plan, AGENTS, START_HERE, deployment record and src/data/README.md. Former src/data/catalog.json and editorial-images.json paths return 404 because v0.44.0 moved authoritative product and editorial image data into src/data/prefectures/<id>/products/<productId>.json. Recovered current Akita candidate records via new paths; checked shared catalog-order and handoff-status (held Shizuku item excluded). Selected published Glass Jewelry grain cobalt-blue Plate studs from seven previously unused published Akita candidates, favoring a simple visible colored disc and variation from previous two necklaces; no affiliate program applied per record. Exact original WebP 02bb30e59cb863a5dfd069a48080b55a64925ba6, 1122x1402. Central 789x1402 vertical estimate x=166–955 risks clipping screen-right face edge and hair; shifted x=240–1029 fits both eyes, mouth and visible stud (approx x=384–442, y=633–691) but still crops outer hair at sides. Recommend Ingredients with wider portrait; Frames only if actual preview shows entire head, both eyes, mouth and stud with margins. Source unchanged. Product sold as pair, source shows one stud on near ear with far ear hidden by hair; preserve visibility, not claim product is a single-ear item. Actual plate diameter about 20 mm per current product record; use source relative scale without forcing physical dimensions in generation. Exact product ID, asset ID and path absent from current ledger, SNS registry, Kyoto plan and ten recent episode files. Proposed line not found in ten recent records. Flow-first recommendation and shorter source-animation instructions based on prior episodes, not guarantee. Full cross-region visual identity comparison and full historic episode text search, actual live page/bytes, official product-to-AI-image fidelity, actual Flow preview, video generation, audio, fan response and SNS publication not independently verified. Previous episode 3 remains revision_needed.",
+      "nextAction": "Generate Akita episode 4 from unchanged source with Flow v1 first when credits allow, Ingredients unless actual Frames preview fits full head, eyes, mouth and visible stud with margins; or Gemini fresh standalone v1. Compare opening 0, 0.5, 1 s, speech, later and final samples: unchanged single visible cobalt-blue disc, size relative to earlobe/face, hue, rim transparency, shape, highlight and placement; far ear stays hidden, no extra jewelry; original face, shirt, hair, skin and light. Check actual dialogue once within five seconds, no repetition/reverb, lip sync and duration; mark audio unverified until auditioned. Reject clear drift. Preserve earlier revision statuses.",
+      "statusReason": "Both prompts prepared; actual generation, captions, audio and publication unverified."
     }
   ],
   "observedLinks": [
@@ -2041,6 +2061,10 @@
     {
       "date": "2026-12-10",
       "summary": "User clarified latest Akita episode 3 video was a new generation that failed to improve, not an accidental duplicate upload. Corrected interpretation and recorded alternate generation approach; revision_needed retained."
+    },
+    {
+      "date": "2026-12-10",
+      "summary": "Prepared Akita episode 4 Glass Jewelry grain cobalt-blue plate stud earrings using new prefecture product source after v0.44.0 data migration, exact image, duplicate checks and dual source-animation v1 prompts. Prior episode 3 revision and other statuses retained."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -2080,5 +2104,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "akita-ruri-yokote-red-white-ichimatsu-glass-necklace"
+  "previousWorkCurrentEpisodeId": "akita-yadome-akita-three-rice-grain-silver-filigree-necklace"
 }
