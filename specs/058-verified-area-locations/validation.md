@@ -24,3 +24,4 @@ pnpm check:prefecture-maps
 - 県ページ単位の地図掲載は455件から464件に増え、エリア未設定は21件から20件。空のエリアは149から148。全国の公開商品は475点。 [調査台帳](../../docs/research/prefecture-area-locations-2026-12-09.md)
 - 公開ビルドの2770ファイルを配信ファイルとSHA-256で照合し、全件一致。前版からWebP全951枚が同一。 [全ファイル照合](../../docs/verified-area-locations-v402-build-manifest.json)
 - スマートフォン表示はPlaywrightで確認。iPhone実機のSafariは未検証。
+- GitHub Actionsの新規チェックアウトから再ビルドし、2770ファイルのSHA-256が公開版と一致。 [Git引継ぎ検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48227464847) · [照合記録](../../docs/verified-area-locations-v402-git-handoff.json)
