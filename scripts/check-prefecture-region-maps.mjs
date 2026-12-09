@@ -5,6 +5,9 @@ import {chromium,devices,webkit} from '@playwright/test';
 
 const readJson=async file=>JSON.parse(await readFile(file,'utf8'));
 const regions={...await readJson('src/data/prefecture-regions-east.json'),...await readJson('src/data/prefecture-regions-west.json')};
+const catalog=(await readJson('src/data/catalog.json')).products.filter(product=>product.publishStatus==='published');
+const locations=await readJson('src/data/prefecture-map-locations.json');
+const storesByProduct=new Map((await readJson('src/data/visits.json')).products.map(visit=>[visit.productId,visit.storeIds]));
 const origin=new URL(process.env.CHECK_BASE_URL||'http://127.0.0.1:4328').origin;
 const prefix='/'+(process.env.PUBLIC_BASE_PATH??'/japanese-craft-jewelry/').split('/').filter(Boolean).join('/')+'/';
 const base=origin+(prefix==='//'?'/':prefix);
@@ -82,33 +85,117 @@ async function verifyPage(page,locale,prefecture){
   assert.deepEqual(alternatives,listed.map(item=>item.href));
   assert.equal(await result(page,link.id).locator('a[href="#prefecture-jewelry"]').count(),1);
  }
- const countById=await map.locator('[data-prefecture-region-result]').evaluateAll(rows=>Object.fromEntries(rows.map(node=>[
-  node.getAttribute('data-prefecture-region-result'),node.querySelectorAll('[data-prefecture-region-product]').length,
+ const piecesByArea=await map.locator('[data-prefecture-region-result]').evaluateAll(rows=>Object.fromEntries(rows.map(node=>[
+  node.getAttribute('data-prefecture-region-result'),Array.from(node.querySelectorAll('[data-prefecture-region-product]'),link=>link.dataset.prefectureRegionProduct),
  ])));
- for(const link of links)assert.equal(link.count,countById[link.id],prefecture+' / '+link.id);
+ const [locals,retailers]=await Promise.all(['regional','retailer'].map(id=>page.locator('#'+id+'-jewelry-grid [data-product-id]').evaluateAll(cards=>cards.map(card=>card.dataset.productId))));
+ const localIds=new Set(locals);
+ const all=[...locals,...retailers];
+ assert.deepEqual([...locals].sort(),catalog.filter(product=>product.prefectureIds.includes(prefecture)).map(product=>product.id).sort(),prefecture+' local product grid');
+ assert.equal(new Set(all).size,all.length,prefecture+' duplicate prefecture listing');
+ const productById=new Map(catalog.filter(product=>all.includes(product.id)).map(product=>[product.id,product]));
+ const mapped=new Set();
+ for(const [index,link] of links.entries()){
+  const codes=regions[prefecture].regions[index].municipalityCodes;
+  const expectedPieces=all.filter(id=>{
+   const maker=localIds.has(id)&&codes.includes(locations.makers[productById.get(id).makerId]);
+   const shop=(storesByProduct.get(id)||[]).some(store=>codes.includes(locations.stores[store]));
+   return maker||shop;
+  });
+  const actual=piecesByArea[link.id];
+  assert.deepEqual(actual,expectedPieces,prefecture+' / '+link.id);
+  assert.equal(link.count,actual.length,prefecture+' / '+link.id);
+  for(const id of actual)mapped.add(id);
+ }
+ for(const [field,expectedCount] of Object.entries({total:all.length,mapped:mapped.size,unmapped:all.length-mapped.size})){
+  const counter=overview.locator('[data-prefecture-'+field+']');
+  assert.equal(Number(await counter.getAttribute('data-prefecture-'+field)),expectedCount);
+  assert.match(await counter.innerText(),new RegExp('^'+expectedCount+(locale==='ja'?'点$':' pieces?$')));
+ }
+ assert.equal(await page.locator('[data-prefecture-wide-results]').isVisible(),true);
+ assert.equal(await page.locator('[data-prefecture-region-result]:visible').count(),0);
+ assert.equal(await verifyFrames(page),all.length);
  assert.equal(await map.locator('iframe').count(),0);
  const viewport=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
  assert.ok(viewport.scroll<=viewport.width+1,prefecture+' overflow '+JSON.stringify(viewport));
- return {regions:expected.length,empty:links.filter(link=>!link.count).length,minimumLinkHeight:Math.min(...links.map(link=>link.height))};
+ return {regions:expected.length,empty:links.filter(link=>!link.count).length,total:all.length,mapped:mapped.size,unmapped:all.length-mapped.size,minimumLinkHeight:Math.min(...links.map(link=>link.height))};
 }
 
-async function expectRegion(page,id){
+async function verifyFrames(page){
+ const frames=await page.locator('[data-prefecture-wide-results] [data-product-card]').evaluateAll(cards=>cards.map(card=>{
+  const img=card.querySelector('[data-uniform-frame] img');
+  if(!img)return {id:card.dataset.productId};
+  const {width,height}=img.getBoundingClientRect();
+  const {aspectRatio,objectFit}=getComputedStyle(img);
+  return {id:card.dataset.productId,width,height,aspectRatio,objectFit};
+ }));
+ assert.ok(frames.length>0);
+ assert.ok(frames.some(frame=>frame.width>0));
+ for(const frame of frames){
+  assert.equal(frame.aspectRatio,'3 / 2',frame.id);
+  assert.equal(frame.objectFit,'contain',frame.id);
+  if(frame.width)assert.ok(Math.abs(frame.width/1.5-frame.height)<=1,JSON.stringify(frame));
+ }
+ return frames.length;
+}
+
+async function expectRegion(page,id,{checkScroll=true}={}){
  await page.waitForURL(url=>url.hash==='#region-'+id);
  const panel=result(page,id);
  await panel.waitFor({state:'visible'});
  assert.equal(await page.locator('[data-prefecture-region-result]:visible').count(),1);
- const pos=await panel.evaluate(node=>node.getBoundingClientRect().top);
- assert.ok(pos>=-2&&pos<innerPanelThreshold,'Region should scroll into view: '+pos);
+ assert.equal(await page.locator('[data-prefecture-wide-results]').isVisible(),false);
+ assert.equal(await page.locator('[data-prefecture-wide-results] [data-product-id]:visible').count(),0);
+ assert.equal(await panel.locator('[data-prefecture-region-product]:visible').count(),Number(await directory(page,id).getAttribute('data-piece-count')));
+ if(checkScroll){
+  const pos=await panel.evaluate(node=>node.getBoundingClientRect().top);
+  assert.ok(pos>=-2&&pos<innerPanelThreshold,'Region should scroll into view: '+pos);
+ }
 }
 
 const innerPanelThreshold=550;
 const touchOrClick=(locator,touch)=>touch?locator.tap():locator.click();
 
+async function verifyEveryArea(page){
+ const states=await page.locator('[data-prefecture-region-link]').evaluateAll(async links=>{
+  const rows=[];
+  for(const link of links){
+   link.click();
+   await new Promise(resolve=>requestAnimationFrame(resolve));
+   const panels=Array.from(document.querySelectorAll('[data-prefecture-region-result]')).filter(panel=>panel.getClientRects().length);
+   const products=panels.flatMap(panel=>Array.from(panel.querySelectorAll('[data-prefecture-region-product]')));
+   const thumbnails=products.map(product=>product.querySelector('[data-type-choice-image]').getBoundingClientRect());
+   rows.push({
+    expected:link.dataset.prefectureRegionLink,expectedCount:Number(link.dataset.pieceCount),
+    actual:panels.map(panel=>panel.dataset.prefectureRegionResult),
+    count:products.filter(product=>product.getClientRects().length).length,
+    thumbnails:thumbnails.every(({width,height})=>width>=44&&Math.abs(width-height)<=1),
+    fullVisible:Boolean(document.querySelector('[data-prefecture-wide-results]').getClientRects().length),
+   });
+  }
+  return rows;
+ });
+ for(const state of states){
+  assert.deepEqual(state.actual,[state.expected]);
+  assert.equal(state.count,state.expectedCount,state.expected);
+  assert.equal(state.thumbnails,true,state.expected+' thumbnail size');
+  assert.equal(state.fullVisible,false,state.expected);
+ }
+ await page.locator('[data-prefecture-region-result]:visible a[href="#prefecture-jewelry"]').click();
+ await page.waitForURL(url=>url.hash==='#prefecture-jewelry');
+ assert.equal(await page.locator('[data-prefecture-wide-results]').isVisible(),true);
+ assert.equal(await page.locator('[data-prefecture-region-result]:visible').count(),0);
+ return states.length;
+}
+
 try{
  if(process.env.CHECK_PREFECTURE_MAP_SAMPLES_ONLY!=='1'){
   for(const locale of ['ja','en']){
    await withPage(390,async page=>{
-    for(const prefecture of Object.keys(regions))await check(locale+' directory and geometry '+prefecture,()=>verifyPage(page,locale,prefecture));
+    for(const prefecture of Object.keys(regions))await check(locale+' directory, counts and filtering '+prefecture,async()=>{
+     const details=await verifyPage(page,locale,prefecture);
+     return {...details,selections:await verifyEveryArea(page)};
+    });
    });
   }
  }
@@ -181,7 +268,47 @@ try{
   await page.waitForURL(url=>url.pathname.includes('/ja/objects/'));
   assert.ok(await page.locator('[data-product-page]').isVisible());
  }));
- for(const [locale,prefecture,width] of [['ja','yamagata',390],['en','yamagata',1440],['en','tokyo',390],['ja','okinawa',390]]){
+ for(const width of [320,390,1440])for(const locale of ['ja','en']){
+  await check(locale+' Osaka '+width+' city selection and prefecture grid',()=>withPage(width,async(page,touch)=>{
+   const totals=await verifyPage(page,locale,'osaka');
+   assert.deepEqual([totals.total,totals.mapped,totals.unmapped],[10,7,3]);
+   const grid=page.locator('#regional-jewelry-grid');
+   assert.equal(await grid.locator('[data-product-card]:visible').count(),8);
+   await touchOrClick(directory(page,'osaka-city'),touch);
+   await expectRegion(page,'osaka-city');
+   assert.equal(await result(page,'osaka-city').locator('[data-prefecture-region-product]:visible').count(),5);
+   await touchOrClick(directory(page,'senboku'),touch);
+   await expectRegion(page,'senboku');
+   assert.equal(await result(page,'senboku').locator('[data-prefecture-region-product]:visible').count(),2);
+   await page.goBack();
+   await expectRegion(page,'osaka-city',{checkScroll:false});
+   await touchOrClick(result(page,'osaka-city').locator('a[href="#prefecture-jewelry"]'),touch);
+   await page.waitForURL(url=>url.hash==='#prefecture-jewelry');
+   assert.equal(await grid.locator('[data-product-card]:visible').count(),8);
+   const image=grid.locator('[data-product-id="fujimura-tombodama-dangle-clip-ons"] img');
+   await image.scrollIntoViewIfNeeded();
+   await page.waitForFunction(()=>document.querySelector('[data-product-id="fujimura-tombodama-dangle-clip-ons"] img')?.naturalHeight>0);
+   const portrait=await image.evaluate(img=>({natural:[img.naturalWidth,img.naturalHeight],rendered:[img.width,img.height]}));
+   assert.ok(portrait.natural[1]>portrait.natural[0],'Regression sample should use portrait media');
+   if(width!==320){
+    const screenshot=join(output,locale+'-osaka-grid-'+width+'.png');
+    await grid.screenshot({path:screenshot,animations:'disabled'});
+    report.screenshots.push(screenshot);
+   }
+   const pager=page.locator('[data-pager-target="regional-jewelry-grid"][data-pager-position="top"]');
+   await pager.locator('select').selectOption('2');
+   await page.waitForURL(url=>url.searchParams.get('page')==='2');
+   assert.equal(await grid.locator('[data-product-card]:visible').count(),2);
+   assert.equal(await verifyFrames(page),10);
+   await touchOrClick(directory(page,'osaka-city'),touch);
+   await expectRegion(page,'osaka-city');
+   await touchOrClick(result(page,'osaka-city').locator('a[href="#prefecture-jewelry"]'),touch);
+   await page.waitForURL(url=>url.hash==='#prefecture-jewelry'&&url.searchParams.get('page')==='2');
+   assert.equal(await grid.locator('[data-product-card]:visible').count(),2);
+   return {width,...totals,portrait};
+  }));
+ }
+ for(const [locale,prefecture,width] of [['ja','yamagata',390],['en','yamagata',1440],['en','tokyo',390],['ja','okinawa',390],['ja','osaka',390]]){
   await check(locale+' '+prefecture+' '+width+' map screenshot',()=>withPage(width,async page=>{
    await open(page,route(locale,prefecture));
    const screenshot=join(output,locale+'-'+prefecture+'-'+width+'.png');

@@ -3,10 +3,10 @@ import {path} from '../config/site';
 import {t,type Locale} from '../lib/i18n';
 import type {EditorialImage} from '../lib/editorial-images';
 import type {WearingVideo} from '../lib/video-jewelry';
-interface Props {image:EditorialImage;locale:Locale;compact?:boolean;priority?:boolean;videos?:readonly WearingVideo[]}
-const {image,locale,compact=false,priority=false,videos=[]}=Astro.props;
+interface Props {image:EditorialImage;locale:Locale;compact?:boolean;priority?:boolean;videos?:readonly WearingVideo[];uniformFrame?:boolean}
+const {image,locale,compact=false,priority=false,videos=[],uniformFrame=false}=Astro.props;
 ---
-<figure class:list={['editorial-image',{'editorial-image-card':compact}]} data-editorial-asset={image.assetId} data-preserve-ratio={image.preserveRatio||undefined}>
+<figure class:list={['editorial-image',{'editorial-image-card':compact}]} data-editorial-asset={image.assetId} data-preserve-ratio={image.preserveRatio||undefined} data-uniform-frame={uniformFrame||undefined}>
   {videos.length>0?<details class="wearing-video" data-wearing-video>
    <summary>
   <img src={path(image.path)} alt={image.alt[locale]} width={image.width} height={image.height} loading={priority?'eager':'lazy'} decoding="async" fetchpriority={priority?'high':'auto'}/>
@@ -24,7 +24,8 @@ const {image,locale,compact=false,priority=false,videos=[]}=Astro.props;
 <style>
  /* Full-frame styling compositions must keep the face and the selected ear,
     neckline, wrist or hand visible in every parent layout. */
- .editorial-image[data-preserve-ratio] img{aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important}
+ .editorial-image[data-preserve-ratio]:not([data-uniform-frame]) img{aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important}
+ .editorial-image[data-uniform-frame] img{aspect-ratio:3/2;object-fit:contain;object-position:center}
  .wearing-video summary{display:block;cursor:pointer;list-style:none}
  .wearing-video summary::-webkit-details-marker{display:none}
  .wearing-video summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}

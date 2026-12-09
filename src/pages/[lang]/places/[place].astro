@@ -18,13 +18,15 @@ const {note,locale}=Astro.props;const {Content}=await render(note);const catalog
 const prefecture=byId(catalog.prefectures,note.data.prefectureId);
 const selection=productsForTravelPlace(products,prefecture.id,note.data.relatedMerchantIds);
 const {local,retailer}=selection;
+const productIds=[...local,...retailer].map(product=>product.id);
 const region=travelRegions.find(region=>region.prefectures.includes(prefecture.id));
 ---
 <style>
+ .prefecture-page:has(:global([data-prefecture-region-result]:target)) [data-prefecture-wide-results]{display:none}
  @media(max-width:360px){.page-heading h1,.section-heading h2{text-wrap:balance;line-break:strict}}
 </style>
 <Base title={note.data.title} description={note.data.description} locale={locale}>
- <div class="wrap page-bottom">
+ <div class="wrap page-bottom prefecture-page">
   <header class="page-heading">
    <div class="breadcrumbs">
     <a href={pagePath('places/',locale)}>{t(locale,'Jewelry by region','産地から選ぶ')}</a>
@@ -35,16 +37,18 @@ const region=travelRegions.find(region=>region.prefectures.includes(prefecture.i
    <h1>{note.data.title}</h1><p>{note.data.description}</p>
   </header>
   <PrefectureRegionMap prefectureId={prefecture.id} prefectureName={prefecture.name} products={selection} locale={locale}/>
-  <AreaJewelryLinks prefectureId={prefecture.id} products={selection} locale={locale}/>
-  <RegionalChoiceGuide prefectureId={prefecture.id} products={local} locale={locale}/>
-  <div class="section-heading" id="prefecture-jewelry"><h2>{t(locale,'Jewelry connected to this region.','この産地のジュエリー。')}</h2></div>
-  <Disclosure productIds={[...local,...retailer].map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
-  <PaginatedProductGrid items={local} locale={locale} id="regional-jewelry-grid" pageKey="page"/>
-  {retailer.length>0&&<section class="maker-block">
-   <h2>{t(locale,'From a regional retailer.','地域の販売店が扱う商品。')}</h2>
-   <p>{t(locale,'The retailer is in this region. The maker and manufacturing location of each piece remain unconfirmed.','この地域の販売店が扱う商品です。個別の作り手と製造地は未確認のため、工房との関連とは区別しています。')}</p>
-   <PaginatedProductGrid items={retailer} locale={locale} id="retailer-jewelry-grid" pageKey="retailer-page" startIndex={local.length}/>
-  </section>}
+  <div data-prefecture-wide-results>
+   <AreaJewelryLinks prefectureId={prefecture.id} products={selection} locale={locale}/>
+   <RegionalChoiceGuide prefectureId={prefecture.id} products={local} locale={locale}/>
+   <div class="section-heading" id="prefecture-jewelry" tabindex="-1"><h2>{t(locale,`All jewelry in this prefecture (${productIds.length})`,`県内の掲載商品（全${productIds.length}点）`)}</h2></div>
+   <Disclosure productIds={productIds} locale={locale} purchaseMarket="japan"/>
+   <PaginatedProductGrid items={local} locale={locale} id="regional-jewelry-grid" pageKey="page" uniformImageFrame/>
+   {retailer.length>0&&<section class="maker-block">
+    <h2>{t(locale,'From a regional retailer.','地域の販売店が扱う商品。')}</h2>
+    <p>{t(locale,'The retailer is in this region. The maker and manufacturing location of each piece remain unconfirmed.','この地域の販売店が扱う商品です。個別の作り手と製造地は未確認のため、工房との関連とは区別しています。')}</p>
+    <PaginatedProductGrid items={retailer} locale={locale} id="retailer-jewelry-grid" pageKey="retailer-page" startIndex={local.length} uniformImageFrame/>
+   </section>}
+  </div>
   <details class="collection-context"><summary>{t(locale,'About the regional connection','産地との関係について')}</summary><div class="prose"><Content/></div></details>
   <div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div>
  </div>

@@ -61,5 +61,10 @@ export function prefectureMapFor(prefectureId:string,selection:ReturnType<typeof
   }
   return {...region,shape:map.regions[region.id],products};
  });
- return {map,regions,source:group.source,withoutRegion:allProducts.filter(product=>!assigned.has(product.id))};
+ return {
+  map,regions,source:group.source,
+  total:allProducts.length,
+  mappedCount:assigned.size,
+  withoutRegion:allProducts.filter(product=>!assigned.has(product.id)),
+ };
 }
