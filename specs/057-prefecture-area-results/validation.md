@@ -30,3 +30,4 @@ node scripts/check-product-pagination.mjs
 - 地図の地域内で同じ商品を二重表示した例はなし。地域をまたぐ12点は作り手や訪問先に基づきそれぞれ掲載。件数を県ページ単位で集計すると県全体476件、地図掲載455件、エリア未設定21件。全国の公開商品は475点で、別の県の販売店として掲載される1点が含まれる。
 - 公開ビルドの全2770ファイルをGitHub Pagesの配信ファイルとSHA-256で照合し、全件一致。前版との照合ではWebP全951枚が同一。 [全ファイル照合](../../docs/verified-prefecture-area-v401-build-manifest.json)
 - スマートフォンはPlaywrightでの確認。iPhone実機のSafariは未検証。
+- GitHub Actionsの新規チェックアウトから再ビルドし、2770ファイルのSHA-256が公開版と一致。 [Git引継ぎ検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48225230275) · [照合記録](../../docs/verified-prefecture-area-v401-git-handoff.json)
