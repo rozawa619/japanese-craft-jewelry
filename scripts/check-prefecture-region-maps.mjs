@@ -140,7 +140,8 @@ async function verifyFrames(page){
 }
 
 async function expectRegion(page,id,{checkScroll=true}={}){
- await page.waitForURL(url=>url.hash==='#region-'+id);
+ // Fragment navigation can complete while unrelated images are still loading.
+ await page.waitForFunction(hash=>location.hash===hash,'#region-'+id,{timeout:9000});
  const panel=result(page,id);
  await panel.waitFor({state:'visible'});
  assert.equal(await page.locator('[data-prefecture-region-result]:visible').count(),1);

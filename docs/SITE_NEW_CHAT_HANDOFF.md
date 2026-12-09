@@ -1,6 +1,6 @@
 # SORA / Japanese Craft Jewelry サイト構築の引継ぎ
 
-**最終更新 2026-12-08（JST）**
+**最終更新 2026-12-09（JST）**
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
 
@@ -20,11 +20,11 @@
 
 ## 現在の公開版
 
-| 項目 | 2026-12-08（JST）確認時点 |
+| 項目 | 2026-12-09（JST）確認時点 |
 | --- | --- |
-| アプリ | **v0.40.0**、アプリSHA `b314e83d22d212057aabcbe20ec5242e1cfd2514` |
-| 配信 | GitHub Pages。2026-12-08 17:18 JSTに配信。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48018166264) |
-| 照合 | [公開検証](../specs/056-nine-prefecture-expansion/validation.md)・[公開記録](deployment-results.json) |
+| アプリ | **v0.40.1**、アプリSHA `b16bb2d80713038845760446da3b28fe2dd895cb` |
+| 配信 | GitHub Pages。2026-12-09 12:55 JSTに配信。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48224381334) |
+| 照合 | [公開検証](../specs/057-prefecture-area-results/validation.md)・[公開記録](deployment-results.json) |
 | 商品・地域 | 登録484点、公開475点、下書き9点。全47都道府県が各10点以上です。県内地図は全271エリアで、149エリアが未掲載です。 |
 | 工芸・購入先 | 公開技法189件、出典2023件。167店舗、店舗案内付き397商品。購入根拠は通販465点、予約問い合わせ1点、店舗とカタログ9点。 |
 | 画像 | AI画像948枚（着用473・商品単体475）。 [追加分の原本](handoff-assets.md#商品追加056の採用原本) |
@@ -58,6 +58,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | [046](../specs/046-four-per-prefecture/spec.md) | 掲載3点の県を優先して37点を追加。47都道府県すべてが各4点以上になりました。 |
 | [047](../specs/047-seven-per-prefecture/spec.md) | 掲載4点の県に111点を追加。47都道府県すべてが各7点以上です。 |
 | [048](../specs/048-prefecture-region-maps/spec.md) | 47都道府県の県ページに、271エリアから選べる地図を追加しました。掲載点数と未掲載を地図と日英の一覧で確認できます。 |
+| [057](../specs/057-prefecture-area-results/spec.md) | 県内地図のエリア選択、件数の内訳表示、一覧画像の3:2統一。全47都道府県の日英で全エリアを検証。 |
 | [056](../specs/056-nine-prefecture-expansion/spec.md) | 28県に28点を追加し、全国475点を掲載しました。 [商品別の確認](research/nine-prefecture-expansion-2026-12-08.md)・[10リンクの再確認](research/external-recheck-10-2026-12-08.md) |
 | [055](../specs/055-eight-prefecture-expansion/spec.md) | 24県に33点を追加し、全国447点を掲載しました。 [商品別の確認](research/eight-prefecture-expansion-2026-12-08.md)・[16リンクの再確認](research/external-recheck-16-2026-12-08.md) |
 | [054](../specs/054-verified-national-jewelry/spec.md) | 21都道府県に23点を追加し、全国414点を掲載しました。秋田は9点、全47都道府県が8点以上、10都道府県が10点以上です。 [商品別の確認](research/akita-and-national-jewelry-2026-12-08.md) |
@@ -98,7 +99,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | 購入時の情報差を減らす | 神奈川の動画掲載7商品を再照合済み。他の商品は同じ商品・色・金具・市場・販売単位で、販売元の情報と照合する。 [仕様028](../specs/028-purchase-routes/spec.md)・[仕様032](../specs/032-purchase-selections/spec.md) |
 | 全国版の継続更新 | 47都道府県版は配信済み。商品の追加・差し替えを依頼された場合は、商品・選択名・販売単位・確認日を一次情報と照合し、該当仕様の検証と公開記録を更新する。最新の商品追加は[056の検証](../specs/056-nine-prefecture-expansion/validation.md)と[調査台帳](research/nine-prefecture-expansion-2026-12-08.md)。 |
 | 収益化の準備 | 商用ホストの適合、BECOS等の提携条件、実アカウントの承認、広告の同意管理や画像使用条件を確認。 [申請前の確認](pre-application-checklist.md) |
-| 運用と端末の検証 | 現行版の実URLとエミュレーションは[公開検証](../specs/056-nine-prefecture-expansion/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
+| 運用と端末の検証 | 現行版の実URLとエミュレーションは[公開検証](../specs/057-prefecture-area-results/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
 
 ## 実装を再開するとき
 
@@ -122,7 +123,7 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/SITE_NEW_CHAT
 日本語 https://rozawa619.github.io/japanese-craft-jewelry/ja/
 英語 https://rozawa619.github.io/japanese-craft-jewelry/en/
 
-まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.40.0。28県に28点を追加し、全国475点を掲載しました。全47都道府県が各10点以上です。県内地図は全271エリアで、149エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
+まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.40.1。全国475点を掲載しています。県内地図のエリア選択中は該当商品のみを表示します。全47都道府県が各10点以上です。県内地図は全271エリアで、149エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
 
 最初はコードと公開設定を変更せず、現在地、確認できたことと未確認事項、次の優先候補とおすすめの1件を報告してください。各候補に効果、変更対象、依存条件、検証方法を添えてください。次の作業はこちらで指定します。
 
