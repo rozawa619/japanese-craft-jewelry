@@ -7,9 +7,9 @@
 - 女性画像ID：`ai-styling-jp-yadome-akita-three-rice-grain-silver-filigree-necklace-v46`
 - 原本：`public/images/styling-jp-yadome-akita-three-rice-grain-silver-filigree-necklace-v46.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-yadome-akita-three-rice-grain-silver-filigree-necklace-v46.webp
-- 指示文：v1-ready（Flow優先／Gemini新規チャット）
+- 指示文：v2-ready（Flow／Gemini、ペンダント相対サイズ・襟元固定）
 - セリフ：「今日は、いっぱい笑おうね。」（漢字・かな混じり、想定約3秒、実音声未確認）
-- 状態：prompt_ready。生成・検品・紹介文・公開は未確認／未作成。
+- 状態：revision_needed。添付動画はペンダント過大・襟元変化で不採用。再生成・公開未確認。
 
 ## 縦画角・重複確認
 
@@ -58,3 +58,51 @@ Output one 10-second clip only. No extension, concatenation, repeated segment, s
 ## 次の作業
 
 Generate Akita episode 3 from exact original with Flow v1 first when credits allow, Ingredients unless actual Frames vertical preview fits all required features with comfortable margins, or Gemini fresh standalone v1. Check opening 0, 0.5, 1 s, speech, later and final samples against source for exact three rice-grain filigree motifs, original chain/color/relative size, one necklace, face/skin/smile, hair/outfit, framing, actual Japanese line once within five seconds, no repetition/reverb, lip sync and duration. Fine detail unresolved is unverified, any clear jewelry drift is revision_needed. Preserve other episode statuses.
+
+## 添付動画検品・サイズ不一致（2026-12-09 JST）
+
+2026-12-09 JST: User supplied authenticated_video_eb8d03b733758cbf0bf84f112974331793b4864fac6fd2a3996d74c570fdb4dd.mp4 and questioned oversized accessory. Re-fetched exact original WebP and catalog entry (pendant top 1.1 × 0.9 cm; necklace 39–43.5 cm). ffprobe: 10.000 s, 512x910, 30 fps, audio stream present. Inspected samples at 0, 0.5, 1, 2.5, 4, 5.5, 7.5, 9.967 s. Approximate visual measurement at frame zero: original pendant width ~36 px / pupil-center distance ~153 px = ~0.24; video pendant width ~54 px / pupil-center distance ~104 px = ~0.52, about 2.2× source-relative width. Perspective/pose differs, so approximate visual ratio, not actual physical dimensions. Oversizing persists in sampled frames. Three rice shapes and silver tone broadly recognizable, exact fine filigree/geometry unresolved. Video also changes wide shallow neckline into V-neck with front seam/fold, alters facial appearance and original bright background/light, and chain/pendant drape differs. Both eyes, mouth and full necklace visible in sampled frames; natural blink at end. No visible extra jewelry in sampled frames. Reject for scale and attire drift. Audio, actual utterance, pronunciation, echo, repetition, lip sync, full continuity, actual generator/model/mode and SNS publication unverified.
+
+## Flow指示文 v2（相対サイズ固定）
+
+原本1枚、実プレビューで収まればFrames、未確認・見切れ時はIngredients。
+
+```text
+Animate the supplied original site styling image as the sole visual reference. One continuous vertical 9:16 boyfriend-POV video in Akita City, Japan, 10 seconds if supported. Fixed camera at natural eye level.
+
+PRODUCT AND FACIAL FIDELITY FIRST. Preserve the exact single necklace from the source: three small overlapping silver rice-grain outlines filled with delicate silver-wire filigree, in the original arrangement, on the same fine silver chain. Keep the exact pattern, three-part count, silver color, subtle highlights, relative size and position. The pendant is a very small, delicate accent, not a statement necklace. The real pendant top is approximately 1.1 × 0.9 cm according to the product catalog. In the source view its visible width is only about one quarter of the distance between her pupil centers. Maintain that same source-relative scale in every frame, even if the detail appears small. Never enlarge it to improve visibility. Keep its exact original attachment, chain length and drape, and rice-grain orientation. Do not redraw, simplify or replace the pendant. Her ears remain as in the source; no extra jewelry.
+
+Keep the same adult woman's face, age appearance, side-swept bangs, low bun, lavender blouse with its original wide, shallow boat neckline and original pale background. Match the original soft bright light, exposure, white balance and colors. Keep the original wide neckline and fabric texture; no V-neck, wrap front or added center seam. Maintain clear luminous skin with natural fine texture and no visible isolated dark spots. From frame zero, use a source-faithful portrait centered on her with no separate rescaling of jewelry, showing her entire head, both eyes, whole mouth, visible chain and entire pendant with comfortable margins.
+
+She looks directly at the viewer with the original charming smile, gentle affectionate eyes and natural blinking. Keep her head and shoulders nearly still and hands outside the frame. Animate only subtle facial expression and speech.
+
+She says exactly once in natural conversational Japanese:
+今日は、いっぱい笑おうね。
+
+Use a cheerful, sweet but understated adult Japanese voice, native Japanese pitch accent and smooth everyday rhythm. Give the final ね a light, warm conversational lift, without exaggeration. Finish within five seconds with accurate lip sync. Then smile silently with a slightly shy warmth. Clean, dry, close-miked voice only; no echo, reverb, doubled voice, repeated or extra words, ambient sound or music. No camera movement, cuts, captions or logos.
+```
+
+## Gemini指示文 v2（相対サイズ固定）
+
+新規チャット、原本1枚のみ。
+
+```text
+Create ONE fresh standalone 10-second vertical 9:16 video from the attached original site styling image only. One continuous fixed eye-level boyfriend-POV shot in Akita City, Japan. Animate the original portrait, not a newly designed woman or scene.
+
+PRODUCT AND FACIAL FIDELITY FIRST. Preserve the exact single necklace from the source: three small overlapping silver rice-grain outlines filled with delicate silver-wire filigree, in the original arrangement, on the same fine silver chain. Keep the exact pattern, three-part count, silver color, subtle highlights, relative size and position. The pendant is a very small, delicate accent, not a statement necklace. The real pendant top is approximately 1.1 × 0.9 cm according to the product catalog. In the source view its visible width is only about one quarter of the distance between her pupil centers. Maintain that same source-relative scale in every frame, even if the detail appears small. Never enlarge it to improve visibility. Keep its exact original attachment, chain length and drape, and rice-grain orientation. Do not redraw, simplify or replace the pendant. Her ears remain as in the source; no extra jewelry.
+
+Preserve the same adult woman's face, age appearance, side-swept bangs, low bun, lavender blouse with its original wide, shallow boat neckline and original pale background throughout. Match the original soft bright light, exposure, white balance and colors. Keep the original wide neckline and fabric texture; no V-neck, wrap front or added center seam. Maintain clear luminous skin with natural fine texture and no visible isolated dark spots. From the first frame, use a source-faithful portrait centered on her with no separate rescaling of jewelry, showing her entire head, both eyes, whole mouth, visible chain and entire pendant with comfortable margins.
+
+She looks directly at the viewer with the original charming smile, gentle affectionate eyes and natural blinking. Keep her head and shoulders nearly still and hands outside the frame. Animate only subtle facial expression and speech.
+
+She says exactly once in natural conversational Japanese:
+今日は、いっぱい笑おうね。
+
+Use a cheerful, sweet but understated adult Japanese voice, native Japanese pitch accent and smooth everyday rhythm. Give the final ね a light, warm conversational lift, without exaggeration. Finish within five seconds with accurate lip sync. Then smile silently with a slightly shy warmth. Clean, dry, close-miked voice only; no echo, reverb, doubled voice, repeated or extra words, ambient sound or music.
+
+Output one 10-second clip only. No extension, concatenation, repeated segment, second scene, hairstyle or outfit changes, camera movement, additional jewelry, subtitles or logos.
+```
+
+## 更新後の次の作業
+
+Regenerate from the exact original using Flow v2 first if credits permit (Frames only when real 9:16 preview fits all required features with margins; otherwise Ingredients) or Gemini v2 fresh chat. Preserve tiny source pendant scale (~one quarter of interpupillary distance in reference view), catalog size 1.1 × 0.9 cm as context only; do not enlarge jewelry for visibility. Keep original chain, lavender wide shallow boat neckline, face, lighting and source colors. Same dialogue. Inspect sampled frames at 0, 0.5, 1 s, speech, later and end; compare jewelry-to-face ratios and exact design. Reject drift; audio and publication unverified. Preserve other statuses.
