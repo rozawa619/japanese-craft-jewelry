@@ -74,6 +74,10 @@ node scripts/fetch-handoff-asset.mjs originals-0.40.0-part-2
 
 `node scripts/fetch-handoff-asset.mjs originals-0.42.0` で、採用した着用・商品単体画像の原本を取得できます。ZIP内の `manifest.json` で原本のパス、生成ファイル名、SHA-256を照合します。採用した指示文、原本・公開用変換の記録と目視結果は[着用の生成記録](image-generation-styling-v60.json)と[単体の生成記録](image-generation-solo-v60.json)にあります。 [ZIPの照合結果](empty-area-v420-originals.json)
 
+## 商品追加061の採用原本
+
+`node scripts/fetch-handoff-asset.mjs originals-0.43.0` で、採用した着用・商品単体画像の元PNGを取得できます。ZIPには原本のファイル名、生成ID、SHA-256を記録した `manifest.json` があります。実際の指示文と公開画像への変換、採用時の確認事項は[着用の生成記録](image-generation-styling-v61.json)と[単体の生成記録](image-generation-solo-v61.json)にあります。 [ZIP原本の検証結果](empty-area-v430-originals.json)
+
 ## 元PNGが必要なとき
 
 現在の公開画像を編集参照にする場合は、Git内の`public/images/`と[人物生成manifest](image-generation-japanese-v23.json)を先に確認します。原本のPNGを使う場合だけ、0.18のZIPを別の作業用ディレクトリへ展開してください。AIツールがある環境で編集対象を表示してから使い、生成記録へ入力/出力/採否を残します。
