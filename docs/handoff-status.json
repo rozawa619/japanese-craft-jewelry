@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T04:01:59.377Z",
+  "updatedAt": "2026-12-09T04:16:44.068Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,12 +12,12 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "057-prefecture-area-results",
+    "specification": "058-verified-area-locations",
     "status": "ready",
     "activeSiteImplementationTask": null,
-    "nextAction": "Use the shared prefecture area map for geographic membership. See specification 057 for changes to filtered listings and image frames. Verify current order and visit evidence before adding products.",
+    "nextAction": "For an unassigned listing, start with the product-by-product area-location review. Confirm a current maker municipality or item-specific physical store arrangement before changing a map. Keep source dates and material, maker and store locations distinct.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/057-prefecture-area-results/validation.md",
+    "verificationReport": "specs/058-verified-area-locations/validation.md",
     "historicalVerification": {
       "appVersion": "0.18.0",
       "applicationCommit": "f2bb423f4c4cf476e449d8ec37837243f764cfee",
@@ -64,32 +64,19 @@
           "status": 404
         }
       ]
-    },
-    "basedOnDocumentationCommit": "831de90390a88b5652fa34256279a5d821323aa8",
-    "validatedSourceCommit": "831de90390a88b5652fa34256279a5d821323aa8",
-    "cleanRunnerVerification": {
-      "status": "passed",
-      "runId": 48225230275,
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48225230275",
-      "sourceCommit": "831de90390a88b5652fa34256279a5d821323aa8",
-      "applicationCommit": "b16bb2d80713038845760446da3b28fe2dd895cb",
-      "checkedAt": "2026-12-09T04:01:59.377Z",
-      "files": 2770,
-      "allSha256Match": true,
-      "proof": "docs/verified-prefecture-area-v401-git-handoff.json"
     }
   },
   "production": {
-    "version": "0.40.1",
-    "applicationCommit": "b16bb2d80713038845760446da3b28fe2dd895cb",
+    "version": "0.40.2",
+    "applicationCommit": "67716222db8cdbe424524e36ffea063f8a6365c6",
     "actions": {
-      "id": 48224381334,
-      "headSha": "b16bb2d80713038845760446da3b28fe2dd895cb",
+      "id": 48226962968,
+      "headSha": "67716222db8cdbe424524e36ffea063f8a6365c6",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48224381334",
-      "deploymentCompletedAt": "2026-12-09T03:55:44Z",
-      "observedAt": "2026-12-09T03:56:28.904Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226962968",
+      "deploymentCompletedAt": "2026-12-09T04:15:54Z",
+      "observedAt": "2026-12-09T04:16:44.068Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -612,20 +599,26 @@
       "akitaNewV38": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/akita/",
       "osaka": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/osaka/",
       "osakaCity": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/osaka/#region-osaka-city",
-      "osakaSenboku": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/osaka/#region-senboku"
+      "osakaSenboku": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/osaka/#region-senboku",
+      "ibarakiVerifiedArea": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/ibaraki/#region-central-ibaraki",
+      "kanagawaVerifiedArea": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/kanagawa/#region-yokohama-kawasaki",
+      "chibaVerifiedArea": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/chiba/#region-northwestern-chiba",
+      "aichiVerifiedArea": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/aichi/#region-western-mikawa",
+      "kyotoVerifiedArea": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/kyoto/#region-kyoto-city",
+      "naganoVerifiedArea": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/nagano/#region-matsumoto-area"
     },
     "report": "docs/deployment-results.json",
-    "verification": "specs/057-prefecture-area-results/validation.md",
-    "outputManifest": "docs/verified-prefecture-area-v401-build-manifest.json",
+    "verification": "specs/058-verified-area-locations/validation.md",
+    "outputManifest": "docs/verified-area-locations-v402-build-manifest.json",
     "outputManifestStatus": "canonical_html_active_images_metadata_verified",
-    "previousFullOutputManifest": "docs/verified-national-v40-build-manifest.json",
+    "previousFullOutputManifest": "docs/verified-prefecture-area-v401-build-manifest.json",
     "buildArtifact": {
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16247111719/zip",
-      "bytes": 103440538,
-      "digest": "sha256:16b0f455504f86a32c5cc3a5ff91d961a6f3e11cc1629efb773b5ebe242b29b8",
-      "expiresAt": "2026-12-10T03:55:19Z",
-      "headSha": "b16bb2d80713038845760446da3b28fe2dd895cb",
-      "id": 16247111719,
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16248147165/zip",
+      "bytes": 103483977,
+      "digest": "sha256:8d3790696130d49cce0a4d6ddac91536d5e1664db0556869e1ba5881a90e6e76",
+      "expiresAt": "2026-12-10T04:15:34Z",
+      "headSha": "67716222db8cdbe424524e36ffea063f8a6365c6",
+      "id": 16248147165,
       "name": "github-pages"
     }
   },
@@ -636,17 +629,17 @@
     "regions": 47,
     "activeCrafts": 189,
     "catalogCrafts": 192,
-    "sources": 2023,
-    "stores": 167,
-    "productsWithStores": 397,
+    "sources": 2031,
+    "stores": 168,
+    "productsWithStores": 401,
     "onlineEvidence": 465,
     "retailCatalogEvidence": 9,
     "publicImages": 948,
     "stylingImages": 473,
     "soloImages": 475,
-    "newProducts": 28,
+    "newProducts": 0,
     "newRegions": 0,
-    "newImageFiles": 56,
+    "newImageFiles": 0,
     "existingImageBytesRetained": 674,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
@@ -673,12 +666,12 @@
       {
         "rank": 3,
         "prefectureId": "chiba",
-        "count": 10
+        "count": 11
       },
       {
         "rank": 4,
         "prefectureId": "kyoto",
-        "count": 10
+        "count": 11
       },
       {
         "rank": 5,
@@ -688,7 +681,7 @@
       {
         "rank": 6,
         "prefectureId": "kanagawa",
-        "count": 10
+        "count": 11
       },
       {
         "rank": 7,
@@ -708,7 +701,7 @@
       {
         "rank": 10,
         "prefectureId": "aichi",
-        "count": 10
+        "count": 11
       }
     ],
     "singleItemPrefectures": 0,
@@ -721,7 +714,7 @@
       "bracelet": 1,
       "clip-on-earrings": 1
     },
-    "newProductsWithStores": 28,
+    "newProductsWithStores": 0,
     "tokyoPublishedProducts": 11,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
@@ -729,7 +722,7 @@
     "reservationInquiryEvidence": 1,
     "retiredProductImages": 2,
     "osakaPublishedProducts": 10,
-    "chibaPublishedProducts": 10,
+    "chibaPublishedProducts": 11,
     "shimanePublishedProducts": 10,
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
@@ -769,13 +762,13 @@
     "sevenOrMorePrefectures": 47,
     "remainingBelowSeven": {},
     "publishedProductsByPrefecture": {
-      "kanagawa": 10,
+      "kanagawa": 11,
       "tokyo": 11,
       "saga": 10,
       "ishikawa": 10,
-      "kyoto": 10,
-      "aichi": 10,
-      "chiba": 10,
+      "kyoto": 11,
+      "aichi": 11,
+      "chiba": 11,
       "osaka": 10,
       "nara": 10,
       "fukuoka": 10,
@@ -911,7 +904,8 @@
     "catalogExpansionEvidence": "docs/research/nine-prefecture-expansion-2026-12-08.json",
     "releaseImageOriginals": "docs/handoff-assets.json",
     "releaseMobileJourneys": "docs/verified-national-v40-mobile.json",
-    "externalLinkRecheck": "docs/research/external-recheck-10-2026-12-08.json"
+    "externalLinkRecheck": "docs/research/external-recheck-10-2026-12-08.json",
+    "currentAreaLocationReview": "docs/research/prefecture-area-locations-2026-12-09.md"
   },
   "completedSpecifications": [
     "018-national-jewelry-expansion",
@@ -952,7 +946,8 @@
     "054-verified-national-jewelry",
     "055-eight-prefecture-expansion",
     "056-nine-prefecture-expansion",
-    "057-prefecture-area-results"
+    "057-prefecture-area-results",
+    "058-verified-area-locations"
   ],
   "historicalOnlyScripts": [
     {
@@ -982,265 +977,357 @@
     }
   ],
   "verification": {
-    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48224381334",
-    "local": "specs/057-prefecture-area-results/validation.md",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226962968",
+    "local": "specs/058-verified-area-locations/validation.md",
     "assets": "docs/assets.json",
-    "documentation": "specs/057-prefecture-area-results/validation.md",
-    "summary": "specs/057-prefecture-area-results/validation.md",
-    "publicResponses": "docs/verified-prefecture-area-v401-build-manifest.json",
+    "documentation": "specs/058-verified-area-locations/validation.md",
+    "summary": "specs/058-verified-area-locations/validation.md",
+    "publicResponses": "docs/verified-area-locations-v402-build-manifest.json",
     "externalUrlAudit": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
     "maintenance": "docs/research/maintenance-2026-12-04.md",
     "catalogExpansionMobile": "docs/verified-national-v40-mobile.json",
     "catalogOriginals": "https://github.com/rozawa619/japanese-craft-jewelry/releases/download/ai-handoff-2026-11-17/japanese-craft-jewelry-originals-0.40.0-part-1.zip",
-    "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48224093042",
-    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48017554780",
+    "branchTests": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226511547",
+    "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226511665",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
-    "prefectureAreaBrowser": "docs/verified-prefecture-area-v401-browser.json",
-    "gitOnly": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48225230275",
-    "gitOnlyEvidence": "docs/verified-prefecture-area-v401-git-handoff.json"
+    "prefectureAreaBrowser": "docs/verified-area-locations-v402-browser.json"
   },
-  "snapshotVersion": "0.40.1",
+  "snapshotVersion": "0.40.2",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
     "areas": 271,
-    "empty": 149,
+    "empty": 148,
     "municipalities": 1741,
     "counts": [
       {
-        "id": "aichi",
+        "id": "hokkaido",
         "areas": 6,
-        "empty": 4
-      },
-      {
-        "id": "akita",
-        "areas": 8,
-        "empty": 5
+        "empty": 2,
+        "mapped": 10,
+        "unmapped": 0
       },
       {
         "id": "aomori",
         "areas": 6,
-        "empty": 4
-      },
-      {
-        "id": "chiba",
-        "areas": 6,
-        "empty": 2
-      },
-      {
-        "id": "ehime",
-        "areas": 3,
-        "empty": 0
-      },
-      {
-        "id": "fukui",
-        "areas": 4,
-        "empty": 2
-      },
-      {
-        "id": "fukuoka",
-        "areas": 4,
-        "empty": 1
-      },
-      {
-        "id": "fukushima",
-        "areas": 7,
-        "empty": 3
-      },
-      {
-        "id": "gifu",
-        "areas": 5,
-        "empty": 2
-      },
-      {
-        "id": "gunma",
-        "areas": 5,
-        "empty": 3
-      },
-      {
-        "id": "hiroshima",
-        "areas": 7,
-        "empty": 4
-      },
-      {
-        "id": "hokkaido",
-        "areas": 6,
-        "empty": 2
-      },
-      {
-        "id": "hyogo",
-        "areas": 10,
-        "empty": 6
-      },
-      {
-        "id": "ibaraki",
-        "areas": 5,
-        "empty": 2
-      },
-      {
-        "id": "ishikawa",
-        "areas": 4,
-        "empty": 1
+        "empty": 4,
+        "mapped": 9,
+        "unmapped": 1
       },
       {
         "id": "iwate",
         "areas": 4,
-        "empty": 1
-      },
-      {
-        "id": "kagawa",
-        "areas": 5,
-        "empty": 3
-      },
-      {
-        "id": "kagoshima",
-        "areas": 7,
-        "empty": 2
-      },
-      {
-        "id": "kanagawa",
-        "areas": 6,
-        "empty": 2
-      },
-      {
-        "id": "kochi",
-        "areas": 6,
-        "empty": 4
-      },
-      {
-        "id": "kumamoto",
-        "areas": 11,
-        "empty": 9
-      },
-      {
-        "id": "kyoto",
-        "areas": 5,
-        "empty": 3
-      },
-      {
-        "id": "mie",
-        "areas": 5,
-        "empty": 3
+        "empty": 1,
+        "mapped": 10,
+        "unmapped": 0
       },
       {
         "id": "miyagi",
         "areas": 7,
-        "empty": 5
+        "empty": 5,
+        "mapped": 10,
+        "unmapped": 0
       },
       {
-        "id": "miyazaki",
-        "areas": 7,
-        "empty": 4
-      },
-      {
-        "id": "nagano",
-        "areas": 10,
-        "empty": 7
-      },
-      {
-        "id": "nagasaki",
-        "areas": 7,
-        "empty": 3
-      },
-      {
-        "id": "nara",
-        "areas": 6,
-        "empty": 4
-      },
-      {
-        "id": "niigata",
-        "areas": 4,
-        "empty": 2
-      },
-      {
-        "id": "oita",
-        "areas": 6,
-        "empty": 3
-      },
-      {
-        "id": "okayama",
-        "areas": 3,
-        "empty": 1
-      },
-      {
-        "id": "okinawa",
-        "areas": 7,
-        "empty": 3
-      },
-      {
-        "id": "osaka",
+        "id": "akita",
         "areas": 8,
-        "empty": 6
-      },
-      {
-        "id": "saga",
-        "areas": 5,
-        "empty": 4
-      },
-      {
-        "id": "saitama",
-        "areas": 10,
-        "empty": 7
-      },
-      {
-        "id": "shiga",
-        "areas": 7,
-        "empty": 4
-      },
-      {
-        "id": "shimane",
-        "areas": 3,
-        "empty": 2
-      },
-      {
-        "id": "shizuoka",
-        "areas": 6,
-        "empty": 4
-      },
-      {
-        "id": "tochigi",
-        "areas": 5,
-        "empty": 1
-      },
-      {
-        "id": "tokushima",
-        "areas": 3,
-        "empty": 2
-      },
-      {
-        "id": "tokyo",
-        "areas": 6,
-        "empty": 5
-      },
-      {
-        "id": "tottori",
-        "areas": 3,
-        "empty": 1
-      },
-      {
-        "id": "toyama",
-        "areas": 4,
-        "empty": 3
-      },
-      {
-        "id": "wakayama",
-        "areas": 7,
-        "empty": 5
+        "empty": 5,
+        "mapped": 10,
+        "unmapped": 0
       },
       {
         "id": "yamagata",
         "areas": 4,
-        "empty": 0
+        "empty": 0,
+        "mapped": 10,
+        "unmapped": 0
       },
       {
-        "id": "yamaguchi",
+        "id": "fukushima",
+        "areas": 7,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "ibaraki",
+        "areas": 5,
+        "empty": 2,
+        "mapped": 9,
+        "unmapped": 1
+      },
+      {
+        "id": "tochigi",
+        "areas": 5,
+        "empty": 1,
+        "mapped": 11,
+        "unmapped": 0
+      },
+      {
+        "id": "gunma",
+        "areas": 5,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "saitama",
+        "areas": 10,
+        "empty": 7,
+        "mapped": 7,
+        "unmapped": 3
+      },
+      {
+        "id": "chiba",
+        "areas": 6,
+        "empty": 2,
+        "mapped": 11,
+        "unmapped": 0
+      },
+      {
+        "id": "tokyo",
+        "areas": 6,
+        "empty": 5,
+        "mapped": 10,
+        "unmapped": 1
+      },
+      {
+        "id": "kanagawa",
+        "areas": 6,
+        "empty": 2,
+        "mapped": 15,
+        "unmapped": 0
+      },
+      {
+        "id": "niigata",
         "areas": 4,
-        "empty": 2
+        "empty": 2,
+        "mapped": 6,
+        "unmapped": 4
+      },
+      {
+        "id": "toyama",
+        "areas": 4,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "ishikawa",
+        "areas": 4,
+        "empty": 1,
+        "mapped": 8,
+        "unmapped": 2
+      },
+      {
+        "id": "fukui",
+        "areas": 4,
+        "empty": 2,
+        "mapped": 10,
+        "unmapped": 0
       },
       {
         "id": "yamanashi",
         "areas": 4,
-        "empty": 3
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "nagano",
+        "areas": 10,
+        "empty": 7,
+        "mapped": 14,
+        "unmapped": 0
+      },
+      {
+        "id": "gifu",
+        "areas": 5,
+        "empty": 2,
+        "mapped": 9,
+        "unmapped": 1
+      },
+      {
+        "id": "shizuoka",
+        "areas": 6,
+        "empty": 4,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "aichi",
+        "areas": 6,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 1
+      },
+      {
+        "id": "mie",
+        "areas": 5,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "shiga",
+        "areas": 7,
+        "empty": 4,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "kyoto",
+        "areas": 5,
+        "empty": 3,
+        "mapped": 11,
+        "unmapped": 0
+      },
+      {
+        "id": "osaka",
+        "areas": 8,
+        "empty": 6,
+        "mapped": 7,
+        "unmapped": 3
+      },
+      {
+        "id": "hyogo",
+        "areas": 10,
+        "empty": 6,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "nara",
+        "areas": 6,
+        "empty": 4,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "wakayama",
+        "areas": 7,
+        "empty": 5,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "tottori",
+        "areas": 3,
+        "empty": 1,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "shimane",
+        "areas": 3,
+        "empty": 2,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "okayama",
+        "areas": 3,
+        "empty": 1,
+        "mapped": 9,
+        "unmapped": 1
+      },
+      {
+        "id": "hiroshima",
+        "areas": 7,
+        "empty": 4,
+        "mapped": 9,
+        "unmapped": 1
+      },
+      {
+        "id": "yamaguchi",
+        "areas": 4,
+        "empty": 2,
+        "mapped": 9,
+        "unmapped": 1
+      },
+      {
+        "id": "tokushima",
+        "areas": 3,
+        "empty": 2,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "kagawa",
+        "areas": 5,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "ehime",
+        "areas": 3,
+        "empty": 0,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "kochi",
+        "areas": 6,
+        "empty": 4,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "fukuoka",
+        "areas": 4,
+        "empty": 1,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "saga",
+        "areas": 5,
+        "empty": 4,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "nagasaki",
+        "areas": 7,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "kumamoto",
+        "areas": 11,
+        "empty": 9,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "oita",
+        "areas": 6,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "miyazaki",
+        "areas": 7,
+        "empty": 4,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "kagoshima",
+        "areas": 7,
+        "empty": 2,
+        "mapped": 10,
+        "unmapped": 0
+      },
+      {
+        "id": "okinawa",
+        "areas": 7,
+        "empty": 3,
+        "mapped": 10,
+        "unmapped": 0
       }
     ],
     "sourceDate": "2026-01-01"
@@ -1269,16 +1356,34 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-09T03:56:28.904Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48224381334",
-    "applicationCommit": "b16bb2d80713038845760446da3b28fe2dd895cb",
-    "artifactId": 16247111719,
-    "outputManifest": "docs/verified-prefecture-area-v401-build-manifest.json",
+    "recordedAt": "2026-12-09T04:16:44.068Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226962968",
+    "applicationCommit": "67716222db8cdbe424524e36ffea063f8a6365c6",
+    "artifactId": 16248147165,
+    "outputManifest": "docs/verified-area-locations-v402-build-manifest.json",
     "generatedFiles": 2770,
     "liveResponsesMatched": 2770,
     "canonicalUrls": 1788,
     "prefecturePagesChecked": 94,
     "areaSelectionsChecked": 542,
-    "browserReport": "docs/verified-prefecture-area-v401-browser.json"
+    "browserReport": "docs/verified-area-locations-v402-browser.json"
+  },
+  "areaLocationReview": {
+    "reviewedAt": "2026-12-09",
+    "reviewedProducts": 21,
+    "withConfirmedArea": 9,
+    "retainedWithoutAnyConfirmedArea": 12,
+    "makerAssignments": 5,
+    "reservationBasedRetailAssignments": 4,
+    "osakaUnassigned": 3,
+    "prefecturePageTotals": {
+      "regions": 271,
+      "empty": 148,
+      "total": 484,
+      "mapped": 464,
+      "unmapped": 20,
+      "areaOccurrences": 476
+    },
+    "decisionLog": "docs/research/prefecture-area-locations-2026-12-09.md"
   }
 }

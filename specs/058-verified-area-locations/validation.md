@@ -13,3 +13,14 @@ pnpm check:seo
 pnpm check:docs
 pnpm check:prefecture-maps
 ~~~
+
+## 公開後の結果
+
+2026-12-09 13:15 JSTにGitHub Pagesへ配信。アプリSHAは `67716222db8cdbe424524e36ffea063f8a6365c6`。 [公開ワークフロー](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226962968) · [PR #24](https://github.com/rozawa619/japanese-craft-jewelry/pull/24)
+
+- 型診断、171件のテスト、公開ビルド、内部リンク、画像、プライバシー、SEO、引継ぎ文書の検査が通過。外部URL監査は649件で、追加のギャラリー案内はHTTP 200。既存URLのアクセス制限・タイムアウト等は監査結果に記録。 [外部URL監査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48226511665)
+- 全47都道府県の日英94ページ、計542回のエリア選択を開発環境のChrome・公開環境のWebKitで検証。対象9点は日英各1回ずつ、地図から詳細までのタッチ操作と松本の店舗案内を再検証。 [ブラウザ検証](../../docs/verified-area-locations-v402-browser.json)
+- 公開版の詳細ページでは初回の幅計測がCSSの読み込み前に実行された。CSSの読み込みを待ってから測定をやり直し、18件すべてで横はみ出しがないことを確認。
+- 県ページ単位の地図掲載は455件から464件に増え、エリア未設定は21件から20件。空のエリアは149から148。全国の公開商品は475点。 [調査台帳](../../docs/research/prefecture-area-locations-2026-12-09.md)
+- 公開ビルドの2770ファイルを配信ファイルとSHA-256で照合し、全件一致。前版からWebP全951枚が同一。 [全ファイル照合](../../docs/verified-area-locations-v402-build-manifest.json)
+- スマートフォン表示はPlaywrightで確認。iPhone実機のSafariは未検証。

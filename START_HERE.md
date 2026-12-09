@@ -6,7 +6,7 @@
 
 ### 最近のサイト変更
 
-公開版は **v0.40.1** です。県内地図は全271エリアです。地図でエリアを選ぶと該当商品だけを表示し、県全体・地図掲載・エリア未設定の各件数を確認できます。全国475点を掲載しています。 [公開記録](docs/deployment-results.json) · [検証](specs/057-prefecture-area-results/validation.md) · [商品別の確認](docs/research/nine-prefecture-expansion-2026-12-08.md)
+公開版は **v0.40.2** です。県内地図の未設定21点を調べ、公式情報で確認できた9点を地図に反映しました。全国475点を掲載し、全271エリアのうち148エリアが未掲載です。 [公開記録](docs/deployment-results.json) · [調査台帳](docs/research/prefecture-area-locations-2026-12-09.md) · [検証](specs/058-verified-area-locations/validation.md)
 
 v0.36.1で日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [公開検証](specs/052-compact-product-pagination/validation.md)
 
