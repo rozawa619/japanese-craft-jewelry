@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {fileURLToPath} from 'node:url';
 import {readMarkdownRecord} from '../scripts/validate.ts';
+import areaExpansion from '../docs/research/empty-area-jewelry-2026-12-09.json' with {type:'json'};
 import locations from '../src/data/prefecture-map-locations.json' with {type:'json'};
 import {catalog,productsFor} from '../src/lib/catalog.ts';
 import {prefectureMapCredit,prefectureMapFor,prefectureRegionMaps,prefectureRegions} from '../src/lib/prefecture-regions.ts';
@@ -70,15 +71,15 @@ test('Oriori is linked to Shonai by maker base and Okitama by its visit address'
  assert.ok(yamagata.regions.every(region=>new Set(region.products.map(item=>item.product.id)).size===region.products.length));
 });
 
-test('Osaka accounts for ten pieces as five in Osaka City, two in Senboku and three without a confirmed area',()=>{
+test('Osaka preserves its original city, Senboku and unassigned results while adding newly covered areas',()=>{
+ const added=areaExpansion.products.filter(record=>record.prefectureId==='osaka');
  for(const locale of ['ja','en'] as const){
   const selection=placeSelection('osaka',locale),data=prefectureMapFor('osaka',selection);
   assert.ok(data);
-  assert.equal(selection.local.length,10);
+  assert.equal(selection.local.length,10+added.length);
   assert.equal(selection.retailer.length,0);
-  assert.equal(data.total,10);
-  assert.equal(data.mappedCount,7);
-  assert.deepEqual(data.regions.filter(region=>region.products.length).map(region=>[region.id,region.products.length]),[['osaka-city',5],['senboku',2]]);
+  assert.equal(data.total,10+added.length);
+  assert.equal(data.mappedCount,7+added.length);
   assert.deepEqual(data.regions.find(region=>region.id==='osaka-city')!.products.map(item=>item.product.id).sort(),[
    'azur-osaka-solar-quartz-teardrop-silver-necklace',
    'fujimura-tombodama-dangle-clip-ons',
@@ -92,6 +93,17 @@ test('Osaka accounts for ten pieces as five in Osaka City, two in Senboku and th
   assert.deepEqual(data.withoutRegion.map(product=>product.id).sort(),[
    'premium-pearl-senshu-eternal-harmony-station-necklace','senshu-pearl-stud-earrings','senshu-pearl-swing-earrings',
   ].sort());
+ }
+});
+
+test('each new verified SKU appears by itself in its formerly empty area in both languages',()=>{
+ for(const {id,prefectureId,area} of areaExpansion.products){
+  for(const locale of ['ja','en'] as const){
+   const map=prefectureMapFor(prefectureId,placeSelection(prefectureId,locale));
+   const region=map?.regions.find(item=>item.id===area);
+   assert.deepEqual(region?.products.map(item=>item.product.id),[id],locale+'/'+prefectureId+'/'+area);
+   assert.ok(region?.products.every(item=>item.hasMaker||item.hasVisit),id);
+  }
  }
 });
 

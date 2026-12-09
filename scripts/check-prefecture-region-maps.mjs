@@ -6,6 +6,7 @@ import {chromium,devices,webkit} from '@playwright/test';
 const readJson=async file=>JSON.parse(await readFile(file,'utf8'));
 const regions={...await readJson('src/data/prefecture-regions-east.json'),...await readJson('src/data/prefecture-regions-west.json')};
 const catalog=(await readJson('src/data/catalog.json')).products.filter(product=>product.publishStatus==='published');
+const expansion=(await readJson('docs/research/empty-area-jewelry-2026-12-09.json')).products;
 const locations=await readJson('src/data/prefecture-map-locations.json');
 const storesByProduct=new Map((await readJson('src/data/visits.json')).products.map(visit=>[visit.productId,visit.storeIds]));
 const origin=new URL(process.env.CHECK_BASE_URL||'http://127.0.0.1:4328').origin;
@@ -272,7 +273,8 @@ try{
  for(const width of [320,390,1440])for(const locale of ['ja','en']){
   await check(locale+' Osaka '+width+' city selection and prefecture grid',()=>withPage(width,async(page,touch)=>{
    const totals=await verifyPage(page,locale,'osaka');
-   assert.deepEqual([totals.total,totals.mapped,totals.unmapped],[10,7,3]);
+   const added=expansion.filter(row=>row.prefectureId==='osaka').length;
+   assert.deepEqual([totals.total,totals.mapped,totals.unmapped],[10+added,7+added,3]);
    const grid=page.locator('#regional-jewelry-grid');
    assert.equal(await grid.locator('[data-product-card]:visible').count(),8);
    await touchOrClick(directory(page,'osaka-city'),touch);
@@ -299,13 +301,13 @@ try{
    const pager=page.locator('[data-pager-target="regional-jewelry-grid"][data-pager-position="top"]');
    await pager.locator('select').selectOption('2');
    await page.waitForURL(url=>url.searchParams.get('page')==='2');
-   assert.equal(await grid.locator('[data-product-card]:visible').count(),2);
-   assert.equal(await verifyFrames(page),10);
+   assert.equal(await grid.locator('[data-product-card]:visible').count(),totals.total-8);
+   assert.equal(await verifyFrames(page),totals.total);
    await touchOrClick(directory(page,'osaka-city'),touch);
    await expectRegion(page,'osaka-city');
    await touchOrClick(result(page,'osaka-city').locator('a[href="#prefecture-jewelry"]'),touch);
    await page.waitForURL(url=>url.hash==='#prefecture-jewelry'&&url.searchParams.get('page')==='2');
-   assert.equal(await grid.locator('[data-product-card]:visible').count(),2);
+   assert.equal(await grid.locator('[data-product-card]:visible').count(),totals.total-8);
    return {width,...totals,portrait};
   }));
  }

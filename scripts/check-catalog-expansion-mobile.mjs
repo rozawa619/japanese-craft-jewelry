@@ -51,18 +51,32 @@ try{
    page.setDefaultTimeout(10000);
    await open(page,base+locale+'/places/'+row.prefectureId+'/');
    const target=base+locale+'/objects/'+id+'/';
-   const cards=page.locator('[data-product-id="'+id+'"] a[href="'+new URL(target).pathname+'"]');
-   assert.ok(await cards.count(),key+' missing prefecture link');
-   const visible=cards.filter({visible:true});
-   if(await visible.count()===0){
-    const card=cards.first().locator('xpath=ancestor::*[@data-paginated-list][1]');
-    const list=await card.getAttribute('id');
-    const pageSelect=page.locator('[data-pager-target="'+list+'"][data-pager-position="top"] select');
-    const index=await cards.first().evaluate(node=>Array.from(node.closest('[data-paginated-list]').querySelectorAll(':scope > [data-product-card]')).indexOf(node.closest('[data-product-card]')));
-    assert.ok(index>=0);
-    await pageSelect.selectOption(String(1+Math.floor(index/8)));
+   if(row.area){
+    const directory=page.locator('[data-prefecture-region-link="'+row.area+'"]');
+    const marker=page.locator('[data-prefecture-map-shape="'+row.area+'"] circle');
+    const panel=page.locator('[data-prefecture-region-result="'+row.area+'"]');
+    assert.equal(await directory.getAttribute('data-piece-count'),'1');
+    await (locale==='ja'?marker:directory).tap();
+    await page.waitForURL(url=>url.hash==='#region-'+row.area);
+    assert.equal(await page.locator('[data-prefecture-region-result]:visible').count(),1);
+    const item=panel.locator('[data-prefecture-region-product]');
+    assert.equal(await item.count(),1);
+    assert.equal(await item.getAttribute('data-prefecture-region-product'),id);
+    await item.tap();
+   }else{
+    const cards=page.locator('[data-product-id="'+id+'"] a[href="'+new URL(target).pathname+'"]');
+    assert.ok(await cards.count(),key+' missing prefecture link');
+    const visible=cards.filter({visible:true});
+    if(await visible.count()===0){
+     const card=cards.first().locator('xpath=ancestor::*[@data-paginated-list][1]');
+     const list=await card.getAttribute('id');
+     const pageSelect=page.locator('[data-pager-target="'+list+'"][data-pager-position="top"] select');
+     const index=await cards.first().evaluate(node=>Array.from(node.closest('[data-paginated-list]').querySelectorAll(':scope > [data-product-card]')).indexOf(node.closest('[data-product-card]')));
+     assert.ok(index>=0);
+     await pageSelect.selectOption(String(1+Math.floor(index/8)));
+    }
+    await visible.first().tap();
    }
-   await visible.first().tap();
    await page.waitForURL(target,{waitUntil:'domcontentloaded'});
    const info=page.locator('[data-product-page]');
    await info.waitFor({state:'visible'});
@@ -109,7 +123,7 @@ try{
    assert.deepEqual(external,[]);
    assert.deepEqual(errors,[]);
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   checks.push({key,page:target,id,stores:shown.length,price:p.priceAmount});
+   checks.push({key,page:target,id,stores:shown.length,price:p.priceAmount,...(row.area?{area:row.area,startedFrom:locale==='ja'?'map marker':'area directory'}:{})});
    console.log('PASS '+key);
   }catch(error){
    failures.push({key,message:String(error)});
