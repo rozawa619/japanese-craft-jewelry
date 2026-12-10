@@ -94,3 +94,40 @@ A soft, cute, elegant adult Japanese female voice with native pitch accent, accu
 ## 最新の次の作業
 
 Regenerate episode 5 from unchanged v36 original with v2 framing-first Flow Ingredients (Frames only if real preview fits with margins) or fresh Gemini; review entire brooch and head at opening and throughout; do not move or enlarge jewelry. Audio and publication unverified. Current episode 6 unchanged.
+
+## TikTok添付動画の検品（2026-12-10 JST）
+
+2026-12-10 JST: Opened actual attached 858248923_1796881712751572.mp4. ffprobe confirms video 10.000 s, 512x910, 30 fps, audio stream 9.981667 s. Decoded visual samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s and inspected full-resolution 1 s frame. Compared latest main handoff, production ledger, SNS registry, authoritative per-product JSON including editorialImage and exact v36 source blob 224d4dc6b32ecd6cb4bfae1076b483efdbe3d551. Dark bob with bangs, pale blue ribbed knit, single circular red-brown brooch with diagonal gold triangles identify Akita episode 5 rather than episode 1 Yabane or current episode 6. Previous rejected take cropped brooch; this attachment shows complete round brooch, both eyes and mouth in every reviewed sample. At 1 s the brooch has roughly 30 px right margin and 85 px lower margin, less than target 10% right and bottom margins. Crown touches/clips top edge and hair comes very close to left edge; framing remains too tight for original headroom criterion. Brooch shape, red-brown grain, brass-colored triangular motif, count of visible brooches and position broadly resemble original; precise triangle count/spacing and exact scale not certified. Natural smile and no obvious isolated dark spots in reviewed samples; hair and knit broadly similar. Maintain revision_needed for head framing; improvement in brooch visibility recorded, not final acceptance. Full continuous review, actual words, pronunciation, pace, repetition, reverb, lip sync, generator/model and prompt version unverified; caption uses planned line not transcript. No publication URL verified. Three English tags, one Japanese craft tag and brand tag.
+
+## TikTok紹介文（下書き・2026-12-10 JST）
+
+```text
+ふふっ、会えるの楽しみにしてたよ。🤍
+
+秋田・角館で待ち合わせ。
+
+淡いブルーのニットに、温かみのあるブローチを合わせて。
+
+今日のアクセサリーは、冨岡商店の「KAVERS 鱗紋」。
+
+角館の伝統工芸「樺細工」。
+山桜の樹皮と真鍮の美しい模様が、日本の手仕事の魅力を伝えてくれます。
+
+今日は、ふたりでどこに行こうか？
+
+I've been looking forward to seeing you. 🤍
+
+A sweet little date in Kakunodate, Akita, Japan.
+
+Today's accessory is the KAVERS Urokomon brooch by Tomioka, combining traditional Japanese cherry-bark craftsmanship with elegant brass inlay.
+
+Where would you take her on a date?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #樺細工 #Akita #JapaneseJewelry #JapaneseCraft
+```
+
+## 次の作業（TikTok追記）
+
+Latest episode 5 take improves brooch visibility; retain as comparison candidate. If regenerating, use unchanged v36 source and v2 framing-first prompt with slightly wider fixed portrait, clear crown/side margins and full brooch with extra right/bottom clearance. Verify fine triangle layout/scale and actual audio/lip sync before acceptance. TikTok caption drafted; no public post verified. Preserve current episode and other statuses.
