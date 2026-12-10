@@ -1406,19 +1406,19 @@
       "productIds": [
         "tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s"
       ],
-      "status": "prompt_ready",
-      "summary": "Akita episode 5 Urokomon brooch original and dual prompts prepared.",
+      "status": "revision_needed",
+      "summary": "User-revised episode 5 clip has natural smile but brooch clipped at lower right throughout sampled frames; framing-first v2 prepared.",
       "femaleImageAssetId": "ai-styling-jp-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s-v36",
       "femaleImagePath": "public/images/styling-jp-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s-v36.webp",
       "femaleImageDimensions": "1199x1312",
       "episodePath": "docs/video/episodes/akita-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s.md",
-      "startFrameStatus": "Central crop clips outer hair; Ingredients recommended, actual preview unverified.",
-      "currentPromptVersion": "v1-ready",
+      "startFrameStatus": "Actual video crops crown and brooch at right/bottom; fixed medium portrait with margins required.",
+      "currentPromptVersion": "v2-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "2026-12-10 JST: Latest main ledger, SNS registry, Kyoto plan, six remaining published Akita product records and three candidate originals checked. Exact product ID, image asset ID and path absent from ledger/registry/plan. Selected Urokomon for portrait framing and natural smile; no confirmed affiliate eligibility (official link not_applied, no program). Source blob 224d4dc6b32ecd6cb4bfae1076b483efdbe3d551, 1199x1312. Central 738x1312 crop approximately x=230–968 contains eyes, mouth and brooch but clips outer hair and leaves little crown margin; Ingredients recommended, Frames only if actual preview fits. Source unchanged. Exhaustive prior face comparison, live SNS, external affiliate program eligibility, actual preview, product-to-AI fidelity, generation/audio/publication unverified.",
-      "nextAction": "Generate Akita episode 5 using exact original, Flow Ingredients unless actual Frames preview fits, or fresh Gemini. Inspect 0, 0.5, 1 s, speech, later and final frames for original triangle count/orientation, bark grain, relative scale, placement, face, outfit and framing; audition actual dialogue, repetition, reverb and lip sync. Preserve prior statuses.",
-      "statusReason": "Prompts ready; generation and publication unverified."
+      "verification": "2026-12-10 JST: Latest main ledger, SNS registry, Kyoto plan, six remaining published Akita product records and three candidate originals checked. Exact product ID, image asset ID and path absent from ledger/registry/plan. Selected Urokomon for portrait framing and natural smile; no confirmed affiliate eligibility (official link not_applied, no program). Source blob 224d4dc6b32ecd6cb4bfae1076b483efdbe3d551, 1199x1312. Central 738x1312 crop approximately x=230–968 contains eyes, mouth and brooch but clips outer hair and leaves little crown margin; Ingredients recommended, Frames only if actual preview fits. Source unchanged. Exhaustive prior face comparison, live SNS, external affiliate program eligibility, actual preview, product-to-AI fidelity, generation/audio/publication unverified.\n2026-12-10 JST: User reported accessory no longer visible after their revision. Opened actual attachment authenticated_video_a8e638d11558caf29cf90bef09707e9bb173720cceefc93e5120514f0934c447.mp4. OpenCV/ffprobe confirm 512x910, 300 frames at 30 fps, 10.000 s, audio track 9.981667 s. Reviewed samples 0, 0.5, 1, 2, 3.5, 5, 7, 9.9 s against freshly fetched original v36 blob 224d4dc6b32ecd6cb4bfae1076b483efdbe3d551. Dark short bob with bangs, pale blue ribbed knit, partly visible red-brown circular brooch and diagonal golden triangles at lower screen right identify episode 5, not current episode 6. Both eyes and mouth visible and natural smile develops; hair/crown and shoulders cropped, brooch clipped at right and bottom edges in samples from start to end. Brooch has not disappeared completely, but its complete shape, motif, scale and position cannot be certified. No apparent added isolated dark spots at sample resolution. Reject for framing, retain source and planned line. Actual user revision prompt, generator/mode, exact speech, audio quality, lip sync and full continuity unverified. New v2 emphasizes medium framing, camera pulled back before frame zero, head width about 65% and brooch clearances; no source alteration. If actual preview clips, use Ingredients or user-approved non-destructive padding later; prompt cannot restore missing pixels from generated clip. Preserve current episode 6 pointer and publication registry.",
+      "nextAction": "Regenerate episode 5 from unchanged v36 original with v2 framing-first Flow Ingredients (Frames only if real preview fits with margins) or fresh Gemini; review entire brooch and head at opening and throughout; do not move or enlarge jewelry. Audio and publication unverified. Current episode 6 unchanged.",
+      "statusReason": "Brooch incomplete and head cropped throughout reviewed samples; reject framing."
     },
     {
       "id": "akita-yadome-akita-rice-silver-pierced-earrings",
