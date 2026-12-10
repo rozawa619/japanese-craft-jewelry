@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "akita-grain-akita-cobalt-blue-plate-glass-stud-earrings",
-  "nextAction": "Generate Akita episode 4 from unchanged source with Flow v1 first when credits allow, Ingredients unless actual Frames preview fits full head, eyes, mouth and visible stud with margins; or Gemini fresh standalone v1. Compare opening 0, 0.5, 1 s, speech, later and final samples: unchanged single visible cobalt-blue disc, size relative to earlobe/face, hue, rim transparency, shape, highlight and placement; far ear stays hidden, no extra jewelry; original face, shirt, hair, skin and light. Check actual dialogue once within five seconds, no repetition/reverb, lip sync and duration; mark audio unverified until auditioned. Reject clear drift. Preserve earlier revision statuses.",
+  "currentEpisodeId": "akita-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s",
+  "nextAction": "Generate Akita episode 5 using exact original, Flow Ingredients unless actual Frames preview fits, or fresh Gemini. Inspect 0, 0.5, 1 s, speech, later and final frames for original triangle count/orientation, bark grain, relative scale, placement, face, outfit and framing; audition actual dialogue, repetition, reverb and lip sync. Preserve prior statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1395,6 +1395,26 @@
       "verification": "2026-12-10 JST: Read latest main handoff, ledger, spec v1.17, template v2.8, SNS registry, Instagram template, Kyoto plan, AGENTS, START_HERE, deployment record and src/data/README.md. Former src/data/catalog.json and editorial-images.json paths return 404 because v0.44.0 moved authoritative product and editorial image data into src/data/prefectures/<id>/products/<productId>.json. Recovered current Akita candidate records via new paths; checked shared catalog-order and handoff-status (held Shizuku item excluded). Selected published Glass Jewelry grain cobalt-blue Plate studs from seven previously unused published Akita candidates, favoring a simple visible colored disc and variation from previous two necklaces; no affiliate program applied per record. Exact original WebP 02bb30e59cb863a5dfd069a48080b55a64925ba6, 1122x1402. Central 789x1402 vertical estimate x=166–955 risks clipping screen-right face edge and hair; shifted x=240–1029 fits both eyes, mouth and visible stud (approx x=384–442, y=633–691) but still crops outer hair at sides. Recommend Ingredients with wider portrait; Frames only if actual preview shows entire head, both eyes, mouth and stud with margins. Source unchanged. Product sold as pair, source shows one stud on near ear with far ear hidden by hair; preserve visibility, not claim product is a single-ear item. Actual plate diameter about 20 mm per current product record; use source relative scale without forcing physical dimensions in generation. Exact product ID, asset ID and path absent from current ledger, SNS registry, Kyoto plan and ten recent episode files. Proposed line not found in ten recent records. Flow-first recommendation and shorter source-animation instructions based on prior episodes, not guarantee. Full cross-region visual identity comparison and full historic episode text search, actual live page/bytes, official product-to-AI-image fidelity, actual Flow preview, video generation, audio, fan response and SNS publication not independently verified. Previous episode 3 remains revision_needed.",
       "nextAction": "Generate Akita episode 4 from unchanged source with Flow v1 first when credits allow, Ingredients unless actual Frames preview fits full head, eyes, mouth and visible stud with margins; or Gemini fresh standalone v1. Compare opening 0, 0.5, 1 s, speech, later and final samples: unchanged single visible cobalt-blue disc, size relative to earlobe/face, hue, rim transparency, shape, highlight and placement; far ear stays hidden, no extra jewelry; original face, shirt, hair, skin and light. Check actual dialogue once within five seconds, no repetition/reverb, lip sync and duration; mark audio unverified until auditioned. Reject clear drift. Preserve earlier revision statuses.",
       "statusReason": "Both prompts prepared; actual generation, captions, audio and publication unverified."
+    },
+    {
+      "id": "akita-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s",
+      "place": "Kakunodate, Semboku, Akita, Japan",
+      "productIds": [
+        "tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s"
+      ],
+      "status": "prompt_ready",
+      "summary": "Akita episode 5 Urokomon brooch original and dual prompts prepared.",
+      "femaleImageAssetId": "ai-styling-jp-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s-v36",
+      "femaleImagePath": "public/images/styling-jp-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s-v36.webp",
+      "femaleImageDimensions": "1199x1312",
+      "episodePath": "docs/video/episodes/akita-tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s.md",
+      "startFrameStatus": "Central crop clips outer hair; Ingredients recommended, actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-10 JST: Latest main ledger, SNS registry, Kyoto plan, six remaining published Akita product records and three candidate originals checked. Exact product ID, image asset ID and path absent from ledger/registry/plan. Selected Urokomon for portrait framing and natural smile; no confirmed affiliate eligibility (official link not_applied, no program). Source blob 224d4dc6b32ecd6cb4bfae1076b483efdbe3d551, 1199x1312. Central 738x1312 crop approximately x=230–968 contains eyes, mouth and brooch but clips outer hair and leaves little crown margin; Ingredients recommended, Frames only if actual preview fits. Source unchanged. Exhaustive prior face comparison, live SNS, external affiliate program eligibility, actual preview, product-to-AI fidelity, generation/audio/publication unverified.",
+      "nextAction": "Generate Akita episode 5 using exact original, Flow Ingredients unless actual Frames preview fits, or fresh Gemini. Inspect 0, 0.5, 1 s, speech, later and final frames for original triangle count/orientation, bark grain, relative scale, placement, face, outfit and framing; audition actual dialogue, repetition, reverb and lip sync. Preserve prior statuses.",
+      "statusReason": "Prompts ready; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -2104,5 +2124,5 @@
     "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
     "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
   },
-  "previousWorkCurrentEpisodeId": "akita-yadome-akita-three-rice-grain-silver-filigree-necklace"
+  "previousWorkCurrentEpisodeId": "akita-grain-akita-cobalt-blue-plate-glass-stud-earrings"
 }
