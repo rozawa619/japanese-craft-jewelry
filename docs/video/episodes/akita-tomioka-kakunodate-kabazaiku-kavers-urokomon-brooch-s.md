@@ -131,3 +131,43 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業（TikTok追記）
 
 Latest episode 5 take improves brooch visibility; retain as comparison candidate. If regenerating, use unchanged v36 source and v2 framing-first prompt with slightly wider fixed portrait, clear crown/side margins and full brooch with extra right/bottom clearance. Verify fine triangle layout/scale and actual audio/lip sync before acceptance. TikTok caption drafted; no public post verified. Preserve current episode and other statuses.
+
+## Instagramリール紹介文
+
+2026-12-10 JST。下書き・公開未確認。セリフは制作指示に基づく演出で、実音声の書き起こしではない。
+
+```text
+Meet me in Kakunodate, Akita. 🤍
+
+I've been looking forward to seeing you.
+
+A soft blue sweater, a little smile, and a touch of Japanese craftsmanship.
+
+Today's accessory is the KAVERS Urokomon brooch by Tomioka Shoten, combining the natural warmth of cherry bark with beautiful geometric brass patterns.
+
+Shall we make another special memory together?
+
+秋田・角館で待ち合わせ。
+
+「ふふっ、会えるの楽しみにしてたよ。」
+
+今日のアクセサリーは、冨岡商店のKAVERS 鱗紋ブローチ。
+
+角館の伝統工芸「樺細工」の温かみと、真鍮で描かれた美しい三角模様が魅力的。
+
+淡いブルーのニットに、さりげない上品さを添えて。
+
+今日は、あなたとどんな思い出を作れるかな？🤍
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #樺細工 #Akita #JapaneseJewelry #JapaneseCraft
+```
+
+## Instagram用添付動画確認（2026-12-10 JST）
+
+2026-12-10 JST: Opened actual uploaded 858248923_1796881712751572(1).mp4. ffprobe: 512x910, 30 fps, 10.000 s, audio stream 9.981667 s. Decoded and visually inspected eight samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.85 s, plus full-resolution opening frame. Compared exact current main original WebP blob 224d4dc6b32ecd6cb4bfae1076b483efdbe3d551 and migrated per-product source src/data/prefectures/akita/products/tomioka-kakunodate-kabazaiku-kavers-urokomon-brooch-s.json; pale blue ribbed sweater, short dark bob, single reddish-brown circular brooch with diagonal gold-colored triangle field match episode 5, not current episode 6. Both eyes and mouth and entire brooch visible at all eight samples; major improvement over prior clipped brooch. Original-like bark grain, round outline and diagonal triangles broadly retained, but exact number, spacing and geometry not certified; brooch appears somewhat larger relative to face (perspective differs); fine detail and exact physical fidelity unverified. Opening brooch right clearance approximately 32 px (6% width) and lower clearance approximately 84 px (9% height), below v2 requested 10% margins; crown touches top and outer hair grazes/clips left edge, so strict full-head framing remains unmet. Hair/outfit stable within samples, natural smile, no obvious added isolated dark spots or extra jewelry. Mouth moves during middle samples; no audio audition, so exact utterance, pronunciation, repetition, reverb, timing and lip sync unverified. Generator/model/mode/actual prompt version and full frame-by-frame continuity unverified. Caption uses planned dialogue, not transcript; product facts from latest migrated record, English tags 3. Retain revision_needed for headroom/margin criteria, record improved brooch visibility separately; no SNS publication verified. Current episode 6 stays unchanged.
+
+## Instagram作成後の次の作業
+
+Latest episode 5 take improves brooch visibility; retain as candidate but review or regenerate for comfortable full-head and side margins and unchanged source-relative brooch scale/motif. Inspect actual audio and lip sync before final acceptance. Instagram caption drafted; publication unverified. Keep current episode 6 and earlier statuses.
