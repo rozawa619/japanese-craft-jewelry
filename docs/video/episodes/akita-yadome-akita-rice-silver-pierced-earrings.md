@@ -93,3 +93,39 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業（TikTok追記）
 
 Review or regenerate episode 6 from unchanged v23 source with slightly wider fixed portrait and clear crown/side margins while preserving exact three-grain visible stud, source scale, outfit and face. Check fine wire texture, full continuity and actual Japanese speech/lip sync. TikTok caption drafted; do not mark published without actual matching URL. Preserve current episode 7 and other statuses.
+
+## Instagramリール紹介文
+
+2026-12-10 JST。下書き・公開未確認。セリフは制作指示に基づく演出で実音声の書き起こしではない。
+
+```text
+Meet me in Akita, Japan. 🤍
+
+Hey, when can I see you again?
+
+Even before our date ends, I'm already looking forward to the next one.
+
+Today's accessory is a pair of Akita rice-inspired earrings by Yadome. Delicate silver filigree captures the beauty of Japanese craftsmanship in an elegant, playful design.
+
+A little piece of Akita to remember our special day.
+
+秋田で待ち合わせ。
+
+「ねえ、次はいつ会える？」
+
+今日のアクセサリーは、矢留彫金工房の秋田銀線細工「あきた米」ピアス。
+
+秋田のお米をモチーフにした、繊細な銀線のデザインが魅力的。
+
+ローズ色のブラウスに、上品な銀の輝きを添えて。
+
+まだ一緒にいるのに、もう次のデートが楽しみなの。🤍
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田銀線細工 #Akita #JapaneseJewelry #SilverFiligree
+```
+
+## Instagram用添付動画確認（2026-12-10 JST）
+
+2026-12-10 JST: Opened actual Instagram attachment authenticated_video_ee00f2389def94f6843616f5be9984ce04e7b9306421ad515fae6f7f4913f5cd(1).mp4. ffprobe/OpenCV confirm 10.000 s, 512x910, 300 frames at 30 fps, audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s. Compared exact original v23 blob b45716ee7593da37308bae87d3a4c35ac77dd6f3 and migrated per-product record; rose blouse, dark side-parted bob, beige background and single visible silver three-grain stud identify episode 6. Eyes, mouth and whole stud visible in sampled frames (natural blink); crown/outer hair clipped and right margin tight. Stud silhouette, color, approximate scale and placement broadly match source; exact fine silver-wire detail and geometry unverified. Natural smile, no obvious extra jewelry or new isolated dark spots at sample resolution. Hair/outfit broadly stable across samples. Audio not auditioned: actual words, timing, pronunciation, repetition, echo and lip sync unverified. Full continuity, generation tool/model/mode/prompt and publication unverified. Preserve concurrent TikTok review and revision_needed status, current episode 7. Caption uses planned dialogue, not transcript, and three English tags.
