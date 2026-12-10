@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-grain-akita-cobalt-blue-plate-glass-stud-earrings-v54.webp
 - 指示文：v1-ready（Flow優先、Ingredients／Gemini新規チャット）
 - セリフ：「会えたから、今日はいい日になりそう。」（漢字・かな混じり、想定4秒程度、実音声未確認）
-- 状態：prompt_ready。生成・検品・紹介文・公開は未確認／未作成。
+- 状態：generated_unreviewed。動画生成・サンプル検品済み。ガラスの細部・音声・全編確認残あり。Instagram紹介文下書き済み、公開未確認。
 
 ## 縦画角・重複確認
 
@@ -57,3 +57,43 @@ Use a cute, elegant adult female voice, native Japanese pitch accent and a gentl
 ## 次の作業
 
 Generate Akita episode 4 from unchanged source with Flow v1 first when credits allow, Ingredients unless actual Frames preview fits full head, eyes, mouth and visible stud with margins; or Gemini fresh standalone v1. Compare opening 0, 0.5, 1 s, speech, later and final samples: unchanged single visible cobalt-blue disc, size relative to earlobe/face, hue, rim transparency, shape, highlight and placement; far ear stays hidden, no extra jewelry; original face, shirt, hair, skin and light. Check actual dialogue once within five seconds, no repetition/reverb, lip sync and duration; mark audio unverified until auditioned. Reject clear drift. Preserve earlier revision statuses.
+
+## Instagramリール紹介文
+
+2026-12-10 JST。下書き・公開未確認。セリフは制作指示に基づく演出で実音声の書き起こしではない。
+
+```text
+Meet me in Akita, Japan. 💙
+
+Seeing you already makes today feel special.
+
+A little touch of cobalt blue for our date.
+
+Today's accessory is the Plate Pierce by Glass Jewelry grain, a beautiful piece of Japanese glass jewelry. Its deep blue color and glossy finish add an elegant accent to a simple white shirt.
+
+Where would you take me on our date?
+
+秋田で待ち合わせ。
+
+「会えたから、今日はいい日になりそう。」
+
+今日のアクセサリーは、Glass Jewelry grainのplate pierce コバルトブルー。
+
+吸い込まれそうな深い青と、ガラスならではの透明感が魅力的。
+
+白いシャツに小さな青のアクセントを添えて。
+
+今日はあなたと、素敵な思い出を作りたいな。💙
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #ガラスアクセサリー #Akita #JapaneseJewelry #GlassJewelry
+```
+
+## Instagram用添付動画確認（2026-12-10 JST）
+
+2026-12-10 JST: Opened actual uploaded authenticated_video_b8a538ce2f61ed399e9380b811a3c70c0dca8ae4d61cf22fd8dcf796fc7a796c(1).mp4; ffprobe confirms video 10.000 s, 512x910, 30 fps, audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.87 s and full-resolution head/stud crops at 0, 3.5 and 9.87 s. Fetched current authoritative product and editorial image record src/data/prefectures/akita/products/grain-akita-cobalt-blue-plate-glass-stud-earrings.json and exact original WebP from main. Cobalt-blue round stud on screen-left ear, far ear hidden, shoulder-length dark hair and ivory collared shirt match episode 4. Whole head, eyes, mouth and stud fit in sampled frames with margins; one stud visible and no obvious extra jewelry. Circular outline, relative size, position and blue color broadly resemble the source and remain consistent across samples. Fine glass rim transparency/highlights and color are not exact: video appears slightly darker and less vivid with a different reflection pattern. Wider portrait, warmer/dimmer lighting and changed background relative to source; face and hair/shirt broadly similar but exact identity/fidelity not established. Natural smile and no obvious isolated dark spots in sampled face crops. Mouth moves around 1–3.5 s and closes in later samples; audio not auditioned, so exact speech, pronunciation, timing, echo, repetition, ambient audio and lip sync remain unverified. Actual generator/model/mode/prompt version, full frame-by-frame continuity and publication unverified. Product record confirms a pair, not a single-ear product. Caption uses planned line, not transcript, and follows three-English-tag template. Old catalog/editorial-image paths returned 404 following migration; new per-product source successfully retrieved. Treat as generated_unreviewed candidate pending fine-detail and audio review; no final acceptance or publication claim.
+
+## Instagram作成後の次の作業
+
+Review exact stud rim transparency, color/gloss and source-relative scale at full available resolution, and compare original lighting/face/outfit. Confirm actual Japanese line, pronunciation, repetition, reverb, timing and lip sync by auditioning audio. If material design drift is confirmed, regenerate with exact source and existing v1 or targeted revision; no publication until accepted. Instagram draft saved; preserve previous episodes.
