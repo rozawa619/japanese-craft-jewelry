@@ -56,3 +56,40 @@ Cute, elegant adult Japanese female voice, native standard Japanese pitch accent
 ## 次の作業
 
 Generate Akita episode 6 from unchanged original using Flow Ingredients unless real Frames preview fits entire head, eyes, mouth and stud, or fresh standalone Gemini. Review 0, 0.5, 1 s, speech, later and end for three grain motifs on the single visible stud, scale and fine silver-wire texture, no extra jewelry, original face, rose blouse, hair, skin and framing. Audition dialogue, timing, repetition, echo and lip sync. Preserve previous statuses.
+
+## TikTok添付動画の検品（2026-12-10 JST）
+
+2026-12-10 JST: Opened actual attached authenticated_video_ee00f2389def94f6843616f5be9984ce04e7b9306421ad515fae6f7f4913f5cd.mp4. OpenCV/ffprobe confirm 10.000 s, 512x910, 300 frames at 30 fps, audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s, plus full-size 1 s frame. Compared latest main handoff, production ledger, current per-product record src/data/prefectures/akita/products/yadome-akita-rice-silver-pierced-earrings.json including editorialImage, SNS registry and exact original v23 blob b45716ee7593da37308bae87d3a4c35ac77dd6f3. Prior rice pendant and silver/other earrings records considered. Dark side-parted bob, rose blouse, beige background and single visible silver three-grain stud on screen-right identify episode 6. Both eyes, mouth and full stud visible across inspected samples; far ear concealed, no obvious additional jewelry. Shape, orientation, approximate relative scale and color broadly match source, but fine silver-wire texture and exact design cannot be certified. Smile natural, no obvious isolated dark spots in reviewed frames. Crown touches or clips top and outer hair clips sides, so whole-head/clear-margin criterion fails; retain revision_needed for framing, despite jewelry being visible. Full frame-by-frame continuity, exact identity, actual speech, pronunciation, repetition, echo, timing, lip sync and generator/model/mode unverified; audio not auditioned. Caption uses planned line, not transcript. Asymmetric pair description from authoritative product record, not a claim that both earrings are visible. English tags three plus Japanese craft and brand. No actual post URL verified.
+
+## TikTok紹介文（下書き・2026-12-10 JST）
+
+```text
+ねえ、次はいつ会える？💕
+
+秋田で待ち合わせ。
+
+ローズ色のブラウスに、繊細な銀の輝きを添えて。
+
+今日のアクセサリーは、矢留彫金工房の「あきた米ピアス」。
+
+秋田のお米をモチーフにした、可愛らしいデザイン。
+片耳はひと粒、もう片耳は三粒。秋田銀線細工ならではの繊細さと遊び心が魅力です。
+
+こんな彼女と、またデートしたくなりませんか？
+
+Hey, when can I see you again? 💕
+
+A sweet little date in Akita, Japan.
+
+Today's jewelry is a pair of rice-inspired silver filigree earrings by Yadome. One side features a single grain, while the other features three — a charming touch of Japanese craftsmanship.
+
+Would you go on another date with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田銀線細工 #Akita #JapaneseJewelry #SilverJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Review or regenerate episode 6 from unchanged v23 source with slightly wider fixed portrait and clear crown/side margins while preserving exact three-grain visible stud, source scale, outfit and face. Check fine wire texture, full continuity and actual Japanese speech/lip sync. TikTok caption drafted; do not mark published without actual matching URL. Preserve current episode 7 and other statuses.
