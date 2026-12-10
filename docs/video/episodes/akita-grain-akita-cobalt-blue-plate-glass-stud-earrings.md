@@ -97,3 +97,37 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Review exact stud rim transparency, color/gloss and source-relative scale at full available resolution, and compare original lighting/face/outfit. Confirm actual Japanese line, pronunciation, repetition, reverb, timing and lip sync by auditioning audio. If material design drift is confirmed, regenerate with exact source and existing v1 or targeted revision; no publication until accepted. Instagram draft saved; preserve previous episodes.
+
+## TikTok添付動画の検品（2026-12-10 JST）
+
+2026-12-10 JST TikTok: Opened actual attachment authenticated_video_b8a538ce2f61ed399e9380b811a3c70c0dca8ae4d61cf22fd8dcf796fc7a796c.mp4. ffprobe: 10.000 s, 512x910, 30 fps, audio stream present. Inspected samples 0, 0.5, 1, 2.5, 4.5, 7, 9.93 s and full-size 1 s. Compared latest exact original v54 (blob 02bb30e59cb863a5dfd069a48080b55a64925ba6), authoritative per-product JSON including editorialImage, production ledger and SNS registry. Previous blue-earring episode records considered. Round cobalt-blue stud, dark shoulder-length hair, ivory collared shirt and three-quarter angle support episode 4. Head, both eyes, mouth and full single visible stud fit with margins in samples; far ear hidden, no obvious extra jewelry. Shape, attachment position and approximate relative size broadly consistent; blue appears darker, translucent rim and highlight differ, background/lighting warmer and dimmer. Hair and shirt broadly similar; natural smile, no obvious isolated dark spots in inspected frames. Exact fine glass detail, full continuous review, actual words, pronunciation, pace, repetition, reverb, lip sync and generator/model/settings unverified. Caption uses planned line, not transcript. No post URL verified. Existing Instagram draft and candidate status retained.
+
+## TikTok紹介文（下書き・2026-12-10 JST）
+
+```text
+会えたから、今日はいい日になりそう。💙
+
+秋田で待ち合わせ。
+
+白いシャツに、透き通る深い青。
+今日のアクセサリーは、Glass Jewelry grainの「コバルトブルーのプレートピアス」。
+
+秋田市で生み出されるガラスアクセサリー。
+光を受けて表情を変える、美しいコバルトブルーが魅力です。
+
+こんな彼女と、秋田を旅してみませんか？
+
+Seeing you already makes my day better. 💙
+
+A sweet little date in Akita, Japan.
+
+Today's jewelry is a pair of cobalt blue glass earrings by Glass Jewelry grain. Beautiful translucent glass and rich blue tones bring a touch of Japanese craftsmanship to everyday fashion.
+
+Would you spend the day with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田 #Akita #JapaneseJewelry #GlassJewelry
+```
+
+既存のInstagram用検品・次の作業を維持。公開未確認。
