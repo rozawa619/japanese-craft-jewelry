@@ -38,3 +38,7 @@ User screenshots confirm custom-domain registration, successful Workers build, S
 - **Web Analytics setup completed.** The user completed automatic setup for `soracraftjewelry.com`. Their subsequent dashboard screenshot showed one visit and one page view for the selected site in the last 24 hours (with bots excluded), confirming that some analytics data was recorded.
 - **Regional exclusion setting updated (operator-confirmed).** The user reported completing the update of Cloudflare's EU visitor-data exclusion setting (EU/EEA, UK and Switzerland). No additional code, beacon, DNS, contract or advertising changes were made for this dashboard action.
 - The saved exclusion selection has not been independently inspected, and actual non-injection from each excluded region has not been tested. A dashboard count is not proof of a successful real-browser network test or regional exclusion behavior. Monitor analytics and verify the exclusion behavior separately if needed.
+
+## Subsequent dependency maintenance (2026-12-11)
+
+The three css-what findings previously blocking the legacy Pages workflow were fixed, and both the legacy Pages release and the custom-domain Workers build completed successfully. See the [security maintenance / publication record](dependency-security-2026-12-11.md). The analytics and Maps policy remained unchanged; no change was made to the operator's regional exclusion setting.

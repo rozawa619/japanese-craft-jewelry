@@ -136,7 +136,7 @@ pnpm --versionはpnpm自体が使うNode版の証明ではなく、pnpm exec nod
 
 実アプリの公開設定は[deploy.yml](../.github/workflows/deploy.yml)です。mainへのpushで依存監査/readiness/verify/SEO→artifact→Pages deploymentを実行します。Gitへ保存しただけ、build成功だけ、公開成功を分け、該当commitのActions conclusion=successと実URLを確認します。
 
-CI設定の更新は保留中です。既存のActionsはpnpm 11.25.0を導入し、v0.44.0の公開ログではプロジェクトが指定する11.29.0へ切り替わって固定依存をインストールしました。開発とローカル監査でも11.29.0を使います。県別データだけを変更した場合は既存の外部リンク監査の自動起動条件に含まれないため、必要なときは`pnpm check:links`かActionsの手動実行で確認します。 [v0.44.0公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946)
+2026-12-11の[依存関係セキュリティ保守](dependency-security-2026-12-11.md)で、旧Pages公開と独自ドメイン検証のActionsは`package.json`の`packageManager`（11.29.0）を直接導入し、両方で`pnpm audit --audit-level=low`を実行するよう揃えました。他の既存検査workflowの更新はこの作業では行っていません。開発とローカル監査も指定版を使います。県別データだけを変更した場合は既存の外部リンク監査の自動起動条件に含まれないため、必要なときは`pnpm check:links`かActionsの手動実行で確認します。 [今回の旧Pages公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328898)
 
 公開後は最終distとのHTML/画像SHA、日英・スマホ・対象操作を別reportで確認します。新規ドメイン/課金/CMP/本人情報の登録はこのrunbookの実行対象に含めず、[残作業](handoff.md#未完了判断が必要な事項)で判断します。
 

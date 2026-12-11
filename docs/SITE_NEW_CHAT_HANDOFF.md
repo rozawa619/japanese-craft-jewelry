@@ -1,19 +1,19 @@
 # SORA / Japanese Craft Jewelry サイト構築の引継ぎ
 
-**最終更新 2026-12-09（JST）**
+**最終更新 2026-12-11（JST）**
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
 
-2026-12-11追記：独自ドメイン `https://soracraftjewelry.com` の公開・解析準備は[Web Analytics運用記録](cloudflare-web-analytics-2026-12-11.md)を参照してください。以下の2026-12-09時点のGitHub Pages公開記録とは区別します。
+2026-12-11追記：独自ドメイン `https://soracraftjewelry.com` の公開・解析設定は[Web Analytics運用記録](cloudflare-web-analytics-2026-12-11.md)を参照してください。旧GitHub Pagesの配信とは別の環境です。
 
-同日、依存ライブラリの脆弱性3件に対する[セキュリティ修正・検証記録](dependency-security-2026-12-11.md)を追加しました。現在の依存関係と公開状況はこの記録も確認してください。
+同日、依存ライブラリの脆弱性3件を修正し、両ホストへの公開を確認しました。[セキュリティ修正・検証記録](dependency-security-2026-12-11.md)を参照してください。商品・画像・表示内容は変更していません。
 
 ## 最初に開く
 
 | 内容 | 入口 |
 | --- | --- |
 | 正本 | [GitHub リポジトリ](https://github.com/rozawa619/japanese-craft-jewelry)・[最新 main](https://github.com/rozawa619/japanese-craft-jewelry/tree/main) |
-| 公開サイト | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[英語](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
+| 公開サイト | 独自ドメイン：[日本語](https://soracraftjewelry.com/ja/)・[英語](https://soracraftjewelry.com/en/) ／ 旧GitHub Pages：[日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[英語](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | SNSプロフィールからの商品案内 | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/#video-jewelry)・[英語](https://rozawa619.github.io/japanese-craft-jewelry/en/sora/#video-jewelry)・[媒体別URL](../specs/033-sora-video-jewelry/spec.md) |
 | 検索向けファイル | [サイトマップ](https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml)・[robots.txt](https://rozawa619.github.io/japanese-craft-jewelry/robots.txt) |
 | 別チャットへの依頼文 | [コピー用の引継ぎ文](#新チャット貼付用のプロンプト) |
@@ -24,11 +24,11 @@
 
 ## 現在の公開版
 
-| 項目 | 2026-12-09（JST）確認時点 |
+| 項目 | 2026-12-11（JST）セキュリティ保守後・商品情報は2026-12-09の基準を維持 |
 | --- | --- |
-| アプリ | **v0.44.0**、アプリSHA `b33ba1fede3f141aa5357edd227b23ff1576f7db` |
-| 配信 | GitHub Pages。2026-12-09 16:22 JSTに配信。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946) |
-| 照合 | [公開検証](../specs/062-prefecture-maintenance/validation.md)・[公開記録](deployment-results.json) |
+| アプリ | **v0.44.0**、アプリSHA `6749ea8213010c5ab45d70e94c221a102fe972e6` |
+| 配信 | GitHub Pages（2026-12-11 17:17 JST）・Cloudflare Workers（17:18 JST）。[旧Pages公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328898)・[独自ドメイン検証Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328916) |
+| 照合 | [セキュリティ修正・公開検証](dependency-security-2026-12-11.md)・[公開記録](deployment-results.json)。旧Pagesの全3,119ファイルを公開内容と照合済み。 |
 | 商品・地域 | 登録542点、公開533点、下書き9点。全47都道府県が各10点以上です。全271エリア中90エリアが未掲載です。 |
 | 工芸・購入先 | 公開技法247件、出典2289件。208店舗、店舗案内付き441商品。購入根拠は通販523点、予約問い合わせ1点、店舗とカタログ9点。 |
 | 画像 | AI画像1064枚（着用531・商品単体533）。 [追加分の原本](handoff-assets.md#商品追加061の採用原本) |

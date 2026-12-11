@@ -4,18 +4,18 @@
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-09T07:24:24.384Z",
-  "applicationCommit": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
+  "recordedAt": "2026-12-11T08:20:03.839Z",
+  "applicationCommit": "6749ea8213010c5ab45d70e94c221a102fe972e6",
   "actions": {
-    "id": 48251149946,
-    "headSha": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
+    "id": 48743328898,
+    "headSha": "6749ea8213010c5ab45d70e94c221a102fe972e6",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946",
-    "deploymentCompletedAt": "2026-12-09T07:22:03Z",
-    "observedAt": "2026-12-09T07:24:24.384Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328898",
+    "deploymentCompletedAt": "2026-12-11T08:17:49Z",
+    "observedAt": "2026-12-11T08:20:03.839Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/469ebaf4f97cfaf6cd825755a4e7fdab4f50ce77/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/0aeb7036c1129f4a48aeb67a8781b490603b13dd/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -823,10 +823,10 @@
     "prefecturesAtNine": 0,
     "newMapAreas": 0
   },
-  "outputManifest": "docs/prefecture-maintenance-v44-build-manifest.json",
-  "verification": "specs/062-prefecture-maintenance/validation.md",
+  "outputManifest": "docs/dependency-security-2026-12-11-pages-manifest.json",
+  "verification": "docs/dependency-security-2026-12-11.md",
   "verificationSummary": {
-    "unitTests": 172,
+    "unitTests": 176,
     "generatedFiles": 3119,
     "generatedHtml": 2036,
     "canonicalUrls": 2020,
@@ -836,14 +836,14 @@
     "realIPhoneSafari": "not_tested"
   },
   "outputManifestStatus": "all_generated_files_public_sha256_verified",
-  "previousFullOutputManifest": "docs/empty-area-v430-build-manifest.json",
+  "previousFullOutputManifest": "docs/prefecture-maintenance-v44-build-manifest.json",
   "buildArtifact": {
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16259430101/zip",
-    "bytes": 115558054,
-    "digest": "sha256:925a3d0bc16aaa1882849a90d01f2e6709b608977a1f348484147220ffe59668",
-    "expiresAt": "2026-12-10T07:21:41Z",
-    "headSha": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
-    "id": 16259430101,
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16498928869/zip",
+    "bytes": 115560461,
+    "digest": "sha256:75201241f7a365f45dd9fdaeda9041479c5ef858a62552d216745c526afd691b",
+    "expiresAt": "2026-12-12T08:17:28Z",
+    "headSha": "6749ea8213010c5ab45d70e94c221a102fe972e6",
+    "id": 16498928869,
     "name": "github-pages"
   },
   "mapCoverage": {
@@ -1269,15 +1269,16 @@
     "pullRequest": "https://github.com/rozawa619/japanese-craft-jewelry/pull/28"
   },
   "liveVerification": {
-    "recordedAt": "2026-12-09T07:24:24.384Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946",
-    "applicationCommit": "b33ba1fede3f141aa5357edd227b23ff1576f7db",
-    "artifactId": 16259430101,
-    "outputManifest": "docs/prefecture-maintenance-v44-build-manifest.json",
+    "recordedAt": "2026-12-11T08:20:03.839Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328898",
+    "applicationCommit": "6749ea8213010c5ab45d70e94c221a102fe972e6",
+    "artifactId": 16498928869,
+    "outputManifest": "docs/dependency-security-2026-12-11-pages-manifest.json",
     "generatedFiles": 3119,
     "liveResponsesMatched": 3119,
     "canonicalUrls": 2020,
-    "browserReport": "docs/prefecture-maintenance-v44-browser.json"
+    "browserReport": null,
+    "previousBrowserReport": "docs/prefecture-maintenance-v44-browser.json"
   },
   "preMergeVerification": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629913",
   "externalReachability": {
@@ -1424,13 +1425,14 @@
     "originals": "docs/empty-area-v430-originals.json"
   },
   "ci": {
-    "workflowFilesChanged": 0,
-    "bootstrapPnpm": "11.25.0",
+    "workflowFilesChanged": 2,
+    "bootstrapPnpm": "11.29.0",
     "effectivePnpm": "11.29.0",
     "authentication": "existing authorization",
-    "workflowUpdates": "deferred"
+    "workflowUpdates": "Both deployment verification workflows use the pinned package manager and unfiltered dependency audit."
   },
   "handoffVerification": {
+    "scope": "Historical clean-runner proof of the 2026-12-09 content release; not a rerun of security maintenance.",
     "status": "passed",
     "runId": 48252098303,
     "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48252098303",
@@ -1440,5 +1442,20 @@
     "files": 3119,
     "allSha256Match": true,
     "proof": "docs/prefecture-maintenance-v44-git-handoff.json"
+  },
+  "securityMaintenance": {
+    "record": "docs/dependency-security-2026-12-11.md",
+    "applicationCommit": "6749ea8213010c5ab45d70e94c221a102fe972e6",
+    "dependency": "css-what@8.1.0",
+    "openDependabotAlerts": 0,
+    "fixedAlertNumbers": [1, 2, 3],
+    "customDomain": {
+      "origin": "https://soracraftjewelry.com",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328916",
+      "workersBuildConclusion": "success",
+      "completedAt": "2026-12-11T08:18:02Z",
+      "liveSampleRoutes": 8,
+      "localBuildIdenticalFiles": 3119
+    }
   }
 }
