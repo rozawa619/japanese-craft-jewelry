@@ -102,3 +102,40 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Retain latest episode 8 as candidate; check fine oval filigree pattern and exact source fidelity at available resolution. Audition actual Japanese line, timing, pronunciation, repetition, reverb and lip sync before final acceptance. Instagram draft saved; SNS publication unverified. Preserve current episode 9 and prior statuses.
+
+## TikTok添付動画の検品（2026-12-11 JST）
+
+2026-12-11 JST TikTok: Opened actual attachment authenticated_video_f1bbd3e5161775bebd94bfab2782548d5dd23eacb5c5ef9ee83b26ebb10a0afa(1).mp4. OpenCV/ffprobe confirm 10.000 s, 512x910, 300 frames at 30 fps, audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.85 s and full-size 1 s frame. Compared current product record, latest ledger, SNS registry and exact v39 source blob bc3ce3bdcc9d9daf9542fb092e13401a7c24b4b5. Deep green scoop-neck top, tied-back dark hair, beige background and single small gold-tone oval openwork pendant match episode 8. Whole head, eyes, mouth, visible chain and pendant fit with margins in inspected samples; natural smile and blinking, no obvious extra jewelry or isolated dark spots. Approximate pendant width at 1 s ~29 px / pupil-center distance ~102 px = ~0.28, versus original ~0.31: comparable scale, not a physical measurement. Fine wire arrangement cannot be certified. Frontal head angle differs from original tilted portrait, hair/outfit broadly similar. Full continuous review, actual speech, pronunciation, echo, repetition, lip sync and generator settings unverified; audio not auditioned. Caption uses planned line, not transcript. Product description uses confirmed gold-plated silver. No post URL verified. Preserve existing Instagram review and candidate status.
+
+## TikTok紹介文（下書き・2026-12-11 JST）
+
+```text
+一緒にいると、なんだか落ち着くね。💚
+
+秋田で待ち合わせ。
+
+深いグリーンの装いに、繊細な金色の輝きを添えて。
+
+今日のアクセサリーは、矢留彫金工房の「いぶりがっこ ネックレス」。
+
+秋田名物のいぶりがっこをモチーフにした、遊び心のあるデザイン。
+秋田銀線細工ならではの美しい透かし模様が魅力です。
+
+こんな彼女と、穏やかな時間を過ごしてみませんか？
+
+Being with you makes me feel at ease. 💚
+
+A sweet little date in Akita, Japan.
+
+Today's jewelry is the Iburigakko necklace by Yadome, inspired by Akita's traditional smoked and pickled radish.
+
+Delicate gold-plated silver filigree brings a unique touch of Japanese craftsmanship to everyday fashion.
+
+Would you spend a peaceful day with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田銀線細工 #Akita #JapaneseJewelry #FiligreeJewelry
+```
+
+既存のInstagram用検品と次の作業を維持。公開未確認。
