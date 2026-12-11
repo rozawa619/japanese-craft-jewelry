@@ -56,3 +56,40 @@ Cute, elegant adult Japanese female voice, native pitch accent and gentle rising
 ## 次の作業
 
 Generate Akita episode 7 from unchanged v47 original using Flow Ingredients unless actual Frames preview fits head and brooch with comfortable margins, or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final frame: full head, both eyes, mouth and complete round brooch, four blue curves and grain, relative scale, placement, face, attire and skin. Audition actual line, timing, echo, repetition and lip sync. Preserve prior statuses.
+
+## TikTok添付動画の検品（2026-12-11 JST）
+
+2026-12-11 JST: Opened actual attachment authenticated_video_2ab51e92c4a1c1168455a58201b4a513fcff4a9b37448e9b7238cde65099731b.mp4. OpenCV/ffprobe: 10.000 s, 512x910, 300 frames at 30 fps, audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2.5, 4.5, 7, 9.85 s and full-size 1 s frame. Compared latest main handoff, production ledger, authoritative product JSON including editorialImage, SNS registry and exact v47 source blob a1ab5ac5841222b05bbce08aba4c145061cce5a6. Dark low bun, charcoal-green blazer, beige background and single round red-brown brooch with four blue flowing curves identify Akita episode 7, not episode 6 rice earrings, episode 5 Urokomon, episode 1 Yabane or current episode 8 necklace. Both eyes, mouth and full brooch fit across reviewed samples, with visible right and lower margins. Crown and left hair remain very close to frame edges (about 8 and 10 px at 1 s), so comfortable head/side margin not established. Four blue curves, circular outline, approximate size and position broadly resemble original; blue appears slightly muted and bark grain/curve details differ slightly or cannot be certified. Natural smile; no obvious isolated dark spots in sampled frames. No obvious extra jewelry. Full continuous visual inspection, exact fine pattern fidelity, actual dialogue, pronunciation, repetition, echo, timing, lip sync and generator settings unverified; audio not auditioned. Caption uses planned line, not a transcript. No actual post URL verified. Keep candidate pending review, with framing improvement advisable. Three English tags plus one Japanese craft and brand.
+
+## TikTok紹介文（下書き・2026-12-11 JST）
+
+```text
+今日は、私とゆっくり過ごさない？💙
+
+秋田・角館で待ち合わせ。
+
+落ち着いたジャケットに、美しい青のアクセントを添えて。
+
+今日のアクセサリーは、冨岡商店の「KAVERS 流水ブローチ」。
+
+角館の伝統工芸「樺細工」。
+山桜の樹皮の温かみと、水の流れを思わせる青い曲線が魅力です。
+
+こんな彼女と、穏やかな休日を過ごしてみませんか？
+
+Would you like to spend a relaxing day with me? 💙
+
+A sweet little date in Kakunodate, Akita, Japan.
+
+Today's accessory is the KAVERS Ryusui brooch by Tomioka. Beautiful flowing blue lines meet natural cherry bark, celebrating traditional Japanese craftsmanship.
+
+Would you explore this beautiful town with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #樺細工 #Akita #JapaneseJewelry #Kabazaiku
+```
+
+## 次の作業（TikTok追記）
+
+Retain episode 7 candidate for review; if regenerating, keep the unchanged v47 source, exact four blue curves and grain, and slightly wider fixed framing with comfortable head and side margins. Verify fine pattern/scale, full continuity and actual Japanese audio/lip sync before acceptance. TikTok draft saved; publication unverified. Preserve current episode 8 and other statuses.
