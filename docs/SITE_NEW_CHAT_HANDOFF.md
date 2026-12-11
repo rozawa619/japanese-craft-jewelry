@@ -14,7 +14,7 @@
 | --- | --- |
 | 正本 | [GitHub リポジトリ](https://github.com/rozawa619/japanese-craft-jewelry)・[最新 main](https://github.com/rozawa619/japanese-craft-jewelry/tree/main) |
 | 公開サイト | 独自ドメイン：[日本語](https://soracraftjewelry.com/ja/)・[英語](https://soracraftjewelry.com/en/) ／ 旧GitHub Pages：[日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[英語](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
-| SNSプロフィールからの商品案内 | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/#video-jewelry)・[英語](https://rozawa619.github.io/japanese-craft-jewelry/en/sora/#video-jewelry)・[媒体別URL](../specs/033-sora-video-jewelry/spec.md) |
+| SNSプロフィールからの商品案内 | [日本語](https://soracraftjewelry.com/ja/sora/#video-jewelry)・[英語](https://soracraftjewelry.com/en/sora/#video-jewelry)・[媒体別URL](../specs/033-sora-video-jewelry/spec.md)・[登録状況](sns-referral-2026-12-11.md) |
 | 検索向けファイル | [サイトマップ](https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml)・[robots.txt](https://rozawa619.github.io/japanese-craft-jewelry/robots.txt) |
 | 別チャットへの依頼文 | [コピー用の引継ぎ文](#新チャット貼付用のプロンプト) |
 

@@ -135,9 +135,18 @@ for (const [file, page] of pages) {
    if(redirect)fail(file,'language entry must not automatically redirect');
    if(!getMeta('name','robots').split(/[\s,]+/).includes('noindex'))fail(file,'language selector should remain outside content indexing');
    for(const locale of ['en','ja'])if(!tags.some(tag=>tag.name==='a'&&tag.attrs['data-entry-language']===locale&&tag.attrs.href===base+locale+'/'))fail(file,'language entry lacks a permanent '+locale+' HTML link');
+   for(const locale of ['en','ja'])if(!tags.some(tag=>tag.name==='a'&&tag.attrs.href===base+locale+'/sora/#video-jewelry'))fail(file,'language entry lacks a direct '+locale+' SORA referral link');
   }
   if(localeMatch&&!redirect){
     const locale=localeMatch[1],peer=locale==='en'?'ja':'en';
+    if(routePath===base+locale+'/sora/'){
+      const expectedProducts=new Map(catalog.products.filter(product=>product.publishStatus==='published').map(product=>[product.id,base+locale+'/objects/'+product.slug+'/']));
+      const searchLinks=tags.filter(tag=>tag.name==='a'&&'data-sora-search-product' in tag.attrs);
+      const seen=new Set();
+      for(const tag of searchLinks){const id=tag.attrs['data-sora-search-product'];if(seen.has(id)||expectedProducts.get(id)!==tag.attrs.href)fail(file,'duplicate, unlisted or wrong-language SORA search product: '+id);seen.add(id)}
+      if(seen.size!==expectedProducts.size||searchLinks.length!==expectedProducts.size)fail(file,'SORA search must link exactly once to every published product');
+      if(!page.ids.has('video-jewelry')||!page.ids.has('find-jewelry'))fail(file,'SORA referral anchors are missing');
+    }
     const expectedPeer=base+peer+'/'+routePath.slice(base.length+locale.length+1);
     if(tags.find(tag=>tag.name==='html')?.attrs.lang!==locale)fail(file,'html lang does not match route locale');
     const switches=tags.filter(tag=>tag.name==='a'&&(tag.attrs.class||'').split(/\s+/).includes('language-switch'));

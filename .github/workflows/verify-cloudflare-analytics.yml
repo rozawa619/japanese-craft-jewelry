@@ -12,6 +12,10 @@ on:
       - scripts/check-advertising-privacy.mjs
       - tests/web-analytics-policy.test.ts
       - tests/dependency-security.test.ts
+      - src/pages/index.astro
+      - src/pages/**/sora.astro
+      - src/lib/sora-product-search.ts
+      - tests/sora-product-search.test.ts
       - src/content/policies/**
       - .github/workflows/verify-cloudflare-analytics.yml
   workflow_dispatch:

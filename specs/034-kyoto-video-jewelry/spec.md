@@ -1,6 +1,6 @@
 # 034 京都の動画商品と神奈川の購入案内
 
-日英のSORAプロフィールから、公開動画で見た京都の4商品を探せるようにします。商品カードは掲載済みの商品詳細に案内し、公開中の着用AIイメージを使います。 [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/#video-jewelry) · [英語](https://rozawa619.github.io/japanese-craft-jewelry/en/sora/#video-jewelry)
+日英のSORAプロフィールから、公開動画で見た京都の4商品を探せるようにします。商品カードは掲載済みの商品詳細に案内し、公開中の着用AIイメージを使います。 [現在の日本語ページ](https://soracraftjewelry.com/ja/sora/#video-jewelry) · [現在の英語ページ](https://soracraftjewelry.com/en/sora/#video-jewelry)（過去の公開検証は当時のホストの記録です。）
 
 - [TikTok公開照合台帳](../../docs/video/tiktok-publication-registry.json)に、投稿URL、公開商品ID、登録済みの画像ID、照合に使った表示を記録します。公開一覧のキャプションが商品を特定し、サムネイルの衣装や装身具がサイトの着用イメージと対応することを確認します。
 - 染工房正茂 × Sextileの孔雀、錺之の銅の花菱、中嶋象嵌の桜・ラインドット、Morphosphere tintの群青パンジーを、照合した投稿の順に表示します。引き続き同じ商品は1カードで、京都4商品・神奈川7商品の計11商品を表示します。 [仕様033](../033-sora-video-jewelry/spec.md)

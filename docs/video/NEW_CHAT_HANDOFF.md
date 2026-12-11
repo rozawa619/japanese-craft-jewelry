@@ -13,13 +13,14 @@
 - **動画制作進捗**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/production-status.json
 - **TikTok公開照合と重複防止**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/tiktok-publication-registry.json
 - **京都編の7商品と制作順**。 [京都編の候補表](kyoto-series-plan.json)
-- **Instagram公開先**は [@soracraftdiary](https://www.instagram.com/soracraftdiary/)。紹介文は[Instagramリール紹介文テンプレート](instagram-caption-template.md)を参照。
+- **現在のInstagram公開先**は [@ayanosesora](https://www.instagram.com/ayanosesora/)（2026-12-11のプロフィール画面で確認）。旧アカウント名の投稿記録は履歴として保つ。紹介文は[Instagramリール紹介文テンプレート](instagram-caption-template.md)を参照。
 - **全体サイト作業の入口**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/START_HERE.md
 - **サイト側のAI向け規則**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/AGENTS.md
-- **日本語公開サイト**：https://rozawa619.github.io/japanese-craft-jewelry/ja/
-- **英語公開サイト**：https://rozawa619.github.io/japanese-craft-jewelry/en/
+- **日本語公開サイト**：https://soracraftjewelry.com/ja/
+- **英語公開サイト**：https://soracraftjewelry.com/en/
+- **SNSプロフィールからの商品案内**： [媒体別リンクと登録状況](../sns-referral-2026-12-11.md)。実リンク設定を確認してから紹介文で「プロフィールから」と案内する。
 - **現在のTikTok公開先**は [@ayanosesora](https://www.tiktok.com/@ayanosesora)。投稿ごとの照合状況は[TikTok公開台帳](tiktok-publication-registry.json)を参照。
-- **京都府の公開ページ**。 [日本語サイト](https://rozawa619.github.io/japanese-craft-jewelry/ja/places/kyoto/)
+- **京都府の公開ページ**。 [日本語サイト](https://soracraftjewelry.com/ja/places/kyoto/)
 
 ### 再開メモ
 
@@ -102,19 +103,19 @@
 
 | 仮順 | サイト商品 | 商品ID | URL | 動画 |
 | ---: | --- | --- | --- | --- |
-| 1 | Morphosphere tint 群青パンジーピアス | morphosphere-ultramarine-pansy-pierced-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/morphosphere-ultramarine-pansy-pierced-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/morphosphere-blue-pansy-styling-v9.webp) | [制作状況と現行の指示文](episodes/kyoto-morphosphere-ultramarine-pansy-pierced-earrings.md) |
-| 2 | 中嶋象嵌 ナシ型 桜・ラインドット ペンダント | nakajima-pear-sakura-pendant | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/nakajima-pear-sakura-pendant/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/nakajima-sakura-damascene-pendant-styling-v9.webp) | [制作状況と現行の指示文](episodes/kyoto-nakajima-pear-sakura-pendant.md) |
-| 3 | 錺之 はなびし 銅のピアス | kazarino-hanabishi-copper-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kazarino-hanabishi-copper-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-kazarino-hanabishi-copper-earrings-v23.webp) | TikTok公開カード照合済み |
-| 4 | 染工房正茂 × Sextile 孔雀 友禅イヤリング | somemasa-peacock-clip-on-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/somemasa-peacock-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-somemasa-peacock-clip-on-earrings-v23.webp) | TikTok公開カード照合済み |
-| 5 | こよりみ 玉結び 水引イヤリング | coyorimi-tamamusubi-clip-on-earrings | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/coyorimi-tamamusubi-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/coyorimi-tamamusubi-clip-on-earrings-styling-v13.webp) | 再生成で冒頭の見切れが改善。公開URLは未確認 |
-| 6 | 昇苑くみひも 正絹 江戸打ち 二重巻きブレスレット 青 | showen-edo-uchi-silk-bracelet | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/showen-edo-uchi-silk-bracelet/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-showen-edo-uchi-silk-bracelet-v23.webp) | 青い組紐が右端で見切れるため要修正 |
-| 7 | 錺之 七宝文様 真鍮バングル S | kazarino-shippo-pattern-brass-bangle | [商品](https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kazarino-shippo-pattern-brass-bangle/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/kazarino-shippo-pattern-brass-bangle-styling-v13.webp) | 生成済み。冒頭の顔とバングルを抜粋で確認。 [制作記録](episodes/kyoto-kazarino-shippo-pattern-brass-bangle.md) |
+| 1 | Morphosphere tint 群青パンジーピアス | morphosphere-ultramarine-pansy-pierced-earrings | [商品](https://soracraftjewelry.com/ja/objects/morphosphere-ultramarine-pansy-pierced-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/morphosphere-blue-pansy-styling-v9.webp) | [制作状況と現行の指示文](episodes/kyoto-morphosphere-ultramarine-pansy-pierced-earrings.md) |
+| 2 | 中嶋象嵌 ナシ型 桜・ラインドット ペンダント | nakajima-pear-sakura-pendant | [商品](https://soracraftjewelry.com/ja/objects/nakajima-pear-sakura-pendant/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/nakajima-sakura-damascene-pendant-styling-v9.webp) | [制作状況と現行の指示文](episodes/kyoto-nakajima-pear-sakura-pendant.md) |
+| 3 | 錺之 はなびし 銅のピアス | kazarino-hanabishi-copper-earrings | [商品](https://soracraftjewelry.com/ja/objects/kazarino-hanabishi-copper-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-kazarino-hanabishi-copper-earrings-v23.webp) | TikTok公開カード照合済み |
+| 4 | 染工房正茂 × Sextile 孔雀 友禅イヤリング | somemasa-peacock-clip-on-earrings | [商品](https://soracraftjewelry.com/ja/objects/somemasa-peacock-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-somemasa-peacock-clip-on-earrings-v23.webp) | TikTok公開カード照合済み |
+| 5 | こよりみ 玉結び 水引イヤリング | coyorimi-tamamusubi-clip-on-earrings | [商品](https://soracraftjewelry.com/ja/objects/coyorimi-tamamusubi-clip-on-earrings/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/coyorimi-tamamusubi-clip-on-earrings-styling-v13.webp) | 再生成で冒頭の見切れが改善。公開URLは未確認 |
+| 6 | 昇苑くみひも 正絹 江戸打ち 二重巻きブレスレット 青 | showen-edo-uchi-silk-bracelet | [商品](https://soracraftjewelry.com/ja/objects/showen-edo-uchi-silk-bracelet/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-showen-edo-uchi-silk-bracelet-v23.webp) | 青い組紐が右端で見切れるため要修正 |
+| 7 | 錺之 七宝文様 真鍮バングル S | kazarino-shippo-pattern-brass-bangle | [商品](https://soracraftjewelry.com/ja/objects/kazarino-shippo-pattern-brass-bangle/) / [人物原本](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/kazarino-shippo-pattern-brass-bangle-styling-v13.webp) | 生成済み。冒頭の顔とバングルを抜粋で確認。 [制作記録](episodes/kyoto-kazarino-shippo-pattern-brass-bangle.md) |
 
 制作の再開時は[制作台帳](production-status.json)から進行中の回とその制作記録を開く。
 
 ## 5. このファイルに書かれていないことの扱い
 
-- 公式サイト： https://rozawa619.github.io/japanese-craft-jewelry/ja/
+- 公式サイト： https://soracraftjewelry.com/ja/
 - GitHub main 最新の公開商品・画像を毎回読む。静的なこのファイルの数値が後で古くなったら **GitHubの最新実データを優先**。
 - 現行アプリの公開成功スナップショット： docs/deployment-results.json。GitHub docsのコミット更新だけを新しいアプリの公開成功と呼ばない。
 - 音声付き10秒動画ファイルの中身は元クリップが利用可能なときだけ検証。キャプションを作ったという事実を投稿済みと混同しない。
@@ -153,9 +154,9 @@ Flowを優先候補とするが両版提示。実際の9:16開始プレビュー
 作業ごとに最新mainの制作台帳と該当episodeを更新。両プロンプト、原本、商品、検品、紹介文、修正、次の作業を記録し、過去履歴を保持。添付が現行回と異なる場合は該当回のみ更新し進行を巻き戻さない。生成・検品・下書き・実投稿を区別。実投稿URLと商品/画像を照合できた場合のみ公開台帳とサイトSNSリンクに登録。公開サイトそのものの変更は別依頼時。過去の添付MP4は新チャットで開けない場合があるため未確認とし、必要なら再添付を依頼する。
 
 TikTok：https://www.tiktok.com/@ayanosesora
-Instagram：https://www.instagram.com/soracraftdiary/
-日本語サイト：https://rozawa619.github.io/japanese-craft-jewelry/ja/
-英語サイト：https://rozawa619.github.io/japanese-craft-jewelry/en/
+Instagram：https://www.instagram.com/ayanosesora/
+日本語サイト：https://soracraftjewelry.com/ja/
+英語サイト：https://soracraftjewelry.com/en/
 
 以上を引き継ぎ、まず最新の制作状況を簡潔に教えてください。その後は短い指示だけで進めてください。
 ~~~
