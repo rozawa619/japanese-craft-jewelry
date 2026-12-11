@@ -9,7 +9,7 @@
 - 原本：`public/images/styling-jp-tomioka-kakunodate-kavers-ryusui-blue-brooch-l-v47.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tomioka-kakunodate-kavers-ryusui-blue-brooch-l-v47.webp
 - セリフ：「今日は、私とゆっくり過ごさない？」
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・サンプル検品済み、頭上・左余白と細部・音声確認残あり、Instagram下書き済み）
 
 ## 縦画角・重複・収益化確認
 
@@ -93,3 +93,43 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業（TikTok追記）
 
 Retain episode 7 candidate for review; if regenerating, keep the unchanged v47 source, exact four blue curves and grain, and slightly wider fixed framing with comfortable head and side margins. Verify fine pattern/scale, full continuity and actual Japanese audio/lip sync before acceptance. TikTok draft saved; publication unverified. Preserve current episode 8 and other statuses.
+
+## Instagramリール紹介文
+
+2026-12-11 JST。下書き・公開未確認。セリフは制作指示に基づく演出で実音声の書き起こしではない。
+
+```text
+Meet me in Kakunodate, Akita. 💙
+
+Would you like to spend a slow, relaxing day with me?
+
+Today's accessory is the KAVERS Ryusui brooch by Tomioka Shoten.
+
+Flowing blue lines and the natural warmth of cherry bark create a beautiful harmony, celebrating Kakunodate's traditional Japanese craftsmanship.
+
+No need to rush today. Let's enjoy every little moment together.
+
+秋田・角館で待ち合わせ。
+
+「今日は、私とゆっくり過ごさない？」
+
+今日のアクセサリーは、冨岡商店のKAVERS 流水ブローチ。
+
+角館の伝統工芸「樺細工」ならではの桜皮の温かみと、水の流れを思わせる美しい青の曲線。
+
+落ち着いた色のジャケットに、さりげない個性と上品さを添えて。
+
+今日は時間を忘れて、あなたとゆっくり過ごしたいな。💙
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #樺細工 #Akita #JapaneseJewelry #JapaneseCraft
+```
+
+## Instagram用添付動画確認（2026-12-11 JST）
+
+2026-12-11 JST: Opened actual uploaded authenticated_video_2ab51e92c4a1c1168455a58201b4a513fcff4a9b37448e9b7238cde65099731b(1).mp4 with ffprobe/OpenCV: 512x910, 30 fps, 10.000 s, audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.85 s, plus full-resolution frames at 0, 3.5 and 9.85 s. Compared exact latest main original v47 blob a1ab5ac5841222b05bbce08aba4c145061cce5a6 and authoritative per-product record src/data/prefectures/akita/products/tomioka-kakunodate-kavers-ryusui-blue-brooch-l.json. Dark low bun, charcoal-green blazer/top, warm beige background, single round reddish-brown brooch with four blue flowing curves on screen-right lapel identify Akita episode 7. Both eyes, mouth and complete brooch fit across all samples. Four curved blue lines, circular outline, approximate relative scale and attachment remain broadly source-like; minor differences in blue saturation and bark grain/line geometry; exact product detail not certified. Approximate opening brooch right margin 54px (~10.5% width), lower margin 120px (~13% height), meeting requested accessory margins. Crown and left hair margin only about 8–10px at opening, tight for full-head framing, without clear clipping in inspected samples. Natural smile, no obvious newly added dark spots or extra jewelry. Hair and outfit broadly stable in sampled frames. Mouth still open in 5s sample and closed at 7s; actual speech end cannot be determined visually. Audio not auditioned; actual words, pronunciation, timing, repetition, reverb and lip sync unverified. Full frame-by-frame continuity, tool/model/mode/prompt and publication unverified. Caption uses planned line, not transcript, three English tags. Candidate with good brooch visibility, head margins need attention; strict margin review pending. Preserve existing revision decisions and current Iburigakko episode.
+
+## Instagram作成後の次の作業
+
+Review headroom/left hair margin and exact brooch pattern, color and scale against unchanged v47 original; retain good brooch framing. Audition actual audio, verify line finishes within five seconds, pronunciation, repetition, reverb and lip sync before full acceptance. Instagram draft saved; public URL unverified. Preserve current Iburigakko episode and other statuses.
