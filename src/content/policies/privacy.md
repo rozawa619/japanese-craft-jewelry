@@ -3,18 +3,22 @@ title: "Privacy"
 description: "Our current use of browsing information, and your choices if Google advertising is introduced."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-11"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
 
 This policy explains browsing information and advertising at Japanese Craft Jewelry, operated by SORA.
 
-**Google AdSense is not currently running on this site.** We do not currently use our own analytics or advertising trackers or set our own cookies. We do not offer accounts or forms for submitting personal information. The Google advertising sections below describe what will apply if advertising is introduced.
+**Google AdSense is not currently running on this site.** We do not use Google advertising or advertising tracking tags or set our own cookies. The optional Cloudflare Web Analytics service for the custom domain is described below. We do not offer accounts or forms for submitting personal information. The Google advertising sections below describe what will apply if advertising is introduced.
 
 ## Website hosting
 
-This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security purposes, whether or not they are signed into GitHub. See [GitHub Pages and data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+The custom domain soracraftjewelry.com is delivered using Cloudflare Workers static assets. Cloudflare processes connection information (such as IP address, browser/request information and requested URL) for delivery and security under its [privacy policy](https://www.cloudflare.com/privacypolicy/). The legacy GitHub Pages site may remain accessible during migration. GitHub logs and stores visitors' IP addresses for security purposes, whether or not they are signed into GitHub. See [GitHub Pages and data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Website analytics
+
+On soracraftjewelry.com, we may enable Cloudflare Web Analytics to understand aggregate page views, referring sites, country-level traffic, browser/device characteristics and page performance, and improve the site. If enabled, Cloudflare injects a measurement script from static.cloudflareinsights.com and receives performance data at /cdn-cgi/rum (or its documented cloudflareinsights.com endpoint). The script does not use cookies or localStorage for measurement, and Cloudflare states that it does not track individual visitors across its customers' sites. The analytics service is separate from advertising, maps and hosting security logs. We intend to exclude visitor data from the EU/EEA, UK and Switzerland using Cloudflare's available exclusion setting before routine use; the availability and actual behavior of that setting must be verified. Visitors may use browser content-blocking controls to prevent the measurement script from loading. See [Cloudflare Web Analytics data collection](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/), [setup and regional exclusion](https://developers.cloudflare.com/web-analytics/get-started/) and [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 ## External links
 

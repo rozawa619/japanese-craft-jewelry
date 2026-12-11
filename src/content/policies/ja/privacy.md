@@ -3,18 +3,22 @@ title: "プライバシーについて"
 description: "現在の閲覧情報の扱いと、Google広告を導入する場合の情報利用・設定方法について。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-11"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
 
 Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する方針です。
 
-**現在、このサイトでGoogle AdSenseの広告は配信していません。** 独自のアクセス解析や広告追跡タグ、当サイトが設定するCookieは使っていません。会員登録や個人情報を送信するフォームもありません。以下のGoogle広告の説明は、今後導入する場合の扱いです。
+**現在、このサイトでGoogle AdSenseの広告は配信していません。** 広告追跡タグや当サイトが設定するCookieは使っていません。独自ドメインで利用する場合のCloudflare Web Analyticsについては以下で説明します。会員登録や個人情報を送信するフォームもありません。以下のGoogle広告の説明は、今後導入する場合の扱いです。
 
 ## サイトの配信について
 
-このサイトはGitHub Pagesで配信しています。GitHubは、GitHubへのログインの有無にかかわらず、セキュリティのために閲覧者のIPアドレスを記録・保存します。詳しくは[GitHub Pagesのデータ収集について](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)と[GitHubのプライバシーに関する説明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)をご覧ください。
+独自ドメイン soracraftjewelry.com はCloudflare Workersの静的配信機能で配信しています。Cloudflareは配信・セキュリティのため、IPアドレス、ブラウザ・リクエスト情報、アクセス先URL等の接続情報を[プライバシーポリシー](https://www.cloudflare.com/privacypolicy/)に従って処理します。移行期間中は旧GitHub Pagesサイトにもアクセスできる場合があります。GitHubは、GitHubへのログインの有無にかかわらず、セキュリティのために閲覧者のIPアドレスを記録・保存します。詳しくは[GitHub Pagesのデータ収集について](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)と[GitHubのプライバシーに関する説明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)をご覧ください。
+
+## アクセス解析について
+
+soracraftjewelry.comでは、サイトの改善を目的として、Cloudflare Web Analyticsを有効にする場合があります。ページ閲覧数、参照元、国単位のアクセス傾向、ブラウザ・端末の種類、ページの表示性能などを集計します。有効時にはstatic.cloudflareinsights.comから計測用スクリプトが挿入され、/cdn-cgi/rum（またはCloudflare公式のcloudflareinsights.comの計測先）へ計測情報が送信されます。計測にCookieやlocalStorageは使われず、Cloudflareは顧客のサイトを横断した個々の閲覧者の追跡を行わないと説明しています。この解析は広告、地図表示、配信時のセキュリティログとは別です。通常運用前にCloudflareの地域除外設定を利用し、EU／欧州経済領域、英国、スイスからの閲覧データを除外する方針です。設定の利用可否と実際の動作は別途確認します。ブラウザのコンテンツブロック機能等で計測スクリプトの読み込みを制限できます。詳しくは[Cloudflare Web Analyticsのデータ収集](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/)、[設定と地域除外](https://developers.cloudflare.com/web-analytics/get-started/)、[Cloudflareのプライバシーポリシー](https://www.cloudflare.com/privacypolicy/)をご覧ください。
 
 ## 外部リンクについて
 

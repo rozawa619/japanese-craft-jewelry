@@ -6,6 +6,8 @@
 
 ### 最近のサイト変更
 
+独自ドメインのCloudflare Web Analytics準備・有効化手順は[運用記録](docs/cloudflare-web-analytics-2026-12-11.md)。解析実通信・新公開の検証は別途確認する。
+
 商品・工房・店舗・県内地図を都道府県ごとに編集できるようにしました。今回の保守を引き継ぐ場合は[仕様062](specs/062-prefecture-maintenance/spec.md)と[県別データの編集入口](src/data/README.md)を開いてください。
 
 公開版は **v0.44.0** です。安全性とスマホの操作を改善し、47都道府県別の構成で編集できます。全国533点を掲載しています。 [公開記録](docs/deployment-results.json) · [公開検証](specs/062-prefecture-maintenance/validation.md)

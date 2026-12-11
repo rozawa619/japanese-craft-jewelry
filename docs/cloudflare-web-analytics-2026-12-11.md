@@ -1,0 +1,14 @@
+# Cloudflare Web Analytics — 2026-12-11
+User screenshots confirm custom-domain registration, successful Workers build, Search Console ownership, sitemap 2,020 discovered URLs and live test of /en/. These are user-provided observations, not a fresh full live audit. Legacy GitHub Pages remains separate. The user's latest dashboard shows the hostname selected; activation has not been verified.
+
+## Design
+- Exact public root origin https://soracraftjewelry.com only. Astro scriptDirective resources preserve self and add static.cloudflareinsights.com; connect-src permits only the two documented RUM endpoint paths. All other origins/preview retain connect-src none. No external analytics script is bundled; Cloudflare injects at the edge. No token, API secret, ad activation, map setting change or DNS change.
+- Bilingual privacy policies describe both hosting arrangements, conditional analytics use and regional exclusion intent. Existing Google ad policy version remains unchanged because the advertising policy/lock is unchanged. Legal compliance is not certified.
+- References checked 2026-12-11: https://developers.cloudflare.com/fundamentals/reference/policies-compliances/content-security-policies/ ; https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/ ; https://developers.cloudflare.com/web-analytics/get-started/ ; https://docs.astro.build/en/reference/configuration-reference/ .
+- Build checker enforces exact source allowlist (plus Astro hashes); unit test covers production and negative cases. Dedicated CI builds custom-domain output and runs verification. CI and live results must be recorded only after observed success.
+
+## Operator steps after new Cloudflare deployment succeeds
+1. Confirm /ja/privacy/ and /en/privacy/ show updated notice and actual HTML CSP includes the approved sources; verify ordinary pages and sitemap. Keep dashboard analytics inactive until this is verified.
+2. In Web Analytics select soracraftjewelry.com and Done; immediately select Manage site and the regional exclusion option (EU/EEA/GB/CH if shown), then Update. Default auto-setup enables all regions; if strict prior exclusion is required use the dashboard's manual installation or configuration controls before permitting injection. If the exclusion option is not available disable analytics and review. Do not install a second beacon, enable Zaraz/Google ads or broaden CSP to wildcards.
+3. Check non-EU browser Network for static.cloudflareinsights.com beacon and /cdn-cgi/rum response, no CSP violations, no duplicated beacon. Confirm actual data appears in Web Analytics; check exclusion from relevant region and no changes in Google Maps consent. Verify live HTTP frame-ancestors etc separately. Do not assert actual data collection from code changes.
+4. Rollback: disable analytics in Manage site first; revert reviewed commit if needed. Do not change DNS or delete GitHub Pages as part of this task.

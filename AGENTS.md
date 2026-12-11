@@ -53,6 +53,8 @@
 
 ## 広告・地図・security
 
+- Cloudflare Web Analyticsは独自ドメインのpublic/rootビルドだけに限定したCSP許可を用意し、Cloudflare側の自動挿入で運用する。広告・地図同意とは別。地域除外、有効化、実通信とCSP検証は[運用記録](docs/cloudflare-web-analytics-2026-12-11.md)に従い、未実施を完了扱いしない。
+
 - 実提携は未申請・通常リンク。広告はprogram/item両承認、対象merchant、HTTPS・完全一致host・実確認日・localeを満たす共通resolverのみ。欠落・停止時は通常URLへ戻す。
 - AdSenseはoff。環境flag・架空ID・自作CMPで有効化しない。認定CMP、実ID、所有確認、同意/配信、CSP/Privacy、host適合は別の未完了作業。
 - 店舗Google Mapsはregistryの固定Share URLのみ。初回の明示許可後は日英の登録済み地図を30日自動表示し、未選択/拒否/期限切れではGoogle通信0、オフで全iframe停止。確認済みの埋め込みがない店舗は公式案内と外部地図を表示する。地図専用choice/version/savedAt/expiresAtのみ保存し、不正/旧版/期限切れ値は削除。保存不可はページ限り。複数タブ/戻る/再訪で撤回を尊重する。

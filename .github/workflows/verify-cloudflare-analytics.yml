@@ -1,0 +1,36 @@
+name: Verify Cloudflare custom-domain build
+on:
+  push:
+    branches: [main]
+    paths:
+      - astro.config.mjs
+      - scripts/lib/web-analytics-policy.mjs
+      - scripts/check-built.mjs
+      - tests/web-analytics-policy.test.ts
+      - src/content/policies/**
+      - .github/workflows/verify-cloudflare-analytics.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PUBLIC_SITE_URL: https://soracraftjewelry.com
+      PUBLIC_BASE_PATH: /
+      PUBLIC_PUBLISH_MODE: public
+      PUBLIC_OPERATOR_NAME: SORA
+      PUBLIC_REPOSITORY_URL: https://github.com/rozawa619/japanese-craft-jewelry
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+          check-latest: true
+      - run: node scripts/check-runtime.mjs
+      - run: npm install -g "$(node -p "require('./package.json').packageManager")"
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm readiness && pnpm verify && pnpm check:seo

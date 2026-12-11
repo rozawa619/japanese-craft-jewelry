@@ -1,4 +1,5 @@
 import './lib/site-data-ready.mjs';
+import {cloudflareAnalyticsPolicy} from './lib/web-analytics-policy.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, extname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,6 +21,7 @@ const base = `/${rawBase.split('/').filter(Boolean).join('/')}${rawBase.split('/
 const siteUrl = process.env.PUBLIC_SITE_URL || '';
 const publicMode = process.env.PUBLIC_PUBLISH_MODE === 'public' && /^https:\/\//.test(siteUrl);
 const origin = siteUrl ? new URL(siteUrl).origin : 'https://ito-build-check.invalid';
+const analytics = cloudflareAnalyticsPolicy();
 const errors = [];
 let checkedLinks = 0;
 let checkedAnchors = 0;
@@ -93,7 +95,13 @@ for (const [file, page] of pages) {
   const csp = getMeta('http-equiv', 'content-security-policy');
   const directives = new Map(csp.split(';').map(part => part.trim().split(/\s+/)).filter(parts => parts[0]).map(([name,...values]) => [name,values]));
   for(const name of ['default-src','script-src'])if(!directives.get(name)?.includes("'self'"))fail(file,`CSP ${name} must restrict navigation assets to self`);
-  for(const name of ['object-src','base-uri','form-action','connect-src'])if(directives.get(name)?.join(' ')!=="'none'")fail(file,`CSP ${name} must remain none for this static site`);
+  for(const name of ['object-src','base-uri','form-action'])if(directives.get(name)?.join(' ')!=="'none'")fail(file,`CSP ${name} must remain none for this static site`);
+  const connectionSources=directives.get('connect-src')||[];
+  if(connectionSources.length!==analytics.connectSources.length||analytics.connectSources.some(source=>!connectionSources.includes(source)))fail(file,'CSP connect-src must match the host-specific analytics allowlist');
+  const scriptSources=(directives.get('script-src')||[]).filter(value=>!/^'sha(?:256|384|512)-[^']+'$/.test(value));
+  if(scriptSources.length!==analytics.scriptSources.length||analytics.scriptSources.some(source=>!scriptSources.includes(source)))fail(file,'CSP script-src must match the host-specific allowlist apart from reviewed hashes');
+  if(directives.has('script-src-elem')||directives.has('script-src-attr'))fail(file,'unexpected overriding script CSP directive');
+  if(tags.some(tag=>tag.name==='script'&&/cloudflareinsights\.com/i.test(tag.attrs.src||'')))fail(file,'Analytics must be injected only at the Cloudflare edge, not in generated HTML');
   if(directives.get('frame-src')?.join(' ')!=='https://www.google.com/maps/embed')fail(file,'CSP frame-src must allow only the reviewed Google Maps endpoint');
   if(directives.get('script-src')?.some(value=>["'unsafe-inline'","'unsafe-eval'",'*'].includes(value)))fail(file,'CSP must not permit unsafe script execution');
   for(const tag of tags)if(Object.keys(tag.attrs).some(name=>/^on[a-z]+$/i.test(name)))fail(file,'inline event-handler attribute bypasses the script policy');
