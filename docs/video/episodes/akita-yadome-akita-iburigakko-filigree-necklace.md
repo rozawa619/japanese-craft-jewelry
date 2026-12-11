@@ -9,7 +9,7 @@
 - 原本：`public/images/styling-jp-yadome-akita-iburigakko-filigree-necklace-v39.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-yadome-akita-iburigakko-filigree-necklace-v39.webp
 - セリフ：「一緒にいると、なんだか落ち着くね。」
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・映像サンプル確認済み、細部・音声・公開未確認、Instagram下書き済み）
 
 ## 縦画角・重複・収益化確認
 
@@ -60,3 +60,45 @@ Cute, elegant adult Japanese female voice, native pitch accent and relaxed natur
 ## 次の作業
 
 Generate Akita episode 8 from unchanged v39 original via wider Flow Ingredients (Frames only if actual preview fits head, eyes, mouth, chain and pendant with margins) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final frame for original tiny oval pendant scale, exact openwork, fine chain, no added jewelry, green neckline and face. Audition actual dialogue, timing, echo, repetition and lip sync. Preserve prior statuses.
+
+## Instagramリール紹介文
+
+2026-12-11 JST。下書き・公開未確認。セリフは制作指示に基づく演出で実音声の書き起こしではない。
+
+```text
+Meet me in Akita, Japan. 💚
+
+Being with you makes me feel at ease.
+
+A quiet moment together, with a little touch of golden elegance.
+
+Today's necklace by Yadome is inspired by Iburigakko, Akita's traditional smoked daikon pickles.
+
+Delicate silver filigree and a warm golden finish turn a local specialty into a beautiful piece of Japanese jewelry.
+
+Let's enjoy this peaceful moment together.
+
+秋田で待ち合わせ。
+
+「一緒にいると、なんだか落ち着くね。」
+
+今日のアクセサリーは、矢留彫金工房の秋田銀線細工「いぶりがっこ」ネックレス。
+
+秋田の名物、いぶりがっこをモチーフにした遊び心のあるデザイン。
+
+深いグリーンの服に、繊細な銀線細工の金色の輝きを添えて。
+
+あなたと過ごす、何気ない時間が好き。💚
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #秋田銀線細工 #Akita #JapaneseJewelry #SilverFiligree
+```
+
+## Instagram用添付動画確認（2026-12-11 JST）
+
+2026-12-11 JST: Opened uploaded authenticated_video_f1bbd3e5161775bebd94bfab2782548d5dd23eacb5c5ef9ee83b26ebb10a0afa.mp4. ffprobe confirmed video 512x910, 30 fps, 300 frames, 10.000 s; audio stream 9.981667 s. Decoded and inspected frames 0, 15, 30, 60, 105, 150, 210, 299 (0, 0.5, 1, 2, 3.5, 5, 7, 9.967 s), including full-resolution opening, 3.5 s and final frames. Fetched exact main original v39 blob bc3ce3bdcc9d9daf9542fb092e13401a7c24b4b5 and current per-product record src/data/prefectures/akita/products/yadome-akita-iburigakko-filigree-necklace.json. Deep green scoop-neck top, tied-back dark hair with loose strands, beige background and small horizontal oval gold-tone openwork pendant match episode 8, rather than current episode 9. Entire head, both eyes and mouth, visible chain and complete pendant fit with generous margins throughout inspected samples. One necklace, no obvious extra jewelry. Approximate opening pendant width ~30 px compared with pupil-center distance ~88 px (ratio ~0.34, original ~0.31); close relative scale, not physical measurement, pose differs. Gold tone, oval shape and openwork broadly resemble original, but exact wire arrangement and fine motif fidelity cannot be certified. Original three-quarter pose becomes more frontal, lighting somewhat dimmer/warmer; hair and green outfit broadly consistent and stable across samples, neckline similar but not pixel-exact. Natural smile and blinking; no obvious new isolated dark spots in inspected frames. Mouth visibly moves at 1–2 s and closes in later samples; actual speech and timing cannot be established without listening. Audio not auditioned: exact words, pronunciation, pitch, echo, repetition, lip sync and speech duration unverified. Full continuous visual review, generator/model/mode/prompt and SNS publication unverified. Caption uses planned line, not transcript; product record confirms silver filigree with gold plating and smoked-daikon motif, not solid gold. Three English tags follow current template. Retain prior decisions and current episode 9.
+
+## Instagram作成後の次の作業
+
+Retain latest episode 8 as candidate; check fine oval filigree pattern and exact source fidelity at available resolution. Audition actual Japanese line, timing, pronunciation, repetition, reverb and lip sync before final acceptance. Instagram draft saved; SNS publication unverified. Preserve current episode 9 and prior statuses.
