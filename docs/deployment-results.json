@@ -1455,7 +1455,39 @@
     "instagramProfileLinkHostVerified": "soracraftjewelry.com",
     "tiktokBioDomainTextVerified": "soracraftjewelry.com",
     "tiktokClickableWebsiteLinkRegistered": false,
-    "snsProfileTapThroughVerified": false,
+    "instagramProfileTapThroughVerified": true,
+    "tiktokProfileTapThroughVerified": false,
+    "tiktokManualDomainToProductVerified": true,
+    "liveReferralVerification": {
+      "verifiedDateJst": "2026-12-11",
+      "hostname": "soracraftjewelry.com",
+      "period": "last_24_hours",
+      "botsExcluded": true,
+      "rumEuVisitorExclusionSelected": true,
+      "beforeTest": {
+        "visits": 9,
+        "pageViews": 10,
+        "visitsByReferrer": {"direct": 4, "m.facebook.com": 2, "www.facebook.com": 2, "bing.com": 1, "instagram": 0, "tiktok": 0},
+        "pageViewsByPath": {"/ja/sora/": 5, "/": 3, "/en/": 1, "/en/objects/rinzen-seika-amber-pierced-earrings/": 1},
+        "soraPageViewsByReferrer": {"facebook": 4, "direct": 1},
+        "existingProductDetailReferrer": {"soracraftjewelry.com": 1}
+      },
+      "afterTest": {
+        "visits": 11,
+        "pageViews": 15,
+        "visitsByReferrer": {"direct": 5, "facebook": 4, "l.instagram.com": 1, "bing.com": 1, "tiktok": 0},
+        "selectedPageViewsByPath": {"/ja/sora/": 7, "/": 4, "/en/objects/rinzen-seika-amber-pierced-earrings/": 1, "/ja/objects/nakajima-pear-sakura-pendant/": 1, "/ja/objects/tomioka-kakunodate-kavers-ryusui-blue-brooch-l/": 1},
+        "productDetailPageViews": 3
+      },
+      "testBrowser": "Microsoft Edge desktop",
+      "instagramProductDetailPath": "/ja/objects/nakajima-pear-sakura-pendant/",
+      "tiktokManualEntryProductDetailPath": "/ja/objects/tomioka-kakunodate-kavers-ryusui-blue-brooch-l/",
+      "instagramAutoScrollToVideoAnchor": false,
+      "mobileTested": false,
+      "retailerTapThroughTested": false,
+      "organicSocialConversionVerified": false,
+      "dashboardSettingsChanged": false
+    },
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
       "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48787465111",
