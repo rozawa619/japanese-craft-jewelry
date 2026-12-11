@@ -8,6 +8,8 @@
 
 同日、依存ライブラリの脆弱性3件を修正し、両ホストへの公開を確認しました。[セキュリティ修正・検証記録](dependency-security-2026-12-11.md)を参照してください。商品・画像・表示内容は変更していません。
 
+SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英検索と商品詳細への案内を追加し、両ホストへ公開済みです。SNSアカウント側の専用リンク登録はモバイルアプリでの確認・操作が残っています。 [SNS集客導線の検証・公開・登録状況](sns-referral-2026-12-11.md)
+
 ## 最初に開く
 
 | 内容 | 入口 |
@@ -24,11 +26,11 @@
 
 ## 現在の公開版
 
-| 項目 | 2026-12-11（JST）セキュリティ保守後・商品情報は2026-12-09の基準を維持 |
+| 項目 | 2026-12-11（JST）SNS集客導線の公開後・商品情報は2026-12-09の基準を維持 |
 | --- | --- |
-| アプリ | **v0.44.0**、アプリSHA `6749ea8213010c5ab45d70e94c221a102fe972e6` |
-| 配信 | GitHub Pages（2026-12-11 17:17 JST）・Cloudflare Workers（17:18 JST）。[旧Pages公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328898)・[独自ドメイン検証Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328916) |
-| 照合 | [セキュリティ修正・公開検証](dependency-security-2026-12-11.md)・[公開記録](deployment-results.json)。旧Pagesの全3,119ファイルを公開内容と照合済み。 |
+| アプリ | **v0.44.0**、アプリSHA `0109db8879f1347408c00fbee12070bb6e903c28` |
+| 配信 | GitHub Pages（2026-12-11 22:02 JST）・Cloudflare Workers（22:01 JST）。[旧Pages公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48787465027)・[独自ドメイン検証Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48787465111) |
+| 照合 | [SNS集客導線の公開検証](sns-referral-2026-12-11.md)・[公開記録](deployment-results.json)。旧Pagesの全3,119ファイルを公開内容と照合済み。 |
 | 商品・地域 | 登録542点、公開533点、下書き9点。全47都道府県が各10点以上です。全271エリア中90エリアが未掲載です。 |
 | 工芸・購入先 | 公開技法247件、出典2289件。208店舗、店舗案内付き441商品。購入根拠は通販523点、予約問い合わせ1点、店舗とカタログ9点。 |
 | 画像 | AI画像1064枚（着用531・商品単体533）。 [追加分の原本](handoff-assets.md#商品追加061の採用原本) |
