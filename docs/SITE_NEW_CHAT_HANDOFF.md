@@ -6,6 +6,8 @@
 
 2026-12-11追記：独自ドメイン `https://soracraftjewelry.com` の公開・解析準備は[Web Analytics運用記録](cloudflare-web-analytics-2026-12-11.md)を参照してください。以下の2026-12-09時点のGitHub Pages公開記録とは区別します。
 
+同日、依存ライブラリの脆弱性3件に対する[セキュリティ修正・検証記録](dependency-security-2026-12-11.md)を追加しました。現在の依存関係と公開状況はこの記録も確認してください。
+
 ## 最初に開く
 
 | 内容 | 入口 |

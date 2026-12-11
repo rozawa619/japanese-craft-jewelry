@@ -37,7 +37,7 @@ jobs:
           check-latest: true
       - name: Enforce the patched Node security floor
         run: node scripts/check-runtime.mjs
-      - run: npm install -g pnpm@11.25.0
+      - run: npm install -g "$(node -p "require('./package.json').packageManager")"
       - run: pnpm install --frozen-lockfile
       - name: Audit known dependency vulnerabilities
         run: pnpm audit --audit-level=low

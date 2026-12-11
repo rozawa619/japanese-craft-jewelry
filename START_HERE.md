@@ -6,6 +6,8 @@
 
 ### 最近のサイト変更
 
+依存関係のセキュリティ保守（css-whatの3件）は[修正・検証記録](docs/dependency-security-2026-12-11.md)。公開・Dependabotの状態はそこから確認する。
+
 独自ドメインのCloudflare Web Analytics準備・有効化手順は[運用記録](docs/cloudflare-web-analytics-2026-12-11.md)。解析実通信・新公開の検証は別途確認する。
 
 商品・工房・店舗・県内地図を都道府県ごとに編集できるようにしました。今回の保守を引き継ぐ場合は[仕様062](specs/062-prefecture-maintenance/spec.md)と[県別データの編集入口](src/data/README.md)を開いてください。

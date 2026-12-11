@@ -1,0 +1,5 @@
+# Astro's SVGO/css-select dependency chain currently requests css-what 7.x.
+# All three December 2026 advisories are fixed in 8.1.0; remove this override
+# once upstream resolves a patched version without it and the same checks pass.
+overrides:
+  css-what: 8.1.0

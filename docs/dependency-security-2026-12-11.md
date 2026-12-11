@@ -1,0 +1,16 @@
+# Dependency security maintenance — 2026-12-11
+
+## Findings and remediation
+
+- Baseline: `0aeb7036c1129f4a48aeb67a8781b490603b13dd`; three open medium-severity Dependabot alerts in `pnpm-lock.yaml` all identified `css-what@7.0.0` in Astro → SVGO → css-what and Astro → SVGO → css-select → css-what. The previous Pages workflows stopped at the security audit.
+- The three advisories have the same fixed version: [CVE-2026-141401 / GHSA-4x64-245j-54h4](https://github.com/advisories/GHSA-4x64-245j-54h4) (selector delimiter escaping), [CVE-2026-141400 / GHSA-2xp8-p559-r942](https://github.com/advisories/GHSA-2xp8-p559-r942) (parser nesting), and [CVE-2026-141399 / GHSA-9j36-46c5-8qff](https://github.com/advisories/GHSA-9j36-46c5-8qff) (serializer nesting).
+- Official npm registry metadata showed that even Astro 7.5.0 still resolves SVGO 4.1.0, whose css-what constraint remains 7.x. We kept Astro 7.4.14, SVGO 4.1.0, css-select 6.0.0 and all unrelated locked packages. `pnpm-workspace.yaml` pins the affected transitive dependency to 8.1.0 on both paths, and `pnpm-lock.yaml` was regenerated. The new ESM-only css-what supports Node >=20.19; the project uses Node 24.22.3 or newer. Remove the override only after an upstream patched resolution and the same checks pass.
+- Both production verification workflows use the packageManager version and run `pnpm audit --audit-level=low`; the custom-domain workflow now triggers on dependency-file changes. No ignore rule, audit bypass, advisory dismissal, or Cloudflare/dashboard/advertising change.
+
+## Local verification (same-source before/after builds)
+
+- Node 24.22.3 / pnpm 11.29.0; `pnpm install --frozen-lockfile` passed, `pnpm why css-what` resolved exactly one version 8.1.0 on both paths, and `pnpm audit --audit-level=low` reported **No known vulnerabilities found**. This is an audit observation, not a guarantee against unknown vulnerabilities.
+- Added three tests covering installed patched version and deduped paths, bounded selector parsing/serialization and delimiter escaping, and real SVGO/css-select CSS style optimization. All passed. Type check: 187 files / 0 errors, warnings or hints; 176 unit tests, 0 failed.
+- Ran `pnpm readiness`, `pnpm verify` and `pnpm check:seo` for each of the custom root (`https://soracraftjewelry.com`) and the legacy Pages subpath (`https://rozawa619.github.io/japanese-craft-jewelry/`). Each passed: 2,036 HTML pages, 151,413 href/src references, 20,079 anchors, 10,804 retailer links / 0 sponsored, 5,210 CSP script hashes, 4/4 static privacy checks, 532/532 editorial image checks, 534/534 product-detail image checks, and 2,020 canonical URLs. Existing Ads lock, map consent and host-specific Analytics CSP remain unchanged.
+- Independently built both host profiles before and after the dependency change and compared file paths, sizes and SHA-256. Each profile had 3,119/3,119 identical generated files, zero differences. Thus this dependency update changes no generated content (including all SVG-related output, privacy and SEO). Chrome/real iOS browser interaction was not rerun; generated files and the added SVGO smoke test provide the scoped regression evidence.
+- Publication, the GitHub alert states, and public file verification must be recorded separately after the actual release.

@@ -3,11 +3,15 @@ on:
   push:
     branches: [main]
     paths:
+      - package.json
+      - pnpm-lock.yaml
+      - pnpm-workspace.yaml
       - astro.config.mjs
       - scripts/lib/web-analytics-policy.mjs
       - scripts/check-built.mjs
       - scripts/check-advertising-privacy.mjs
       - tests/web-analytics-policy.test.ts
+      - tests/dependency-security.test.ts
       - src/content/policies/**
       - .github/workflows/verify-cloudflare-analytics.yml
   workflow_dispatch:
@@ -34,4 +38,5 @@ jobs:
       - run: node scripts/check-runtime.mjs
       - run: npm install -g "$(node -p "require('./package.json').packageManager")"
       - run: pnpm install --frozen-lockfile
+      - run: pnpm audit --audit-level=low
       - run: pnpm readiness && pnpm verify && pnpm check:seo
