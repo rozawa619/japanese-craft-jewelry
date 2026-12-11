@@ -60,3 +60,42 @@ A cute, elegant adult Japanese female voice with native pitch accent and gentle 
 ## 次の作業
 
 Generate Akita episode 9 from unchanged v56 original via wider Flow Ingredients (Frames only if actual preview fits) or fresh standalone Gemini. Review 0, 0.5, 1s, speech, later and final samples for head, eyes, mouth, entire visible cord and single bead, original lilies, gold accents, scale, placement, skin and brown knit. Audition dialogue, timing, echo, repetition and lip sync. Preserve prior statuses.
+
+## TikTok添付動画の検品（2026-12-12 JST）
+
+2026-12-12 JST TikTok: Opened actual attachment authenticated_video_2143cce61dcda38c2ba7c5707569b7dd734489e2199b691115e4405d2b4d18e3.mp4 using OpenCV and ffprobe. Video 10.000 s, 512x910, 30 fps; audio stream 9.981667 s. Inspected decoded frames at 0, 0.5, 1, 2.5, 4.5, 7 and 9.97 s, plus full-resolution 1 s frame. Compared latest main production ledger, handoff, current authoritative product JSON with editorialImage, SNS registry and exact v56 source blob 6adc223b435722a9ae883512e59b7ea0a36b7ce5; other necklace episode records considered. Brown wide-neck knit, loose tied-back hair, single milky horizontal glass bead with two pale floral motifs, gold-colored accents and black braided cord match Akita episode 9. Both eyes, mouth, visible cord and complete bead fit in samples, but crown is cropped from opening through later samples, and outer hair/face margins are tight. The original two lilies and gold accents are broadly recognizable but exact petal geometry, gold accent placement and translucency differ slightly or cannot be certified. At 1 s bead width roughly 135 px versus pupil distance roughly 220 px, close to source relative size (roughly 155/220), approximate only, pose differs. No obvious extra jewelry. Smile natural, no obvious isolated dark spots in reviewed samples. Hair and knit broadly similar; original window and wooden shelving mostly not visible in tighter framing, exact source identity not certified. Framing criterion fails, revision_needed recommended. Full continuous visual review, actual dialogue, pronunciation, pace, repetition, reverb, lip sync and generator settings unverified; audio not auditioned. Caption uses planned line, not transcript. No actual post URL verified. Three English tags plus one Japanese craft and brand.
+
+## TikTok紹介文（下書き・2026-12-12 JST）
+
+```text
+この花、君にも見てほしかったんだ。🤍
+
+秋田・横手で待ち合わせ。
+
+温かみのあるブラウンのニットに、優しい花のアクセントを添えて。
+
+今日のアクセサリーは、るり工房の「百合が咲く乳白色のとんぼ玉・ネックレス」。
+
+乳白色のガラスの中に咲く淡い百合と、さりげない金色の輝き。
+日本のガラス工芸ならではの繊細な美しさが魅力です。
+
+こんな彼女と、ゆっくり旅を楽しんでみませんか？
+
+I wanted you to see these flowers, too. 🤍
+
+A sweet little date in Yokote, Akita, Japan.
+
+Today's jewelry is a beautiful milky glass necklace by Ruri Kobo, featuring delicate lily flowers and golden accents.
+
+A little piece of floral beauty captured in Japanese lampwork glass.
+
+Would you spend a peaceful day with her?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #とんぼ玉 #Akita #JapaneseJewelry #GlassJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Review or regenerate episode 9 from unchanged v56 original with wider fixed portrait and adequate head/side margins, preserving the complete single bead, two lily motifs, gold accents, braided cord and source-relative scale. Verify fine design continuity and actual Japanese audio/lip sync before acceptance. TikTok draft saved; publication unverified. Preserve current episode 10 and other statuses.
