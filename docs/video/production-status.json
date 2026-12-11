@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "akita-tomioka-kakunodate-kavers-bundotsunagi-green-brooch-s",
-  "nextAction": "Generate Akita episode 10 from unchanged v47 original via wider Flow Ingredients (Frames only if actual preview fits full head, eyes, mouth and brooch with margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final frame for original green motifs, red-brown disc, relative scale, placement, attire, face and framing. Audition actual dialogue, timing, echo, repetition and lip sync. Preserve previous statuses. All ten published Akita products now have production entries; future new episode requires next region selection or newly published Akita item.",
+  "currentEpisodeId": "fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings",
+  "nextAction": "Generate Fukuoka episode 1 from unchanged v44 original via Flow Ingredients (Frames only if actual preview fits whole head, eyes, mouth and earring with comfortable margins) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for single visible lilac striped drop, original scale, pattern, hook, placement, hair, face, outfit, skin and framing. Audition exact dialogue, timing, repetition, echo and lip sync. Preserve previous statuses. Prioritize remaining published unused Fukuoka products and then unstarted TOP10 prefectures Nara, Yamanashi, Aichi; recheck ranking and coverage on each new episode.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1543,6 +1543,26 @@
       "verification": "2026-12-11 JST: Read latest main handoff, AGENTS, START_HERE, production ledger, spec v1.17, template v2.8, SNS registry, Kyoto plan, Instagram template, prefecture data README and catalog order. Nine Akita product entries; remaining published item Bundo-tsunagi S confirmed, held Shizuku still draft and excluded. Exact original WebP blob c280717c6fd6dfc9eb22ce85c0146d35d1e5a853 (1536x1024) fetched and visually reviewed; compared with prior Akita source images visible in conversation (especially cream blazer Yabane and dark blazer Ryusui). Centered 576x1024 window x=480–1056 includes both eyes, mouth and complete brooch (approx x=901–996, y=808–902), but clips screen-right outer hair. Right-shifted estimate x=530–1106 includes head, eyes, mouth and brooch, with tight side margins and crown near y=25; wider Ingredients recommended unless actual Frames preview fits with margins. Source unchanged. Product ID, asset ID, image path and dialogue absent from ledger, SNS registry, Kyoto plan and ten recent episode records. Product catalog price JPY3300 checked 2026-12-02, diameter about 35mm. On 2026-12-11 official collection https://tomioka-shoten.com/collections/kavers lists KVR_017; exact variant https://tomioka-shoten.com/products/brooch-kvr_017-bundotsunagi?variant=41060547756132 and new SORA domain product page were inaccessible via web tool, so current stock/price and deployed page not independently reverified. Same KVR_017 S donation item confirmed at https://furusato.jreast.co.jp/furusato/products/detail/F037/F037-02-kdk-ol1701a and https://furusato.ana.co.jp/donation/g/g05215-02-kdk-ol1701a/; Rakuten search https://search.rakuten.co.jp/search/mall/%E6%A8%BA%E7%B4%B0%E5%B7%A5/216129/ lists selectable S/L donation items. These are donation routes, not proof of ordinary sales or affiliate eligibility. No affiliate program or overseas attribution confirmed, no application or catalog change. With this entry all ten published Akita products have production records, not all generated/reviewed/published. Full cross-region face comparison, current SNS grids, real preview, exact product-to-AI fidelity, generation/audio/publication unverified.",
       "nextAction": "Generate Akita episode 10 from unchanged v47 original via wider Flow Ingredients (Frames only if actual preview fits full head, eyes, mouth and brooch with margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final frame for original green motifs, red-brown disc, relative scale, placement, attire, face and framing. Audition actual dialogue, timing, echo, repetition and lip sync. Preserve previous statuses. All ten published Akita products now have production entries; future new episode requires next region selection or newly published Akita item.",
       "statusReason": "Prompts ready; generation and publication unverified."
+    },
+    {
+      "id": "fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings",
+      "place": "Kitakyushu, Fukuoka, Japan",
+      "productIds": [
+        "itohen-kokura-ori-lilac-twisted-candy-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Fukuoka episode 1 ITOHEN lilac Kokura-ori earrings dual prompts prepared under TOP10-first policy.",
+      "femaleImageAssetId": "ai-styling-jp-itohen-kokura-ori-lilac-twisted-candy-earrings-v44",
+      "femaleImagePath": "public/images/styling-jp-itohen-kokura-ori-lilac-twisted-candy-earrings-v44.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings.md",
+      "startFrameStatus": "Center crop fits eyes, mouth and earring; right hair margin tight. Wider Ingredients unless actual Frames preview fits.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-12 JST: Latest main handoff, AGENTS, START_HERE, production ledger, spec v1.17, template v2.8, SNS registry, Kyoto plan, data README, catalog order and src/config/region-selection.ts reviewed. User explicitly prioritizes site TOP10 prefectures over Yamagata. Ranking is 2025 inbound visit rate, not jewelry sales: Tokyo, Osaka, Chiba, Kyoto, Fukuoka, Kanagawa, Nara, Yamanashi, Hokkaido, Aichi. Six already have production entries or registry/plan coverage; Fukuoka rank 5 is highest-ranked entirely unstarted prefecture; propose remaining unstarted Nara, Yamanashi, Aichi in rank order, with any new unused products in previously started TOP10 regions to be checked before declaring full coverage. Fukuoka directory contains 13 product files; six candidate records checked, five published and one draft; four published originals visually compared. Selected ITOHEN lilac drop for full head and smile, distinctive local textile and better portrait framing than cropped crown/face candidates. Exact unchanged WebP blob 138ff3767cac1aab4e31718ec173d58d8a4ce8e8, 1536x1024. Central 576x1024 crop x=480–1056 fits eyes, mouth and entire visible earring (approx x=938–969 y=494–665), hair approx x=510–1050 with little right clearance; headroom ~70px. Shifted x=490–1066 leaves ~16px right hair margin; use wider Ingredients unless actual Frames preview fits. Product ID, asset ID, image path and dialogue absent from latest ledger, registry, Kyoto plan and ten recent episode records. Official ITOHEN page verified via web on 2026-12-12 (crawl last month), JPY5500, resin approx 1x5cm, lilac, surgical stainless piercing fitting option; add-to-cart present but actual stock/checkout unverified. Related Creema items found but exact lilac piercing SKU and affiliate program not verified. No affiliate link/application, catalog change or image editing. New independent domain homepage inaccessible via web; TOP10 verified from main source config, product URL constructed using established slug, live page unverified. Exhaustive historical face comparisons, current SNS grids, actual Flow preview, source-to-product exact fidelity, generation/audio/publication unverified.",
+      "nextAction": "Generate Fukuoka episode 1 from unchanged v44 original via Flow Ingredients (Frames only if actual preview fits whole head, eyes, mouth and earring with comfortable margins) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for single visible lilac striped drop, original scale, pattern, hook, placement, hair, face, outfit, skin and framing. Audition exact dialogue, timing, repetition, echo and lip sync. Preserve previous statuses. Prioritize remaining published unused Fukuoka products and then unstarted TOP10 prefectures Nara, Yamanashi, Aichi; recheck ranking and coverage on each new episode.",
+      "statusReason": "Prompts prepared; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -2241,10 +2261,10 @@
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
   "seriesFocus": {
-    "mode": "akita-first",
-    "prefectureId": "akita",
-    "scope": "Prepare one episode at a time from published unused Akita products and exact original styling images. All seven Aomori products have production entries; prior revisions and review/publication work remain open. Akita selected by geographic continuity.",
-    "setAt": "2026-12-08"
+    "mode": "tourism-top10-first",
+    "prefectureId": "fukuoka",
+    "scope": "User requested site inbound visitor TOP10 prefectures before Yamagata on 2026-12-12. Begin highest-ranked unstarted Fukuoka (5), then Nara (7), Yamanashi (8), Aichi (10); recheck latest src/config/region-selection.ts and unused published product coverage on each new episode. Prioritize source fidelity/framing and documented affiliate routes within region. Preserve past statuses and do not treat started as complete.",
+    "setAt": "2026-12-12"
   },
   "nextPlannedEpisodeId": null,
   "imagePolicyDefault": "Show and use exact original image in src/data/editorial-images.json for site-published product; do not create any variant unless explicitly requested (2026-11-22 user directive).",
@@ -2267,14 +2287,12 @@
     "instructions": "Read the latest main handoff, video specification, Flow template, production ledger, TikTok registry, Kyoto plan and site catalog/editorial images. Prepare one clip at a time using the exact site original. Use the Instagram caption template for Reels. Record the result in the episode and ledger, and verify a publication by matching its actual post URL to the video and product."
   },
   "nextRegionProposal": {
-    "regionId": "osaka",
-    "regionName": "大阪府",
+    "regionId": "fukuoka",
+    "regionName": "福岡県",
     "userConfirmed": false,
     "status": "prompt_ready",
-    "publishedSiteProducts": 7,
-    "uniqueImageAssets": 7,
-    "firstSuggestedProductId": "fujimura-tombodama-ruri-blue-earrings",
-    "explanation": "This is the historical proposal for the first Osaka episode. Three Osaka episodes are now recorded. The next episode is unset; use nextPlannedEpisodeId and recheck the latest catalog and source-image ledger when asked for a new clip."
+    "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
+    "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "akita-ruri-yokote-milky-lily-lampwork-glass-necklace"
+  "previousWorkCurrentEpisodeId": "akita-tomioka-kakunodate-kavers-bundotsunagi-green-brooch-s"
 }
