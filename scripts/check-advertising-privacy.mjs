@@ -14,6 +14,8 @@ for(const locale of ['en','ja'])check(locale+' policy matches the locked-off ver
  if(!source.includes('advertisingPolicyVersion: "'+advertisingPrivacy.policyVersion+'"'))throw Error('Policy state/version mismatch');
  const html=readFileSync(resolve(dist,locale,'privacy/index.html'),'utf8');
  for(const required of ['data-ad-privacy-status','data-ad-serving="off"','data-ad-policy-version="'+advertisingPrivacy.policyVersion+'"','id="advertising-choices"','https://adssettings.google.com/partnerads','https://policies.google.com/technologies/partner-sites','https://optout.aboutads.info/'])if(!html.includes(required))throw Error('Missing policy status or choice: '+required);
+ for(const required of ['Cloudflare Web Analytics','static.cloudflareinsights.com','/cdn-cgi/rum','https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/','https://developers.cloudflare.com/web-analytics/get-started/'])if(!html.includes(required))throw Error('Missing Web Analytics notice: '+required);
+ if(/(^|[^.\w])cloudflareinsights\.com\b/i.test(source))throw Error('Manual Web Analytics endpoint in automatic-injection privacy notice');
  return {version:advertisingPrivacy.policyVersion,mode:'off'};
 });
 const files=[];function walk(dir){for(const name of readdirSync(dir)){const path=join(dir,name);if(name.endsWith('.html'))files.push(path);else if(!name.includes('.')){try{walk(path);}catch(error){if(error.code!=='ENOTDIR')throw error;}}}}walk(dist);

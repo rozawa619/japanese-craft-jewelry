@@ -4,6 +4,8 @@
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
 
+2026-12-11追記：独自ドメイン `https://soracraftjewelry.com` の公開・解析準備は[Web Analytics運用記録](cloudflare-web-analytics-2026-12-11.md)を参照してください。以下の2026-12-09時点のGitHub Pages公開記録とは区別します。
+
 ## 最初に開く
 
 | 内容 | 入口 |

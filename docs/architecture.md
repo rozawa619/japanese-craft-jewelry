@@ -140,7 +140,7 @@ specs/               仕様・設計・タスク・検証の対応
 
 `astro.config.mjs`はHTMLのhashベースCSPを生成します。現行buildでは、一つのscoped CSSや共通scriptの変更でも、全ページのCSP hash一覧が変わることがあります。変更HTML数を見て影響を推定せず、CSP・実CSS/JS・本文を分けて調べます。実例は[見出し差分](visual-mobile-stage-heading-build-delta.json)と[出典操作差分](visual-mobile-stage-source-nav-build-delta.json)です。
 
-実行scriptはself/hash、外部connectはnone、iframeはGoogleの固定origin等に制限しています。JSON-LDには`serializeJsonLd`を使い、HTMLの終了タグを混ぜないようにします。これは安全性の保証ではありません。meta CSPで設定できないframe-ancestors等に対するpublic/_headersを同梱しますが、Cloudflare Pages等の対応ホスト向け移行準備です。GitHub PagesのHTTP header設定にはならず、現host/accountの未完了を解消済みにしません。[移行手順](commercial-host-migration-v17.md)と[security review](security-review-v15.md)を参照してください。
+実行scriptはself/hash、connectはnone、iframeはGoogleの固定origin等に制限しています。ただし独自ドメインのpublic/rootビルドだけは[Web Analyticsの自動挿入用の限定許可](cloudflare-web-analytics-2026-12-11.md)を追加します。JSON-LDには`serializeJsonLd`を使い、HTMLの終了タグを混ぜないようにします。これは安全性の保証ではありません。meta CSPで設定できないframe-ancestors等に対するpublic/_headersを同梱しますが、Cloudflare等の対応ホスト向けです。GitHub PagesのHTTP header設定にはならず、現host/accountの未完了を解消済みにしません。[移行手順](commercial-host-migration-v17.md)と[security review](security-review-v15.md)を参照してください。
 
 外部URLの到達性確認は別の運用ツールです。`check-external.mjs`→Node専用`safe-outbound.ts`で各redirect/全DNSの公開IPを確認し、接続IPを固定してTLS接続します。ブラウザー用の一般fetch helperへ流用しません。HTTP成功だけでは商品仕様、在庫、権利、提携資格は確認できません。
 

@@ -6,6 +6,7 @@ on:
       - astro.config.mjs
       - scripts/lib/web-analytics-policy.mjs
       - scripts/check-built.mjs
+      - scripts/check-advertising-privacy.mjs
       - tests/web-analytics-policy.test.ts
       - src/content/policies/**
       - .github/workflows/verify-cloudflare-analytics.yml

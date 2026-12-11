@@ -18,7 +18,7 @@ Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する
 
 ## アクセス解析について
 
-soracraftjewelry.comでは、サイトの改善を目的として、Cloudflare Web Analyticsを有効にする場合があります。ページ閲覧数、参照元、国単位のアクセス傾向、ブラウザ・端末の種類、ページの表示性能などを集計します。有効時にはstatic.cloudflareinsights.comから計測用スクリプトが挿入され、/cdn-cgi/rum（またはCloudflare公式のcloudflareinsights.comの計測先）へ計測情報が送信されます。計測にCookieやlocalStorageは使われず、Cloudflareは顧客のサイトを横断した個々の閲覧者の追跡を行わないと説明しています。この解析は広告、地図表示、配信時のセキュリティログとは別です。通常運用前にCloudflareの地域除外設定を利用し、EU／欧州経済領域、英国、スイスからの閲覧データを除外する方針です。設定の利用可否と実際の動作は別途確認します。ブラウザのコンテンツブロック機能等で計測スクリプトの読み込みを制限できます。詳しくは[Cloudflare Web Analyticsのデータ収集](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/)、[設定と地域除外](https://developers.cloudflare.com/web-analytics/get-started/)、[Cloudflareのプライバシーポリシー](https://www.cloudflare.com/privacypolicy/)をご覧ください。
+soracraftjewelry.comでは、サイトの改善を目的として、Cloudflare Web Analyticsを有効にする場合があります。ページ閲覧数、参照元、国単位のアクセス傾向、ブラウザ・端末の種類、ページの表示性能などを集計します。有効時にはstatic.cloudflareinsights.comから計測用スクリプトが挿入され、計測情報は同じドメイン（soracraftjewelry.com）の /cdn-cgi/rum へ送信されます。計測にCookieやlocalStorageは使われず、Cloudflareは顧客のサイトを横断した個々の閲覧者の追跡を行わないと説明しています。この解析は広告、地図表示、配信時のセキュリティログとは別です。通常運用前にCloudflareの地域除外設定を利用し、EU／欧州経済領域、英国、スイスからの閲覧データを除外する方針です。設定の利用可否と実際の動作は別途確認します。ブラウザのコンテンツブロック機能等で計測スクリプトの読み込みを制限できます。詳しくは[Cloudflare Web Analyticsのデータ収集](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/)、[設定と地域除外](https://developers.cloudflare.com/web-analytics/get-started/)、[Cloudflareのプライバシーポリシー](https://www.cloudflare.com/privacypolicy/)をご覧ください。
 
 ## 外部リンクについて
 

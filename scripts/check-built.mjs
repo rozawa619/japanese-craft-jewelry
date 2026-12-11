@@ -101,7 +101,7 @@ for (const [file, page] of pages) {
   const scriptSources=(directives.get('script-src')||[]).filter(value=>!/^'sha(?:256|384|512)-[^']+'$/.test(value));
   if(scriptSources.length!==analytics.scriptSources.length||analytics.scriptSources.some(source=>!scriptSources.includes(source)))fail(file,'CSP script-src must match the host-specific allowlist apart from reviewed hashes');
   if(directives.has('script-src-elem')||directives.has('script-src-attr'))fail(file,'unexpected overriding script CSP directive');
-  if(tags.some(tag=>tag.name==='script'&&/cloudflareinsights\.com/i.test(tag.attrs.src||'')))fail(file,'Analytics must be injected only at the Cloudflare edge, not in generated HTML');
+  if(tags.some(tag=>tag.name==='script'&&('data-cf-beacon' in tag.attrs||/cloudflareinsights\.com/i.test(tag.attrs.src||''))))fail(file,'Analytics must be injected only at the Cloudflare edge, not in generated HTML');
   if(directives.get('frame-src')?.join(' ')!=='https://www.google.com/maps/embed')fail(file,'CSP frame-src must allow only the reviewed Google Maps endpoint');
   if(directives.get('script-src')?.some(value=>["'unsafe-inline'","'unsafe-eval'",'*'].includes(value)))fail(file,'CSP must not permit unsafe script execution');
   for(const tag of tags)if(Object.keys(tag.attrs).some(name=>/^on[a-z]+$/i.test(name)))fail(file,'inline event-handler attribute bypasses the script policy');
