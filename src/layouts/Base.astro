@@ -19,7 +19,7 @@ const canonical=isPublic&&!noindex?canonicalPageUrl(site.url,Astro.url.pathname)
 const socialImage=Astro.props.socialImage===false?undefined:Astro.props.socialImage||productImageFor(selection.heroProductId);
 const socialImageUrl=canonical&&socialImage?new URL(path(socialImage.path),site.url).href:undefined;
 const hasVisiblePrimaryImage=!!Astro.props.socialImage||Astro.url.pathname===pagePath('',locale);
-const nav=[[t(locale,'The selection','商品セレクト'),'objects/'],[t(locale,'By region','産地から選ぶ'),'places/'],[t(locale,'How we select','セレクトの方針'),'editorial-policy/']];
+const nav=[[t(locale,'The selection','商品セレクト'),'objects/'],[t(locale,'By region','産地から選ぶ'),'places/'],[t(locale,'How we select','セレクトの方針'),'editorial-policy/'],['SORA','sora/']];
 const materialLinks=[['glass',t(locale,'Glass jewelry','ガラスのジュエリー')],['porcelain',t(locale,'Porcelain jewelry','陶磁器のジュエリー')],['silver',t(locale,'Silver jewelry','銀のジュエリー')],['cotton',t(locale,'Textile jewelry','布のジュエリー')],['enamel-glaze',t(locale,'Cloisonné jewelry','七宝のジュエリー')],['wood',t(locale,'Wood jewelry','木のジュエリー')]]
  .filter(([id])=>productsFor(locale).some(product=>product.materialIds.includes(id)))
  .map(([id,label])=>({route:materialCollections.find(collection=>collection.id===id)?.route??`objects/?material=${id}#all-jewelry`,label}));

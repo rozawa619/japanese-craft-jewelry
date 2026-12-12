@@ -75,12 +75,12 @@ const description=videoJewelry.length>0
 
   <section id="find-jewelry" class="profile-finder" aria-labelledby="sora-search-title" data-sora-search data-locale={locale}>
    <h2 id="sora-search-title">{t(locale,'Find another piece','気になったジュエリーを探す')}</h2>
-   <p class="profile-search-intro" id="sora-search-help">{t(locale,'Search every listed piece by its Japanese or English name, maker, region or verified shop location.','すべての掲載商品を日英の商品名・工房名・産地・確認済み取扱店の所在地から探せます。')}</p>
+   <p class="profile-search-intro" id="sora-search-help">{t(locale,'Search in Japanese or English by product, maker, material, craft, region or verified shop location.','日英の商品名、工房名、素材、技法、産地、確認済み取扱店の所在地から探せます。')}</p>
    {quickRegions.length>0&&<nav class="profile-quick-regions" aria-label={t(locale,'Browse destinations','旅先から探す')}>
     <ul>{quickRegions.map(region=><li><a href={pagePath('places/'+region.slug+'/',locale)} data-sora-quick-region={region.id}>{region.name}</a></li>)}</ul>
    </nav>}
    <div class="profile-search-controls" data-sora-search-controls hidden>
-    <label for="sora-search-input">{t(locale,'Product name, maker or destination','商品名・工房名・旅先')}</label>
+    <label for="sora-search-input">{t(locale,'Product name, material, maker or destination','商品名・素材・工房名・旅先')}</label>
     <div class="profile-search-input-row">
      <input id="sora-search-input" type="search" autocomplete="off" placeholder={t(locale,'e.g. blue glass, Akita','例：ガラス、秋田、工房名')} aria-describedby="sora-search-help" aria-controls="sora-search-list"/>
      <button type="button" class="reset-button profile-search-clear" data-sora-search-clear>{t(locale,'Clear','クリア')}</button>
@@ -193,9 +193,10 @@ if(finder){
  .profile-quick-regions a{display:inline-flex;align-items:center;min-height:44px;padding:7px 12px;border:1px solid var(--line);background:var(--paper);font:600 .875rem/1.5 var(--sans);overflow-wrap:anywhere}
  .profile-search-controls{margin-top:16px}
  .profile-search-controls label{display:block;margin-bottom:6px;font:600 .875rem/1.5 var(--sans)}
- .profile-search-input-row{display:flex;gap:8px}
- .profile-search-input-row input{min-width:0;flex:1;min-height:44px;padding:8px 12px;border:1px solid #8d998c;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--sans)}
- .profile-search-clear,.profile-search-more{min-height:44px;flex:none;background:var(--paper)}
+ .profile-search-input-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+ .profile-search-input-row input{width:100%;min-width:0;min-height:44px;padding:8px 12px;border:1px solid #8d998c;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--sans)}
+ .profile-search-clear{width:auto;min-width:44px}
+ .profile-search-clear,.profile-search-more{min-height:44px;background:var(--paper)}
  .profile-search-status,.profile-search-empty{margin:10px 0;font-size:.875rem;color:var(--muted)}
  .profile-search-details summary{display:list-item;list-style-position:inside;min-height:44px;padding:10px 0;font:600 .9375rem/1.5 var(--sans);cursor:pointer}
  .profile-search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 10px;padding:0;list-style:none}

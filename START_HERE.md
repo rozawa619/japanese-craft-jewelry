@@ -73,7 +73,7 @@ Instagramリールの紹介文は、[キャプションテンプレート](docs/
 
 ## 起動
 
-サポート中のNode（最低24.22.3）とpnpm11.25.0を用意し、次を実行します。Node、Chrome、Gitの認証情報は各作業環境で用意します。
+サポート中のNodeと、`package.json`で指定したpnpmを用意します。使用した検証環境と起動設定は[セットアップ](docs/setup.md)にあります。ChromeとGitの認証は必要な作業環境で用意します。
 
 ~~~sh
 git clone https://github.com/rozawa619/japanese-craft-jewelry.git
