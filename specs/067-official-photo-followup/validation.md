@@ -29,4 +29,17 @@
 
 ## 公開の確認
 
-対象は独自ドメインと旧GitHub Pagesの日英商品ページ、表示する現行画像、旧着用画像、スマートフォン幅と、広告・Google Mapsの既存の表示条件。公開後に実URLと対象ファイルの照合を行い、対象コミット、確認数、実行結果を `docs/official-photo-followup-v67-live.json` に記録する。公開後の照合結果は記録待ち。 [公開記録](../../docs/deployment-results.json)
+v0.44.4を独自ドメインと旧GitHub Pagesに公開した。アプリのコミットは `77bbd1aba07dc2994caccbd43de7424b3e7449f6`。GitHub PagesのデプロイとCloudflare Workers Buildsが成功した。 [GitHub Pagesの公開処理](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48947872377) · [独自ドメイン向けの検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48947872382)
+
+| 確認内容 | 結果 |
+| --- | --- |
+| 公開URLの日英商品ページ | 各ホスト132ページ、合計264ページ。画像、alt、AI表記、商品リンク、広告と同意前の地図の状態を確認 |
+| 現行の画像ファイル | 各ホスト1,062枚をローカルのSHA-256と照合し、2,124件すべて一致 |
+| 先代の着用画像 | 各ホスト30枚の従来URLとSHA-256が一致 |
+| ローカルの両ホスト向けビルド | `pnpm verify` と `pnpm check:seo` に通過。各2,034 HTML、2,018 canonical URL、単体テスト183件 |
+| 画像の表示 | ローカルのChromeで日英396ページ表示を確認。320・390・1440px。公開URLは390pxのスマートフォン、それぞれのホストで日英6ページ、合計12ページを確認 |
+| 選択ガイドと地図の同意 | 47都道府県の日英ガイドなど98件。地図は日英で同意前・同意後・同意撤回をローカルブラウザーで検査 |
+
+公開側のスマートフォン確認はChromeのモバイル表示で行った。元PNG96枚と、再編集に使用した入力PNG17件をGitHub Releaseの3つのZIPに収録し、生成記録とGitHubが返したSHA-256を照合した。公式写真は生成入力や配布物に含めていない。 [照合結果のJSON](../../docs/official-photo-followup-v67-live.json) · [公開記録](../../docs/deployment-results.json) · [原本の配布台帳](../../docs/handoff-assets.json)
+
+香川のRuichiの蝶型ペンダントは、作り手の別ページで画像と同じ意匠を確認した。登録リンクは円盤型の別商品に変わっており、蝶型の公式ページは売り切れ表示だった。画像の変更は行わず、リンクと購入可否の課題を商品別台帳に記録した。 [作り手の蝶型商品ページ](https://ruichi.dizzy459.com/items/67313582)

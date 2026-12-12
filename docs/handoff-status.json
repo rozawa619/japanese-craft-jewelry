@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:01:21.933Z",
+  "updatedAt": "2026-12-12T07:40:24.954Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,12 +12,12 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "066-official-photo-comparison",
+    "specification": "067-official-photo-followup",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
-    "nextAction": "Use the official photo comparison ledger to locate exact-variant and alternate-angle gaps before edits. Follow edgeTransport for the independent HTTPS transport diagnosis.",
+    "nextAction": "Use the 197-item official photo follow-up ledger for exact item and color evidence. Revisit remaining photo or variant gaps using maker or authorized retailer pages. Use edgeTransport for the independent HTTPS transport diagnosis.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/066-official-photo-comparison/validation.md",
+    "verificationReport": "specs/067-official-photo-followup/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
     "snsReferralReport": "docs/sns-referral-2026-12-11.md",
     "historicalVerification": {
@@ -81,16 +81,16 @@
     }
   },
   "production": {
-    "version": "0.44.3",
-    "applicationCommit": "aa8ee0e79562eecffd73ab5c26570eee382938cc",
+    "version": "0.44.4",
+    "applicationCommit": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
     "actions": {
-      "id": 48944438587,
-      "headSha": "aa8ee0e79562eecffd73ab5c26570eee382938cc",
+      "id": 48947872377,
+      "headSha": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48944438587",
-      "deploymentCompletedAt": "2026-12-12T07:00:16Z",
-      "observedAt": "2026-12-12T07:01:21.933Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48947872377",
+      "deploymentCompletedAt": "2026-12-12T07:39:00Z",
+      "observedAt": "2026-12-12T07:40:24.954Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -738,17 +738,17 @@
       "gungendo-iwami-tin-annular-eclipse-necklace-25584001En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/gungendo-iwami-tin-annular-eclipse-necklace-25584001/"
     },
     "report": "docs/deployment-results.json",
-    "verification": "specs/066-official-photo-comparison/validation.md",
-    "outputManifest": "docs/official-photo-comparison-v66-live.json",
+    "verification": "specs/067-official-photo-followup/validation.md",
+    "outputManifest": "docs/official-photo-followup-v67-live.json",
     "outputManifestStatus": "active_image_bytes_checked_on_both_public_hosts",
     "previousFullOutputManifest": "docs/sns-referral-2026-12-11-pages-manifest.json",
     "buildArtifact": {
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16603313466/zip",
-      "bytes": 117944734,
-      "digest": "sha256:7eaecd24246230a77fe3f0c90a5aa6ccfdc77fc0c778e45762ab8c107b82836b",
-      "expiresAt": "2026-12-13T06:59:51Z",
-      "headSha": "aa8ee0e79562eecffd73ab5c26570eee382938cc",
-      "id": 16603313466,
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16604858155/zip",
+      "bytes": 118349418,
+      "digest": "sha256:ffa4a87014af0753fc27be3beff2e911d1523eb521e05a7395f9f639ddf7461f",
+      "expiresAt": "2026-12-13T07:38:34Z",
+      "headSha": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
+      "id": 16604858155,
       "name": "github-pages"
     },
     "ci": {
@@ -760,14 +760,14 @@
     },
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "aa8ee0e79562eecffd73ab5c26570eee382938cc",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48944438647",
+      "applicationCommit": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48947872382",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150537330691,
-      "completedAt": "2026-12-12T07:00:30Z",
-      "liveSampleRequests": 190,
+      "workersCheckId": 150548254501,
+      "completedAt": "2026-12-12T07:38:17Z",
+      "liveSampleRequests": 132,
       "method": "Public direct HTTPS GET of all active image bytes and changed English/Japanese pages. No client JavaScript.",
-      "record": "docs/official-photo-comparison-v66-live.json"
+      "record": "docs/official-photo-followup-v67-live.json"
     }
   },
   "snapshot": {
@@ -777,7 +777,7 @@
     "regions": 47,
     "activeCrafts": 247,
     "catalogCrafts": 250,
-    "sources": 2293,
+    "sources": 2294,
     "stores": 208,
     "productsWithStores": 440,
     "onlineEvidence": 522,
@@ -787,8 +787,8 @@
     "soloImages": 532,
     "newProducts": 0,
     "newRegions": 0,
-    "newImageFiles": 136,
-    "existingImageBytesRetained": 926,
+    "newImageFiles": 96,
+    "existingImageBytesRetained": 966,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
@@ -858,11 +858,11 @@
     "newProductTypes": {},
     "newProductsWithStores": 0,
     "tokyoPublishedProducts": 15,
-    "revisedStylingImages": 41,
-    "revisedSoloImages": 95,
+    "revisedStylingImages": 30,
+    "revisedSoloImages": 66,
     "archivedVideoOriginals": 6,
     "reservationInquiryEvidence": 1,
-    "retiredProductImages": 95,
+    "retiredProductImages": 66,
     "osakaPublishedProducts": 16,
     "chibaPublishedProducts": 11,
     "shimanePublishedProducts": 11,
@@ -985,7 +985,7 @@
     "guide": "docs/handoff-assets.md",
     "fetchCommand": "node scripts/fetch-handoff-asset.mjs originals-0.43.0",
     "historicalSourceSnapshot": "source-models-023",
-    "latestVerifiedOriginals": "docs/official-photo-comparison-v66-live.json"
+    "latestVerifiedOriginals": "docs/official-photo-followup-v67-live.json"
   },
   "sourceOfTruth": {
     "copy": "src/content/products/",
@@ -1068,7 +1068,8 @@
     "062-prefecture-maintenance",
     "064-sora-mobile-search",
     "065-image-source-accuracy",
-    "066-official-photo-comparison"
+    "066-official-photo-comparison",
+    "067-official-photo-followup"
   ],
   "historicalOnlyScripts": [
     {
@@ -1148,9 +1149,42 @@
         "status403": 8,
         "status503": 2
       }
+    },
+    "officialPhotoFollowup": {
+      "specification": "067-official-photo-followup",
+      "record": "specs/067-official-photo-followup/validation.md",
+      "publicEvidence": "docs/official-photo-followup-v67-live.json",
+      "ledger": "docs/research/official-photo-followup-2026-12-12.tsv",
+      "recheckRecord": "docs/research/official-photo-followup-2026-12-12.tsv",
+      "appCommit": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
+      "activeImageResponsesMatched": 2124,
+      "viewportPages": 396,
+      "checkedAt": "2026-12-12",
+      "products": 197,
+      "counts": {
+        "corrected": 66,
+        "unclear": 50,
+        "consistent": 61,
+        "unavailable": 20
+      },
+      "changedProducts": 66,
+      "imagesCorrected": 96,
+      "priority": {
+        "products": 10,
+        "originalStatuses": {
+          "status403": 8,
+          "status503": 2
+        },
+        "counts": {
+          "corrected": 4,
+          "unavailable": 1,
+          "consistent": 4,
+          "unclear": 1
+        }
+      }
     }
   },
-  "snapshotVersion": "0.44.3",
+  "snapshotVersion": "0.44.4",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
@@ -1514,27 +1548,27 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-12T07:01:21.933Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48944438587",
-    "applicationCommit": "aa8ee0e79562eecffd73ab5c26570eee382938cc",
-    "artifactId": 16603313466,
-    "outputManifest": "docs/official-photo-comparison-v66-live.json",
-    "generatedFiles": 3159,
+    "recordedAt": "2026-12-12T07:40:24.954Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48947872377",
+    "applicationCommit": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
+    "artifactId": 16604858155,
+    "outputManifest": "docs/official-photo-followup-v67-live.json",
+    "generatedFiles": 3189,
     "liveImageResponsesMatched": 2124,
     "canonicalUrls": 2018,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "aa8ee0e79562eecffd73ab5c26570eee382938cc",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48944438647",
+      "applicationCommit": "77bbd1aba07dc2994caccbd43de7424b3e7449f6",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48947872382",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150537330691,
-      "completedAt": "2026-12-12T07:00:30Z",
-      "liveSampleRequests": 190,
+      "workersCheckId": 150548254501,
+      "completedAt": "2026-12-12T07:38:17Z",
+      "liveSampleRequests": 132,
       "method": "Public direct HTTPS GET of all active image bytes and changed English/Japanese pages. No client JavaScript.",
-      "record": "docs/official-photo-comparison-v66-live.json"
+      "record": "docs/official-photo-followup-v67-live.json"
     },
-    "responseEvidence": "docs/official-photo-comparison-v66-live.json",
-    "browserReport": "specs/066-official-photo-comparison/validation.md"
+    "responseEvidence": "docs/official-photo-followup-v67-live.json",
+    "browserReport": "specs/067-official-photo-followup/validation.md"
   },
   "areaLocationReview": {
     "reviewedAt": "2026-12-09",
