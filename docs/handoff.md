@@ -40,7 +40,7 @@
 | [伊勢丹 BLUE HANNA 鳥ブローチ](https://www.mistore.jp/moodmark/product/MM-0420882008213.html) | 4,300円 |
 | [BEAMS JAPAN 京都](https://www.beams.co.jp/shop/jk/) | 店舗案内 |
 
-次の優先事項は、保守調査で指摘された画像の原寸検品、その他の公開商品の個別購入根拠再照合、実機Safari・SNS内ブラウザー検査。収益化の契約・権利・本人設定は別途対応。
+実物写真の判定を保留した商品は[商品別の照合台帳](research/official-photo-audit-2026-12-12.tsv)を参照する。同じ品番・色の公式写真を表示できた商品から再確認する。実機Safari・SNS内ブラウザーの検証と収益化の運用は、それぞれの現行記録を参照する。
 
 ## 完了しているもの
 
@@ -49,10 +49,10 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.44.2**、アプリSHA `de9c3b3a06dabb81b56bc6da53db5ecd6545a333`。独自ドメインと旧Pagesへ配信。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.44.3**、アプリSHA `aa8ee0e79562eecffd73ab5c26570eee382938cc`。独自ドメインと旧Pagesへ配信。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
 | 内容 | 公開532／登録542商品。全47都道府県が各10点以上です。店舗案内付き440商品 |
-| 画像 | AI画像1,062枚（着用530・商品単体532）。人物は架空の日本人成人女性。 [画像・店舗の照合](../specs/065-image-source-accuracy/validation.md) |
+| 画像 | AI画像1,062枚（着用530・商品単体532）。人物は架空の日本人成人女性。 [実物写真との照合・公開検証](../specs/066-official-photo-comparison/validation.md) |
 | AI画像の確認案内 | v0.22.1で日英の商品詳細と着用AI画像付きのカードに表示。実物の色・模様・形・金具は販売元の商品情報へ案内する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 販売元の選択名と販売単位 | v0.22.2で10商品の日英購入導線に選択名・カタログ掲載名を表示。凛然 星華 琥珀の国内・海外価格に1組の販売単位を表示。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | 動画で紹介した商品 | v0.23.1の日英 `/sora/` で、公開14投稿に対応する京都4・神奈川7商品へ案内。神奈川7商品の購入案内を公式情報と再照合。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |

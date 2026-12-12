@@ -82,6 +82,16 @@ node scripts/fetch-handoff-asset.mjs originals-0.40.0-part-2
 
 `node scripts/fetch-handoff-asset.mjs originals-0.44.2` で、幸愛硝子2商品とMorphosphereの着用・単体6画像の元PNGと、北海道の着用画像2枚を再構図したときの入力画像を取得できます。出力ファイル名・ハッシュと入力IDは[着用の生成記録](image-generation-styling-v65.json)と[単体の生成記録](image-generation-solo-v65.json)にあります。過去のSNS動画に使われた画像は従来のURLに保管し、現在のサイトは新しいWebPを参照します。
 
+## 画像照合066の採用原本
+
+v0.44.3の着用41枚・単体95枚の採用元PNGと、再構図に使ったSORAの生成入力7枚を、ZIP3本で配布しています。画像の所在は[着用生成記録](image-generation-styling-v66.json)または[単体生成記録](image-generation-solo-v66.json)の `sourceArchiveId` と `pngArchivePath` を参照してください。ZIPの `manifest.json` とSHA-256を照合できます。
+
+~~~sh
+node scripts/fetch-handoff-asset.mjs originals-0.44.3-part-1
+node scripts/fetch-handoff-asset.mjs originals-0.44.3-part-2
+node scripts/fetch-handoff-asset.mjs originals-0.44.3-part-3
+~~~
+
 ## 元PNGが必要なとき
 
 現在の公開画像を編集参照にする場合は、Git内の`public/images/`と[人物生成manifest](image-generation-japanese-v23.json)を先に確認します。原本のPNGを使う場合だけ、0.18のZIPを別の作業用ディレクトリへ展開してください。AIツールがある環境で編集対象を表示してから使い、生成記録へ入力/出力/採否を残します。

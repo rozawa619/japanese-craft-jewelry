@@ -4,7 +4,7 @@
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
 
-2026-12-12追記：別AIでサイト保守を並行する場合は [サイト保守・集客改善の専用引継ぎ](SITE_PARALLEL_AI_HANDOFF_2026-12-12.md) を優先する。SNSへのログイン不要。SORA検索入力欄が幅720px以下の日英12ケースで26pxまで縮退する不具合をローカル再現済みで、未修正。元チャットが動画制作・投稿文・SNS実操作・公開照合と日次Analytics確認を担当するため、サイト担当は動画台帳を同時編集しない。
+別AIでサイト保守を並行する場合は[サイト保守・集客改善の専用引継ぎ](SITE_PARALLEL_AI_HANDOFF_2026-12-12.md)を参照してください。SORA検索入力欄のスマートフォン向け修正は[仕様064](../specs/064-sora-mobile-search/validation.md)で公開を確認済みです。SNSの操作と動画台帳の更新は動画担当が行います。
 
 2026-12-11追記：独自ドメイン `https://soracraftjewelry.com` の公開・解析設定は[Web Analytics運用記録](cloudflare-web-analytics-2026-12-11.md)を参照してください。旧GitHub Pagesの配信とは別の環境です。
 
@@ -28,14 +28,14 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 
 ## 現在の公開版
 
-| 項目 | 2026-12-12（JST）画像・商品リンク・店舗案内の修正を公開後 |
+| 項目 | 2026-12-12（JST）公式写真照合後 |
 | --- | --- |
-| アプリ | **v0.44.2**、アプリSHA `de9c3b3a06dabb81b56bc6da53db5ecd6545a333` |
-| 配信 | 独自ドメインと旧Pages。 [独自ドメイン検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48940926754)・[旧Pages公開](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48940926825) |
-| 照合 | [今回の公開検証](../specs/065-image-source-accuracy/validation.md)・[公開記録](deployment-results.json) |
+| アプリ | **v0.44.3**、アプリSHA `aa8ee0e79562eecffd73ab5c26570eee382938cc` |
+| 配信 | 独自ドメインと旧Pages。 [両配信のビルドと公開記録](deployment-results.json) |
+| 照合 | [今回の公開検証](../specs/066-official-photo-comparison/validation.md)・[商品別の照合台帳](research/official-photo-audit-2026-12-12.tsv) |
 | 商品・地域 | 登録542点、公開532点、下書き10点。全47都道府県が各10点以上です。全271エリア中90エリアが未掲載です。 |
 | 工芸・購入先 | 公開技法247件、出典2,293件。208店舗、店舗案内付き440商品。購入根拠は通販522点、予約問い合わせ1点、店舗とカタログ9点。 |
-| 画像 | AI画像1,062枚（着用530・商品単体532）。 [今回修正した画像の原本](handoff-assets.md#画像照合065の採用原本) |
+| 画像 | AI画像1,062枚（着用530・商品単体532）。 [今回修正した画像の原本](handoff-assets.md#画像照合066の採用原本) |
 | 広告 | 実アフィリエイトは未申請で通常の公式リンクを使用。AdSenseはオフ。 [提携準備](affiliate-readiness.md)・[運営上の残条件](remaining-task-audit-v17.md) |
 
 Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図から産地を選び、商品一覧の絞り込み、工芸・素材のページ、商品詳細へ進めます。商品詳細には価格、公式通販または取扱店の案内、出典を掲載します。店舗のGoogle Mapsは利用者の許可に応じて表示します。サイトの運営範囲は紹介と外部の販売先への案内です。 [技術構成](architecture.md)
@@ -138,7 +138,7 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/SITE_NEW_CHAT
 日本語 https://rozawa619.github.io/japanese-craft-jewelry/ja/
 英語 https://rozawa619.github.io/japanese-craft-jewelry/en/
 
-まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.44.2。画像と公式の商品・店舗の照合は仕様065、旅行先の優先順と未掲載エリアは仕様061の調査台帳で確認できます。全国532点を掲載しています。県内地図のエリア選択中は該当商品のみを表示します。全47都道府県が各10点以上です。県内地図は全271エリアで、90エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
+まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.44.3です。実物写真の照合と保留理由は仕様066、商品リンクと店舗案内の修正は仕様065、旅行先の優先順と未掲載エリアは仕様061で確認できます。全国532点を掲載しています。県内地図のエリア選択中は該当商品のみを表示します。全47都道府県が各10点以上です。県内地図は全271エリアで、90エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
 
 最初はコードと公開設定を変更せず、現在地、確認できたことと未確認事項、次の優先候補とおすすめの1件を報告してください。各候補に効果、変更対象、依存条件、検証方法を添えてください。次の作業はこちらで指定します。
 
