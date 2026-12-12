@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:18:24.946Z",
+  "updatedAt": "2026-12-12T01:41:45.992Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -1559,5 +1559,19 @@
     "decisionLog": "docs/research/remaining-travel-area-jewelry-2026-12-09.md",
     "researchData": "docs/research/remaining-travel-area-jewelry-2026-12-09.json",
     "originals": "docs/empty-area-v430-originals.json"
+  },
+  "edgeTransport": {
+    "status": "awaiting_cloudflare_redirect",
+    "record": "docs/cloudflare-https-transport-2026-12-12.md",
+    "checkedAt": "2026-12-12T01:41:29.017Z",
+    "custom": {
+      "https": "verified",
+      "permanentHttpRedirect": "not_observed",
+      "hsts": "not_observed"
+    },
+    "legacy": {
+      "permanentHttpRedirect": 301,
+      "hsts": "max-age=31556952"
+    }
   }
 }
