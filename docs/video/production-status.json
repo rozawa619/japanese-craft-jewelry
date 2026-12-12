@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings",
-  "nextAction": "Generate Fukuoka episode 1 from unchanged v44 original via Flow Ingredients (Frames only if actual preview fits whole head, eyes, mouth and earring with comfortable margins) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for single visible lilac striped drop, original scale, pattern, hook, placement, hair, face, outfit, skin and framing. Audition exact dialogue, timing, repetition, echo and lip sync. Preserve previous statuses. Prioritize remaining published unused Fukuoka products and then unstarted TOP10 prefectures Nara, Yamanashi, Aichi; recheck ranking and coverage on each new episode.",
+  "currentEpisodeId": "fukuoka-tabinokiseki-itoshima-yunagi-glass-aroma-pendant",
+  "nextAction": "Generate Fukuoka episode 2 from unchanged v37 original via wider Flow Ingredients (Frames only if actual preview fits) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final frames for full pendant, blue-to-pink gradient, opening, brown cord, original scale, face, braid, clothing and background. Audition actual line, timing, echo, repetition and lip sync. Preserve previous statuses and TOP10-first policy.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1579,6 +1579,26 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "fukuoka-tabinokiseki-itoshima-yunagi-glass-aroma-pendant",
+      "place": "Itoshima, Fukuoka, Japan",
+      "productIds": [
+        "tabinokiseki-itoshima-yunagi-glass-aroma-pendant"
+      ],
+      "status": "prompt_ready",
+      "summary": "Fukuoka episode 2 Yunagi blue-pink glass aroma pendant dual prompts prepared; minne sales and Rakuten donation routes located, affiliate eligibility unverified.",
+      "femaleImageAssetId": "ai-styling-jp-tabinokiseki-itoshima-yunagi-glass-aroma-pendant-v37",
+      "femaleImagePath": "public/images/styling-jp-tabinokiseki-itoshima-yunagi-glass-aroma-pendant-v37.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/fukuoka-tabinokiseki-itoshima-yunagi-glass-aroma-pendant.md",
+      "startFrameStatus": "Center crop fits eyes, mouth and pendant but clips hair and braid; original crown cropped. Wider Ingredients unless actual preview fits.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-12 JST: Read latest main handoff, AGENTS, START_HERE, ledger, spec v1.17, template v2.8, SNS registry, Kyoto plan, prefecture README and region-selection.ts. TOP10 priority retained; Fukuoka rank 5. All 13 Fukuoka product records inspected: 11 published, two drafts excluded; one prior episode. Compared four candidate originals (ITOHEN butterfly, Iwaya red pendant, Tabinokiseki neko and Yunagi) and prior candidate portraits from this conversation. Selected Yunagi for clearly colored central pendant, seaside scene and multiple sales routes. Neko and Yunagi portraits visually similar in styling; defer separate Neko selection until face comparison, not assert identity. Exact unchanged WebP blob 356cc665e4d13e442e5f6f77df7af0109b6beed2 (1536x1024). Central 576x1024 crop x=480–1056 fits eyes, mouth and complete pendant approx x=725–788 y=845–943 (81px bottom margin), but clips outer hair and braid and crown is already cropped in original. Use wider Ingredients, Frames only if real preview fits; source not edited. Exact product ID, asset ID, path and dialogue absent from latest ledger, SNS registry, Kyoto plan and 12 recent episodes. Official base product https://tabinokiseki.com/products/t-5 located via web; exact variant URL inaccessible via web tool, catalog price JPY7700 last checked 2026-11-24. Manufacturer minne listing https://minne.com/items/35693137 shows JPY7700, five remaining in retrieved listing (crawl two weeks ago), teardrop/ice selectable, exact brown-cord stock not separately verified. Rakuten donation listing https://item.rakuten.co.jp/f402303-itoshima/adb042/ also offers Yunagi. No confirmed affiliate program, rate or attribution; donation route not proof of ordinary sales or earnings. Overseas minne proxy route previously verified, destination and SKU conditions unverified. No site change, application or image edit. Exhaustive historic facial comparison, live SNS, actual Flow preview, exact product-to-AI fidelity, video generation/audio/publication and live SORA page unverified.",
+      "nextAction": "Generate Fukuoka episode 2 from unchanged v37 original via wider Flow Ingredients (Frames only if actual preview fits) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final frames for full pendant, blue-to-pink gradient, opening, brown cord, original scale, face, braid, clothing and background. Audition actual line, timing, echo, repetition and lip sync. Preserve previous statuses and TOP10-first policy.",
+      "statusReason": "Prompts prepared; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -2318,5 +2338,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "akita-tomioka-kakunodate-kavers-bundotsunagi-green-brooch-s"
+  "previousWorkCurrentEpisodeId": "fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings"
 }
