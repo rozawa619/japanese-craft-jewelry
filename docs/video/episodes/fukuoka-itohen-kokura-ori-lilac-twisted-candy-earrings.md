@@ -129,3 +129,44 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Review fine stripe geometry and source-relative drop length and hook; retain good full-head/earring framing. Audition actual Japanese dialogue, timing, pronunciation, repetition, echo and lip sync before final acceptance. Instagram draft updated after visual review; published URL unverified. Preserve current Itoshima episode and earlier records.
+
+## TikTok添付動画の検品（2026-12-12 JST）
+
+2026-12-12 JST TikTok: Opened actual attachment authenticated_video_12e686af75d83b28fe8fc06a8c78a003d977862db3cbb71986567408f4ed726d(1).mp4. ffprobe confirms video 10.000 s, 512x910, 300 frames at 30 fps, audio stream 9.981667 s. Decoded and visually inspected 0, 0.5, 1, 2.5, 4.5, 7 and 9.967 s, including full-resolution 1 s frame. Compared latest main handoff, ledger, per-product JSON with editorialImage, SNS registry and exact v44 original blob 138ff3767cac1aab4e31718ec173d58d8a4ce8e8. Tied-back dark hair, ivory textured blouse, beige wall and one visible long lilac striped resin earring with gold-colored hook on screen-right identify Fukuoka episode 1; current episode 2 is a different pendant. Both eyes, mouth, entire head and visible earring fit with margins across inspected samples; no obvious additional jewelry. Shape, color, diagonal stripe theme and placement broadly resemble source. Earring appears shorter relative to facial features than source (source resin length ~127 px versus pupil distance ~145 px; video at 1 s resin length ~79 px versus pupil distance ~115 px, approximate pose-dependent ratios only); exact stripe layout and connector details not established. Face angle more frontal, hair/blouse broadly similar; gentle smile and no obvious isolated dark spots in reviewed frames. Under strict product fidelity mark revision_needed for relative size drift, exact motif pending. Full continuous visual review, actual dialogue, pronunciation, timing, repetition, echo, lip sync and generator/model/mode unverified; audio not auditioned. Caption uses planned line, not transcript. Product facts from current per-product record. Retains site CTA and search keywords already validated locally in episode; live mobile site/search not independently verified this turn. Three English tags, one Japanese craft and brand. No actual post URL verified.
+
+## TikTok紹介文（動画確認後の更新下書き・2026-12-12 JST）
+
+```text
+ねえ、今日はどこまで歩こうか？💜
+
+福岡・北九州で待ち合わせ。
+
+白いブラウスに、優しいライラック色のアクセント。
+
+今日のアクセサリーは、ITOHENの「小倉織 ねじり飴ピアス ライラック」。
+
+北九州の伝統工芸「小倉織」。
+手織りの布を樹脂に閉じ込めた、ねじり飴のような可愛らしいデザインが魅力です。
+
+こんな彼女と、福岡を旅してみませんか？
+
+商品が気になったら、soracraftjewelry.com で「ITOHEN ライラック」を検索してね。
+
+Hey, how far should we walk today? 💜
+
+A sweet little date in Kitakyushu, Fukuoka, Japan.
+
+Today's jewelry is a pair of lilac twisted-candy earrings by ITOHEN, featuring traditional handwoven Kokura-ori textiles beautifully encased in resin.
+
+Would you explore Fukuoka with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “ITOHEN lilac”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #小倉織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Review or regenerate Fukuoka episode 1 from unchanged v44 original, preserving the improved full-head framing and original long slender lilac resin drop, exact diagonal textile stripe pattern, source-relative length and connector. Verify fine pattern and actual dialogue/lip sync before acceptance. Updated TikTok draft with site search CTA saved; preserve existing Instagram draft and actual publication status. Preserve current Fukuoka episode 2 and other statuses.
