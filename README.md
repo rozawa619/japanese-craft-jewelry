@@ -28,7 +28,7 @@ v0.34.0では掲載4点だった県を優先して111点を追加し、47都道�
 
 公開533／登録542商品、下書き9商品。公開に紐づく技法247／全250件、出典2289件。208店舗を登録し、441商品に訪問案内があります。購入根拠は通販523点、予約問い合わせ1点、店舗とカタログ9点です。AI画像1064枚（着用531・商品単体533）。
 
-公開版は **v0.44.0**、アプリSHAは `b33ba1fede3f141aa5357edd227b23ff1576f7db` です。2026-12-09 16:22 JSTに配信しました。 [GitHub Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48251149946) · [公開記録](docs/deployment-results.json) · [公開検証](specs/062-prefecture-maintenance/validation.md)
+公開版は **v0.44.1**、アプリSHAは `37b48efff6fc0ad3675e7644a1984566012b6c29` です。独自ドメインと旧Pagesの配信・検証結果は[公開記録](docs/deployment-results.json)にあります。 [公開検証](specs/064-sora-mobile-search/validation.md)
 
 県内地図の未掲載エリアを優先し、山形・最上など28エリアに各1点を追加しました。当時の公開数は366点でした。その後、ヱガホ1点を公開保留にしました。この追加時点で、全271エリアのうち未掲載は189から161へ減りました。 [商品ごとの確認記録](docs/research/empty-area-jewelry-2026-12-03.md)
 

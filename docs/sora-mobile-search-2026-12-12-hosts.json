@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-12T01:18:24.946Z",
+  "applicationCommit": "37b48efff6fc0ad3675e7644a1984566012b6c29",
+  "method": "HTTP GET only; scripts were not executed and the RUM endpoint was not requested.",
+  "hosts": [
+    {
+      "id": "custom",
+      "origin": "https://soracraftjewelry.com",
+      "base": "/",
+      "pages": [
+        {
+          "path": "/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/ja/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/ja/sora/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1,
+          "soraSearchFixed": true
+        },
+        {
+          "path": "/ja/privacy/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/ja/objects/hario-little-tears-clip-on-earrings/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/en/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/en/sora/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1,
+          "soraSearchFixed": true
+        },
+        {
+          "path": "/en/privacy/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/en/objects/hario-little-tears-clip-on-earrings/",
+          "status": 200,
+          "hsts": false,
+          "beacons": 1
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "hsts": false,
+          "canonicalCount": 2020
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "hsts": false
+        },
+        {
+          "path": "/site-maintenance-missing-064/",
+          "status": 404,
+          "hsts": false
+        }
+      ],
+      "failed": [],
+      "http": {
+        "status": 200,
+        "location": null
+      }
+    },
+    {
+      "id": "pages",
+      "origin": "https://rozawa619.github.io",
+      "base": "/japanese-craft-jewelry/",
+      "pages": [
+        {
+          "path": "/japanese-craft-jewelry/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/ja/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/ja/sora/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0,
+          "soraSearchFixed": true
+        },
+        {
+          "path": "/japanese-craft-jewelry/ja/privacy/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/ja/objects/hario-little-tears-clip-on-earrings/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/en/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/en/sora/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0,
+          "soraSearchFixed": true
+        },
+        {
+          "path": "/japanese-craft-jewelry/en/privacy/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/en/objects/hario-little-tears-clip-on-earrings/",
+          "status": 200,
+          "hsts": true,
+          "beacons": 0
+        },
+        {
+          "path": "/japanese-craft-jewelry/sitemap.xml",
+          "status": 200,
+          "hsts": true,
+          "canonicalCount": 2020
+        },
+        {
+          "path": "/japanese-craft-jewelry/robots.txt",
+          "status": 200,
+          "hsts": true
+        },
+        {
+          "path": "/japanese-craft-jewelry/site-maintenance-missing-064/",
+          "status": 404,
+          "hsts": true
+        }
+      ],
+      "failed": [],
+      "http": {
+        "status": 301,
+        "location": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/"
+      }
+    }
+  ],
+  "failures": [],
+  "status": "passed"
+}

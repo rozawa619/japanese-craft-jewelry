@@ -1,0 +1,3382 @@
+{
+  "version": "0.44.1",
+  "applicationCommit": "37b48efff6fc0ad3675e7644a1984566012b6c29",
+  "physicalDevice": false,
+  "stats": {
+    "tests": 183,
+    "geometry": 80,
+    "journeys": 16,
+    "minInput": 191.11,
+    "minText": 165.11,
+    "minButton": 58.72,
+    "maps": 23
+  },
+  "baseline": {
+    "startedAt": "2026-12-12T01:05:59.146Z",
+    "profile": "project-base",
+    "base": "/japanese-craft-jewelry/",
+    "engines": [
+      "chrome"
+    ],
+    "geometryOnly": true,
+    "publishedProducts": 533,
+    "physicalDevice": false,
+    "externalAttempts": [],
+    "pageErrors": [],
+    "geometry": [
+      {
+        "name": "chrome ja 320x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 320,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 423.890625,
+          "bottom": 467.890625,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 323,
+          "top": 423.890625,
+          "bottom": 467.890625,
+          "width": 258,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 320,
+        "documentWidth": 323,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome ja 360x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 360,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 309.765625,
+          "bottom": 353.765625,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 363,
+          "top": 309.765625,
+          "bottom": 353.765625,
+          "width": 298,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 360,
+        "documentWidth": 363,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome ja 390x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 390,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 302.4375,
+          "bottom": 346.4375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 389,
+          "top": 302.4375,
+          "bottom": 346.4375,
+          "width": 320,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 430x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 430,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 302.328125,
+          "bottom": 346.328125,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 429,
+          "top": 302.328125,
+          "bottom": 346.328125,
+          "width": 360,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 430,
+        "documentWidth": 430,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 600x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 600,
+        "height": 844,
+        "input": {
+          "left": 39,
+          "right": 65,
+          "top": 305.71875,
+          "bottom": 349.71875,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 73,
+          "right": 595,
+          "top": 305.71875,
+          "bottom": 349.71875,
+          "width": 522,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 600,
+        "documentWidth": 600,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 720x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 720,
+        "height": 844,
+        "input": {
+          "left": 42.59375,
+          "right": 68.59375,
+          "top": 228.859375,
+          "bottom": 272.859375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 76.59375,
+          "right": 711.40625,
+          "top": 228.859375,
+          "bottom": 272.859375,
+          "width": 634.8125,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 720,
+        "documentWidth": 720,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 721x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 721,
+        "height": 844,
+        "input": {
+          "left": 50.625,
+          "right": 603.65625,
+          "top": 209.25,
+          "bottom": 253.25,
+          "width": 553.03125,
+          "height": 44
+        },
+        "clear": {
+          "left": 611.65625,
+          "right": 670.375,
+          "top": 209.25,
+          "bottom": 253.25,
+          "width": 58.71875,
+          "height": 44
+        },
+        "usableTextWidth": 527.03125,
+        "inputFontSize": 16,
+        "viewportWidth": 721,
+        "documentWidth": 721,
+        "status": "passed"
+      },
+      {
+        "name": "chrome ja 768x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 768,
+        "height": 844,
+        "input": {
+          "left": 52.03125,
+          "right": 649.25,
+          "top": 211.609375,
+          "bottom": 255.609375,
+          "width": 597.21875,
+          "height": 44
+        },
+        "clear": {
+          "left": 657.25,
+          "right": 715.96875,
+          "top": 211.609375,
+          "bottom": 255.609375,
+          "width": 58.71875,
+          "height": 44
+        },
+        "usableTextWidth": 571.21875,
+        "inputFontSize": 16,
+        "viewportWidth": 768,
+        "documentWidth": 768,
+        "status": "passed"
+      },
+      {
+        "name": "chrome ja 1440x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 1440,
+        "height": 844,
+        "input": {
+          "left": 267,
+          "right": 1106.28125,
+          "top": 228.4375,
+          "bottom": 272.4375,
+          "width": 839.28125,
+          "height": 44
+        },
+        "clear": {
+          "left": 1114.28125,
+          "right": 1173,
+          "top": 228.4375,
+          "bottom": 272.4375,
+          "width": 58.71875,
+          "height": 44
+        },
+        "usableTextWidth": 813.28125,
+        "inputFontSize": 16,
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "status": "passed"
+      },
+      {
+        "name": "chrome ja 844x390",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 844,
+        "height": 390,
+        "input": {
+          "left": 54.3125,
+          "right": 722.96875,
+          "top": 217.65625,
+          "bottom": 261.65625,
+          "width": 668.65625,
+          "height": 44
+        },
+        "clear": {
+          "left": 730.96875,
+          "right": 789.6875,
+          "top": 217.65625,
+          "bottom": 261.65625,
+          "width": 58.71875,
+          "height": 44
+        },
+        "usableTextWidth": 642.65625,
+        "inputFontSize": 16,
+        "viewportWidth": 844,
+        "documentWidth": 844,
+        "status": "passed"
+      },
+      {
+        "name": "chrome en 320x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 320,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 370.75,
+          "bottom": 414.75,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 323,
+          "top": 370.75,
+          "bottom": 414.75,
+          "width": 258,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 320,
+        "documentWidth": 323,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome en 360x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 360,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 370.65625,
+          "bottom": 414.65625,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 363,
+          "top": 370.65625,
+          "bottom": 414.65625,
+          "width": 298,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 360,
+        "documentWidth": 363,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome en 390x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 390,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 311.078125,
+          "bottom": 355.078125,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 389,
+          "top": 311.078125,
+          "bottom": 355.078125,
+          "width": 320,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 430x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 430,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 285.828125,
+          "bottom": 329.828125,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 429,
+          "top": 285.828125,
+          "bottom": 329.828125,
+          "width": 360,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 430,
+        "documentWidth": 430,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 600x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 600,
+        "height": 844,
+        "input": {
+          "left": 39,
+          "right": 65,
+          "top": 290.375,
+          "bottom": 334.375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 73,
+          "right": 595,
+          "top": 290.375,
+          "bottom": 334.375,
+          "width": 522,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 600,
+        "documentWidth": 600,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 720x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 720,
+        "height": 844,
+        "input": {
+          "left": 42.59375,
+          "right": 68.59375,
+          "top": 241.484375,
+          "bottom": 285.484375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 76.59375,
+          "right": 711.40625,
+          "top": 241.484375,
+          "bottom": 285.484375,
+          "width": 634.8125,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 720,
+        "documentWidth": 720,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 721x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 721,
+        "height": 844,
+        "input": {
+          "left": 50.625,
+          "right": 603.484375,
+          "top": 221.984375,
+          "bottom": 265.984375,
+          "width": 552.859375,
+          "height": 44
+        },
+        "clear": {
+          "left": 611.484375,
+          "right": 670.375,
+          "top": 221.984375,
+          "bottom": 265.984375,
+          "width": 58.890625,
+          "height": 44
+        },
+        "usableTextWidth": 526.859375,
+        "inputFontSize": 16,
+        "viewportWidth": 721,
+        "documentWidth": 721,
+        "status": "passed"
+      },
+      {
+        "name": "chrome en 768x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 768,
+        "height": 844,
+        "input": {
+          "left": 52.03125,
+          "right": 649.078125,
+          "top": 199.25,
+          "bottom": 243.25,
+          "width": 597.046875,
+          "height": 44
+        },
+        "clear": {
+          "left": 657.078125,
+          "right": 715.96875,
+          "top": 199.25,
+          "bottom": 243.25,
+          "width": 58.890625,
+          "height": 44
+        },
+        "usableTextWidth": 571.046875,
+        "inputFontSize": 16,
+        "viewportWidth": 768,
+        "documentWidth": 768,
+        "status": "passed"
+      },
+      {
+        "name": "chrome en 1440x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 1440,
+        "height": 844,
+        "input": {
+          "left": 267,
+          "right": 1106.109375,
+          "top": 212.09375,
+          "bottom": 256.09375,
+          "width": 839.109375,
+          "height": 44
+        },
+        "clear": {
+          "left": 1114.109375,
+          "right": 1173,
+          "top": 212.09375,
+          "bottom": 256.09375,
+          "width": 58.890625,
+          "height": 44
+        },
+        "usableTextWidth": 813.109375,
+        "inputFontSize": 16,
+        "viewportWidth": 1440,
+        "documentWidth": 1440,
+        "status": "passed"
+      },
+      {
+        "name": "chrome en 844x390",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 844,
+        "height": 390,
+        "input": {
+          "left": 54.3125,
+          "right": 722.796875,
+          "top": 204.40625,
+          "bottom": 248.40625,
+          "width": 668.484375,
+          "height": 44
+        },
+        "clear": {
+          "left": 730.796875,
+          "right": 789.6875,
+          "top": 204.40625,
+          "bottom": 248.40625,
+          "width": 58.890625,
+          "height": 44
+        },
+        "usableTextWidth": 642.484375,
+        "inputFontSize": 16,
+        "viewportWidth": 844,
+        "documentWidth": 844,
+        "status": "passed"
+      }
+    ],
+    "journeys": [],
+    "failures": [
+      {
+        "name": "chrome ja 320x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 320,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 423.890625,
+          "bottom": 467.890625,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 323,
+          "top": 423.890625,
+          "bottom": 467.890625,
+          "width": 258,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 320,
+        "documentWidth": 323,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome ja 360x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 360,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 309.765625,
+          "bottom": 353.765625,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 363,
+          "top": 309.765625,
+          "bottom": 353.765625,
+          "width": 298,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 360,
+        "documentWidth": 363,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome ja 390x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 390,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 302.4375,
+          "bottom": 346.4375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 389,
+          "top": 302.4375,
+          "bottom": 346.4375,
+          "width": 320,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 430x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 430,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 302.328125,
+          "bottom": 346.328125,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 429,
+          "top": 302.328125,
+          "bottom": 346.328125,
+          "width": 360,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 430,
+        "documentWidth": 430,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 600x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 600,
+        "height": 844,
+        "input": {
+          "left": 39,
+          "right": 65,
+          "top": 305.71875,
+          "bottom": 349.71875,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 73,
+          "right": 595,
+          "top": 305.71875,
+          "bottom": 349.71875,
+          "width": 522,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 600,
+        "documentWidth": 600,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome ja 720x844",
+        "engine": "chrome",
+        "locale": "ja",
+        "width": 720,
+        "height": 844,
+        "input": {
+          "left": 42.59375,
+          "right": 68.59375,
+          "top": 228.859375,
+          "bottom": 272.859375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 76.59375,
+          "right": 711.40625,
+          "top": 228.859375,
+          "bottom": 272.859375,
+          "width": 634.8125,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 720,
+        "documentWidth": 720,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 320x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 320,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 370.75,
+          "bottom": 414.75,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 323,
+          "top": 370.75,
+          "bottom": 414.75,
+          "width": 258,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 320,
+        "documentWidth": 323,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome en 360x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 360,
+        "height": 844,
+        "input": {
+          "left": 31,
+          "right": 57,
+          "top": 370.65625,
+          "bottom": 414.65625,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 65,
+          "right": 363,
+          "top": 370.65625,
+          "bottom": 414.65625,
+          "width": 298,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 360,
+        "documentWidth": 363,
+        "status": "failed",
+        "message": "input 26px, visible text 0px, controls exceed viewport, horizontal overflow 3px\n\n3 !== 0\n"
+      },
+      {
+        "name": "chrome en 390x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 390,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 311.078125,
+          "bottom": 355.078125,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 389,
+          "top": 311.078125,
+          "bottom": 355.078125,
+          "width": 320,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 430x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 430,
+        "height": 844,
+        "input": {
+          "left": 35,
+          "right": 61,
+          "top": 285.828125,
+          "bottom": 329.828125,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 69,
+          "right": 429,
+          "top": 285.828125,
+          "bottom": 329.828125,
+          "width": 360,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 430,
+        "documentWidth": 430,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 600x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 600,
+        "height": 844,
+        "input": {
+          "left": 39,
+          "right": 65,
+          "top": 290.375,
+          "bottom": 334.375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 73,
+          "right": 595,
+          "top": 290.375,
+          "bottom": 334.375,
+          "width": 522,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 600,
+        "documentWidth": 600,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      },
+      {
+        "name": "chrome en 720x844",
+        "engine": "chrome",
+        "locale": "en",
+        "width": 720,
+        "height": 844,
+        "input": {
+          "left": 42.59375,
+          "right": 68.59375,
+          "top": 241.484375,
+          "bottom": 285.484375,
+          "width": 26,
+          "height": 44
+        },
+        "clear": {
+          "left": 76.59375,
+          "right": 711.40625,
+          "top": 241.484375,
+          "bottom": 285.484375,
+          "width": 634.8125,
+          "height": 44
+        },
+        "usableTextWidth": 0,
+        "inputFontSize": 16,
+        "viewportWidth": 720,
+        "documentWidth": 720,
+        "status": "failed",
+        "message": "input 26px, visible text 0px\n\n1 !== 0\n"
+      }
+    ],
+    "completedAt": "2026-12-12T01:06:09.367Z",
+    "status": "failed"
+  },
+  "profiles": [
+    {
+      "startedAt": "2026-12-12T01:11:17.297Z",
+      "profile": "root",
+      "base": "/",
+      "engines": [
+        "chrome"
+      ],
+      "geometryOnly": false,
+      "publishedProducts": 533,
+      "physicalDevice": false,
+      "externalAttempts": [],
+      "pageErrors": [],
+      "geometry": [
+        {
+          "name": "chrome ja 320x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.28125,
+            "top": 415.78125,
+            "bottom": 459.78125,
+            "width": 191.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.28125,
+            "right": 289,
+            "top": 415.78125,
+            "bottom": 459.78125,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 165.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 360x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.28125,
+            "top": 301.765625,
+            "bottom": 345.765625,
+            "width": 231.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.28125,
+            "right": 329,
+            "top": 301.765625,
+            "bottom": 345.765625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 205.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 390x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.28125,
+            "top": 302.4375,
+            "bottom": 346.4375,
+            "width": 253.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.28125,
+            "right": 355,
+            "top": 302.4375,
+            "bottom": 346.4375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 227.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 430x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.28125,
+            "top": 302.328125,
+            "bottom": 346.328125,
+            "width": 293.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.28125,
+            "right": 395,
+            "top": 302.328125,
+            "bottom": 346.328125,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 267.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 600x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.28125,
+            "top": 277.21875,
+            "bottom": 321.21875,
+            "width": 455.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.28125,
+            "right": 561,
+            "top": 277.21875,
+            "bottom": 321.21875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 429.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 720x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.6875,
+            "top": 228.859375,
+            "bottom": 272.859375,
+            "width": 568.09375,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.6875,
+            "right": 677.40625,
+            "top": 228.859375,
+            "bottom": 272.859375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 542.09375,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 721x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.65625,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 553.03125,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.65625,
+            "right": 670.375,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 527.03125,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 768x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.25,
+            "top": 211.609375,
+            "bottom": 255.609375,
+            "width": 597.21875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.25,
+            "right": 715.96875,
+            "top": 211.609375,
+            "bottom": 255.609375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 571.21875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 1440x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.28125,
+            "top": 228.4375,
+            "bottom": 272.4375,
+            "width": 839.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.28125,
+            "right": 1173,
+            "top": 228.4375,
+            "bottom": 272.4375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 813.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 844x390",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.96875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 668.65625,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.96875,
+            "right": 789.6875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 642.65625,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 320x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.109375,
+            "top": 383.75,
+            "bottom": 427.75,
+            "width": 191.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.109375,
+            "right": 289,
+            "top": 383.75,
+            "bottom": 427.75,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 165.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 360x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.109375,
+            "top": 362.65625,
+            "bottom": 406.65625,
+            "width": 231.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.109375,
+            "right": 329,
+            "top": 362.65625,
+            "bottom": 406.65625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 205.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 390x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.109375,
+            "top": 311.078125,
+            "bottom": 355.078125,
+            "width": 253.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.109375,
+            "right": 355,
+            "top": 311.078125,
+            "bottom": 355.078125,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 227.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 430x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.109375,
+            "top": 285.828125,
+            "bottom": 329.828125,
+            "width": 293.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.109375,
+            "right": 395,
+            "top": 285.828125,
+            "bottom": 329.828125,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 267.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 600x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.109375,
+            "top": 290.375,
+            "bottom": 334.375,
+            "width": 455.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.109375,
+            "right": 561,
+            "top": 290.375,
+            "bottom": 334.375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 429.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 720x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.515625,
+            "top": 216.734375,
+            "bottom": 260.734375,
+            "width": 567.921875,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.515625,
+            "right": 677.40625,
+            "top": 216.734375,
+            "bottom": 260.734375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 541.921875,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 721x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.484375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 552.859375,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.484375,
+            "right": 670.375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 526.859375,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 768x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.078125,
+            "top": 199.25,
+            "bottom": 243.25,
+            "width": 597.046875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.078125,
+            "right": 715.96875,
+            "top": 199.25,
+            "bottom": 243.25,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 571.046875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 1440x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.109375,
+            "top": 212.09375,
+            "bottom": 256.09375,
+            "width": 839.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.109375,
+            "right": 1173,
+            "top": 212.09375,
+            "bottom": 256.09375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 813.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 844x390",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.796875,
+            "top": 204.40625,
+            "bottom": 248.40625,
+            "width": 668.484375,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.796875,
+            "right": 789.6875,
+            "top": 204.40625,
+            "bottom": 248.40625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 642.484375,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        }
+      ],
+      "journeys": [
+        {
+          "name": "chrome ja touch and keyboard journey",
+          "engine": "chrome",
+          "locale": "ja",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja static product links",
+          "engine": "chrome",
+          "locale": "ja",
+          "staticProductLinks": 533,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en touch and keyboard journey",
+          "engine": "chrome",
+          "locale": "en",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "chrome en static product links",
+          "engine": "chrome",
+          "locale": "en",
+          "staticProductLinks": 533,
+          "status": "passed"
+        }
+      ],
+      "failures": [],
+      "completedAt": "2026-12-12T01:11:40.708Z",
+      "status": "passed"
+    },
+    {
+      "startedAt": "2026-12-12T01:11:17.343Z",
+      "profile": "root",
+      "base": "/",
+      "engines": [
+        "webkit"
+      ],
+      "geometryOnly": false,
+      "publishedProducts": 533,
+      "physicalDevice": false,
+      "externalAttempts": [],
+      "pageErrors": [],
+      "geometry": [
+        {
+          "name": "webkit ja 320x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.28125,
+            "top": 415.75,
+            "bottom": 459.75,
+            "width": 191.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.28125,
+            "right": 289,
+            "top": 415.75,
+            "bottom": 459.75,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 165.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 360x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.28125,
+            "top": 302.734375,
+            "bottom": 346.734375,
+            "width": 231.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.28125,
+            "right": 329,
+            "top": 302.734375,
+            "bottom": 346.734375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 205.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 390x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.28125,
+            "top": 302.40625,
+            "bottom": 346.40625,
+            "width": 253.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.28125,
+            "right": 355,
+            "top": 302.40625,
+            "bottom": 346.40625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 227.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 430x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.28125,
+            "top": 302.296875,
+            "bottom": 346.296875,
+            "width": 293.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.28125,
+            "right": 395,
+            "top": 302.296875,
+            "bottom": 346.296875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 267.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 600x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.28125,
+            "top": 277.1875,
+            "bottom": 321.1875,
+            "width": 455.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.28125,
+            "right": 561,
+            "top": 277.1875,
+            "bottom": 321.1875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 429.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 720x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.6875,
+            "top": 228.84375,
+            "bottom": 272.84375,
+            "width": 568.09375,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.6875,
+            "right": 677.40625,
+            "top": 228.84375,
+            "bottom": 272.84375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 542.09375,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 721x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.65625,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 553.03125,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.65625,
+            "right": 670.375,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 527.03125,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 768x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.25,
+            "top": 212.546875,
+            "bottom": 256.546875,
+            "width": 597.21875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.25,
+            "right": 715.96875,
+            "top": 212.546875,
+            "bottom": 256.546875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 571.21875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 1440x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.28125,
+            "top": 228.421875,
+            "bottom": 272.421875,
+            "width": 839.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.28125,
+            "right": 1173,
+            "top": 228.421875,
+            "bottom": 272.421875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 813.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 844x390",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.96875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 668.65625,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.96875,
+            "right": 789.6875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 642.65625,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 320x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.109375,
+            "top": 383.71875,
+            "bottom": 427.71875,
+            "width": 191.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.109375,
+            "right": 289,
+            "top": 383.71875,
+            "bottom": 427.71875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 165.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 360x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.109375,
+            "top": 362.625,
+            "bottom": 406.625,
+            "width": 231.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.109375,
+            "right": 329,
+            "top": 362.625,
+            "bottom": 406.625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 205.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 390x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.109375,
+            "top": 311.046875,
+            "bottom": 355.046875,
+            "width": 253.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.109375,
+            "right": 355,
+            "top": 311.046875,
+            "bottom": 355.046875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 227.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 430x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.109375,
+            "top": 285.796875,
+            "bottom": 329.796875,
+            "width": 293.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.109375,
+            "right": 395,
+            "top": 285.796875,
+            "bottom": 329.796875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 267.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 600x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.109375,
+            "top": 290.34375,
+            "bottom": 334.34375,
+            "width": 455.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.109375,
+            "right": 561,
+            "top": 290.34375,
+            "bottom": 334.34375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 429.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 720x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.515625,
+            "top": 216.71875,
+            "bottom": 260.71875,
+            "width": 567.921875,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.515625,
+            "right": 677.40625,
+            "top": 216.71875,
+            "bottom": 260.71875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 541.921875,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 721x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.484375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 552.859375,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.484375,
+            "right": 670.375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 526.859375,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 768x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.078125,
+            "top": 199.15625,
+            "bottom": 243.15625,
+            "width": 597.046875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.078125,
+            "right": 715.96875,
+            "top": 199.15625,
+            "bottom": 243.15625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 571.046875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 1440x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.109375,
+            "top": 212.078125,
+            "bottom": 256.078125,
+            "width": 839.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.109375,
+            "right": 1173,
+            "top": 212.078125,
+            "bottom": 256.078125,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 813.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 844x390",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.796875,
+            "top": 203.65625,
+            "bottom": 247.65625,
+            "width": 668.484375,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.796875,
+            "right": 789.6875,
+            "top": 203.65625,
+            "bottom": 247.65625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 642.484375,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        }
+      ],
+      "journeys": [
+        {
+          "name": "webkit ja touch and keyboard journey",
+          "engine": "webkit",
+          "locale": "ja",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja static product links",
+          "engine": "webkit",
+          "locale": "ja",
+          "staticProductLinks": 533,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en touch and keyboard journey",
+          "engine": "webkit",
+          "locale": "en",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "webkit en static product links",
+          "engine": "webkit",
+          "locale": "en",
+          "staticProductLinks": 533,
+          "status": "passed"
+        }
+      ],
+      "failures": [],
+      "completedAt": "2026-12-12T01:11:55.125Z",
+      "status": "passed"
+    },
+    {
+      "startedAt": "2026-12-12T01:14:15.842Z",
+      "profile": "project-base",
+      "base": "/japanese-craft-jewelry/",
+      "engines": [
+        "chrome",
+        "webkit"
+      ],
+      "geometryOnly": false,
+      "publishedProducts": 533,
+      "physicalDevice": false,
+      "externalAttempts": [],
+      "pageErrors": [],
+      "geometry": [
+        {
+          "name": "chrome ja 320x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.28125,
+            "top": 415.890625,
+            "bottom": 459.890625,
+            "width": 191.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.28125,
+            "right": 289,
+            "top": 415.890625,
+            "bottom": 459.890625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 165.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 360x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.28125,
+            "top": 301.765625,
+            "bottom": 345.765625,
+            "width": 231.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.28125,
+            "right": 329,
+            "top": 301.765625,
+            "bottom": 345.765625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 205.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 390x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.28125,
+            "top": 302.4375,
+            "bottom": 346.4375,
+            "width": 253.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.28125,
+            "right": 355,
+            "top": 302.4375,
+            "bottom": 346.4375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 227.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 430x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.28125,
+            "top": 302.328125,
+            "bottom": 346.328125,
+            "width": 293.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.28125,
+            "right": 395,
+            "top": 302.328125,
+            "bottom": 346.328125,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 267.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 600x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.28125,
+            "top": 277.21875,
+            "bottom": 321.21875,
+            "width": 455.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.28125,
+            "right": 561,
+            "top": 277.21875,
+            "bottom": 321.21875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 429.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 720x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.6875,
+            "top": 228.859375,
+            "bottom": 272.859375,
+            "width": 568.09375,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.6875,
+            "right": 677.40625,
+            "top": 228.859375,
+            "bottom": 272.859375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 542.09375,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 721x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.65625,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 553.03125,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.65625,
+            "right": 670.375,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 527.03125,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 768x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.25,
+            "top": 211.609375,
+            "bottom": 255.609375,
+            "width": 597.21875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.25,
+            "right": 715.96875,
+            "top": 211.609375,
+            "bottom": 255.609375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 571.21875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 1440x844",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.28125,
+            "top": 228.4375,
+            "bottom": 272.4375,
+            "width": 839.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.28125,
+            "right": 1173,
+            "top": 228.4375,
+            "bottom": 272.4375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 813.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja 844x390",
+          "engine": "chrome",
+          "locale": "ja",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.96875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 668.65625,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.96875,
+            "right": 789.6875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 642.65625,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 320x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.109375,
+            "top": 383.75,
+            "bottom": 427.75,
+            "width": 191.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.109375,
+            "right": 289,
+            "top": 383.75,
+            "bottom": 427.75,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 165.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 360x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.109375,
+            "top": 362.65625,
+            "bottom": 406.65625,
+            "width": 231.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.109375,
+            "right": 329,
+            "top": 362.65625,
+            "bottom": 406.65625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 205.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 390x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.109375,
+            "top": 311.078125,
+            "bottom": 355.078125,
+            "width": 253.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.109375,
+            "right": 355,
+            "top": 311.078125,
+            "bottom": 355.078125,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 227.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 430x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.109375,
+            "top": 285.828125,
+            "bottom": 329.828125,
+            "width": 293.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.109375,
+            "right": 395,
+            "top": 285.828125,
+            "bottom": 329.828125,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 267.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 600x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.109375,
+            "top": 290.375,
+            "bottom": 334.375,
+            "width": 455.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.109375,
+            "right": 561,
+            "top": 290.375,
+            "bottom": 334.375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 429.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 720x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.515625,
+            "top": 216.734375,
+            "bottom": 260.734375,
+            "width": 567.921875,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.515625,
+            "right": 677.40625,
+            "top": 216.734375,
+            "bottom": 260.734375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 541.921875,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 721x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.484375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 552.859375,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.484375,
+            "right": 670.375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 526.859375,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 768x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.078125,
+            "top": 199.25,
+            "bottom": 243.25,
+            "width": 597.046875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.078125,
+            "right": 715.96875,
+            "top": 199.25,
+            "bottom": 243.25,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 571.046875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 1440x844",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.109375,
+            "top": 212.09375,
+            "bottom": 256.09375,
+            "width": 839.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.109375,
+            "right": 1173,
+            "top": 212.09375,
+            "bottom": 256.09375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 813.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en 844x390",
+          "engine": "chrome",
+          "locale": "en",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.796875,
+            "top": 204.40625,
+            "bottom": 248.40625,
+            "width": 668.484375,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.796875,
+            "right": 789.6875,
+            "top": 204.40625,
+            "bottom": 248.40625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 642.484375,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 320x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.28125,
+            "top": 415.75,
+            "bottom": 459.75,
+            "width": 191.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.28125,
+            "right": 289,
+            "top": 415.75,
+            "bottom": 459.75,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 165.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 360x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.28125,
+            "top": 301.734375,
+            "bottom": 345.734375,
+            "width": 231.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.28125,
+            "right": 329,
+            "top": 301.734375,
+            "bottom": 345.734375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 205.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 390x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.28125,
+            "top": 301.40625,
+            "bottom": 345.40625,
+            "width": 253.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.28125,
+            "right": 355,
+            "top": 301.40625,
+            "bottom": 345.40625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 227.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 430x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.28125,
+            "top": 301.296875,
+            "bottom": 345.296875,
+            "width": 293.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.28125,
+            "right": 395,
+            "top": 301.296875,
+            "bottom": 345.296875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 267.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 600x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.28125,
+            "top": 277.890625,
+            "bottom": 321.890625,
+            "width": 455.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.28125,
+            "right": 561,
+            "top": 277.890625,
+            "bottom": 321.890625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 429.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 720x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.6875,
+            "top": 228.84375,
+            "bottom": 272.84375,
+            "width": 568.09375,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.6875,
+            "right": 677.40625,
+            "top": 228.84375,
+            "bottom": 272.84375,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 542.09375,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 721x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.65625,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 553.03125,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.65625,
+            "right": 670.375,
+            "top": 209.25,
+            "bottom": 253.25,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 527.03125,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 768x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.25,
+            "top": 212.546875,
+            "bottom": 256.546875,
+            "width": 597.21875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.25,
+            "right": 715.96875,
+            "top": 212.546875,
+            "bottom": 256.546875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 571.21875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 1440x844",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.28125,
+            "top": 228.421875,
+            "bottom": 272.421875,
+            "width": 839.28125,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.28125,
+            "right": 1173,
+            "top": 228.421875,
+            "bottom": 272.421875,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 813.28125,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja 844x390",
+          "engine": "webkit",
+          "locale": "ja",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.96875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 668.65625,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.96875,
+            "right": 789.6875,
+            "top": 217.65625,
+            "bottom": 261.65625,
+            "width": 58.71875,
+            "height": 44
+          },
+          "usableTextWidth": 642.65625,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 320x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 320,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 222.109375,
+            "top": 383.71875,
+            "bottom": 427.71875,
+            "width": 191.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 230.109375,
+            "right": 289,
+            "top": 383.71875,
+            "bottom": 427.71875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 165.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 320,
+          "documentWidth": 320,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 360x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 360,
+          "height": 844,
+          "input": {
+            "left": 31,
+            "right": 262.109375,
+            "top": 362.625,
+            "bottom": 406.625,
+            "width": 231.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 270.109375,
+            "right": 329,
+            "top": 362.625,
+            "bottom": 406.625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 205.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 360,
+          "documentWidth": 360,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 390x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 390,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 288.109375,
+            "top": 311.046875,
+            "bottom": 355.046875,
+            "width": 253.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 296.109375,
+            "right": 355,
+            "top": 311.046875,
+            "bottom": 355.046875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 227.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 390,
+          "documentWidth": 390,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 430x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 430,
+          "height": 844,
+          "input": {
+            "left": 35,
+            "right": 328.109375,
+            "top": 285.796875,
+            "bottom": 329.796875,
+            "width": 293.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 336.109375,
+            "right": 395,
+            "top": 285.796875,
+            "bottom": 329.796875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 267.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 430,
+          "documentWidth": 430,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 600x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 600,
+          "height": 844,
+          "input": {
+            "left": 39,
+            "right": 494.109375,
+            "top": 290.34375,
+            "bottom": 334.34375,
+            "width": 455.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 502.109375,
+            "right": 561,
+            "top": 290.34375,
+            "bottom": 334.34375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 429.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 600,
+          "documentWidth": 600,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 720x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 720,
+          "height": 844,
+          "input": {
+            "left": 42.59375,
+            "right": 610.515625,
+            "top": 216.71875,
+            "bottom": 260.71875,
+            "width": 567.921875,
+            "height": 44
+          },
+          "clear": {
+            "left": 618.515625,
+            "right": 677.40625,
+            "top": 216.71875,
+            "bottom": 260.71875,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 541.921875,
+          "inputFontSize": 16,
+          "viewportWidth": 720,
+          "documentWidth": 720,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 721x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 721,
+          "height": 844,
+          "input": {
+            "left": 50.625,
+            "right": 603.484375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 552.859375,
+            "height": 44
+          },
+          "clear": {
+            "left": 611.484375,
+            "right": 670.375,
+            "top": 221.984375,
+            "bottom": 265.984375,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 526.859375,
+          "inputFontSize": 16,
+          "viewportWidth": 721,
+          "documentWidth": 721,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 768x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 768,
+          "height": 844,
+          "input": {
+            "left": 52.03125,
+            "right": 649.078125,
+            "top": 199.15625,
+            "bottom": 243.15625,
+            "width": 597.046875,
+            "height": 44
+          },
+          "clear": {
+            "left": 657.078125,
+            "right": 715.96875,
+            "top": 199.15625,
+            "bottom": 243.15625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 571.046875,
+          "inputFontSize": 16,
+          "viewportWidth": 768,
+          "documentWidth": 768,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 1440x844",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 1440,
+          "height": 844,
+          "input": {
+            "left": 267,
+            "right": 1106.109375,
+            "top": 212.078125,
+            "bottom": 256.078125,
+            "width": 839.109375,
+            "height": 44
+          },
+          "clear": {
+            "left": 1114.109375,
+            "right": 1173,
+            "top": 212.078125,
+            "bottom": 256.078125,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 813.109375,
+          "inputFontSize": 16,
+          "viewportWidth": 1440,
+          "documentWidth": 1440,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en 844x390",
+          "engine": "webkit",
+          "locale": "en",
+          "width": 844,
+          "height": 390,
+          "input": {
+            "left": 54.3125,
+            "right": 722.796875,
+            "top": 203.65625,
+            "bottom": 247.65625,
+            "width": 668.484375,
+            "height": 44
+          },
+          "clear": {
+            "left": 730.796875,
+            "right": 789.6875,
+            "top": 203.65625,
+            "bottom": 247.65625,
+            "width": 58.890625,
+            "height": 44
+          },
+          "usableTextWidth": 642.484375,
+          "inputFontSize": 16,
+          "viewportWidth": 844,
+          "documentWidth": 844,
+          "status": "passed"
+        }
+      ],
+      "journeys": [
+        {
+          "name": "chrome ja touch and keyboard journey",
+          "engine": "chrome",
+          "locale": "ja",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "chrome ja static product links",
+          "engine": "chrome",
+          "locale": "ja",
+          "staticProductLinks": 533,
+          "status": "passed"
+        },
+        {
+          "name": "chrome en touch and keyboard journey",
+          "engine": "chrome",
+          "locale": "en",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "chrome en static product links",
+          "engine": "chrome",
+          "locale": "en",
+          "staticProductLinks": 533,
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja touch and keyboard journey",
+          "engine": "webkit",
+          "locale": "ja",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "webkit ja static product links",
+          "engine": "webkit",
+          "locale": "ja",
+          "staticProductLinks": 533,
+          "status": "passed"
+        },
+        {
+          "name": "webkit en touch and keyboard journey",
+          "engine": "webkit",
+          "locale": "en",
+          "videoProducts": 11,
+          "searchProduct": "hario-little-tears-clip-on-earrings",
+          "status": "passed"
+        },
+        {
+          "name": "webkit en static product links",
+          "engine": "webkit",
+          "locale": "en",
+          "staticProductLinks": 533,
+          "status": "passed"
+        }
+      ],
+      "failures": [],
+      "completedAt": "2026-12-12T01:15:02.738Z",
+      "status": "passed"
+    }
+  ],
+  "maps": {
+    "checks": 23,
+    "failed": 0,
+    "liveProviderRequested": false
+  }
+}

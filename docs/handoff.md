@@ -49,7 +49,7 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.44.0**、アプリSHA `b33ba1fede3f141aa5357edd227b23ff1576f7db`。2026-12-09 16:22 JSTに配信。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | **v0.44.1**、アプリSHA `37b48efff6fc0ad3675e7644a1984566012b6c29`。独自ドメインと旧Pagesへ配信。 [公開記録](deployment-results.json) |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
 | 内容 | 公開533／登録542商品。全47都道府県が各10点以上です。店舗案内付き441商品 |
 | 画像 | AI画像1064枚（着用531・商品単体533）。人物は架空の日本人成人女性 |
