@@ -11,6 +11,12 @@
 
 トップ、SORA検索（クエリ付き）、英語のPrivacy、商品詳細をHTTP GETで調べた。JavaScriptを実行せず、広告スクリプト・同意前のMaps iframeが無いこと、商品詳細に地図の同意操作があること、各ホストの解析許可先が従来どおりであることを確認した。
 
+## 2026-12-12 12:15・12:16 JSTの再確認
+
+運営者から、Cloudflareで301転送とクエリ文字列の保持を設定したと報告を受けた。公開応答では独自ドメインの対象4経路が引き続きHTTP 200を返し、転送先を示す `Location` がなかった。Cloudflareの応答を、別の公開IPv4アドレスと新しいクエリでも確認した。HTTPSは4経路とも直接200で、HSTSは未配信。旧Pagesは4経路とも301で、クエリを保持してHTTPS 200に到達し、HSTSは `max-age=31556952` だった。
+
+Cloudflareの対象ゾーンで、転送ルールのデプロイ状態、有効状態、対象URL `http://soracraftjewelry.com/*` を確認する。有効な状態で応答に反映されなければ、CloudflareのRules simulatorで実際のHTTP URLを試すと、対象ルールが一致するか確認できる。HSTSは公開応答で転送を確認してから適用する。広告、Maps同意、解析許可先はサンプルで従来どおりだった。 [転送ルールの公開手順](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-dashboard/) · [Rules simulatorの案内](https://developers.cloudflare.com/rules/url-forwarding/)
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)
