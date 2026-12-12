@@ -1561,9 +1561,9 @@
     "originals": "docs/empty-area-v430-originals.json"
   },
   "edgeTransport": {
-    "status": "awaiting_cloudflare_rules_simulation",
+    "status": "awaiting_confirmed_public_301",
     "record": "docs/cloudflare-https-transport-2026-12-12.md",
-    "checkedAt": "2026-12-12T03:39:20.425Z",
+    "checkedAt": "2026-12-12T05:49:27.580Z",
     "custom": {
       "https": "verified",
       "permanentHttpRedirect": "not_observed",
@@ -1575,7 +1575,7 @@
         "checkedAt": "2026-12-12T03:38:10.581Z",
         "cloudflareColo": "NRT",
         "visitScheme": "http",
-        "nextAction": "GET the actual HTTP URL in Cloudflare Rules simulator; inspect Single Redirect under All configurations.",
+        "nextAction": "Inspect Single Redirect under All configurations. If unmatched, follow the zone's Rules → Overview edit procedure in the transport record. Verify HTTP 301 with the exact HTTPS Location before applying HSTS.",
         "simulatorUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb"
       }
     },

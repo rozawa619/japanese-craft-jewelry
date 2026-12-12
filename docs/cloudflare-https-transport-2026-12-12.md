@@ -23,6 +23,25 @@ Cloudflareの対象ゾーンで、転送ルールのデプロイ状態、有効�
 
 次の切り分けはCloudflareのRules simulatorで `GET http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb` を実行し、`All configurations` でSingle Redirectの一致状況を確かめること。公開側だけでは原因を確定できない。対象ルールが不一致なら、`(http.host eq "soracraftjewelry.com" and not ssl)` と、動的転送先 `concat("https://soracraftjewelry.com", http.request.uri.path)` を使う301（クエリ保持オン）も同じホストに限定できる。HSTSは転送を確認できるまで保留。 [Rules simulatorの手順](https://developers.cloudflare.com/rules/simulator/how-to/) · [Single Redirectの設定](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/settings/) · [sslフィールド](https://developers.cloudflare.com/ruleset-engine/rules-language/fields/reference/ssl/)
 
+## Single Redirectがシミュレーションで不一致の場合
+
+Cloudflareで `soracraftjewelry.com` を選び、**Rules → Overview** から既存の **Redirect Rule** を編集する。対象ルールがない場合は **Create rule → Redirect Rule** で作成する。
+
+| 入力欄 | 設定 |
+| --- | --- |
+| When incoming requests match | Custom filter expression |
+| Edit expression | `(http.host eq "soracraftjewelry.com" and not ssl)` |
+| Then → Type | Dynamic |
+| Expression | `concat("https://soracraftjewelry.com", http.request.uri.path)` |
+| Status code | `301` |
+| Preserve query string | オン |
+
+変更をデプロイする。競合する一般的な転送ルールがあれば、このホスト専用ルールを上に置く。Rules simulatorで同じURLのHTTP版とHTTPS版を `GET` で試し、HTTPで一致し、HTTPSで一致しないことを確認する。
+
+公開検証では、`http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb` に対する応答が `301`、`Location` が `https://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb` と一致することを確認する。トップ、英語のPrivacy、商品詳細でもパスを照合し、4経路ともHTTPSが直接200を返してからHSTSに進む。シミュレーションの一致と公開応答は別々に記録する。 [ルールの編集手順](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-dashboard/) · [動的転送の設定](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/settings/) · [Rules simulator](https://developers.cloudflare.com/rules/simulator/how-to/)
+
+2026-12-12 14:48・14:49 JSTの再確認では、独自ドメインの4経路はHTTP 200で `Location` なし、HTTPS 200でHSTSなし。旧Pagesの4経路はパスとクエリを保持する301、HTTPS 200、HSTS `max-age=31556952`。両ホストで広告スクリプトと同意前のMaps iframeはなく、商品詳細に地図の同意操作があった。修正後の301を確認してからHSTSを適用する。
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)
