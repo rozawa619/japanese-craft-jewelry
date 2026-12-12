@@ -12,4 +12,6 @@
 
 公開アプリはv0.44.6。両ホストの日英トップ4ページがHTTP 200を返し、canonical URLとページの言語が一致した。今回はGitHub上の文書と保守検査の更新として[引継ぎ台帳](../../docs/handoff-status.json)に記録した。
 
+後続の[新規ChatGPTチャットでの検証](../../docs/research/chatgpt-handoff-test-2026-12-12.md)では、公開の入口URLから開発情報をたどれることを確認した。
+
 [要件](requirements.md) · [設計](design.md) · [タスク](tasks.md)

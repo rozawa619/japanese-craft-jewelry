@@ -15,3 +15,14 @@
 同じ依頼文とmainの同じURLを別の新規チャットに送り、[`c799991`](https://github.com/rozawa619/japanese-craft-jewelry/commit/c79999182088edccd8c9f1eab52b2bad25a49927)時点の入口を検証した。回答は公開版、公開コミット、独自ドメインとGitHub Pagesの日英URL、編集ガイド、検証ガイドを特定した。
 
 回答では過去のサイト変更履歴の表示ページの取得に失敗し、画像管理の編集先として生成ファイルを挙げた。入口に履歴のプレーンテキスト版を追加し、入口と構成ガイドの両方に画像を変更する商品JSONの項目と、そこから作る一覧を明記した。
+
+## 最終確認
+
+再度新規チャットを開き、公開mainの先端だった[`b1a0055`のSTART_HERE.md](https://github.com/rozawa619/japanese-craft-jewelry/blob/b1a005512e98f78450ae81606862305b4dadf599/START_HERE.md)だけを資料として渡した。今回は公開版と配信先に加え、山形の商品画像の編集元と検証手順、変更履歴の見出しを指定して尋ねた。
+
+- 公開版v0.44.6と公開コミットを特定し、入口として参照したGitコミットと区別した。
+- 独自ドメイン（Cloudflare）とGitHub Pagesの両方を挙げた。
+- `src/data/prefectures/yamagata/products/<商品ID>.json` の `editorialImage` と `detailImage` を編集元とし、生成される画像一覧と区別した。検証に `pnpm check:prefecture yamagata` と `pnpm verify` を挙げた。
+- 履歴のGitHub表示ページを取得できない場合も、入口からプレーンテキスト版へ進み、実際の見出し「仕様069までのサイト変更履歴」を報告した。
+
+別のHTTP検査では検証対象コミットの入口と相対リンク先21ファイルをすべて取得し、ローカルの内容と一致した。今回のChatGPT検証は公開URLを使った現状把握で、アカウント連携やファイル添付、ChatGPT内でのローカル操作は対象外。
