@@ -9,7 +9,7 @@
 | 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
-| 直近の公開検証 | [県別の商品追加と既存リンク](../specs/056-nine-prefecture-expansion/validation.md) |
+| 公式の実物写真との照合 | [仕様066](../specs/066-official-photo-comparison/spec.md)・[商品別台帳](research/official-photo-audit-2026-12-12.tsv)・[公式URL12件の再確認](research/official-url-recheck-2026-12-12.md) |
 | 直近の地図更新 | [仕様048](../specs/048-prefecture-region-maps/spec.md)・[境界データと出典](../docs/research/prefecture-map-boundaries-2026-12-03.md)・[公開検証](../specs/048-prefecture-region-maps/validation.md) |
 | 直近の商品追加と一次情報 | [仕様056](../specs/056-nine-prefecture-expansion/spec.md)・[商品別の確認](research/nine-prefecture-expansion-2026-12-08.md)・[既存10リンクの再確認](research/external-recheck-10-2026-12-08.md) |
 | 起動/build/env/公開/復旧/ZIP | [setup](setup.md) |
@@ -35,7 +35,7 @@
 
 ## 検証と未完了条件
 
-- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)と[最新の公開検証](../specs/056-nine-prefecture-expansion/validation.md)で確認できます。
+- 現在の公開サイトのSHAと結果は[公開記録](deployment-results.json)で確認できます。仕様066の調査結果と検証手順は[画像照合の検証](../specs/066-official-photo-comparison/validation.md)にあります。
 - サイト保守と運営の残条件：[残タスク](remaining-task-audit-v17.md)・[申請前](pre-application-checklist.md)・[提携準備](affiliate-readiness.md)・[提携設定](affiliate-operations.md)。
 - 法務/hosting：[法務再確認](legal-review-v17.md)・[商用ホスト移行準備](commercial-host-migration-v17.md)。実契約/本人情報/アカウント設定は未確認のまま完了にしません。
 
