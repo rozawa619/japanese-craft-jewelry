@@ -2,7 +2,7 @@
 
 商品詳細の購入経路と確認日は、国内参考価格の主CTA付近に表示します。出典、商品情報、価格・店舗情報の確認日は従来の開閉欄にあります。`pnpm verify`で日英の生成HTMLを確認し、`pnpm check:mobile`と`pnpm check:sources`はこの配置を検査します。 [仕様028](../specs/028-purchase-routes/spec.md)
 
-現行配信をSearch Consoleで検査する場合は、URLプレフィックス `https://rozawa619.github.io/japanese-craft-jewelry/` を使います。所有確認後にプロジェクト配下の `sitemap.xml` を送信し、日英トップと代表の産地・商品ページをURL検査します。所有確認とインデックスの結果はアカウント上で確認します。 [Googleの所有確認手順](https://support.google.com/webmasters/answer/9008080) · [公開サイトマップ](https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml)
+検索で主に確認する配信は独自ドメインです。2026-12-11に運営者がサイトマップ2,020 URLの取得を報告しました。各URLのインデックス登録やGoogleが選ぶcanonicalは別の確認項目です。旧Pagesも独自のbaseとサイトマップを持ちます。 [主配信のサイトマップ](https://soracraftjewelry.com/sitemap.xml) · [旧配信のサイトマップ](https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml) · [運用記録](sns-referral-2026-12-11.md)
 
 確認日：2026-11-17、公開版0.18.0・日本人女性の着用画像023。目的は、変更に必要な証拠を得て、過去の成功を今回の成功と混同しないこと。最初に[AI引継ぎ](ai-handoff.md)とAGENTS.mdを読む。公開と納品の確定値は[deployment-results.json](deployment-results.json)、実際の入力・対象・失敗は各JSONを正本とする。
 
@@ -43,6 +43,7 @@
 | AI画像の確認案内 | `pnpm verify`、対象の日英画面 | 主購入リンクの手前、単体画像、固定購入欄、着用AI画像付きカード。公式通販・カタログのリンク、320px幅の固定欄、JavaScript無効時の表示。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 公式ページで選ぶ色・金具、カタログの掲載名 | `pnpm verify`、対象の日英画面 | 台帳の出典と国内リンク、一覧カード・詳細・固定欄の選択名、英語での日本語表記、国内・海外の販売単位。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | SORAの動画商品一覧 | `pnpm verify`、`pnpm check:seo`、日英の `/sora/` | 公開照合台帳・商品ID・画像ID、重複排除、320pxの冒頭リンク、日英のクエリ・ハッシュ、JavaScript無効時の商品ページ。 [仕様033](../specs/033-sora-video-jewelry/spec.md) |
+| SORAの全掲載商品検索 | `pnpm check:sora-search` | 両配信profileの日英320–1440pxと横向きで、入力とクリアの実寸、実操作、1件・0件・追加表示、商品詳細・戻る、JSなしの全商品リンクを確認。ローカルは`CHECK_SORA_ENGINE=both`でChrome・WebKitを選び、GitHub Actionsの`pnpm verify`はChromeで実行する。 [保守仕様064](../specs/064-sora-mobile-search/spec.md) |
 | 納品だけ | 最新sourceの書出し→ZIP→repository/export/ZIP集合・全SHA照合 | アプリ不変なら同じUIを再走査せず、記録/必須ファイル/秘密・退役物除外を確認 |
 
 関連unitだけ先に実行する例は`node --experimental-strip-types --test tests/market-prices.test.ts`。最終の必要範囲は変更の広がりで決める。CIは独立した公開gateであり、ローカルの小修正検査を省略する理由にも、毎回497を走らせる理由にもしない。

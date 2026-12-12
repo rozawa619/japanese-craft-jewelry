@@ -46,8 +46,8 @@ README等のMarkdownはサイトへ自動掲載されません。画面の文章
 
 | 変数 | 意味 |
 | --- | --- |
-| PUBLIC_SITE_URL | originだけ（現在https://rozawa619.github.io）。repo名や/ja/を末尾へ足さない |
-| PUBLIC_BASE_PATH | 現公開は/japanese-craft-jewelry/。ルート配置なら/ |
+| PUBLIC_SITE_URL | originのみ。主配信は `https://soracraftjewelry.com`、旧配信は `https://rozawa619.github.io` |
+| PUBLIC_BASE_PATH | 主配信は `/`、旧配信は `/japanese-craft-jewelry/`。それぞれのoriginと組み合わせる |
 | PUBLIC_PUBLISH_MODE | 未完成はpreview/noindex。本番同等検査と実公開だけpublic |
 | PUBLIC_OPERATOR_NAME | 公開名SORA |
 | PUBLIC_REPOSITORY_URL | README記載の実repo URL |
@@ -57,13 +57,13 @@ README等のMarkdownはサイトへ自動掲載されません。画面の文章
 
 ## 本番同等のローカル検査
 
-初回のnoindexプレビューと、本番metaを検査するbuildを分けます。以下は実際の公開と同じ設定でHTMLを作り、localhostから読むだけです。この操作だけでGitHub Pagesへ公開されません。
+初回のnoindexプレビューと、本番metaを検査するbuildを分けます。以下の例は主配信のHTMLをlocalhostで検査します。旧配信も検査する場合は、1回目のブラウザ検査完了後にoriginとbaseを上の表に合わせ、別の結果ファイル名で再実行します。
 
 ターミナルA（PowerShell）:
 
 ~~~powershell
-$env:PUBLIC_SITE_URL='https://rozawa619.github.io'
-$env:PUBLIC_BASE_PATH='/japanese-craft-jewelry/'
+$env:PUBLIC_SITE_URL='https://soracraftjewelry.com'
+$env:PUBLIC_BASE_PATH='/'
 $env:PUBLIC_PUBLISH_MODE='public'
 $env:PUBLIC_OPERATOR_NAME='SORA'
 $env:PUBLIC_REPOSITORY_URL='https://github.com/rozawa619/japanese-craft-jewelry'
@@ -73,15 +73,17 @@ $env:CHECK_IMAGE_REPORT_PATH='artifacts/checks/image-files.json'
 $env:CHECK_DETAIL_IMAGE_REPORT_PATH='artifacts/checks/detail-image-files.json'
 $env:CHECK_PRIVACY_REPORT_PATH='artifacts/checks/privacy.json'
 $env:SEO_REPORT_PATH='artifacts/checks/seo.json'
+pnpm readiness
 pnpm verify
 pnpm check:seo
+pnpm check:sora-search
 node scripts/astro.mjs preview --port 4323 --host 127.0.0.1
 ~~~
 
-Local URLはhttp://127.0.0.1:4323/japanese-craft-jewelry/です。previewが動いている間、同じdistをbuildし直しません。ターミナルBへenvは自動で引き継がれないので、検査側にもbaseとoriginを設定します。
+主配信のLocal URLは `http://127.0.0.1:4323/`、旧配信は `http://127.0.0.1:4323/japanese-craft-jewelry/` です。previewが動いている間は同じdistをbuildしません。ターミナル間でbaseとoriginを揃えます。SORA専用検査は一時サーバーを自分で立てるため、別のpreview起動は不要です。
 
 ~~~powershell
-$env:PUBLIC_BASE_PATH='/japanese-craft-jewelry/'
+$env:PUBLIC_BASE_PATH='/'
 $env:CHECK_BASE_URL='http://127.0.0.1:4323'
 New-Item -ItemType Directory -Path artifacts/checks -Force | Out-Null
 $env:CHECK_REPORT_PATH='artifacts/checks/my-change-mobile.json'
@@ -134,7 +136,7 @@ pnpm --versionはpnpm自体が使うNode版の証明ではなく、pnpm exec nod
 
 ## 公開と復旧
 
-実アプリの公開設定は[deploy.yml](../.github/workflows/deploy.yml)です。mainへのpushで依存監査/readiness/verify/SEO→artifact→Pages deploymentを実行します。Gitへ保存しただけ、build成功だけ、公開成功を分け、該当commitのActions conclusion=successと実URLを確認します。
+mainへの反映後、主配信はCloudflare Workers Buildsと[独自ドメイン検証](../.github/workflows/verify-cloudflare-analytics.yml)、旧配信は[Pages公開Actions](../.github/workflows/deploy.yml)を対象SHA単位で確認します。実URLではorigin・base・canonicalとホスト別のCSPを照合します。解析を計測中の本番は、JavaScriptを実行せずHTTP応答を確認します。
 
 2026-12-11の[依存関係セキュリティ保守](dependency-security-2026-12-11.md)で、旧Pages公開と独自ドメイン検証のActionsは`package.json`の`packageManager`（11.29.0）を直接導入し、両方で`pnpm audit --audit-level=low`を実行するよう揃えました。他の既存検査workflowの更新はこの作業では行っていません。開発とローカル監査も指定版を使います。県別データだけを変更した場合は既存の外部リンク監査の自動起動条件に含まれないため、必要なときは`pnpm check:links`かActionsの手動実行で確認します。 [今回の旧Pages公開Actions](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48743328898)
 

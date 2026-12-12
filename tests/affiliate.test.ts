@@ -128,9 +128,35 @@ test('published region and craft pages need content and a published matching pro
 });
 
 test('publication rejects missing, placeholder, local and unsafe URLs', () => {
-  for (const value of [undefined, '', 'http://real-domain.test', 'https://localhost', 'https://127.0.0.1', 'https://example.com', 'https://sub.example.org', 'https://user:pass@real-domain.test']) assert.equal(isProductionUrl(value), false, String(value));
+  for (const value of [undefined, '', 'http://real-domain.test', 'https://localhost', 'https://127.0.0.1', 'https://example.com', 'https://sub.example.org', 'https://user:pass@real-domain.test', 'https://soracraftjewelry.com/ja/', 'https://soracraftjewelry.com/ja/..', 'https://soracraftjewelry.com/?campaign=1', 'https://soracraftjewelry.com/#video-jewelry', 'https://soracraftjewelry.com/?']) assert.equal(isProductionUrl(value), false, String(value));
   assert.equal(safeHttps('https://safe.test/path'), 'https://safe.test/path');
   assert.equal(checkReadiness({}).blockers.length, 3);
+});
+
+test('publication verifies the base path of the custom domain and legacy Pages', () => {
+  const env = { PUBLIC_PUBLISH_MODE: 'public', PUBLIC_OPERATOR_NAME: 'SORA' };
+  const custom = { ...env, PUBLIC_SITE_URL: 'https://soracraftjewelry.com' };
+  const legacy = { ...env, PUBLIC_SITE_URL: 'https://rozawa619.github.io' };
+  for (const publicEnv of [
+    custom,
+    { ...custom, PUBLIC_BASE_PATH: '/' },
+    { ...legacy, PUBLIC_BASE_PATH: '/japanese-craft-jewelry/' },
+    { ...env, PUBLIC_SITE_URL: 'https://jewelry.test/', PUBLIC_BASE_PATH: '/guide/' },
+  ]) assert.deepEqual(checkReadiness(publicEnv).blockers, []);
+  for (const publicEnv of [
+    { ...custom, PUBLIC_BASE_PATH: '/japanese-craft-jewelry/' },
+    { ...custom, PUBLIC_BASE_PATH: '/?campaign=1' },
+    { ...legacy, PUBLIC_BASE_PATH: '/japanese-craft-jewelry/#video-jewelry' },
+    { ...legacy, PUBLIC_BASE_PATH: '/' },
+    legacy,
+    { ...env, PUBLIC_SITE_URL: 'https://jewelry.test', PUBLIC_BASE_PATH: '//other-host.test/' },
+    { ...env, PUBLIC_SITE_URL: 'https://jewelry.test', PUBLIC_BASE_PATH: '/guide/../' },
+  ]) assert.ok(checkReadiness(publicEnv).blockers.some(message => message.startsWith('PUBLIC_BASE_PATH:')), JSON.stringify(publicEnv));
+  assert.ok(checkReadiness({ ...custom, PUBLIC_SITE_URL: 'https://soracraftjewelry.com/' }).blockers.some(message => message.startsWith('PUBLIC_SITE_URL:')));
+  assert.deepEqual(
+    checkReadiness({ ...legacy, PUBLIC_PUBLISH_MODE: 'preview' }).blockers,
+    checkReadiness({ ...custom, PUBLIC_PUBLISH_MODE: 'preview' }).blockers,
+  );
 });
 
 test('technical publication permits deferred Contact without certifying an affiliate application', () => {

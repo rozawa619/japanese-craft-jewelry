@@ -3,14 +3,14 @@ title: "プライバシーについて"
 description: "現在の閲覧情報の扱いと、Google広告を導入する場合の情報利用・設定方法について。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-12-11"
+updatedAt: "2026-12-12"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
 
 Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する方針です。
 
-**現在、このサイトでGoogle AdSenseの広告は配信していません。** 広告追跡タグや当サイトが設定するCookieは使っていません。独自ドメインで利用する場合のCloudflare Web Analyticsについては以下で説明します。会員登録や個人情報を送信するフォームもありません。以下のGoogle広告の説明は、今後導入する場合の扱いです。
+**現在、このサイトでGoogle AdSenseの広告は配信していません。** 広告追跡タグや当サイトが設定するCookieは使っていません。独自ドメインで使っているCloudflare Web Analyticsについては以下で説明します。会員登録や個人情報を送信するフォームもありません。以下のGoogle広告の説明は、今後導入する場合の扱いです。
 
 ## サイトの配信について
 
@@ -18,7 +18,9 @@ Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する
 
 ## アクセス解析について
 
-soracraftjewelry.comでは、サイトの改善を目的として、Cloudflare Web Analyticsを有効にする場合があります。ページ閲覧数、参照元、国単位のアクセス傾向、ブラウザ・端末の種類、ページの表示性能などを集計します。有効時にはstatic.cloudflareinsights.comから計測用スクリプトが挿入され、計測情報は同じドメイン（soracraftjewelry.com）の /cdn-cgi/rum へ送信されます。計測にCookieやlocalStorageは使われず、Cloudflareは顧客のサイトを横断した個々の閲覧者の追跡を行わないと説明しています。この解析は広告、地図表示、配信時のセキュリティログとは別です。通常運用前にCloudflareの地域除外設定を利用し、EU／欧州経済領域、英国、スイスからの閲覧データを除外する方針です。設定の利用可否と実際の動作は別途確認します。ブラウザのコンテンツブロック機能等で計測スクリプトの読み込みを制限できます。詳しくは[Cloudflare Web Analyticsのデータ収集](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/)、[設定と地域除外](https://developers.cloudflare.com/web-analytics/get-started/)、[Cloudflareのプライバシーポリシー](https://www.cloudflare.com/privacypolicy/)をご覧ください。
+soracraftjewelry.comでは、サイトの改善にCloudflare Web Analyticsを使っています。ページ閲覧数、参照元、国別のアクセス傾向、ブラウザや端末の種類、ページの表示性能などを集計します。計測対象の閲覧では、Cloudflareがstatic.cloudflareinsights.comのスクリプトを自動で追加し、そのスクリプトが計測情報をsoracraftjewelry.comの /cdn-cgi/rum に送信します。Cloudflareによると、このスクリプトはCookieやlocalStorageを使わず、同社の顧客サイトを横断して個々の閲覧者を追跡しません。 [データ収集について](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) · [集計項目](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/)
+
+Cloudflareの地域除外設定を有効にしています。CloudflareはIPアドレスから所在地を推定し、欧州経済領域（EUを含む）、英国、スイスにいると推定された閲覧者を計測から除外します。この解析は広告、地図表示、配信時のセキュリティログとは別です。ブラウザのコンテンツブロック機能などで計測スクリプトの読み込みを制限できます。 [Cloudflare Web Analyticsの設定](https://developers.cloudflare.com/web-analytics/get-started/) · [地域除外の仕組み](https://developers.cloudflare.com/speed/observatory/rum-beacon/#rum-excluding-eeagbch) · [Cloudflareのプライバシーポリシー](https://www.cloudflare.com/privacypolicy/)
 
 ## 外部リンクについて
 
@@ -64,4 +66,4 @@ Google広告は、必要な説明や同意の仕組みが整うまで配信し�
 
 ## この方針の更新
 
-広告・アクセス解析の導入や配信事業者の変更を行う前に、実際に扱う情報・目的・送信先・設定方法に合わせて、このページを更新します。必要な設定と表示が整うまで、広告は停止した状態を保ちます。
+広告の導入やアクセス解析・配信事業者の変更を行う前に、実際に扱う情報・目的・送信先・設定方法に合わせて、このページを更新します。必要な設定と表示が整うまで、広告は停止した状態を保ちます。

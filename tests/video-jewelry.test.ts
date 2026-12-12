@@ -8,6 +8,8 @@ const post=(number:number,productId:string)=>({
  url:`https://www.tiktok.com/@soracraftdiary/video/${number}`,
  availability:visible,productId,
 });
+const oldProfile='https://www.tiktok.com/@soracraftdiary/video/';
+const currentProfile='https://www.tiktok.com/@ayanosesora/video/';
 
 test('only publicly matched products appear, once each in the order of the registry',()=>{
  const products=[
@@ -66,4 +68,38 @@ test('previously verified registry links match the published styling images',()=
  assert.equal(wearingVideosFor(product).length,1);
  assert.equal(wearingVideosFor({id:'hamamatsuya-pendant',publishStatus:'published'}).length,2);
  assert.deepEqual(wearingVideosFor({id:'unmatched',publishStatus:'published'}),[]);
+});
+
+test('a TikTok ID is counted once across confirmed handles and nearby large IDs remain distinct',()=>{
+ const product={id:'hamamatsuya-pendant',publishStatus:'published'} as const;
+ const image=productImageFor(product.id)!;
+ const matching={...post(1,product.id),imageAssetId:image.assetId,siteImagePath:image.path};
+ const oldUrl=oldProfile+'7710489540372221205';
+ const sameVideoAtNewHandle=currentProfile+'7710489540372221205';
+ const differentVideo=currentProfile+'7710489540372221206';
+ const posts=[
+  {...matching,url:sameVideoAtNewHandle,availability:'unconfirmed'},
+  {...matching,url:sameVideoAtNewHandle,siteImagePath:'images/wrong.webp'},
+  {...matching,url:oldUrl},{...matching,url:sameVideoAtNewHandle},{...matching,url:differentVideo},
+ ];
+ assert.deepEqual(videoJewelryFor([product],posts),[{product,image}]);
+ assert.deepEqual(wearingVideosFor(product,posts),[
+  {platform:'TikTok',url:oldUrl},{platform:'TikTok',url:differentVideo},
+ ]);
+});
+
+test('a verified TikTok ID with conflicting product assignments is withheld',()=>{
+ const first={id:'hamamatsuya-pendant',publishStatus:'published'} as const;
+ const second={id:'hamamatsuya-catch-pierced',publishStatus:'published'} as const;
+ const image=productImageFor(first.id)!;
+ const secondImage=productImageFor(second.id)!;
+ const id='7710489540372221205';
+ const matched={...post(1,first.id),url:oldProfile+id,imageAssetId:image.assetId,siteImagePath:image.path};
+ const conflicting={...post(1,second.id),url:currentProfile+id,imageAssetId:secondImage.assetId,siteImagePath:secondImage.path};
+ const products=[first,second];
+ assert.deepEqual(videoJewelryFor(products,[matched,conflicting]),[]);
+ assert.deepEqual(wearingVideosFor(first,[matched,conflicting]),[]);
+ const unverified={...conflicting,availability:'unconfirmed'};
+ assert.deepEqual(videoJewelryFor(products,[matched,unverified]),[{product:first,image}]);
+ assert.deepEqual(wearingVideosFor(first,[matched,unverified]),[{platform:'TikTok',url:matched.url}]);
 });

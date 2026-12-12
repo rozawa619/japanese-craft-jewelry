@@ -1,0 +1,308 @@
+import assert from 'node:assert/strict';
+import { mkdir, readFile, realpath, stat, writeFile } from 'node:fs/promises';
+import { createServer } from 'node:http';
+import { dirname, extname, resolve, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium, devices, expect, webkit } from '@playwright/test';
+import { collectSiteData } from './lib/site-data.mjs';
+
+// Test built site files through loopback. Real hosts and analytics are never used.
+if (process.argv.includes('--ci') && process.env.GITHUB_ACTIONS !== 'true') {
+  console.log('SORA browser check skipped outside GitHub Actions. Omit --ci for local QA.');
+  process.exit(0);
+}
+
+const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
+const base = process.env.PUBLIC_BASE_PATH || '/';
+assert.match(base, /^\/(?:[a-zA-Z0-9_-]+\/)*$/, 'Set PUBLIC_BASE_PATH to the value used for the build');
+const dist = await realpath(resolve(root, process.env.CHECK_DIST_DIR || 'dist'));
+assert.ok(dist.startsWith(root + sep), 'Test build directory must be in this repository');
+const engineSetting = process.env.CHECK_SORA_ENGINE || 'chrome';
+assert.ok(['chrome', 'webkit', 'both'].includes(engineSetting), 'Set CHECK_SORA_ENGINE to chrome, webkit or both');
+const engines = engineSetting === 'both' ? ['chrome', 'webkit'] : [engineSetting];
+const geometryOnly = process.argv.includes('--geometry-only');
+const verbose = process.env.CHECK_SORA_VERBOSE === '1';
+const profile = base === '/' ? 'root' : 'project-base';
+const reportPath = resolve(root, process.env.CHECK_SORA_REPORT_PATH || 'artifacts/checks/sora-search-' + profile + '-' + engineSetting + '.json');
+assert.ok(reportPath.startsWith(root + sep) && reportPath.endsWith('.json'), 'Report must be a JSON path in this repository');
+const published = collectSiteData(root)['catalog.json'].products.filter(product => product.publishStatus === 'published');
+const publishedIds = published.map(product => product.id).sort();
+const example = published.find(product => product.id === 'hario-little-tears-clip-on-earrings');
+assert.ok(example, 'The search fixture requires the published HARIO Little Tears clip-on earrings');
+const mime = {
+  '.css': 'text/css; charset=utf-8',
+  '.html': 'text/html; charset=utf-8',
+  '.ico': 'image/x-icon',
+  '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.png': 'image/png',
+  '.svg': 'image/svg+xml',
+  '.webp': 'image/webp',
+  '.woff2': 'font/woff2',
+};
+const server = createServer(async (request, response) => {
+  const reject = status => { response.writeHead(status); response.end(); };
+  if (request.method !== 'GET') return reject(405);
+  try {
+    const path = decodeURIComponent((request.url || '').split('?')[0]);
+    if (!path.startsWith(base) || path.includes('\\') || path.includes('\0') ||
+      path.split('/').some(segment => segment.startsWith('.'))) return reject(404);
+    const relativePath = path.slice(base.length);
+    const candidate = resolve(dist, relativePath, path.endsWith('/') ? 'index.html' : '');
+    if (!candidate.startsWith(dist + sep)) return reject(404);
+    const actual = await realpath(candidate);
+    if (!actual.startsWith(dist + sep) || !(await stat(actual)).isFile()) return reject(404);
+    const body = await readFile(actual);
+    response.writeHead(200, { 'Content-Type': mime[extname(actual)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
+    response.end(body);
+  } catch (error) {
+    reject(error.code === 'ENOENT' || error.code === 'ENOTDIR' || error instanceof URIError ? 404 : 500);
+  }
+});
+await new Promise((ready, fail) => {
+  server.once('error', fail);
+  server.listen(0, '127.0.0.1', ready);
+});
+const origin = 'http://127.0.0.1:' + server.address().port;
+const route = (locale, path = 'sora/') => new URL(base + locale + '/' + path, origin).href;
+const report = {
+  startedAt: new Date().toISOString(), profile, base, engines, geometryOnly, publishedProducts: publishedIds.length,
+  physicalDevice: false, externalAttempts: [], pageErrors: [], geometry: [], journeys: [], failures: [],
+};
+const searchControl = '#sora-search-input';
+const searchResult = '[data-sora-search-product]';
+const visibleResults = '#sora-search-list > li:not([hidden]):visible';
+const clearControl = '[data-sora-search-clear]';
+const widths = [320, 360, 390, 430, 600, 720, 721, 768, 1440];
+const viewports = [...widths.map(width => ({ width, height: 844 })), { width: 844, height: 390 }];
+
+async function check(rows, details, action) {
+  const row = { ...details };
+  if (verbose) console.log('CHECK ' + row.name);
+  try {
+    await action(row);
+    row.status = 'passed';
+  } catch (error) {
+    row.status = 'failed';
+    row.message = error instanceof Error ? error.message : String(error);
+    report.failures.push(row);
+    console.error('FAIL ' + details.name + ': ' + row.message);
+  }
+  rows.push(row);
+}
+
+async function withPage(browser, locale, viewport, name, action, { javascript = true, touch = true, timeout = 45000 } = {}) {
+  const context = await browser.newContext({
+    ...(touch ? devices['iPhone 15'] : {}), viewport, locale: locale === 'ja' ? 'ja-JP' : 'en-US',
+    javaScriptEnabled: javascript, reducedMotion: 'reduce', serviceWorkers: 'block',
+  });
+  try {
+    await context.route('**/*', async intercepted => {
+      const request = intercepted.request();
+      if (new URL(request.url()).origin === origin) return intercepted.continue();
+      report.externalAttempts.push({ name, origin: new URL(request.url()).origin, resourceType: request.resourceType() });
+      await intercepted.abort('blockedbyclient');
+    });
+    const page = await context.newPage();
+    page.setDefaultTimeout(6000);
+    page.setDefaultNavigationTimeout(12000);
+    page.on('pageerror', error => report.pageErrors.push({ name, message: error.message }));
+    let timer;
+    try {
+      const deadline = new Promise((_, fail) => {
+        timer = setTimeout(() => fail(new Error('Case did not finish within ' + timeout + 'ms')), timeout);
+      });
+      await Promise.race([action(page), deadline]);
+    } finally {
+      clearTimeout(timer);
+    }
+  } finally {
+    await context.close();
+  }
+}
+
+async function openPage(page, url) {
+  const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 12000 });
+  assert.equal(response?.status(), 200, url);
+}
+
+async function tap(control) {
+  await control.scrollIntoViewIfNeeded();
+  // WebKit may still be applying an automatic scroll when the next pointer action starts.
+  await control.evaluate(async element => {
+    let previous = '', stable = 0;
+    const deadline = performance.now() + 4000;
+    while (performance.now() < deadline) {
+      await new Promise(requestAnimationFrame);
+      const { x, y, width, height } = element.getBoundingClientRect();
+      const position = [x, y, width, height].join(',');
+      const target = document.elementFromPoint(x + width / 2, y + height / 2);
+      stable = position === previous && element.contains(target) ? stable + 1 : 0;
+      if (stable === 2) return;
+      previous = position;
+    }
+    throw new Error('Tap target did not settle into a usable position');
+  });
+  await control.tap();
+}
+
+async function measure(page, row) {
+  await openPage(page, route(row.locale, 'sora/#find-jewelry'));
+  const input = page.locator(searchControl);
+  await input.waitFor({ state: 'visible' });
+  await page.waitForFunction(() => document.fonts.status === 'loaded', undefined, { timeout: 6000 });
+  const sizes = await input.evaluate(element => {
+    const button = document.querySelector('[data-sora-search-clear]');
+    const rect = node => {
+      const { left, right, top, bottom, width, height } = node.getBoundingClientRect();
+      return { left, right, top, bottom, width, height };
+    };
+    const input = rect(element);
+    const style = getComputedStyle(element);
+    const inputInsets = [style.paddingLeft, style.paddingRight, style.borderLeftWidth, style.borderRightWidth]
+      .reduce((sum, value) => sum + Number.parseFloat(value), 0);
+    return {
+      input, clear: rect(button), usableTextWidth: input.width - inputInsets, inputFontSize: parseFloat(style.fontSize),
+      viewportWidth: document.documentElement.clientWidth, documentWidth: document.documentElement.scrollWidth,
+    };
+  });
+  Object.assign(row, sizes);
+  const { input: field, clear, usableTextWidth, viewportWidth, documentWidth, inputFontSize } = sizes;
+  const errors = [];
+  if (field.width < 120 || usableTextWidth < 90) errors.push('input ' + field.width + 'px, visible text ' + usableTextWidth + 'px');
+  if (field.height < 44 || clear.width < 44 || clear.height < 44) errors.push('touch area smaller than 44px');
+  if (inputFontSize < 16) errors.push('search input text smaller than 16px');
+  if (field.right > clear.left + 0.5) errors.push('input and clear overlap');
+  if (field.left < 0 || clear.right > viewportWidth + 0.5) errors.push('controls exceed viewport');
+  if (documentWidth > viewportWidth) errors.push('horizontal overflow ' + (documentWidth - viewportWidth) + 'px');
+  assert.equal(errors.length, 0, errors.join(', '));
+}
+
+async function checkJourney(page, locale, row) {
+  const progress = step => { if (verbose) console.log('  ' + step); };
+  const rootUrl = new URL(base, origin).href;
+  const soraVideoUrl = route(locale, 'sora/#video-jewelry');
+  const finderUrl = route(locale, 'sora/#find-jewelry');
+  await openPage(page, rootUrl);
+  await tap(page.locator('.entry-video-links a[lang="' + locale + '"]'));
+  await page.waitForURL(soraVideoUrl);
+  const video = page.locator('[data-sora-video-product]');
+  const videoIds = await video.evaluateAll(links => links.map(link => link.dataset.soraVideoProduct));
+  assert.ok(videoIds.length > 0 && videoIds.length < publishedIds.length);
+  assert.equal(new Set(videoIds).size, videoIds.length, 'Video product links must be unique');
+  for (const id of videoIds) assert.ok(publishedIds.includes(id), 'Video piece must be published: ' + id);
+  row.videoProducts = videoIds.length;
+  const firstVideo = await video.first().evaluate(link => link.href);
+  await tap(video.first());
+  await page.waitForURL(firstVideo);
+  await expect(page.locator('h1')).toBeVisible();
+  await page.goBack({ waitUntil: 'domcontentloaded' });
+  await page.waitForURL(soraVideoUrl);
+  await tap(page.locator('[data-sora-search-from-videos]'));
+  await page.waitForURL(finderUrl);
+  progress('Opened the video link and search section');
+
+  const input = page.locator(searchControl);
+  const clear = page.locator(clearControl);
+  const count = page.locator('[data-sora-search-count]');
+  const matching = page.locator(visibleResults);
+  await tap(input);
+  await expect(input).toBeFocused();
+  const query = locale === 'ja' ? 'リトルティアーズ' : 'HARIO Little Tears';
+  if (locale === 'ja') await page.keyboard.insertText(query);
+  else await page.keyboard.type(query);
+  await expect(input).toHaveValue(query);
+  await expect(matching).toHaveCount(1);
+  await expect(count).toContainText(locale === 'ja' ? '1点中 1点' : '1 of 1');
+  const matchingLink = matching.locator(searchResult);
+  await expect(matchingLink).toHaveAttribute('data-sora-search-product', example.id);
+  await tap(matchingLink);
+  await page.waitForURL(route(locale, 'objects/' + example.slug + '/'));
+  await expect(page.locator('h1')).toBeVisible();
+  await page.goBack({ waitUntil: 'domcontentloaded' });
+  await page.waitForURL(finderUrl);
+  progress('Found the product by typing and went to details and back');
+
+  await tap(input);
+  await page.keyboard.press('ControlOrMeta+a');
+  await page.keyboard.type('zzzinvalidsora064');
+  await expect(page.locator('[data-sora-search-empty]')).toBeVisible();
+  await expect(matching).toHaveCount(0);
+  if (locale === 'ja') await tap(clear);
+  else {
+    await page.keyboard.press('Tab');
+    await expect(clear).toBeFocused();
+    await page.keyboard.press('Enter');
+  }
+  await expect(input).toHaveValue('');
+  await expect(input).toBeFocused();
+  await expect(matching).toHaveCount(24);
+  const more = page.locator('[data-sora-search-more]');
+  await tap(more);
+  await expect(matching).toHaveCount(Math.min(48, publishedIds.length));
+  await expect(matching.nth(24).locator(searchResult)).toBeFocused();
+  progress('Checked zero results, clearing and showing more pieces');
+
+  const other = locale === 'ja' ? 'en' : 'ja';
+  await tap(page.locator('a.language-switch'));
+  await page.waitForURL(route(other, 'sora/#find-jewelry'));
+  await expect(page.locator('html')).toHaveAttribute('lang', other);
+  await expect(input).toBeVisible();
+  row.searchProduct = example.id;
+}
+
+async function checkWithoutJavaScript(page, locale, row) {
+  await openPage(page, route(locale, 'sora/#find-jewelry'));
+  await expect(page.locator(searchControl)).toBeHidden();
+  const list = page.locator('[data-sora-search-details]');
+  // Native Playwright taps also work with page JavaScript disabled.
+  await list.locator('summary').tap();
+  const links = list.locator(searchResult);
+  await expect(links.first()).toBeVisible();
+  const items = await links.evaluateAll(nodes => nodes.map(link => ({ id: link.dataset.soraSearchProduct, href: link.href })));
+  assert.deepEqual(items.map(item => item.id).sort(), publishedIds);
+  assert.ok(items.every(item => item.href.startsWith(route(locale, 'objects/'))), 'All static links must use the local language and base path');
+  await links.first().tap();
+  await page.waitForURL(items[0].href);
+  await expect(page.locator('h1')).toBeVisible();
+  row.staticProductLinks = items.length;
+}
+
+try {
+  for (const engine of engines) {
+    const browser = await (engine === 'webkit' ? webkit.launch() : chromium.launch({ channel: 'chrome' }));
+    try {
+      for (const locale of ['ja', 'en']) {
+        for (const viewport of viewports) {
+          const name = engine + ' ' + locale + ' ' + viewport.width + 'x' + viewport.height;
+          await check(report.geometry, { name, engine, locale, ...viewport }, row =>
+            withPage(browser, locale, viewport, name, page => measure(page, row), { touch: viewport.width < 800 || viewport.height < 500, timeout: 18000 }));
+        }
+        if (geometryOnly) continue;
+        const viewport = { width: 390, height: 844 };
+        const name = engine + ' ' + locale;
+        await check(report.journeys, { name: name + ' touch and keyboard journey', engine, locale }, row =>
+          withPage(browser, locale, viewport, row.name, page => checkJourney(page, locale, row)));
+        await check(report.journeys, { name: name + ' static product links', engine, locale }, row =>
+          withPage(browser, locale, viewport, row.name, page => checkWithoutJavaScript(page, locale, row), { javascript: false }));
+      }
+    } finally {
+      await browser.close();
+    }
+  }
+} catch (error) {
+  report.failures.push({ name: 'Browser harness', message: error.message });
+  console.error('FAIL Browser harness: ' + error.message);
+} finally {
+  server.closeAllConnections();
+  await new Promise(done => server.close(done));
+}
+if (report.externalAttempts.length > 0) report.failures.push({ name: 'Blocked unexpected external attempts' });
+if (report.pageErrors.length > 0) report.failures.push({ name: 'Unexpected JavaScript errors' });
+report.completedAt = new Date().toISOString();
+report.status = report.failures.length > 0 ? 'failed' : 'passed';
+await mkdir(dirname(reportPath), { recursive: true });
+await writeFile(reportPath, JSON.stringify(report, null, 2) + '\n');
+console.log(report.status.toUpperCase() + ' SORA search: ' + report.geometry.length + ' widths and ' + report.journeys.length +
+  ' journeys for ' + profile + ', ' + report.failures.length + ' failures, ' + report.externalAttempts.length + ' external attempts');
+if (report.failures.length > 0) process.exitCode = 1;

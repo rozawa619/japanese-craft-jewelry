@@ -11,39 +11,59 @@ type VideoMatch={
  siteImagePath?:string|null;
 };
 export type WearingVideo={platform:'TikTok'|'Instagram';url:string};
+type PublicVideo=WearingVideo&{key:string;productId:string;post:VideoMatch};
 const videoPrefixes=[registry.account.profileUrl,registry.currentPublicationProfile.profileUrl].map(url=>url.replace(/\/$/,'')+'/video/');
 const instagramPosts:readonly VideoMatch[]=registry.instagramPostLinks;
-function videoPlatform(post:VideoMatch):WearingVideo['platform']|undefined{
- if(post.availability!=='listed_on_public_profile'||!post.url)return;
- if(videoPrefixes.some(prefix=>post.url!.startsWith(prefix)&&/^\d+$/.test(post.url!.slice(prefix.length))))return 'TikTok';
- if(/^https:\/\/www\.instagram\.com\/reel\/[A-Za-z0-9_-]+\/$/.test(post.url))return 'Instagram';
+const recordedPosts:readonly VideoMatch[]=[...registry.knownPostLinks,...instagramPosts];
+
+function publicVideo(post:VideoMatch):PublicVideo|undefined{
+ const {url,productId}=post;
+ if(post.availability!=='listed_on_public_profile'||!url||!productId||url!==url.trim())return;
+ for(const prefix of videoPrefixes){
+  if(!url.startsWith(prefix))continue;
+  const videoId=url.slice(prefix.length);
+  if(/^\d+$/.test(videoId))return {platform:'TikTok',key:'tiktok:'+videoId,url,productId,post};
+ }
+ if(/^https:\/\/www\.instagram\.com\/reel\/[A-Za-z0-9_-]+\/$/.test(url))return {platform:'Instagram',key:url,url,productId,post};
+}
+function unambiguousVideos(posts:readonly VideoMatch[],isEligible:(video:PublicVideo)=>boolean):PublicVideo[]{
+ const videos:PublicVideo[]=[];
+ const productByVideo=new Map<string,string|null>();
+ for(const post of posts){
+  const video=publicVideo(post);
+  if(!video||!isEligible(video))continue;
+  videos.push(video);
+  if(video.platform!=='TikTok')continue;
+  const previousProduct=productByVideo.get(video.key);
+  if(previousProduct===undefined)productByVideo.set(video.key,video.productId);
+  else if(previousProduct!==video.productId)productByVideo.set(video.key,null);
+ }
+ return videos.filter(video=>video.platform!=='TikTok'||productByVideo.get(video.key)===video.productId);
 }
 function matchesImage(post:VideoMatch,current:EditorialImage|undefined):boolean{
  return !!current&&((current.assetId===post.imageAssetId&&current.path===post.siteImagePath)||
  archivedImages.some(asset=>asset.id===post.imageAssetId&&asset.source==='public/'+post.siteImagePath&&asset.replacedBy===current.assetId));
 }
-export function wearingVideosFor(product:Pick<Product,'id'|'publishStatus'>,posts:readonly VideoMatch[]=[...registry.knownPostLinks,...instagramPosts]):WearingVideo[]{
+export function wearingVideosFor(product:Pick<Product,'id'|'publishStatus'>,posts:readonly VideoMatch[]=recordedPosts):WearingVideo[]{
  if(product.publishStatus!=='published')return [];
- const current=productImageFor(product.id);
  const result:WearingVideo[]=[],seen=new Set<string>();
- for(const post of posts){
-  const platform=videoPlatform(post);
-  if(!platform||!post.url||post.productId!==product.id||!matchesImage(post,current)||seen.has(post.url))continue;
-  seen.add(post.url);
-  result.push({platform,url:post.url});
+ const withMatchedImage=unambiguousVideos(posts,({post,productId})=>matchesImage(post,productImageFor(productId)));
+ for(const {platform,url,key,productId} of withMatchedImage){
+  if(productId!==product.id||seen.has(key))continue;
+  seen.add(key);
+  result.push({platform,url});
  }
  return result;
 }
 const archivedImages=assetLedger.assets.filter(asset=>asset.status==='archived');
 
 export function videoJewelryFor<T extends Pick<Product,'id'|'publishStatus'>>(
- products:readonly T[], posts:readonly VideoMatch[]=[...registry.knownPostLinks,...instagramPosts],
+ products:readonly T[], posts:readonly VideoMatch[]=recordedPosts,
 ):{product:T;image?:EditorialImage}[]{
  const published=new Map(products.filter(product=>product.publishStatus==='published').map(product=>[product.id,product]));
  const matches=new Map<string,{product:T;image?:EditorialImage}>();
- for(const post of posts){
-  if(!videoPlatform(post))continue;
-  const product=published.get(post.productId??'');
+ for(const {productId,post} of unambiguousVideos(posts,({productId})=>published.has(productId))){
+  const product=published.get(productId);
   if(!product)continue;
 
   const previous=matches.get(product.id);
