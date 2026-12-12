@@ -1,8 +1,10 @@
 # SORA / Japanese Craft Jewelry サイト構築の引継ぎ
 
-**最終更新 2026-12-11（JST）**
+**最終更新 2026-12-12（JST）**
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
+
+2026-12-12追記：別AIでサイト保守を並行する場合は [サイト保守・集客改善の専用引継ぎ](SITE_PARALLEL_AI_HANDOFF_2026-12-12.md) を優先する。SNSへのログイン不要。SORA検索入力欄が幅720px以下の日英12ケースで26pxまで縮退する不具合をローカル再現済みで、未修正。元チャットが動画制作・投稿文・SNS実操作・公開照合と日次Analytics確認を担当するため、サイト担当は動画台帳を同時編集しない。
 
 2026-12-11追記：独自ドメイン `https://soracraftjewelry.com` の公開・解析設定は[Web Analytics運用記録](cloudflare-web-analytics-2026-12-11.md)を参照してください。旧GitHub Pagesの配信とは別の環境です。
 

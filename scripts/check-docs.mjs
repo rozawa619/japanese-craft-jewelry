@@ -13,6 +13,7 @@ active.push('docs/region-photos-v19.md',...['spec','plan','tasks','validation'].
 active.push('docs/compact-layout-v20.md',...['spec','plan','tasks','validation'].map(name=>'specs/022-compact-map-and-natural-hero/'+name+'.md'));
 active.push('docs/japanese-model-styling-v21.md',...['spec','plan','tasks','validation'].map(name=>'specs/023-japanese-model-styling/'+name+'.md'));
 active.push('START_HERE.md','docs/SITE_NEW_CHAT_HANDOFF.md','docs/handoff-assets.md',...['spec','plan','tasks','validation'].map(name=>'specs/024-git-ai-handoff/'+name+'.md'));
+active.push('docs/SITE_PARALLEL_AI_HANDOFF_2026-12-12.md');
 active.push('specs/034-kyoto-video-jewelry/spec.md','specs/034-kyoto-video-jewelry/validation.md');
 active.push('docs/research/national-listings-2026-11-24.md',...['spec','plan','tasks','validation'].map(name=>'specs/035-national-travel-discovery/'+name+'.md'));
 active.push('docs/research/regional-craft-picks-2026-11-24.md','specs/036-regional-craft-jewelry-picks/spec.md','specs/036-regional-craft-jewelry-picks/validation.md');
