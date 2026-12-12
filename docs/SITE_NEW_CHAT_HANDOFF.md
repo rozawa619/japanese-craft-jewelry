@@ -25,7 +25,7 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 
 1. 最新の `main` を取得し、[START_HERE.md](../START_HERE.md)、[AGENTS.md](../AGENTS.md)、[引継ぎ状態](handoff-status.json)、[公開記録](deployment-results.json)を読みます。作業用のチェックアウトでは `git status --short` と `git rev-parse HEAD` を先に確認します。
 2. `main` のHEAD、公開記録の `applicationCommit`、Actionsの結果、実URLの応答をそれぞれ確認します。引継ぎ資料の更新も `main` の履歴に含まれます。
-3. 商品数や承認状況は正本を参照します。初回は現在地と未確認事項、次の候補を報告し、実装範囲はそのチャットでのユーザー依頼に合わせます。
+3. 商品数や承認状況は正本を参照します。把握だけを依頼された場合は確認結果を報告し、実装も依頼された場合は対象と検証範囲を決めて進めます。
 
 ## 現在の公開版
 
@@ -116,9 +116,9 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 | 検索流入の準備 | 公開側のcanonical・hreflang・サイトマップを確認。Search Consoleの対象プロパティは確認時のGoogleアカウントで閲覧権限なし。Googleの登録状況と実績の確認には、権限のあるアカウントが必要。 [検証ガイド](verification-guide.md) |
 | 動画から商品への案内 | TikTok公開14投稿から京都4・神奈川7商品へ案内。今後の公開投稿と商品IDを照合できた分を台帳へ追加。Instagramの個別投稿との対応と、プロフィール欄の掲載・実流入は確認待ち。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 購入時の情報差を減らす | 神奈川の動画掲載7商品を再照合済み。他の商品は同じ商品・色・金具・市場・販売単位で、販売元の情報と照合する。 [仕様028](../specs/028-purchase-routes/spec.md)・[仕様032](../specs/032-purchase-selections/spec.md) |
-| 全国版の継続更新 | 47都道府県版は配信済み。商品の追加・差し替えを依頼された場合は、商品・選択名・販売単位・確認日を一次情報と照合し、該当仕様の検証と公開記録を更新する。最新の商品追加は[056の検証](../specs/056-nine-prefecture-expansion/validation.md)と[調査台帳](research/nine-prefecture-expansion-2026-12-08.md)。 |
-| 収益化の準備 | 商用ホストの適合、BECOS等の提携条件、実アカウントの承認、広告の同意管理や画像使用条件を確認。 [申請前の確認](pre-application-checklist.md) |
-| 運用と端末の検証 | 現行版の実URLとエミュレーションは[公開検証](../specs/062-prefecture-maintenance/validation.md)を参照。v0.24.1のWebKitエミュレーションとChromiumの結果は[035当時の記録](../specs/035-national-travel-discovery/validation.md)。実機iPhone／Safariにはアクセスできず未検証。SNSのアプリ内ブラウザーも未検証。 |
+| 全国版の継続更新 | 商品追加の依頼では、品番や色、販売単位、確認日を一次情報と照合する。変更した仕様の検証と公開記録を更新する。 [編集ガイド](editing-guide.md) |
+| 収益化の準備 | 提携・広告・同意の状態は[広告運用](affiliate-operations.md)から確認する。 |
+| 運用と端末の検証 | 公開版の実URLは[公開記録](deployment-results.json)、端末や画面幅ごとの検査手順は[検証ガイド](verification-guide.md)を参照する。 |
 
 ## 実装を再開するとき
 
@@ -129,25 +129,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 
 ## 新チャット貼付用のプロンプト
 
-~~~text
-SORA / Japanese Craft Jewelry のサイト構築を引き継いでください。日本全国の地域工芸アクセサリーを日本語・英語で紹介し、将来のアフィリエイト収益につなげるプロジェクトです。
-
-GitHubの正本
-https://github.com/rozawa619/japanese-craft-jewelry
-
-サイト専用の引継ぎ書
-https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/SITE_NEW_CHAT_HANDOFF.md
-
-公開サイト
-日本語 https://rozawa619.github.io/japanese-craft-jewelry/ja/
-英語 https://rozawa619.github.io/japanese-craft-jewelry/en/
-
-まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。実物写真の再確認と残る保留理由は仕様067、全国での初回照合は仕様066、商品リンクと店舗案内の修正は仕様065、旅行先の優先順と未掲載エリアは仕様061で確認できます。全国532点を掲載しています。県内地図のエリア選択中は該当商品のみを表示します。全47都道府県が各10点以上です。県内地図は全271エリアで、90エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
-
-最初はコードと公開設定を変更せず、現在地、確認できたことと未確認事項、次の優先候補とおすすめの1件を報告してください。各候補に効果、変更対象、依存条件、検証方法を添えてください。次の作業はこちらで指定します。
-
-既存の商品・画像・出典・購入リンクを保護し、未確認の商品情報を追加したり画像を再生成したりしないでください。アフィリエイト・広告の有効化、申請・契約・課金、ホストや公開範囲の変更は私が指示した場合に限ります。TikTok・Instagram・Google Flowの動画制作は別管理です。サイトを変更したら、GitHubの仕様・検証記録・引継ぎ資料も更新してください。
-~~~
+[ChatGPT・Codex用の依頼文](ai-handoff.md#コピーして使う)から、調査・レビューまたは実装・検証の文面を選びます。最新の版・公開数・残条件は依頼文から[引継ぎ台帳](handoff-status.json)と[公開記録](deployment-results.json)を参照します。
 
 ## 更新方法
 

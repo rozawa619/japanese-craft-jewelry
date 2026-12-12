@@ -2,22 +2,23 @@
 
 SORAが日本各地の工芸ジュエリーを選んで紹介する、日本語・英語のセレクトメディアです。販売・決済・発送、ブログ、お問い合わせは設けません。
 
-**別のAIへ渡す場合は、[START_HERE.md](START_HERE.md)から読ませてください。** Webサイト構築を新チャットに移行する場合は、[サイト専用引継ぎ書](docs/SITE_NEW_CHAT_HANDOFF.md)とその中のコピー用プロンプトから始められます。 現在の状態、起動、変更する正本、検証、画像原本の取得、残条件まで辿れます。前の会話や作成者PCのファイルは不要です。
+**初めて開発する人も、ChatGPT・Codexに依頼する人も、[START_HERE.md](START_HERE.md)から始められます。** 作業別に、どのファイルを読み、何を変更し、どの検査を実行するかを案内します。
 
-[日本語サイト](https://rozawa619.github.io/japanese-craft-jewelry/ja/) · [English](https://rozawa619.github.io/japanese-craft-jewelry/en/) · [コピー用の引継ぎ依頼文](docs/ai-handoff.md#コピーして使う)
+[日本語サイト](https://soracraftjewelry.com/ja/) · [English](https://soracraftjewelry.com/en/) · [GitHub Pages](https://rozawa619.github.io/japanese-craft-jewelry/ja/) · [コピー用の引継ぎ依頼文](docs/ai-handoff.md#コピーして使う)
 
 ## 最初に読むもの
 
 | 目的 | 入口 |
 | --- | --- |
-| 別AIがそのまま続きを始める | [START_HERE](START_HERE.md) → [AGENTS](AGENTS.md) → [機械可読の状態](docs/handoff-status.json) |
+| 開発を引き継ぐ | [START_HERE](START_HERE.md) → [編集の共通ルール](AGENTS.md) → [引継ぎ台帳](docs/handoff-status.json) |
+| ChatGPT・Codexに依頼する | [ツール別の依頼文](docs/ai-handoff.md#コピーして使う) |
 | 現在の公開/完了/残条件 | [引継ぎ状態](docs/handoff.md)・[公開appとActions](docs/deployment-results.json) |
 | 起動・本番同等build・公開・復旧 | [セットアップ](docs/setup.md) |
 | 要件・設計・タスク・検証をつなぐ | [フロンティアエンジニアリング](docs/frontier-engineering.md) · [仕様索引](specs/README.md) |
 | 商品/価格/本文/店舗/画像を更新 | [編集ガイド](docs/editing-guide.md)・[データ案内](src/data/README.md) |
 | 構造と変更の影響を確認 | [architecture](docs/architecture.md)・[検証ガイド](docs/verification-guide.md) |
 | 全prompt・画像原本・過去納品ZIP | [GitHub配布資料の案内](docs/handoff-assets.md)・[URL/SHA一覧](docs/handoff-assets.json) |
-| ほかの文書・仕様を探す | [docs一覧](docs/README.md) |
+| このMarkdownが何のためにあるか調べる | [Markdownの案内](docs/markdown-guide.md) |
 
 ## 現在の基準
 
@@ -68,7 +69,7 @@ pnpm dev
 | 商品の事実・国内と海外の価格・購入URL・日英の紹介 | [県内の商品データ](src/data/README.md)と日英の`src/content/products/` |
 | 県内エリア・工房・店舗 | `src/data/prefectures/<県ID>/`。Google Mapsの埋め込みは`src/lib/store-map-embeds.ts` |
 | 共通の分類・販売者・広告プログラム | [共通データ](src/data/shared/catalog.json) |
-| 人物画像/単体画像/用途・権利/生成指示 | `src/data/editorial-images.json`、`product-detail-images.json`、`docs/assets.json`、[人物manifest](docs/image-generation-japanese-v23.json) |
+| 着用・単体画像と掲載根拠 | [商品レコード](src/data/README.md)の `editorialImage`・`detailImage`、[画像の権利・出所](docs/assets.json)、[画像原本と生成記録](docs/handoff-assets.md) |
 | 調査・出典と確認日 | `docs/research/sources.json`・[research](docs/research/) |
 | Hero/地図/写真サイズ | `RegionHero.astro`、`JapanJewelryMap.astro`、`RegionSelection.astro`・[編集ガイド](docs/editing-guide.md) |
 

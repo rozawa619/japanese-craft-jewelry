@@ -148,9 +148,11 @@ mainへの反映後、主配信はCloudflare Workers Buildsと[独自ドメイ�
 
 ## Gitだけからの引継ぎを再確認する
 
-[検証専用workflow](../.github/workflows/verify-handoff.yml)はGitHub Actionsから手動実行できます。新しいrunnerのcheckoutからNode・固定pnpm・依存導入・通常verify・SEO・元PNGなしモデルQA・文書・公開出力の全SHAを確認します。権限はcontents:readのみで、Pagesへの公開は行いません。結果と対象SHAを確認してから引継ぎ状態へ記録してください。
+[引継ぎ専用の検証](../.github/workflows/verify-handoff.yml)はGitHub Actionsの手動実行です。新しいrunnerで依存導入、通常の検査、SEO、元PNGなしの着用画像記録、文書、Pagesの出力を照合します。リポジトリを読む権限で検査します。
 
-依存と生成物がまだないfresh cloneでは、`node scripts/check-handoff-portability.mjs --preflight`で引継ぎ入口とGit内の検証資料を確認します。本番設定で生成した後は同スクリプトの`--dist`で、[公開記録](deployment-results.json)と同じ版の全生成物を個別ハッシュ一覧に照合します。
+依存や生成物がまだない新規クローンで `node scripts/check-handoff-portability.mjs --preflight` を実行し、引継ぎ入口と検証資料がGitにあることを確認します。次にGitHub Pages用の本番設定でビルドし、`node scripts/check-handoff-portability.mjs --dist` で全生成物を[引継ぎ台帳](handoff-status.json)の `production.githubPagesFileManifest` に照合します。この照合は公開中の版の再現確認に使い、制作途中の変更は[変更別の検証](verification-guide.md#変更別に検証を選ぶ)で確認します。配信後は[公開記録](deployment-results.json)に実URL検査を記録し、Pagesの完全なファイル一覧を取得した場合はアプリのコミットと公開ジョブに対応する照合資料を登録します。
+
+Pagesの照合資料を更新するときは、対象のActions成功ジョブから `github-pages` 成果物を取得し、アーカイブのSHA-256をGitHubが記録した値と照合します。成果物内の各ファイルの相対パス・バイト数・SHA-256を、[現行の照合資料](delivery-proofs/pages-v0.44.6-sha256.json)と同じ形式で `docs/delivery-proofs/` に保存します。引継ぎ台帳の対象版・コミット・Actionsの実行IDと揃え、`--dist` で再確認します。
 
 ## 納品ZIPを作る
 

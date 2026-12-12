@@ -1,54 +1,49 @@
-# 別のAIへ渡す依頼文
+# ChatGPT・Codexへの開発依頼
 
-このリポジトリの入口は[START_HERE.md](../START_HERE.md)です。**サイト開発用の新チャットで現状を把握する場合は、[SITE_NEW_CHAT_HANDOFF.md](SITE_NEW_CHAT_HANDOFF.md)に専用の最新プロンプトがあります。**過去のチャット、前任PCのファイル、ローカルのZIPを渡さなくても、Git上のソース・仕様・出典・生成記録から作業を始められます。AIにはリポジトリを読み書きし、必要なコマンドを実行できる環境を使ってください。GitのURLを読むことと、push権限を持つことは別です。
+SORAを初めて扱う人は [START_HERE.md](../START_HERE.md) で作業の入口を選びます。長く使う方針、仕様、確認結果はGitに残すので、新しいチャットでも同じ版から再開できます。 [Markdownの役割](markdown-guide.md) · [作業の進め方](frontier-engineering.md)
+
+| 目的 | 使う場所 | 始め方 |
+| --- | --- | --- |
+| 現状を調べる、変更案を比較する | ChatGPTのチャット | GitHub接続でリポジトリを指定するか、対象のコミットにある必要なファイルを共有する |
+| リポジトリを編集する、コマンドで検証する | Codex | Gitの作業フォルダーをプロジェクトとして開く。Codex CLIならリポジトリのルートで `codex` を起動する |
+| 自分で編集する | エディターとターミナル | [セットアップ](setup.md)、[編集ガイド](editing-guide.md)、[検証の選び方](verification-guide.md)の順で開く |
+
+ChatGPTの通常のGitHub接続は、許可されたリポジトリの検索と読み取りに使います。接続の可否は利用環境によります。Codexは指定した作業フォルダーでファイルを操作でき、ルートの `AGENTS.md` から共通ルールを読み取ります。GitHubへの反映は、作業者が使用できるGitの権限と今回の依頼範囲を確認します。 [ChatGPTのGitHub接続](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) · [Codexのプロジェクト設定](https://learn.chatgpt.com/docs/projects) · [AGENTS.mdの読み込み](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
 ## コピーして使う
 
-次の文の【今回の依頼】だけを置き換えます。完了した023の画像差し替えをもう一度実行する文章ではありません。秘密・トークン・.env内容・未提供の個人情報は貼らないでください。
+目的に合う例を選び、【今回の依頼】を書き換えます。共有するのは必要なリポジトリ資料と公開情報です。認証情報は共有対象から外してください。
+
+### ChatGPTで調査・設計・レビューを頼む
 
 ~~~text
-https://github.com/rozawa619/japanese-craft-jewelry の現在のmainを取得し、
-START_HERE.mdを入口として、このサイトの保守を引き継いでください。
+SORAのサイト保守について、rozawa619/japanese-craft-jewelry の main
+（または共有したコミット）を参照してください。
 
 【今回の依頼】
-ここに変更してほしい内容を記入します。
+ここに確認したい内容を書きます。
 
-最初にAGENTS.md、docs/handoff-status.json、docs/deployment-results.json、
-docs/handoff.mdを読み、現在のGit HEAD・未保存変更・公開appのSHAを区別してください。
-今回の依頼に必要な仕様、構造、編集ガイド、検証手順へ進んでください。
-023の22画像差し替えは完了済みです。未完の旧作業として再生成/再適用しないでください。
-
-運営者はSORA、日本全国の工芸ジュエリーを紹介する日英サイトです。
-販売/決済/発送・ブログ・Contactを追加せず、既存の商品/出典/画像/広告/地図の分離を保ちます。
-人物画像は架空の日本人成人女性です。公開済み画像の生成設定はdocs/handoff-status.jsonで確認し、
-新規画像にはAGENTS.mdの方針とユーザーの最新の希望を反映してください。
-未確認の仕様・在庫・価格・レビュー・許諾や、未提供の連絡先を作らないでください。
-AdSense off・実提携未申請/通常リンクを維持し、申請/契約/アカウント設定を勝手に始めないでください。
-
-Nodeとpnpmのバージョンを`package.json`で確認し、[セットアップ](setup.md)の手順で準備してください。
-通常の起動/buildには、前任PCのartifacts・元PNG・外部proofは不要です。
-元画像の編集・歴史的照合だけが必要ならdocs/handoff-assets.mdから資料を取得してください。
-過去の023専用apply/preservation helperを起動準備として再実行しないでください。
-
-計画だけで終えず、今回の依頼の正本と仕様を対応させて実装し、影響に合う検証を行ってください。
-browser検査中は同じdistをbuildし直さず、作業固有のreport/prefixで過去の証跡を保護してください。
-新規の課金・契約・申請など、依頼に含まれない外部運営作業へ範囲を広げないでください。
-最後に変更箇所、実行した検証と対象、未検証/未解決、公開した場合のSHA/Actions/実URL、
-次に更新する方法を報告し、仕様・引継ぎ状態・関連文書も合わせて更新してください。
+START_HERE.md と AGENTS.md から対象の正本と仕様をたどってください。
+docs/handoff-status.json と docs/deployment-results.json で、作業の状態と公開版を区別してください。
+参照したファイルと分かる範囲のコミット、確認できたこと、変更案、実装後に必要な検査を示してください。
+参照できないファイルや、実行していない検査はその状態を記録してください。
 ~~~
 
-## 読む資料
+GitHub接続が利用できない場合は、`START_HERE.md`、`AGENTS.md`、対象の仕様や変更候補ファイルを必要な分だけ共有します。公開や残件を調べる場合は、対応する台帳も共有します。
 
-| 目的 | 正本 |
-| --- | --- |
-| 最短の開始手順 | [START_HERE](../START_HERE.md)・[AGENTS](../AGENTS.md) |
-| 現在の引継ぎ/公開状態 | [handoff-status.json](handoff-status.json)・[deployment-results.json](deployment-results.json)・[handoff](handoff.md) |
-| 環境・env・preview・公開/復旧 | [setup](setup.md) |
-| 変更するファイルを探す | [architecture](architecture.md)・[editing-guide](editing-guide.md)・[src/data](../src/data/README.md) |
-| 必要な検査を選ぶ | [verification-guide](verification-guide.md) |
-| 元PNG・過去の納品と証跡を取得 | [handoff-assets](handoff-assets.md) |
-| 最新の引継ぎ整備 | [仕様024](../specs/024-git-ai-handoff/spec.md) |
-| 完了した人物画像の方針/履歴 | [画像ガイド023](japanese-model-styling-v21.md)・[全prompt/生成記録](image-generation-japanese-v23.json) |
-| 本人/契約/審査が必要な運営条件 | [残作業](remaining-task-audit-v17.md)・[申請前](pre-application-checklist.md)・[提携設定](affiliate-operations.md) |
+### Codexで実装・検証・引継ぎを頼む
 
-過去の検証値は、そのappと条件に対する証拠です。新しい作業の成功へ転用せず、今回実行した検証と区別してください。全履歴の再読や、すべての原本ZIPの取得を通常作業の前提にはしません。
+~~~text
+このSORAの作業フォルダーで、以下を実装してください。
+
+【今回の依頼】
+変更してほしい内容、期待する結果、GitHubへの反映や公開を含むかを書きます。
+
+START_HERE.md と AGENTS.md を読み、Gitの状態と既存の差分を確認してください。
+今回の正本を対象に作業し、要件・設計・タスク・実測を対応づけてください。
+変更範囲に合う検査を実行し、結果と未確認事項を仕様と docs/handoff-status.json に記録してください。
+広告・地図同意・配信設定・動画の管理は、今回許可された範囲に従ってください。
+作業結果、検査、GitHubへの反映、実際の公開を区別して報告してください。
+~~~
+
+ChatGPTで整理した内容を渡す場合は、結論、対象ファイル、完成条件、根拠のURLを添えます。過去の会話は、再開時に必要な判断だけを仕様や引継ぎ台帳へ記録します。 [仕様の索引と書式](../specs/README.md) · [プロジェクトの文書索引](README.md)

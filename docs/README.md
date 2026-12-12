@@ -1,24 +1,24 @@
 # 文書の入口
 
-新しいAIは[START_HERE](../START_HERE.md)から開始してください。ユーザーの今回の依頼と[AGENTS](../AGENTS.md)が優先で、023の画像差し替えは完了済みです。
+初めて参加する人もAIも[START_HERE](../START_HERE.md)から始めます。このページは目的別の入口です。[Markdownの案内](markdown-guide.md)で各ファイルの役割と公開用本文の場所を確認できます。
 
 ## 現在の保守
 
 | 目的 | 資料 |
 | --- | --- |
-| 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
+| 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[ChatGPT・Codex用の依頼文](ai-handoff.md#コピーして使う) |
 | 作業別の正本・新規仕様の形式・検証 | [フロンティアエンジニアリング](frontier-engineering.md)・[仕様索引](../specs/README.md) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
 | 公式の実物写真との照合 | [仕様066](../specs/066-official-photo-comparison/spec.md)・[商品別台帳](research/official-photo-audit-2026-12-12.tsv)・[公式URL12件の再確認](research/official-url-recheck-2026-12-12.md) |
-| 直近の地図更新 | [仕様048](../specs/048-prefecture-region-maps/spec.md)・[境界データと出典](../docs/research/prefecture-map-boundaries-2026-12-03.md)・[公開検証](../specs/048-prefecture-region-maps/validation.md) |
-| 直近の商品追加と一次情報 | [仕様056](../specs/056-nine-prefecture-expansion/spec.md)・[商品別の確認](research/nine-prefecture-expansion-2026-12-08.md)・[既存10リンクの再確認](research/external-recheck-10-2026-12-08.md) |
+| 県内地図の境界データと出典 | [仕様048](../specs/048-prefecture-region-maps/spec.md)・[境界データと出典](research/prefecture-map-boundaries-2026-12-03.md)・[公開検証](../specs/048-prefecture-region-maps/validation.md) |
+| 商品追加の経緯と一次情報を探す | [仕様索引](../specs/README.md)・[調査記録](research/) |
 | 起動/build/env/公開/復旧/ZIP | [setup](setup.md) |
 | 編集箇所と更新単位 | [editing-guide](editing-guide.md)・[src/data](../src/data/README.md) |
 | 構造・データの流れ | [architecture](architecture.md)・[src](../src/README.md) |
 | 変更別の検査 | [verification-guide](verification-guide.md) |
 | 原本/過去ZIP/proof | [handoff-assets](handoff-assets.md)・[配布manifest](handoff-assets.json) |
-| 今回のGit引継ぎ024 | [仕様](../specs/024-git-ai-handoff/spec.md)・[検証](../specs/024-git-ai-handoff/validation.md) |
+| Git引継ぎの整備と検証 | [現行の開発仕様071](../specs/071-chatgpt-codex-onboarding/requirements.md)・[Git引継ぎの初期記録024](../specs/024-git-ai-handoff/validation.md) |
 
 ## 人物画像の方針
 

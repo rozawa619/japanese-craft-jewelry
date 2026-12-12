@@ -11,9 +11,13 @@ run('Entry, current state and every required source are Git-contained',()=>{
  const {specification,verificationReport,activeSiteImplementationTask}=state.handoff;
  assert.equal(activeSiteImplementationTask,null);
  assert.ok(state.completedSpecifications.includes(specification),specification);
+ const developmentPaths=['guide','specificationIndex','markdownGuide','aiHandoff','requirements','design','tasks','validation']
+  .map(field=>state.developmentWorkflow?.[field]).filter(file=>file!==undefined);
  const required=[
   state.entryPoint,'AGENTS.md','docs/ai-handoff.md','docs/setup.md','docs/handoff-assets.md','docs/verification-guide.md',
   'specs/'+specification+'/spec.md',verificationReport,state.assets.latestVerifiedOriginals,...Object.values(state.sourceOfTruth),
+  ...developmentPaths,
+  ...(state.production.githubPagesFileManifest?[state.production.githubPagesFileManifest]:[]),
  ];
  for(const file of new Set(required)){
   assert.ok(fs.existsSync(path.resolve(root,file)),file);
@@ -23,6 +27,56 @@ run('Entry, current state and every required source are Git-contained',()=>{
 });
 run('All three proof copies preserve the exact published bytes',()=>{const copies=assets.assets.filter(a=>a.gitCopy);assert.equal(copies.length,3);for(const a of copies){assert.match(a.gitCopy,/^docs\/delivery-proofs\/[a-z0-9.-]+\.json$/);const p=path.resolve(root,a.gitCopy);assert.equal(fs.statSync(p).size,a.bytes);assert.equal(hash(p),a.sha256)}return{proofs:copies.length,release:assets.release.url}});
 if(preflight)run('Fresh clone has no private environment or dependency/original folders',()=>{const absent=['node_modules','dist','.astro','.env','.env.local','.env.production','.env.production.local','artifacts/runtime','generated-originals'];const presence=Object.fromEntries(absent.map(p=>[p,fs.existsSync(path.resolve(root,p))]));for(const[p,exists]of Object.entries(presence))assert.equal(exists,false,p+' must be absent before installation');const delivery=fs.existsSync(path.resolve(root,'../japanese-craft-jewelry-delivery'));assert.equal(delivery,false,'No sibling delivery may supply hidden inputs');return{presence,siblingDelivery:delivery}});
-if(withDist)run('Every generated file matches the published app baseline',()=>{const baseline=read(state.production.outputManifest),dist=path.resolve(root,'dist'),actual=[];function walk(dir){for(const item of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,item.name);assert.equal(item.isSymbolicLink(),false);if(item.isDirectory())walk(p);else if(item.isFile())actual.push(path.relative(dist,p).split(path.sep).join('/'));}}walk(dist);assert.deepEqual(actual.sort(),baseline.files.map(f=>f.path).sort());for(const f of baseline.files){assert.ok(!f.path.split('/').includes('..'));assert.equal(hash(path.resolve(dist,f.path)),f.sha256,f.path)}return{files:actual.length,html:actual.filter(p=>p.endsWith('.html')).length,webp:actual.filter(p=>p.endsWith('.webp')).length,allSha256Match:true,baseline:state.production.outputManifest}});
+if(withDist)run('Every generated file matches the published app baseline',()=>{
+ const {applicationCommit,version,actions,githubPagesFileManifest,outputManifest}=state.production;
+ const manifestPath=githubPagesFileManifest??outputManifest;
+ const missingBaseline='Set production.githubPagesFileManifest to the full GitHub Pages SHA-256 manifest for the deployed app. A live spot-check report cannot provide a full comparison.';
+ assert.equal(typeof manifestPath,'string',missingBaseline);
+ const baseline=read(manifestPath);
+ assert.ok(Array.isArray(baseline.files)&&baseline.files.length>0,missingBaseline);
+ if(githubPagesFileManifest){
+  assert.equal(baseline.profile,'github-pages','Expected a GitHub Pages build manifest');
+  assert.equal(baseline.applicationCommit,applicationCommit,'Manifest belongs to a different deployed app');
+  assert.equal(baseline.version,version,'Manifest belongs to a different deployed version');
+  assert.equal(baseline.source?.actionsRunId,actions.id,'Manifest belongs to a different GitHub Pages run');
+ }else if(baseline.applicationCommit){
+  assert.equal(baseline.applicationCommit,applicationCommit,'Legacy manifest belongs to a different deployed app');
+ }
+
+ const expected=new Map();
+ for(const file of baseline.files){
+  assert.match(file.path,/^[a-z\d_.-]+(?:\/[a-z\d_.-]+)*$/i,'Invalid manifest path');
+  assert.ok(file.path.split('/').every(part=>part!=='.'&&part!=='..'),'Invalid manifest path: '+file.path);
+  assert.match(file.sha256,/^[a-f\d]{64}$/,'Invalid SHA-256: '+file.path);
+  assert.ok(!expected.has(file.path),'Duplicate manifest path: '+file.path);
+  expected.set(file.path,file.sha256);
+ }
+
+ const dist=path.resolve(root,'dist');
+ assertPlainPath(dist);
+ const actual=new Set();
+ function walk(dir){
+  for(const item of fs.readdirSync(dir,{withFileTypes:true})){
+   const absPath=path.join(dir,item.name);
+   if(item.isDirectory())walk(absPath);
+   else{
+    assert.ok(item.isFile(),'Expected a regular build file: '+absPath);
+    actual.add(path.relative(dist,absPath).split(path.sep).join('/'));
+   }
+  }
+ }
+ walk(dist);
+ const missing=[...expected.keys()].filter(file=>!actual.has(file));
+ const extra=[...actual].filter(file=>!expected.has(file));
+ assert.ok(!missing.length&&!extra.length,`Build file set differs (missing ${missing.length}: ${missing.slice(0,4).join(', ')}; extra ${extra.length}: ${extra.slice(0,4).join(', ')}). Use the GitHub Pages build settings from docs/setup.md.`);
+ for(const [file,sha256] of expected)assert.equal(hash(path.resolve(dist,file)),sha256,'Build SHA-256 differs: '+file);
+ return {
+  files:actual.size,
+  html:[...actual].filter(file=>file.endsWith('.html')).length,
+  webp:[...actual].filter(file=>file.endsWith('.webp')).length,
+  allSha256Match:true,
+  baseline:manifestPath,
+ };
+});
 report.status=report.failures.length?'failed':'passed';report.summary={checks:report.checks.length,passed:report.checks.filter(c=>c.status==='passed').length,failed:report.failures.length};
 const relative=process.env.CHECK_HANDOFF_REPORT_PATH||'artifacts/checks/handoff-'+(preflight?'preflight':'output')+'.json';assert.match(relative,/^(?:docs|artifacts)\/[a-zA-Z0-9_./-]+\.json$/);assert.ok(!relative.split('/').includes('..'));const target=path.resolve(root,relative);assert.ok(target.startsWith(root+path.sep));assertPlainPath(target);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,JSON.stringify(report,null,2)+'\n');console.log('HANDOFF_RESULT '+JSON.stringify(report));if(process.env.GITHUB_ACTIONS==='true')console.log('::notice title=Git handoff result::'+JSON.stringify(report).replaceAll('%','%25').replaceAll('\r','%0D').replaceAll('\n','%0A'));if(report.failures.length)process.exitCode=1;

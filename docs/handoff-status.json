@@ -1,16 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:55:29.918Z",
+  "updatedAt": "2026-12-12T14:16:19.453Z",
   "entryPoint": "START_HERE.md",
   "developmentWorkflow": {
     "guide": "docs/frontier-engineering.md",
     "specificationIndex": "specs/README.md",
-    "requirements": ".kiro/specs/070-frontier-engineering/requirements.md",
-    "design": ".kiro/specs/070-frontier-engineering/design.md",
-    "tasks": ".kiro/specs/070-frontier-engineering/tasks.md",
-    "validation": ".kiro/specs/070-frontier-engineering/validation.md",
+    "aiHandoff": "docs/ai-handoff.md",
+    "markdownGuide": "docs/markdown-guide.md",
+    "requirements": "specs/071-chatgpt-codex-onboarding/requirements.md",
+    "design": "specs/071-chatgpt-codex-onboarding/design.md",
+    "tasks": "specs/071-chatgpt-codex-onboarding/tasks.md",
+    "validation": "specs/071-chatgpt-codex-onboarding/validation.md",
+    "previousMaintenanceRecord": "specs/070-frontier-engineering/validation.md",
     "checkedOnJst": "2026-12-12",
-    "verifiedPrefectures": 47,
+    "indexedMaintainerMarkdownFiles": 65,
+    "checkedDocumentationFiles": 147,
+    "unitTestsPassed": 185,
+    "codexInstructionsVerifiedWith": "0.177.1",
+    "freshClonePreflightPassed": true,
     "pagesOutputFilesWithMatchingSha256": 3213,
     "status": "repository_maintenance_verified"
   },
@@ -95,6 +102,7 @@
   "production": {
     "version": "0.44.6",
     "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.44.6-sha256.json",
     "actions": {
       "id": 48966824065,
       "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",

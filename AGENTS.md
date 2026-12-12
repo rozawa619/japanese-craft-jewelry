@@ -6,7 +6,7 @@
 
 1. [START_HERE.md](START_HERE.md)から今回の作業に対応する入口を選ぶ。[引継ぎ状態](docs/handoff-status.json)と[公開アプリの記録](docs/deployment-results.json)で対象を確認する。
 2. `git status --short`と`git rev-parse HEAD`で作業対象・未保存変更を確認する。公開appのSHA、現在のGit HEAD、過去の納品ZIPを区別する。他者の変更を上書きしない。
-3. [開発手順](docs/frontier-engineering.md)で完成条件・変更範囲・検証を決める。該当する既存仕様は[仕様索引](specs/README.md)から開く。新規の仕様はKiro形式の要件・設計・タスクを使う。
+3. [開発手順](docs/frontier-engineering.md)で完成条件・変更範囲・検証を決める。[仕様索引](specs/README.md)から既存仕様またはMarkdownのひな形へ進む。[Markdownの案内](docs/markdown-guide.md)に各文書の役割をまとめている。
 4. [setup](docs/setup.md)でNode・pnpm・env・base・Chromeを揃え、[architecture](docs/architecture.md)と[editing-guide](docs/editing-guide.md)で変更する正本を特定する。`docs/`のJSONもbuild入力なので削除しない。
 5. [verification-guide](docs/verification-guide.md)から影響に合う検査を選び、仕様・実装・検証・引継ぎを対応させる。全旧版を通読したり過去の検査を全再実行したりすることは開始条件ではない。
 

@@ -1,6 +1,21 @@
 # SORAの仕様索引
 
-現行の開発手順は[フロンティアエンジニアリングのガイド](../docs/frontier-engineering.md)。新規作業は[Kiro形式の仕様フォルダー](../.kiro/specs/)に、要件・設計・タスクとSORAの検証を置く。作業の初回例は[070の要件](../.kiro/specs/070-frontier-engineering/requirements.md)。
+SORAでは仕様駆動開発（SDD）として、依頼の完成条件を決め、設計・編集・実測をたどれるようにしています。人、ChatGPT、Codexが同じMarkdownを読みます。 [開発手順](../docs/frontier-engineering.md)
+
+## 新しい仕様を書く
+
+機能や運用の変更で複数の要件があるときは、既存の番号を確認し、`specs/<番号>-<名前>/` に次のひな形をコピーします。単独の文言修正などは既存仕様や検証に追記できます。
+
+| ファイル | 書くこと |
+| --- | --- |
+| [requirements.md](templates/requirements.md) | 利用者の目的・対象・制約・観察できる完成条件。 |
+| [design.md](templates/design.md) | 変更する正本、既存の仕様との関係、検証方法。 |
+| [tasks.md](templates/tasks.md) | 要件IDごとの作業と進捗。 |
+| [validation.md](templates/validation.md) | 実行した検査、得られた結果と証拠、公開・残条件。 |
+
+[071の要件](071-chatgpt-codex-onboarding/requirements.md)から、設計・タスク・検証へ進めます。
+
+## 既存の仕様を探す
 
 | 既存機能 | 仕様 |
 | --- | --- |
@@ -10,6 +25,7 @@
 | 県別の編集と生成 | [062](062-prefecture-maintenance/spec.md) |
 | SORAのスマートフォン検索 | [064](064-sora-mobile-search/spec.md) |
 | 欠品と掲載・購入案内 | [068](068-stable-catalog-availability/spec.md) · [069](069-purchase-availability-followup/spec.md) |
+| AIで進める保守と引継ぎ | [070の初回整理](070-frontier-engineering/requirements.md) · [071のChatGPT・Codex対応](071-chatgpt-codex-onboarding/requirements.md) |
 | 動画制作 | [動画専用仕様](../docs/video/spec.md) |
 
-`specs/<番号>-<名前>/` の既存の仕様と検証は、当時の判断と実測を再確認するために使う。[実際に配信中の版](../docs/deployment-results.json)と[引継ぎ台帳](../docs/handoff-status.json)から、今回読む仕様を選ぶ。
+既存の `spec.md` は当時の要件、`plan.md` は設計や手順、`validation.md` は実測です。その作業の仕様・配信版・検証条件を確認して参照します。 [公開記録](../docs/deployment-results.json) · [引継ぎ台帳](../docs/handoff-status.json)
