@@ -37,6 +37,7 @@ active.push('specs/060-tourism-area-jewelry/spec.md','specs/060-tourism-area-jew
 active.push('specs/062-prefecture-maintenance/spec.md','specs/062-prefecture-maintenance/validation.md');
 active.push('specs/064-sora-mobile-search/spec.md','specs/064-sora-mobile-search/validation.md');
 active.push('docs/frontier-engineering.md','docs/markdown-guide.md','specs/README.md','docs/archive/site-change-history-through-069.md',
+ 'docs/research/chatgpt-handoff-test-2026-12-12.md',
  'specs/068-stable-catalog-availability/spec.md','specs/068-stable-catalog-availability/validation.md',
  'specs/069-purchase-availability-followup/spec.md','specs/069-purchase-availability-followup/validation.md');
 const specDocumentNames = ['requirements.md', 'design.md', 'tasks.md', 'validation.md'];

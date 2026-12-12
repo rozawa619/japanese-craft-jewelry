@@ -2,18 +2,24 @@
 
 SORAは日本各地の工芸ジュエリーを日英で紹介するサイトです。[GitHubの `main`](https://github.com/rozawa619/japanese-craft-jewelry/tree/main)が編集の出発点です。
 
+添付やコピーで受け取った場合も、[GitHub上の最新の入口](https://github.com/rozawa619/japanese-craft-jewelry/blob/main/START_HERE.md)から関連資料を開けます。GitHubの表示ページを取得できない場合は[プレーンテキスト版](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/START_HERE.md)を試し、文書内の相対パスも同じリポジトリ・参照先から開きます。
+
 ## 最初に開く
 
 1. [AGENTS.md](AGENTS.md)で共通の編集ルールを確認する。
-2. [引継ぎ台帳](docs/handoff-status.json)で作業の状態と残りを確認する。公開中の版と配信先は[公開記録](docs/deployment-results.json)を参照する。
+2. [引継ぎ台帳](docs/handoff-status.json)の `handoff.nextAction` で残りを確認する。[公開記録](docs/deployment-results.json)の `version` と `applicationCommit` が公開版です。Gitの最新コミットは[mainのコミット履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/)または `git rev-parse origin/main` で別に確認します。
 3. 次の表から担当する作業を選ぶ。説明書の場所や役割が分からないときは[Markdownの案内](docs/markdown-guide.md)を開く。
+
+公開先は[独自ドメイン（Cloudflare）](https://soracraftjewelry.com/ja/)と[GitHub Pages](https://rozawa619.github.io/japanese-craft-jewelry/ja/)の2つです。どちらも日英で配信しています。公開記録ではそれぞれ `customDomain` と `publicUrls` を参照します。
+
+現状把握の依頼では、参照した資料、確認できたGitのコミットと公開版、次の作業、対象の編集先と検証方法を報告します。開けない資料や未実行の検査はその状態を明記します。
 
 | やりたいこと | 開く資料 |
 | --- | --- |
 | ChatGPTで把握・調査・レビューを頼む | [ChatGPT用の依頼文](docs/ai-handoff.md#chatgptで調査設計レビューを頼む) |
 | Codexで編集・検証を頼む | [Codex用の依頼文](docs/ai-handoff.md#codexで実装検証引継ぎを頼む)と[開発手順](docs/frontier-engineering.md) |
 | 自分で初回起動する | [セットアップ](docs/setup.md#新しいcloneまたはzipから起動) |
-| 県別の商品・工房・店舗を更新する | [県別データ](src/data/README.md)で県IDと商品IDを特定し、[編集ガイド](docs/editing-guide.md)へ進む |
+| 県別の商品・工房・店舗を更新する | [県別データ](src/data/README.md)で県IDと商品IDを特定し、[編集ガイドの実例](docs/editing-guide.md#1-商品名と紹介文を変える)へ進む。県に属する商品は `src/data/prefectures/<県ID>/products/<商品ID>.json` にある |
 | 検索・地図・UIを修正する | [サイト引継ぎ](docs/SITE_NEW_CHAT_HANDOFF.md)・[構造](docs/architecture.md)・[仕様索引](specs/README.md) |
 | 購入先・広告・公開設定を確認する | [購入先の確認台帳](docs/research/purchase-alternatives-2026-12-12.md)・[広告運用](docs/affiliate-operations.md)・[公開手順](docs/setup.md) |
 

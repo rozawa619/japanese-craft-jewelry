@@ -2,7 +2,7 @@
 
 このサイトは、日本各地の工芸ジュエリーを日英で紹介するAstroの静的サイトです。商品や価格をファイルで編集し、検証してHTMLを生成します。公開先にNodeのアプリサーバー、DB、管理画面、注文・決済APIはありません。Nodeは開発・検証・静的生成のために使います。
 
-この文書は「どこを直し、何を別管理のまま保つか」を説明します。起動は[setup](setup.md)、実際の変更は[編集手順](editing-guide.md)、確認の組合せは[検証手順](verification-guide.md)、AIへの引継ぎは[ai-handoff](ai-handoff.md)を参照してください。現在の公開commit・件数・検証結果は[deployment-results.json](deployment-results.json)と[verification](verification.md)が正本です。文中の構成説明を公開成功や提携承認の証拠にしません。
+この文書は編集先と、データが画面に表示されるまでの流れを説明します。起動は[セットアップ](setup.md)、実際の変更は[編集手順](editing-guide.md)、確認の組合せは[検証手順](verification-guide.md)、AIへの引継ぎは[依頼文](ai-handoff.md)を参照してください。公開版と配信確認は[公開記録](deployment-results.json)、作業の状態と残りは[引継ぎ台帳](handoff-status.json)で確認します。
 
 ## 全体像
 
@@ -12,10 +12,14 @@ flowchart LR
   R --> B["validators / lib / Astro templates"]
   P["日英Markdown・出典/画像台帳"] --> B
   B --> C["dist: 生成HTML・画像・robots・sitemap"]
-  C --> D["静的preview / GitHub Pages"]
+  C --> D["独自ドメイン（Cloudflare）"]
+  C --> G["GitHub Pages"]
   D --> E["ブラウザー: 絞込・言語・出典開閉"]
+  G --> E
   E -->|"通常リンク / 地図の有効な許可"| F["公式サイト / Google Maps"]
 ```
+
+独自ドメインの公開設定は `https://soracraftjewelry.com` とベースパス `/` の組、GitHub Pagesは `https://rozawa619.github.io` と `/japanese-craft-jewelry/` の組です。`dist` は配信先の設定ごとにビルドします。 [設定と検証](setup.md#envの扱い)
 
 buildは商品の最新在庫を外部サイトから取得しません。購入根拠の論理的な整合を検査し、保存済みの事実・確認日を表示します。現行の商品/店舗情報は、更新担当が一次情報を読んでから正本へ反映します。
 

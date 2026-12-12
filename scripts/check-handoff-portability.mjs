@@ -11,7 +11,7 @@ run('Entry, current state and every required source are Git-contained',()=>{
  const {specification,verificationReport,activeSiteImplementationTask}=state.handoff;
  assert.equal(activeSiteImplementationTask,null);
  assert.ok(state.completedSpecifications.includes(specification),specification);
- const developmentPaths=['guide','specificationIndex','markdownGuide','aiHandoff','requirements','design','tasks','validation']
+ const developmentPaths=['guide','specificationIndex','markdownGuide','aiHandoff','requirements','design','tasks','validation','chatgptHandoffReport']
   .map(field=>state.developmentWorkflow?.[field]).filter(file=>file!==undefined);
  const required=[
   state.entryPoint,'AGENTS.md','docs/ai-handoff.md','docs/setup.md','docs/handoff-assets.md','docs/verification-guide.md',

@@ -4,7 +4,7 @@ SORAを初めて扱う人は [START_HERE.md](../START_HERE.md) で作業の入�
 
 | 目的 | 使う場所 | 始め方 |
 | --- | --- | --- |
-| 現状を調べる、変更案を比較する | ChatGPTのチャット | GitHub接続でリポジトリを指定するか、対象のコミットにある必要なファイルを共有する |
+| 現状を調べる、変更案を比較する | ChatGPTのチャット | GitHub上の `START_HERE.md` のURLを渡す。接続済みのGitHubでも参照できる |
 | リポジトリを編集する、コマンドで検証する | Codex | Gitの作業フォルダーをプロジェクトとして開く。Codex CLIならリポジトリのルートで `codex` を起動する |
 | 自分で編集する | エディターとターミナル | [セットアップ](setup.md)、[編集ガイド](editing-guide.md)、[検証の選び方](verification-guide.md)の順で開く |
 
@@ -17,19 +17,19 @@ ChatGPTの通常のGitHub接続は、許可されたリポジトリの検索と�
 ### ChatGPTで調査・設計・レビューを頼む
 
 ~~~text
-SORAのサイト保守について、rozawa619/japanese-craft-jewelry の main
-（または共有したコミット）を参照してください。
+この資料を入口にSORAのサイト保守を引き継いでください。
+https://github.com/rozawa619/japanese-craft-jewelry/blob/main/START_HERE.md
 
 【今回の依頼】
 ここに確認したい内容を書きます。
 
 START_HERE.md と AGENTS.md から対象の正本と仕様をたどってください。
 docs/handoff-status.json と docs/deployment-results.json で、作業の状態と公開版を区別してください。
-参照したファイルと分かる範囲のコミット、確認できたこと、変更案、実装後に必要な検査を示してください。
+参照したファイルとmainのコミット、両配信先、変更案、実装後に必要な検査を示してください。
 参照できないファイルや、実行していない検査はその状態を記録してください。
 ~~~
 
-GitHub接続が利用できない場合は、`START_HERE.md`、`AGENTS.md`、対象の仕様や変更候補ファイルを必要な分だけ共有します。公開や残件を調べる場合は、対応する台帳も共有します。
+公開リンクの読み込みに失敗した場合は、[START_HERE.mdのプレーンテキスト版](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/START_HERE.md)を渡します。ウェブを参照できない環境では、必要なファイルだけを添付します。現状把握の添付例は `START_HERE.md`、`AGENTS.md`、`docs/handoff-status.json`、`docs/deployment-results.json` です。
 
 ### Codexで実装・検証・引継ぎを頼む
 

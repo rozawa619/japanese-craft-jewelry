@@ -4,6 +4,8 @@
 
 ## 最初の5分
 
+ChatGPTで公開資料から現状を把握する場合は、[START_HERE.md](START_HERE.md)から必要な文書と記録を開く。次のGitや起動の操作は、リポジトリを操作できる環境で行う。
+
 1. [START_HERE.md](START_HERE.md)から今回の作業に対応する入口を選ぶ。[引継ぎ状態](docs/handoff-status.json)と[公開アプリの記録](docs/deployment-results.json)で対象を確認する。
 2. `git status --short`と`git rev-parse HEAD`で作業対象・未保存変更を確認する。公開appのSHA、現在のGit HEAD、過去の納品ZIPを区別する。他者の変更を上書きしない。
 3. [開発手順](docs/frontier-engineering.md)で完成条件・変更範囲・検証を決める。[仕様索引](specs/README.md)から既存仕様またはMarkdownのひな形へ進む。[Markdownの案内](docs/markdown-guide.md)に各文書の役割をまとめている。
