@@ -55,9 +55,12 @@ for(const path of new Set(Object.values(registry).map(image=>image.path))){
   check('Intrinsic dimensions and format '+path,()=>{
    if(first.width!==actual.width||first.height!==actual.height)throw new Error('Registry '+first.width+'x'+first.height+' differs from file '+actual.width+'x'+actual.height);
    const ext=path.split('.').at(-1);if(!(actual.format===ext||actual.format==='jpeg'&&['jpg','jpeg'].includes(ext)))throw new Error('Filename does not match encoded format');
-   // The frozen pre-v0.13 files retain their original bytes. Every later file,
-   // including v0.16 additions, must carry its AI source metadata.
-   if(!legacyPaths.has(path)||entries.some(([,image])=>/-v(?:13|16)$/.test(image.assetId))){
+   // Pre-v0.13 files retain their reviewed bytes. A restored v9 original is
+   // outside the frozen baseline, so verify the original generation hash.
+   const earlyGeneration=generation.byAssetId.get(first.assetId);
+   const originalV9=earlyGeneration?.manifestPath==='docs/image-generation-v9.json'&&earlyGeneration.publicPath==='public/'+path;
+   if(originalV9&&digest(bytes)!==earlyGeneration.record.sha256)throw new Error('Restored original styling bytes differ from the generation record');
+   if((!legacyPaths.has(path)&&!originalV9)||entries.some(([,image])=>/-v(?:13|16)$/.test(image.assetId))){
     const xml=bytes.toString('utf8');
     if(!xml.includes('<Iptc4xmpExt:DigitalSourceType>'+trainedAlgorithmicMedia+'</Iptc4xmpExt:DigitalSourceType>'))throw new Error('New AI image lost IPTC DigitalSourceType XMP');
    }

@@ -49,6 +49,11 @@ test('the production catalog has no automatic permission for any future affiliat
   for(const program of data.catalog.programs) if(program.applicationStatus!=='approved') assert.deepEqual(program.affiliateAllowedHosts,[]);
   for(const link of data.catalog.links) {
     const resolved=resolveRetailerLink(link,data.catalog.programs.find(program=>program.id===link.programId)?.applicationStatus,policyForLink(link,data.catalog));
+    if(!link.officialProductUrl){
+      assert.equal(link.affiliateUrl,null,link.id);
+      assert.equal(resolved,null,link.id);
+      continue;
+    }
     assert.ok(resolved?.href);
     assert.equal(resolved.sponsored,false);
   }

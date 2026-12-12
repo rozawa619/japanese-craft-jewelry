@@ -5,6 +5,7 @@ import{fileURLToPath}from'node:url';
 import{createRequire}from'node:module';
 import{createHash}from'node:crypto';
 import{collectEditorialImageErrors}from'../src/lib/editorial-images.ts';
+import{allowsStylingOnly}from'../src/lib/product-detail-images.ts';
 import{loadSoloGenerationManifests,trainedAlgorithmicMedia}from'./lib/image-generation-manifests.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const require=createRequire(import.meta.url),sharp=createRequire(require.resolve('astro/package.json'))('sharp');
@@ -13,14 +14,17 @@ const registry=read('src/data/product-detail-images.json'),catalog=read('src/dat
 const report={checkedAt:new Date().toISOString(),method:'Inspect every published-product detail illustration, active styling-only asset ledger, actual WebP metadata/XMP and hashes; check that final dist preserves the reviewed bytes. These are AI illustrations, not authorised product photographs or a test of real product accuracy.',checks:[],failures:[],files:[]};
 const check=async(name,fn)=>{try{const detail=await fn();report.checks.push({name,status:'passed',detail});}catch(error){report.failures.push({name,message:String(error)});report.checks.push({name,status:'failed',message:String(error)});}};
 let generation;
-await check('Every published product has a documented AI detail illustration',()=>{
- const errors=collectEditorialImageErrors(registry,catalog.products,ledger.assets);if(errors.length)throw Error(errors.join('\n'));
+await check('Every applicable published product has a documented AI detail illustration',()=>{
+ const errors=collectEditorialImageErrors(registry,catalog.products,ledger.assets,false);
+ for(const product of catalog.products)
+  if(product.publishStatus==='published'&&!Object.hasOwn(registry,product.id)&&!allowsStylingOnly(product.id))
+   errors.push('Published product needs a solo illustration: '+product.id);
+ if(errors.length)throw Error(errors.join('\n'));
  generation=loadSoloGenerationManifests(root);
- const drafts=new Set(catalog.products.filter(product=>product.publishStatus==='draft').map(product=>product.id));
- const retired=ledger.assets.filter(asset=>asset.status==='retired');
- const activeRecords=[...generation.byProductId].filter(([id,record])=>!drafts.has(id)||
-  !retired.some(asset=>asset.id===record.assetId&&asset.localRetiredPath===record.publicPath));
- const expected=Object.keys(registry).sort(),actual=activeRecords.map(([id])=>id).sort();
+ const activeAssets=new Set(ledger.assets.filter(asset=>asset.status==='active').map(asset=>asset.id));
+ const activeRecords=generation.records.filter(record=>activeAssets.has(record.assetId));
+ const expected=Object.entries(registry).map(([id,image])=>id+':'+image.assetId).sort();
+ const actual=activeRecords.map(record=>record.productId+':'+record.assetId).sort();
  if(JSON.stringify(expected)!==JSON.stringify(actual))throw Error('Generation coverage differs from the active detail registry');
  return{products:expected.length,manifests:generation.manifests};
 });
@@ -30,9 +34,9 @@ for(const[id,image]of Object.entries(registry))await check('AI detail file '+id,
  const bytes=readFileSync(resolve(root,'public',image.path)),metadata=await sharp(bytes).metadata();
  if(metadata.format!=='webp'||metadata.width!==image.width||metadata.height!==image.height||image.width!==image.height||image.width<512)throw Error('Encoded dimensions/format differ from registry');
  if(!metadata.xmp?.toString().includes(trainedAlgorithmicMedia))throw Error('AI source metadata missing');
- const record=generation?.byProductId.get(id);
+ const record=generation?.byAssetId.get(image.assetId);
  const sha256=digest(bytes);
- if(!record||record.assetId!==image.assetId||record.publicPath!=='public/'+image.path||record.sha256!==sha256)throw Error('Reviewed generation record does not match');
+ if(!record||record.productId!==id||record.publicPath!=='public/'+image.path||record.sha256!==sha256)throw Error('Reviewed generation record does not match');
  const dist=resolve(root,'dist',image.path);if(!existsSync(dist)||digest(readFileSync(dist))!==sha256)throw Error('Generated public bytes differ');
  if(bytes.length>500000)throw Error('Detail illustration needs transfer-size review');
  const result={productId:id,path:image.path,format:metadata.format,width:metadata.width,height:metadata.height,bytes:bytes.length,sha256,aiXmp:true};report.files.push(result);return result;

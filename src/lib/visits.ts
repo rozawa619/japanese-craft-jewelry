@@ -4,6 +4,7 @@ import {catalog as projectCatalog} from './catalog.ts';
 import type {Catalog} from './schema.ts';
 import type {Locale} from './i18n.ts';
 import {safeHttps,isAllowedDestination,linksInLocale,policyForLink} from './affiliate.ts';
+import {allowProductDestination,knownPurchaseEvidenceFor} from './purchase-evidence.ts';
 
 const id=z.string().regex(/^[a-z0-9-]+$/);
 const text=z.string().trim().min(1);
@@ -41,7 +42,8 @@ export function storeMapLinks(store:Pick<VisitStore,'mapQuery'>){
 /** A plain official URL is useful even after a separate purchase CTA becomes an ad. */
 export function officialProductLinks(productId:string,locale:Locale,source:Catalog=projectCatalog){
  const seen=new Set<string>();
- return linksInLocale(source.links,locale).filter(link=>link.productId===productId).flatMap(link=>{
+ const links=knownPurchaseEvidenceFor(productId)?.kind==='catalog-reference'?source.links:linksInLocale(source.links,locale);
+ return links.filter(link=>link.productId===productId&&allowProductDestination(productId,link.id)).flatMap(link=>{
   const policy=policyForLink(link,source);
   if(policy.merchantId!==link.merchantId)return [];
   const url=isAllowedDestination(link.officialProductUrl,policy.officialHosts);

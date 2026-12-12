@@ -1,7 +1,7 @@
 ---
 productId: "naoko-otsuka-mashiko-ceramic-shard-necklace-a"
 locale: "ja"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 掲載保留。2026年12月12日の確認時、公式通販ではこの商品を取り扱っていませんでした。Aの店頭在庫は未確認です。

@@ -47,7 +47,7 @@
     "priceCurrency": "JPY",
     "priceUnit": "one-item",
     "priceCheckedAt": "2026-12-09",
-    "availability": "in_stock",
+    "availability": "unknown",
     "merchantIds": [
       "maridama-creema-official-shop"
     ],
@@ -59,7 +59,8 @@
       "maridama-wakayama-kishu-purple-temari-clip-ons-v61-5",
       "maridama-wakayama-kishu-purple-temari-clip-ons-v61-6",
       "maridama-wakayama-kishu-purple-temari-clip-ons-v61-7",
-      "maridama-wakayama-kishu-purple-temari-clip-ons-v61-8"
+      "maridama-wakayama-kishu-purple-temari-clip-ons-v61-8",
+      "maridama-wakayama-kishu-purple-temari-clip-ons-availability-v68"
     ],
     "lastVerifiedAt": "2026-12-09",
     "imageAssetIds": []
@@ -112,20 +113,20 @@
   },
   "purchaseEvidence": {
     "productId": "maridama-wakayama-kishu-purple-temari-clip-ons",
-    "kind": "online-order",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-12",
+    "kind": "catalog-reference",
+    "linkId": "maridama-wakayama-kishu-purple-temari-clip-ons-official",
+    "storeIds": [],
+    "sourceIds": [
+      "maridama-wakayama-kishu-purple-temari-clip-ons-availability-v68"
+    ],
     "listingSelection": {
-      "sourceId": "maridama-wakayama-kishu-purple-temari-clip-ons-v61-1",
+      "sourceId": "maridama-wakayama-kishu-purple-temari-clip-ons-availability-v68",
       "label": {
         "en": "Kishu Purple clip-on pair, Creema ID 16173010",
         "ja": "紀州紫・イヤリング1組（Creema 16173010）"
       }
-    },
-    "linkId": "maridama-wakayama-kishu-purple-temari-clip-ons-official",
-    "storeIds": [],
-    "sourceIds": [
-      "maridama-wakayama-kishu-purple-temari-clip-ons-v61-1"
-    ]
+    }
   },
   "editorialImage": {
     "assetId": "ai-styling-jp-maridama-wakayama-kishu-purple-temari-clip-ons-v61",

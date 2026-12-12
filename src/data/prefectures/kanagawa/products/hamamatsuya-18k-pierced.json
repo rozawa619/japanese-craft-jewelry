@@ -5,7 +5,7 @@
     "locale": "en",
     "title": "Hamamatsuya yosegi earrings — 18K-labelled listing",
     "originalTitle": "ピアス(18K)",
-    "publishStatus": "draft",
+    "publishStatus": "published",
     "productType": [
       "pierced-earrings"
     ],
@@ -41,6 +41,7 @@
       "hamamatsuya"
     ],
     "sourceIds": [
+      "hamamatsuya-18k-catalog-stock-20261212",
       "hamamatsuya-earrings",
       "hamamatsuya-technique",
       "hamamatsuya-workshop"
@@ -90,6 +91,10 @@
       "outfit": {
         "title": "Black dress × hair swept back",
         "body": "Use a black dress as a quiet backdrop for patterned wood. Hair swept back keeps the ear ornament visible, giving the accessory a clear place in the outfit."
+      },
+      "decision": {
+        "bestFor": "For a polished shirt or jacket that can carry the geometry of woodcraft.",
+        "consider": "The 18K wording names this specific catalog listing. Check the maker’s catalog for its current status and the difference between fittings."
       }
     },
     "ja": {
@@ -103,6 +108,108 @@
       "outfit": {
         "title": "黒のワンピース × まとめ髪",
         "body": "黒のワンピースに木の模様を一点添えて、アクセサリーで着こなしに変化を。まとめ髪で耳元を見せるスタイルとして考えてみてください。"
+      },
+      "decision": {
+        "bestFor": "シャツやジャケットに、木の幾何学模様を添えたいときに。",
+        "consider": "18Kはこの品のカタログ表記です。現在の取扱いと金具の違いは、作り手の案内で確かめられます。"
+      }
+    }
+  },
+  "visit": {
+    "productId": "hamamatsuya-18k-pierced",
+    "storeIds": [
+      "hamamatsuya-hatajuku-main"
+    ],
+    "officialHomeUrl": "https://www.hamamatsuya.co.jp/",
+    "officialHomeRole": "maker",
+    "sourceIds": [
+      "hamamatsuya-store-guide-v8"
+    ],
+    "fallback": null,
+    "checkedAt": "2026-11-16"
+  },
+  "editorialImage": {
+    "assetId": "ai-hamamatsuya-18k-yosegi-styling-v9",
+    "path": "images/hamamatsuya-18k-yosegi-styling-v9.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": {
+      "en": "AI image of a fictional adult Japanese woman styling craft-inspired jewelry.",
+      "ja": "AIイメージ：工芸風のジュエリーを装いに合わせた女性。"
+    },
+    "preserveRatio": true
+  },
+  "buyingGuide": {
+    "sourceIds": [
+      "hamamatsuya-earrings",
+      "hamamatsuya-technique",
+      "hamamatsuya-18k-catalog-stock-20261212"
+    ],
+    "en": {
+      "questions": [
+        {
+          "question": "What does the maker label 18K?",
+          "answer": "The maker’s catalog labels this pierced version 18K. It does not specify the metal composition of each part. Its neighboring surgical stainless steel and clip-on items are separate catalog entries."
+        },
+        {
+          "question": "Where does the pattern come from?",
+          "answer": "In solid yosegi, the surface shows a pattern assembled from pieces of naturally different-colored wood. The pattern’s geometry is the point of comparison with a plain metal earring."
+        },
+        {
+          "question": "What can I see in Hakone?",
+          "answer": "Hamamatsuya provides a guide to its Hatajuku shop. The catalog marks this exact pierced style out of stock, so the visit information is for the maker’s work and location."
+        }
+      ]
+    },
+    "ja": {
+      "questions": [
+        {
+          "question": "18Kと案内されているのはどの品？",
+          "answer": "浜松屋の小物一覧では、このピアスの掲載名に18Kとあります。どの部品がその材質かは記載がありません。サージカルステンレスのピアスやイヤリングは、それぞれ別の掲載品です。"
+        },
+        {
+          "question": "寄木ならではの表情はどこ？",
+          "answer": "無垢の寄木では、色の違う木を組み合わせた幾何学模様が表面に出ます。金属だけの耳飾りと比べるときは、木の色の配置にも目を向けてください。"
+        },
+        {
+          "question": "箱根でどこを訪ねられる？",
+          "answer": "浜松屋は畑宿の店舗を案内しています。この型は工房のカタログで欠品表示なので、訪問先は作り手や技法に触れるための情報です。"
+        }
+      ]
+    }
+  },
+  "selectionNotes": {
+    "sourceIds": [
+      "hamamatsuya-earrings",
+      "hamamatsuya-18k-catalog-stock-20261212"
+    ],
+    "compareWith": [
+      "hamamatsuya-catch-pierced",
+      "hamamatsuya-clip"
+    ],
+    "en": {
+      "difference": "The 18K label identifies a separate Hamamatsuya catalog entry. The maker also lists a surgical stainless steel pierced style and a non-pierced clip-on style. Compare the makers’ labels and how the wood is set.",
+      "chooseFor": "For a polished wardrobe with room for the color and geometry of woodcraft."
+    },
+    "ja": {
+      "difference": "浜松屋の小物カタログでは、18K表記、サージカルステンレスのキャッチ付き、イヤリングをそれぞれ別に掲載しています。留め具や木の見え方を比べて楽しめます。",
+      "chooseFor": "きれいめの服にも木の模様を合わせたい方に。"
+    }
+  },
+  "purchaseEvidence": {
+    "productId": "hamamatsuya-18k-pierced",
+    "checkedAt": "2026-12-12",
+    "kind": "catalog-reference",
+    "linkId": "hamamatsuya-18k-pierced-retailer",
+    "storeIds": [],
+    "sourceIds": [
+      "hamamatsuya-18k-catalog-stock-20261212"
+    ],
+    "listingSelection": {
+      "sourceId": "hamamatsuya-18k-catalog-stock-20261212",
+      "label": {
+        "en": "Pierced earrings (18K)",
+        "ja": "ピアス（18K）"
       }
     }
   }

@@ -5,7 +5,7 @@ import {t,type Locale} from '../lib/i18n';
 interface Props { productId:string; locale:Locale; sticky?:boolean }
 const {productId,locale,sticky=false}=Astro.props;
 const {kind,linkId,listingSelection}=purchaseEvidenceFor(productId);
-const heading=kind==='retail-and-catalog'
+const heading=kind==='retail-and-catalog'||kind==='catalog-reference'
  ?t(locale,'Catalog entry','カタログの掲載名')
  :t(locale,'Option to select on the shop page','販売ページで選ぶ種類');
 ---

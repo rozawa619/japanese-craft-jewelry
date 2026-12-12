@@ -2,7 +2,7 @@
 import TypeChoiceImage from './TypeChoiceImage.astro';
 import {pagePath} from '../config/site';
 import {productImageFor} from '../lib/editorial-images';
-import {productDetailImageFor} from '../lib/product-detail-images';
+import {productThumbnailFor} from '../lib/product-detail-images';
 import type {Locale} from '../lib/i18n';
 import type {Product} from '../lib/schema';
 
@@ -14,7 +14,7 @@ interface Props {
 const {items,locale,forMap=false}=Astro.props;
 const entries=items.map(({product,note})=>{
  const styling=productImageFor(product.id);
- return {product,note,image:styling??productDetailImageFor(product.id),imageKind:styling?'styling':'detail'};
+ return {product,note,image:styling??productThumbnailFor(product.id),imageKind:styling?'styling':'detail'};
 });
 ---
 <ul class="area-products">

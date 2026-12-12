@@ -24,7 +24,8 @@ import PurchaseSelection from '../../../components/PurchaseSelection.astro';
 import {selectionNoteFor} from '../../../lib/selection-notes';
 import {catalogFor,productsFor,makerFor,labels} from '../../../lib/catalog';
 import {marketPricesFor,formatMarketPrice} from '../../../lib/market-prices';
-import {purchaseEvidenceFor} from '../../../lib/purchase-evidence';
+import {isEditorialOnly,purchaseEvidenceFor} from '../../../lib/purchase-evidence';
+import {officialProductLinks} from '../../../lib/visits';
 import {contentFor,contentSlug} from '../../../lib/content';
 import {locales,t} from '../../../lib/i18n';
 import {pagePath} from '../../../config/site';
@@ -48,22 +49,27 @@ const wearingVideos=wearingVideosFor(p);
 const detailImage=productDetailImageFor(p.id);
 const search=productSearchMetadata(p,locale,labels('crafts',p.craftIds,locale));
 const searchBreadcrumbs=site.url?[{name:t(locale,'The selection','商品セレクト'),url:new URL(href('objects/'),site.url).href},{name:p.title,url:new URL(href('objects/'+p.slug+'/'),site.url).href}]:undefined;
-const candidates=products.filter(v=>v.id!==p.id&&v.availability!=='out_of_stock');
+const candidates=products.filter(product=>product.id!==p.id);
 const related:typeof candidates=[];
 const seenMaterials=new Set(p.materialIds);
 for(const candidate of candidates){const material=candidate.materialIds[0];if(material&&!seenMaterials.has(material)){related.push(candidate);seenMaterials.add(material)}if(related.length===3)break}
 for(const candidate of candidates){if(related.length===3)break;if(!related.some(item=>item.id===candidate.id))related.push(candidate)}
 const markets=marketPricesFor(p.id);
 const purchaseEvidence=purchaseEvidenceFor(p.id);
+const editorialOnly=isEditorialOnly(purchaseEvidence.kind);
+const historicalPrices=editorialOnly?marketPricesFor(p.id,undefined,{includeHistoricalPrices:true}):markets;
 const hasRetailEvidence=purchaseEvidence.kind==='retail-and-catalog';
 const purchaseNotes={
  'retail-and-catalog':t(locale,'Check current prices and stock with the shop.','現在の価格と在庫は取扱店でご確認ください。'),
  'online-order':t(locale,'Online reference price in Japan. In-store price is not confirmed.','日本向け通販の参考価格です。実店舗の価格は未確認です。'),
  'reservation-inquiry':t(locale,'Ask the maker about reservations, pricing and delivery on the official product page.','予約の受付状況・価格・納期は、公式商品ページの案内からご確認ください。'),
+ 'catalog-reference':p.availability==='out_of_stock'?t(locale,'The official page documents this piece.','公式ページでこの作品をご覧いただけます。'):t(locale,'The official page documents this piece. Current ordering has not been confirmed.','公式ページでこの作品をご覧いただけます。現在の注文受付は未確認です。'),
+ 'unconfirmed':t(locale,'A current ordering page for this exact piece has not been confirmed.','この作品の現在の注文ページは確認できていません。'),
 };
-const allSourceIds=[...new Set([...sourceIds,...(markets.japan?.sourceIds||[]),...(markets.international?.sourceIds||[]),...purchaseEvidence.sourceIds])];
-const hasDestination=markets.japanLinks.length>0;
-const showInternational=!!markets.international||markets.internationalLinks.length>0;
+const allSourceIds=[...new Set([...sourceIds,...(historicalPrices.japan?.sourceIds||[]),...(historicalPrices.international?.sourceIds||[]),...purchaseEvidence.sourceIds])];
+const primaryUrl=purchaseEvidence.kind==='catalog-reference'?officialProductLinks(p.id,locale)[0]?.url:markets.japanLinks[0]?.url;
+const hasDestination=!!primaryUrl;
+const showInternational=!editorialOnly&&(!!markets.international||markets.internationalLinks.length>0);
 const visibleMarketLinkIds=[...markets.japanLinks,...(showInternational?markets.internationalLinks:[]),...related.flatMap(product=>marketPricesFor(product.id).japanLinks)].map(link=>link.id);
 const destinationNote=t(locale,'Opens the official website in a new tab.','公式サイトが新しいタブで開きます。');
 ---
@@ -72,7 +78,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
  <section class="purchase-hero" data-product-intro>
   <header class="purchase-intro"><p class="eyebrow">{labels('crafts',p.craftIds,locale)} / {labels('productTypes',p.productType,locale)}</p><p class="purchase-product-name">{p.title}</p><h1>{story.headline}</h1></header>
-  <div class="purchase-visual">{image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}{hasDestination&&<a class="official-visual-link" href={markets.japanLinks[0]?.url} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}</div>
+  <div class="purchase-visual">{image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}{hasDestination&&<a class="official-visual-link" href={primaryUrl} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}</div>
   <div class="purchase-buy"><p class="purchase-standfirst">{story.standfirst}</p>
    <Disclosure productIds={[p.id,...related.map(v=>v.id)]} locale={locale} linkIds={visibleMarketLinkIds} compact/>
    <div class="purchase-market-block" data-market-section="japan">
@@ -86,7 +92,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
     <a class="market-visit-link" href={'#official-and-visit-'+p.id} data-price-visit-link>{hasRetailEvidence
      ?t(locale,'See where to find it','取扱店を見る')
      :t(locale,'Shop information & visiting Japan','日本のお店・訪問の案内を見る')} <span aria-hidden="true">↓</span></a>
-    {markets.japanLinks.map(link=><p class="market-official-source"><a href={link.url} target="_blank" rel="noopener noreferrer" data-japan-official-url={link.id}>{t(locale,'Explore the official details & options','公式の仕様・選択肢を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (official product information, opens in a new tab)','（公式商品情報、新しいタブで開く）')}</span></a></p>)}
+    {!editorialOnly&&markets.japanLinks.map(link=><p class="market-official-source"><a href={link.url} target="_blank" rel="noopener noreferrer" data-japan-official-url={link.id}>{t(locale,'Explore the official details & options','公式の仕様・選択肢を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (official product information, opens in a new tab)','（公式商品情報、新しいタブで開く）')}</span></a></p>)}
    </div>
    {showInternational&&<section class="purchase-market-international" data-market-section="international" aria-label={t(locale,'International store price and link','海外通販の価格とリンク')}>
     <MarketPrice productId={p.id} locale={locale} market="international"/>
@@ -97,24 +103,24 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
   </div>
  </section>
  <SelectionDecision productId={p.id} locale={locale}/>
- <section class="purchase-story" aria-labelledby="why-this-piece"><div><p class="eyebrow">{t(locale,'WHY WE PICKED IT','このひとつを選んだ理由')}</p><h2 id="why-this-piece">{t(locale,'A detail to fall for.','惹かれる、その理由。')}</h2></div><div class="purchase-story-copy purchase-story-with-art"><ProductDetailImage image={detailImage} locale={locale} officialUrl={markets.japanLinks[0]?.url}/>{Content&&<div class="prose"><Content/></div>}</div></section>
+ <section class="purchase-story" aria-labelledby="why-this-piece"><div><p class="eyebrow">{t(locale,'WHY WE PICKED IT','このひとつを選んだ理由')}</p><h2 id="why-this-piece">{t(locale,'A detail to fall for.','惹かれる、その理由。')}</h2></div><div class:list={['purchase-story-copy',{'purchase-story-with-art':detailImage}]}>{detailImage&&<ProductDetailImage image={detailImage} locale={locale} officialUrl={primaryUrl}/>} {Content&&<div class="prose"><Content/></div>}</div></section>
  <section class="purchase-outfit" aria-labelledby="outfit-title"><div><p class="eyebrow">{t(locale,'PICTURE YOUR OUTFIT','こんな装いの日に')}</p><h2 id="outfit-title">{story.outfit.title}</h2></div><div><p>{story.outfit.body}</p></div></section>
  <ChoiceDetails productId={p.id} locale={locale}/>
  <ProductBuyingGuide product={p} locale={locale}/>
  <VisitGuide productId={p.id} locale={locale}/>
- <section class="purchase-next"><div><h2>{t(locale,'Found a detail you love?','気になったら、お店で。')}</h2>{hasDestination&&<ProductImageNote locale={locale} variant="compact"/>}</div><div>{hasDestination&&<PurchaseSelection productId={p.id} locale={locale}/>}<MarketPurchaseLink productId={p.id} locale={locale}/><p class="purchase-destination-note">{destinationNote}</p></div></section>
+ {hasDestination&&<section class="purchase-next"><div><h2>{editorialOnly?t(locale,'Explore this piece','作品を詳しく見る'):t(locale,'Found a detail you love?','気になったら、お店で。')}</h2><ProductImageNote locale={locale} variant="compact"/></div><div><PurchaseSelection productId={p.id} locale={locale}/><MarketPurchaseLink productId={p.id} locale={locale}/><p class="purchase-destination-note">{destinationNote}</p></div></section>}
  <div class="purchase-information">
   <details class="purchase-details" data-product-details><summary>{t(locale,'Materials, size & fittings','素材・サイズ・金具について')}</summary><div class="purchase-details-body"><dl class="spec-list">{specs.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><h2>{t(locale,'Materials & finish notes','素材・仕上げの補足')}</h2><ul>{p.whatToCheck.map(item=><li>{item}</li>)}</ul></div></details>
   <details class="purchase-details"><summary>{t(locale,'Maker, craft & provenance','作り手・工芸・産地について')}</summary><div class="purchase-details-body"><h2><a href={href('makers/'+maker.id+'/')}>{maker.name}</a></h2><p>{maker.productionNote}</p><p>{p.craftClassification.label}</p>{craftNotes.map(note=><p><a href={href('crafts/'+contentSlug(note)+'/')}>{note.data.title} →</a></p>)}</div></details>
   <Sources sourceIds={allSourceIds} locale={locale} id="product-sources" className="purchase-details">
    <section class="information-checks" data-information-checks aria-label={t(locale,'Information checks','情報の確認日')}>
     <h2>{t(locale,'Information checks','情報の確認日')}</h2>
-    <dl><div><dt>{t(locale,'Product information','商品情報')}</dt><dd><time datetime={p.lastVerifiedAt}>{p.lastVerifiedAt}</time></dd></div>{(['japan','international'] as const).map(market=>{const value=markets[market];return value&&<div data-market-check={market}><dt>{market==='japan'?t(locale,'Japan reference price','国内参考価格'):t(locale,'International store price','海外通販の参考価格')}</dt><dd>{formatMarketPrice(value,locale)}{value.checkedAt&&<> · <time datetime={value.checkedAt}>{value.checkedAt}</time></>}</dd></div>})}</dl>
+    <dl><div><dt>{t(locale,'Product information','商品情報')}</dt><dd><time datetime={p.lastVerifiedAt}>{p.lastVerifiedAt}</time></dd></div>{(['japan','international'] as const).map(market=>{const value=historicalPrices[market];const label=market==='japan'?(editorialOnly?t(locale,'Previous Japan reference price','過去の国内参考価格'):t(locale,'Japan reference price','国内参考価格')):(editorialOnly?t(locale,'Previous international reference price','過去の海外通販参考価格'):t(locale,'International store price','海外通販の参考価格'));return value&&<div data-market-check={market}><dt>{label}</dt><dd>{formatMarketPrice(value,locale)}{value.checkedAt&&<> · <time datetime={value.checkedAt}>{value.checkedAt}</time></>}</dd></div>})}</dl>
    </section>
   </Sources>
  </div>
  <section class="related purchase-related"><h2>{t(locale,'More pieces to love.','こちらのジュエリーも。')}</h2><div class="product-grid">{related.map((product,i)=><ProductCard product={product} index={i} locale={locale}/>)}</div></section>
- {hasDestination&&<aside class="product-sticky-cta" data-product-sticky-cta hidden aria-label={t(locale,'Japan reference price and official listing','日本向け参考価格と公式ページ')}><div>{purchaseEvidence.listingSelection?<PurchaseSelection productId={p.id} locale={locale} sticky/>:<span class="sticky-product-name">{p.title}</span>}<MarketPrice productId={p.id} locale={locale} variant="sticky"/><ProductImageNote locale={locale} variant="sticky"/></div><MarketPurchaseLink productId={p.id} locale={locale}/></aside>}
+ {hasDestination&&!editorialOnly&&<aside class="product-sticky-cta" data-product-sticky-cta hidden aria-label={t(locale,'Japan reference price and official listing','日本向け参考価格と公式ページ')}><div>{purchaseEvidence.listingSelection?<PurchaseSelection productId={p.id} locale={locale} sticky/>:<span class="sticky-product-name">{p.title}</span>}<MarketPrice productId={p.id} locale={locale} variant="sticky"/><ProductImageNote locale={locale} variant="sticky"/></div><MarketPurchaseLink productId={p.id} locale={locale}/></aside>}
 </div>
 <script>
  const sticky=document.querySelector<HTMLElement>('[data-product-sticky-cta]');

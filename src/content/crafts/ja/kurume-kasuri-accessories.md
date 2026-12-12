@@ -2,7 +2,7 @@
 title: "久留米絣のアクセサリー"
 description: "久留米絣を用いたアクセサリー。素材名から組み立て地や個別商品の認証を推定しません。"
 locale: ja
-publishStatus: "draft"
+publishStatus: "published"
 updatedAt: "2026-11-17"
 sourceIds: ["egaho-gathered-kasuri-v12","egaho-maker-v12"]
 craftId: kurume-kasuri-accessories

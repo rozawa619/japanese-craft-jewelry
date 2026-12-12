@@ -8,6 +8,8 @@
 
 ### 最近のサイト変更
 
+掲載中の商品は売り切れや販売終了でも、元の品番・色で紹介します。購入リンクの再照合、過去に非公開になった商品の復旧、掲載継続を検討するための一覧は[仕様068](specs/068-stable-catalog-availability/spec.md)を参照してください。 [購入不可・要確認一覧](docs/research/purchase-unavailable-2026-12-12.md) · [全購入リンクの点検台帳](docs/research/purchase-link-audit-2026-12-12.tsv)
+
 実物写真の判定を保留していた197商品を、同じ品番・色の公式資料で再確認しました。判定、出典、差し替えた画像、保留の理由は県ID・商品IDで探せます。 [仕様067](specs/067-official-photo-followup/spec.md) · [再照合台帳](docs/research/official-photo-followup-2026-12-12.tsv) · [検証](specs/067-official-photo-followup/validation.md)
 
 全国532商品の最初の照合と差し替えは[仕様066](specs/066-official-photo-comparison/validation.md)、当時の商品別判定は[初回の照合台帳](docs/research/official-photo-audit-2026-12-12.tsv)、商品リンクと店舗案内の修正は[仕様065](specs/065-image-source-accuracy/validation.md)にあります。
@@ -95,7 +97,7 @@ pnpm dev
 
 ## 画像原本・過去の納品物
 
-[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。今回の着用と商品単体の元PNGは[画像照合067の採用原本](docs/handoff-assets.md#画像照合067の採用原本)を参照してください。現行のAI画像1,062枚（着用530・商品単体532）は`public/images/`にあります。
+[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。v0.44.4で制作したPNGは[画像照合067の採用原本](docs/handoff-assets.md#画像照合067の採用原本)を参照してください。現行のAI画像1,069枚（着用534・商品単体535）は`public/images/`にあります。復旧した5商品は過去に掲載した画像を使っています。
 
 023の`apply-japanese-model-styling.mjs`は完了済み22枚の移行専用、`check-japanese-model-preservation.mjs`は旧画像を残した当時のcheckout専用です。fresh cloneの起動や通常編集の必須手順にはしません。新しい画像変更は新しい仕様/manifestで記録し、023の固定集合・過去の証拠を書き換えて通しません。
 

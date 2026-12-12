@@ -2,6 +2,10 @@
 
 2026-12-12 JST。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
 
+## 2026-12-12 既存商品の掲載継続と購入案内の更新
+
+売り切れや販売終了は、掲載中の作品を変更する理由にしません。購入リンクは品番・色・金具やサイズを照合し、同じ作品の購入可否に合わせて案内します。過去に公開していた4商品の紹介と、元のChronicle-005の紹介を復旧しました。 [仕様068の検証](../specs/068-stable-catalog-availability/validation.md) · [購入リンクの全点検](research/purchase-link-audit-2026-12-12.tsv) · [購入不可・要確認一覧](research/purchase-unavailable-2026-12-12.md)
+
 ## 2026-12-12 保留商品の公式写真の再照合
 
 前回の公式写真監査で保留した197商品を再照合しました。優先10件では同じ品番・仕様の実物写真を8件で確認し、4件で画像を修正、4件で主要な特徴が現行画像と一致しました。同一写真を特定できなかった優先2件の理由や、その他の商品ごとの判定も台帳で確認できます。 [再照合と検証](../specs/067-official-photo-followup/validation.md) · [商品別台帳](research/official-photo-followup-2026-12-12.tsv) · [画像原本](handoff-assets.md#画像照合067の採用原本)

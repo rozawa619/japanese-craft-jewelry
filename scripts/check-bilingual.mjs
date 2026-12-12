@@ -24,7 +24,10 @@ const visits=JSON.parse(await readFile(resolve(root,'src/data/visits.json'),'utf
 const stories=JSON.parse(await readFile(resolve(root,'src/data/product-stories.json'),'utf8'));
 const choiceNotes=JSON.parse(await readFile(resolve(root,'src/data/selection-notes.json'),'utf8'));
 const japanese=JSON.parse(await readFile(resolve(root,'src/data/translations/ja.json'),'utf8'));
-const sourcePaths=['src/data/catalog.json','src/data/translations/ja.json','src/data/product-stories.json','src/data/selection-notes.json','src/data/editorial-images.json','src/data/visits.json','src/config/selection.ts'];
+const evidencePath='src/data/purchase-evidence.json';
+const evidence=JSON.parse(await readFile(resolve(root,evidencePath),'utf8'));
+const evidenceByProduct=new Map(evidence.products.map(record=>[record.productId,record]));
+const sourcePaths=['src/data/catalog.json','src/data/translations/ja.json','src/data/product-stories.json','src/data/selection-notes.json','src/data/editorial-images.json','src/data/visits.json',evidencePath,'src/config/selection.ts'];
 const hashInputs=async()=>Object.fromEntries(await Promise.all(sourcePaths.map(async path=>[path,createHash('sha256').update(await readFile(resolve(root,path))).digest('hex')])));
 const sourceInputs=await hashInputs();
 const published=catalog.products.filter(product=>product.publishStatus==='published');
@@ -91,12 +94,24 @@ async function assertProductFlow(page,locale,product){
  const intro=page.locator('[data-product-intro]').first();
  const price=page.locator('[data-product-price]').first();
  const details=page.locator('details[data-product-details]').first();
- const primary=page.locator('[data-product-primary-cta] a[data-sponsored], a[data-product-primary-cta][data-sponsored]').first();
+ const primary=page.locator('[data-product-primary-cta] a').first();
+ const purchase=evidenceByProduct.get(product.id);
+ assert.ok(purchase,'Every published product needs a dated order status.');
+ const editorialOnly=['catalog-reference','unconfirmed'].includes(purchase.kind);
+ const renderedStatus=page.locator('[data-purchase-evidence]');
+ assert.equal(await renderedStatus.getAttribute('data-purchase-evidence'),purchase.kind);
+ assert.equal(await renderedStatus.getAttribute('data-purchase-checked-at'),purchase.checkedAt);
  assert.equal(await intro.count(),1,'Product introduction needs a distinct customer-facing section.');
  assert.equal(await price.count(),1,'Product price must remain outside the technical disclosure.');
  assert.equal(await details.count(),1,'Technical details need a real keyboard-operable disclosure.');
  assert.equal(await details.evaluate(node=>node.open),false,'Technical details should not dominate the initial product introduction.');
- assert.equal(await primary.isVisible(),true,'The main retailer route must be rendered before technical details.');
+ assert.equal(await primary.count(),purchase.kind==='unconfirmed'?0:1,'The primary CTA must reflect the confirmed product status.');
+ if(purchase.kind!=='unconfirmed')assert.equal(await primary.isVisible(),true);
+ if(editorialOnly){
+  assert.equal(await price.getAttribute('data-price-amount'),null,'Editorial products cannot display earlier prices as current.');
+  assert.equal(await page.locator('[data-product-sticky-cta]').count(),0);
+  assert.equal(await page.locator('[data-product-primary-cta] a[data-sponsored], [data-market-section="international"]').count(),0);
+ }
  assert.equal(await price.isVisible(),true);
  const story=stories[product.id]?.[locale];
  assert.ok(story?.decision?.bestFor&&story?.decision?.consider,'A real published product needs its own localized decision.');
@@ -116,7 +131,7 @@ async function assertProductFlow(page,locale,product){
   assert.equal((await card.locator('[data-choice-hook]').innerText()).trim(),stories[id][locale].headline.trim());
   assert.equal((await card.locator('[data-choice-reason]').innerText()).trim(),choiceNotes[id][locale].chooseFor.trim());
  }
- for(const element of [price,primary]){
+ for(const element of purchase.kind==='unconfirmed'?[price]:[price,primary]){
   assert.equal(await element.evaluate(node=>!!(node.compareDocumentPosition(document.querySelector('details[data-product-details]'))&Node.DOCUMENT_POSITION_FOLLOWING)),true,'Price and main retailer CTA must precede technical details.');
   assert.equal(await element.evaluate(node=>!node.closest('details')),true,'Price and primary action must not be collapsed.');
  }
@@ -125,7 +140,7 @@ async function assertProductFlow(page,locale,product){
  const disclosure=page.locator('[data-disclosure]').first();
  assert.equal(await disclosure.isVisible(),true,'Link relationship disclosure must stay visible.');
  await page.evaluate(()=>window.scrollTo(0,0));
- const position=await primary.boundingBox();
+ const position=purchase.kind==='unconfirmed'?null:await primary.boundingBox();
  const summary=details.locator('summary').first();
  await summary.focus();await page.keyboard.press('Enter');
  await page.waitForFunction(()=>document.querySelector('details[data-product-details]')?.open===true);
@@ -134,7 +149,7 @@ async function assertProductFlow(page,locale,product){
  await page.waitForFunction(()=>document.querySelector('details[data-product-details]')?.open===false);
  await page.evaluate(()=>window.scrollTo(0,0));
  const stickyAction=await assertStickyPurchaseAction(page,primary);
- return {productId:product.id,localizedDecision:true,comparisonIds,technicalDetailsInitiallyClosed:true,keyboardDisclosure:true,priceAndPrimaryBeforeDetails:true,primaryTop:position?.y,viewport:page.viewportSize()?.height,stickyAction,locale};
+ return {productId:product.id,purchaseStatus:purchase.kind,localizedDecision:true,comparisonIds,technicalDetailsInitiallyClosed:true,keyboardDisclosure:true,priceAndPrimaryBeforeDetails:true,primaryTop:position?.y,viewport:page.viewportSize()?.height,stickyAction,locale};
 }
 async function setFilters(page,filters){
  for(const name of ['type','prefecture','material','craft'])await page.locator('select[name="'+name+'"]').selectOption(filters[name]||'');
@@ -194,19 +209,30 @@ try{
      }
      const activeProduct=kind.startsWith('feature')?featuredByKind[kind]:kind==='product'?longest:unillustrated[kind]||null;
      if(activeProduct){
+      const purchase=evidenceByProduct.get(activeProduct.id);assert.ok(purchase);
+      const editorialOnly=['catalog-reference','unconfirmed'].includes(purchase.kind);
       if(!editorialImages[activeProduct.id]){
        const visual=page.locator('.purchase-visual');
        assert.equal(await visual.locator('[data-official-preview]').count(),1,'An unillustrated product needs the factual official-photo preview, not an invented photograph.');
        assert.equal(await visual.locator('img').count(),0);
-       assert.equal(await visual.locator('a[data-official-visual-url]').count(),1);
+       assert.equal(await visual.locator('a[data-official-visual-url]').count(),purchase.kind==='unconfirmed'?0:1);
       }
       // Independent source-data oracle: language never changes the main Japan market.
       const sourceLinks=catalog.links.filter(link=>link.productId===activeProduct.id);
-      const official=sourceLinks.find(link=>link.locale==='ja')||sourceLinks.find(link=>!link.locale&&(!activeProduct.priceCurrency||activeProduct.priceCurrency==='JPY'));
-      assert.ok(official,'The main Japan reference needs a verified Japan or shared maker destination.');
-      assert.equal(await page.locator('[data-product-primary-cta] a[data-sponsored]').first().getAttribute('href'),official.officialProductUrl,'Both languages must pair the primary Japan reference price with the Japan destination.');
+      if(purchase.kind==='catalog-reference'){
+       const official=sourceLinks.find(link=>link.id===purchase.linkId);assert.ok(official?.officialProductUrl);
+       const displayed=page.locator('[data-product-primary-cta] a[data-catalog-reference]'),exactUrl=new URL(official.officialProductUrl).href;
+       assert.equal(await displayed.getAttribute('data-catalog-reference'),official.id);
+       assert.equal(await displayed.getAttribute('href'),exactUrl,'Both languages must use the exact ordinary catalog URL.');
+       assert.deepEqual((await displayed.getAttribute('rel')||'').split(/\s+/).sort(),['noopener','noreferrer']);
+       assert.equal(await page.locator('a[data-official-visual-url]').getAttribute('href'),exactUrl);
+      }else if(purchase.kind!=='unconfirmed'){
+       const official=sourceLinks.find(link=>link.locale==='ja')||sourceLinks.find(link=>!link.locale&&(!activeProduct.priceCurrency||activeProduct.priceCurrency==='JPY'));
+       assert.ok(official,'The main Japan reference needs a verified Japan or shared maker destination.');
+       assert.equal(await page.locator('[data-product-primary-cta] a[data-sponsored]').first().getAttribute('href'),official.officialProductUrl,'Both languages must pair the primary Japan reference price with the Japan destination.');
+      }
       const domestic=activeProduct.localizedPrices?.ja;
-      const japanPrice=domestic?.currency==='JPY'?{amount:domestic.amount,currency:domestic.currency,checkedAt:domestic.checkedAt}:activeProduct.priceCurrency==='JPY'&&activeProduct.priceAmount!==null?{amount:activeProduct.priceAmount,currency:'JPY',checkedAt:activeProduct.priceCheckedAt}:null;
+      const japanPrice=editorialOnly?null:domestic?.currency==='JPY'?{amount:domestic.amount,currency:domestic.currency,checkedAt:domestic.checkedAt}:activeProduct.priceCurrency==='JPY'&&activeProduct.priceAmount!==null?{amount:activeProduct.priceAmount,currency:'JPY',checkedAt:activeProduct.priceCheckedAt}:null;
       const primaryPrice=page.locator('[data-product-price]'),visiblePrice=(await primaryPrice.innerText()).replace(/\s+/g,' ').trim();
       assert.equal(await primaryPrice.getAttribute('data-price-market'),'japan');
       if(japanPrice){
@@ -260,13 +286,14 @@ try{
     await switchTo(page,locale,routes.product);
     assert.equal(await page.locator('h1').innerText(),initial);
    });
-   await check(viewport.name+' '+locale+' selected product has translated detail and retailer CTA',async()=>{
+   await check(viewport.name+' '+locale+' selected product has translated detail and the documented order status',async()=>{
     const path=routes.featurePierced;
     await page.goto(route(locale,path));
     if(locale==='en')await switchTo(page,'ja',path);
     const japanese=await page.locator('main').innerText();
     assert.ok((japanese.match(/[ぁ-んァ-ヶ一-龠]/g)||[]).length>=100,'Japanese product detail was not translated.');
-    assert.ok(await page.locator('main a[data-sponsored]').count()>0,'Product detail needs a real retailer destination.');
+    const kind=evidenceByProduct.get(featuredByKind.featurePierced.id)?.kind;
+    assert.equal(await page.locator('[data-product-primary-cta] a').count()>0,kind!=='unconfirmed');
     await switchTo(page,'en',path);
     assert.match(await page.locator('main').innerText(),/[A-Za-z]{6}/);
     const structured=await page.locator('script[type="application/ld+json"]').allTextContents();

@@ -1,7 +1,7 @@
 ---
 productId: "egaho-gathered-kurume-kasuri-ear-jewelry"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Gathering the cloth makes its folds part of the ornament. The kasuri pattern is seen across a three-dimensional fabric form rather than a flat panel, with a patterned bead below it. Choose this direction when the way cloth takes shape is more appealing than a precisely repeated flat outline.

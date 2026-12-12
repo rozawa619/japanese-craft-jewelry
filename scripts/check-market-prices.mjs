@@ -16,12 +16,16 @@ const base='/'+baseParts.join('/')+(baseParts.length?'/':'');
 const reportPath=process.env.CHECK_REPORT_PATH||'docs/visual-mobile-stage-prices-results.json';
 const screenshotPrefix=(process.env.CHECK_SCREENSHOT_PREFIX||'visual-mobile-stage-prices').replace(/[^a-zA-Z0-9_-]/g,'-');
 const catalog=JSON.parse(await readFile(resolve(root,'src/data/catalog.json'),'utf8'));
-const sourcePaths=['src/data/catalog.json','src/data/translations/ja.json','src/data/product-stories.json','src/data/selection-notes.json','src/config/selection.ts'];
+const evidencePath='src/data/purchase-evidence.json';
+const evidence=JSON.parse(await readFile(resolve(root,evidencePath),'utf8'));
+const evidenceByProduct=new Map(evidence.products.map(record=>[record.productId,record]));
+const editorialOnly=product=>['catalog-reference','unconfirmed'].includes(evidenceByProduct.get(product.id)?.kind);
+const sourcePaths=['src/data/catalog.json','src/data/translations/ja.json','src/data/product-stories.json','src/data/selection-notes.json',evidencePath,'src/config/selection.ts'];
 const hashInputs=async()=>Object.fromEntries(await Promise.all(sourcePaths.map(async path=>[path,createHash('sha256').update(await readFile(resolve(root,path))).digest('hex')])));
 const sourceInputs=await hashInputs();
 const published=catalog.products.filter(product=>product.publishStatus==='published');
 const activeRegions=catalog.prefectures.filter(region=>published.some(product=>product.prefectureIds.includes(region.id)));
-const dual=published.filter(product=>product.localizedPrices?.ja&&product.priceCurrency!=='JPY');
+const dual=published.filter(product=>japanPrice(product)&&overseasPrice(product));
 assert.ok(published.length,'A published product set is required.');
 const unknown=published.find(product=>!japanPrice(product));
 const singleJapan=published.find(product=>product.id==='hamamatsuya-catch-pierced'&&japanPrice(product))||published.find(product=>product.priceCurrency==='JPY'&&japanPrice(product));
@@ -32,11 +36,12 @@ const route=(locale,path='')=>origin+base+locale+'/'+path;
 
 // Oracle uses the researched raw data, not the UI price helper or localized catalog.
 function japanPrice(product){
+ if(editorialOnly(product))return null;
  const local=product.localizedPrices?.ja;
  if(local)return {amount:local.amount,currency:local.currency,checkedAt:local.checkedAt};
  return product.priceAmount!==null&&product.priceCurrency==='JPY'?{amount:product.priceAmount,currency:'JPY',checkedAt:product.priceCheckedAt}:null;
 }
-function overseasPrice(product){return product.priceAmount!==null&&product.priceCurrency&&product.priceCurrency!=='JPY'?{amount:product.priceAmount,currency:product.priceCurrency,checkedAt:product.priceCheckedAt}:null}
+function overseasPrice(product){return !editorialOnly(product)&&product.priceAmount!==null&&product.priceCurrency&&product.priceCurrency!=='JPY'?{amount:product.priceAmount,currency:product.priceCurrency,checkedAt:product.priceCheckedAt}:null}
 function format(expected,locale){return normalize(new Intl.NumberFormat(locale==='ja'?'ja-JP':'en',{style:'currency',currency:expected.currency,currencyDisplay:'code',minimumFractionDigits:Number.isInteger(expected.amount)?0:2,maximumFractionDigits:expected.currency==='JPY'?0:2}).format(expected.amount))}
 function officialURLs(product,market){
  const wanted=market==='japan'?'ja':'en';
@@ -47,7 +52,11 @@ const check=async(name,action)=>{try{const detail=await action();report.checks.p
 async function assertMoney(locator,expected,locale){
  assert.equal(await locator.count(),1,'Each market needs one quoted amount in this price context.');
  const text=normalize(await locator.innerText());
- if(!expected){assert.doesNotMatch(text,/[0-9]|JPY|USD/,'Unknown price must not look like a calculated amount.');return {text,unknown:true}}
+ if(!expected){
+  assert.doesNotMatch(text,/[0-9]|JPY|USD/,'Unknown price must not look like a calculated amount.');
+  assert.equal(await locator.getAttribute('data-price-amount'),null,'An unconfirmed current price cannot be used as a filterable amount.');
+  return {text,unknown:true};
+ }
  assert.equal(text,format(expected,locale));
  assert.equal(await locator.getAttribute('data-price-currency'),expected.currency);
  assert.equal(Number(await locator.getAttribute('data-price-amount')),expected.amount);
@@ -57,7 +66,26 @@ async function assertMoney(locator,expected,locale){
 const quoted=(scope,market)=>scope.locator('[data-price-market="'+market+'"]');
 function purchaseLinks(scope,market){return scope.locator('a[data-purchase-market="'+market+'"], [data-purchase-market="'+market+'"] a[href]')}
 async function assertMarketLinks(scope,product,market){
- const links=purchaseLinks(scope,market);assert.ok(await links.count()>0,'Missing '+market+' purchase link for '+product.id);
+ const links=purchaseLinks(scope,market);
+ if(editorialOnly(product)){
+  assert.equal(await links.count(),0,'Editorial-only item must not have a purchase CTA: '+product.id);
+  const record=evidenceByProduct.get(product.id);
+  const reference=scope.locator('a[data-catalog-reference]');
+  if(record.kind==='unconfirmed'){
+   assert.equal(await reference.count(),0,'An unconfirmed item cannot have a direct catalog CTA.');
+   return [];
+  }
+  assert.equal(await reference.count(),1,'The exact catalog reference must remain visible.');
+  const link=catalog.links.find(link=>link.id===record.linkId&&link.productId===product.id);
+  assert.ok(link?.officialProductUrl);
+  const href=new URL(link.officialProductUrl).href;
+  assert.equal(await reference.getAttribute('data-catalog-reference'),link.id);
+  assert.equal(await reference.getAttribute('href'),href);
+  assert.equal(await reference.getAttribute('data-sponsored'),null);
+  assert.deepEqual((await reference.getAttribute('rel')||'').split(/s+/).sort(),['noopener','noreferrer']);
+  return [href];
+ }
+ assert.ok(await links.count()>0,'Missing '+market+' purchase link for '+product.id);
  const allowed=officialURLs(product,market);assert.ok(allowed.length>0,'Expected source URL absent');
  const results=[];
  for(const link of await links.all()){
@@ -93,7 +121,7 @@ async function assertDetail(page,product,locale,width){
  const primary=page.locator('[data-product-price]');
  const japan=await assertMoney(primary,japanPrice(product),locale);
  assert.equal(await primary.getAttribute('data-price-market'),'japan');
- assert.match(await buy.innerText(),locale==='ja'?/国内|日本/:/Japan/);
+ if(!editorialOnly(product))assert.match(await buy.innerText(),locale==='ja'?/国内|日本/:/Japan/);
  const domestic=await assertMarketLinks(buy,product,'japan');
  const overseas=overseasPrice(product);
  let international=null;
@@ -110,6 +138,7 @@ async function assertDetail(page,product,locale,width){
  assert.ok(await page.locator(destination).count()>0,'The physical-store entrance needs an existing anchor.');
  const note=await buy.innerText();assert.doesNotMatch(note,/確定した店頭価格|guaranteed in-store price|tax-free price/i);
  const sticky=page.locator('[data-product-sticky-cta]');
+ if(editorialOnly(product))assert.equal(await sticky.count(),0,'Editorial-only products do not have a sticky order action.');
  if(width<720&&await sticky.count()){
   await page.locator('details[data-product-details]').scrollIntoViewIfNeeded();await sticky.waitFor({state:'visible'});
   await assertMoney(quoted(sticky,'japan'),japanPrice(product),locale);

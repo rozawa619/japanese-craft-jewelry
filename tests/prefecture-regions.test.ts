@@ -110,7 +110,12 @@ test('each new verified SKU appears by itself in its formerly empty area in both
 
 test('all prefecture selections reconcile unique mapped pieces and fallback with identical Japanese and English membership',()=>{
  const allSelected=new Set<string>();
+ const regionalMerchants=new Set<string>();
  for(const {id:prefectureId} of catalog.prefectures){
+  const content=new URL('../src/content/places/'+prefectureId+'.md',import.meta.url);
+  const related=readMarkdownRecord(fileURLToPath(content)).metadata.relatedMerchantIds;
+  assert.ok(Array.isArray(related),prefectureId);
+  for(const id of related)if(typeof id==='string')regionalMerchants.add(id);
   const snapshots=[];
   for(const locale of ['ja','en'] as const){
    const selection=placeSelection(prefectureId,locale),data=prefectureMapFor(prefectureId,selection);
@@ -135,7 +140,13 @@ test('all prefecture selections reconcile unique mapped pieces and fallback with
   }
   assert.deepEqual(snapshots[0],snapshots[1],prefectureId+' locale membership');
  }
- assert.deepEqual([...allSelected].sort(),productsFor('en').map(product=>product.id).sort(),'Every published piece remains available through a prefecture selection');
+ const published=productsFor('en');
+ const regional=published.filter(product=>product.prefectureIds.length||product.merchantIds.some(id=>regionalMerchants.has(id)));
+ assert.deepEqual([...allSelected].sort(),regional.map(product=>product.id).sort(),'Published regional pieces remain available through a prefecture selection');
+ const egaho=published.find(product=>product.id==='egaho-gathered-kurume-kasuri-ear-jewelry');
+ assert.ok(egaho,'The textile piece remains reachable from the national catalog');
+ assert.deepEqual(egaho.prefectureIds,[],'Fabric origin alone does not establish an accessory workshop or a local visit');
+ assert.ok(!allSelected.has(egaho.id));
 });
 
 test('area selections distinguish confirmed makers and a gallery from the original craft or material connection',()=>{

@@ -25,7 +25,7 @@ const regions=notes.flatMap(note=>{
  const preferred=regionalRepresentatives[region.id];
  const configured=preferred?products.find(product=>product.id===preferred):undefined;
  if(configured&&!configured.prefectureIds.includes(region.id))throw new Error(`Regional representative belongs to a different prefecture: ${region.id}`);
- const representative=configured||local.find(product=>product.availability!=='out_of_stock'&&productImageFor(product.id))||local.find(product=>product.availability!=='out_of_stock')||local[0];
+ const representative=configured||local.find(product=>productImageFor(product.id))||local[0];
  return [{region,note,local,representative,rank:ranking.get(region.id),image:productImageFor(representative.id)}];
 }).sort((a,b)=>(a.rank?.rank??100)-(b.rank?.rank??100));
 const ranked=regions.filter(region=>region.rank),allAdditional=regions.filter(region=>!region.rank);

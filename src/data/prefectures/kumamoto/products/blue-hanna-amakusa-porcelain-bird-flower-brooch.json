@@ -33,7 +33,7 @@
     "priceCurrency": "JPY",
     "priceUnit": "one-item",
     "priceCheckedAt": "2026-12-08",
-    "availability": "in_stock",
+    "availability": "out_of_stock",
     "merchantIds": [
       "moodmark-by-isetan"
     ],
@@ -43,7 +43,8 @@
       "blue-hanna-amakusa-porcelain-bird-flower-brooch-craft",
       "blue-hanna-amakusa-porcelain-bird-flower-brooch-store",
       "blue-hanna-amakusa-porcelain-bird-flower-brooch-guide",
-      "blue-hanna-amakusa-porcelain-bird-flower-brooch-order-recheck-v55"
+      "blue-hanna-amakusa-porcelain-bird-flower-brooch-order-recheck-v55",
+      "blue-hanna-amakusa-porcelain-bird-flower-brooch-availability-v68"
     ],
     "lastVerifiedAt": "2026-12-08",
     "imageAssetIds": [],
@@ -100,16 +101,15 @@
   },
   "purchaseEvidence": {
     "productId": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
-    "checkedAt": "2026-12-08",
-    "kind": "online-order",
+    "checkedAt": "2026-12-12",
+    "kind": "catalog-reference",
     "linkId": "blue-hanna-amakusa-porcelain-bird-flower-brooch-official",
     "storeIds": [],
     "sourceIds": [
-      "blue-hanna-amakusa-porcelain-bird-flower-brooch-order-recheck-v55",
-      "blue-hanna-amakusa-porcelain-bird-flower-brooch-offer"
+      "blue-hanna-amakusa-porcelain-bird-flower-brooch-availability-v68"
     ],
     "listingSelection": {
-      "sourceId": "blue-hanna-amakusa-porcelain-bird-flower-brooch-order-recheck-v55",
+      "sourceId": "blue-hanna-amakusa-porcelain-bird-flower-brooch-availability-v68",
       "label": {
         "en": "Isetan MM-0420882008213, one white porcelain bird brooch",
         "ja": "伊勢丹 MM-0420882008213、白磁ブローチ1点"

@@ -4,7 +4,7 @@ import RegionHero from '../../components/RegionHero.astro';
 import TypeChoiceImage from '../../components/TypeChoiceImage.astro';
 import RegionSelection from '../../components/RegionSelection.astro';
 import {productsFor} from '../../lib/catalog';
-import {productDetailImageFor} from '../../lib/product-detail-images';
+import {productThumbnailFor} from '../../lib/product-detail-images';
 import {typeChoicesFor} from '../../lib/type-choices';
 import {locales,t,type Locale} from '../../lib/i18n';
 import {pagePath} from '../../config/site';
@@ -15,7 +15,7 @@ const href=(route='')=>pagePath(route,locale);
 const typeChoices=typeChoicesFor(products);
 const kinds=[['pierced-earrings',t(locale,'Pierced earrings','ピアス')],['clip-on-earrings',t(locale,'Non-pierced earrings','イヤリング')],['necklace',t(locale,'Necklaces','ネックレス')],['ring',t(locale,'Rings','リング')],['bracelet',t(locale,'Bracelets','ブレスレット')]].flatMap(([type,label])=>{
  const group=typeChoices.find(group=>group.type===type);
- return group?[{...group,label,image:productDetailImageFor(group.representative.id)}]:[];
+ return group?[{...group,label,image:productThumbnailFor(group.representative.id)}]:[];
 });
 const materials=[['glass','◈',t(locale,'Glass','ガラス'),t(locale,'Color and light','透明感と、光の表情')],['porcelain','◐',t(locale,'Porcelain','陶磁器'),t(locale,'Sculptural shape and glaze','かたちと、つやを楽しむ')],['cotton','✿',t(locale,'Textile','布'),t(locale,'Color in delicate thread','糸で描く、花の彩り')],['silver','◌',t(locale,'Silver','銀'),t(locale,'Quiet metallic details','繊細な輝きを、ひとつ')],['enamel-glaze','◒',t(locale,'Cloisonné enamel','七宝'),t(locale,'Deep translucent colors','色の奥行きと、つや')],['wood','◇',t(locale,'Wood','木'),t(locale,'Warm geometric patterns','木の色と、幾何学の模様')]].filter(([id])=>products.some(product=>product.materialIds.includes(id)));
 ---

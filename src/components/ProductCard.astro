@@ -6,6 +6,7 @@ import type {Product} from '../lib/schema';
 import OfficialPreview from './OfficialPreview.astro';
 import MarketPrice from './MarketPrice.astro';
 import {marketPricesFor} from '../lib/market-prices';
+import {isEditorialOnly,purchaseEvidenceFor} from '../lib/purchase-evidence';
 import {budgetForJapanPrice} from '../lib/shopping-filters';
 import MarketPurchaseLink from './MarketPurchaseLink.astro';
 import PurchaseSelection from './PurchaseSelection.astro';
@@ -18,10 +19,13 @@ const {product:p,index=0,locale='en',showNumber=true,uniformImageFrame=false}=As
 const detail=pagePath(`objects/${p.slug}/`,locale);
 const displayNumber=String(index+1).padStart(2,'0');
 const {japan:japanPrice,japanLinks}=marketPricesFor(p.id);
+const {kind}=purchaseEvidenceFor(p.id);
 const image=productImageFor(p.id)??(uniformImageFrame?productDetailImageFor(p.id):undefined);
 const maker=makerFor(p,locale);
 const merchant=catalogFor(locale).merchants.find(item=>p.merchantIds.includes(item.id));
-const attribution=maker.id.includes('unidentified')&&merchant?t(locale,'Available at '+merchant.name,'取り扱い：'+merchant.name):maker.name;
+const attribution=maker.id.includes('unidentified')&&merchant
+ ?isEditorialOnly(kind)?t(locale,'Source: '+merchant.name,'掲載元：'+merchant.name):t(locale,'Available at '+merchant.name,'取り扱い：'+merchant.name)
+ :maker.name;
 ---
 <article class="product-card" data-product-card data-product-id={p.id} data-type={p.productType.join(' ')} data-prefecture={p.prefectureIds.join(' ')} data-material={p.materialIds.join(' ')} data-craft={p.craftIds.join(' ')} data-budget={budgetForJapanPrice(japanPrice?.amount)} data-japan-price={japanPrice?.amount} data-editorial-order={index}>
  <a class="card-art-link" href={detail}><span class="sr-only">{t(locale,`View ${p.title}`,`${p.title}の詳細を見る`)}</span>{image?<EditorialImage image={image} locale={locale} compact uniformFrame={uniformImageFrame}/>:<OfficialPreview product={p} locale={locale} compact/>}{showNumber&&<span class="card-number">{displayNumber}</span>}</a>
@@ -30,8 +34,8 @@ const attribution=maker.id.includes('unidentified')&&merchant?t(locale,'Availabl
  <p class="maker-name">{attribution}</p>
  <p class="card-summary" data-selection-point>{p.editorialSummary}</p>
  <div class="card-price"><MarketPrice productId={p.id} locale={locale}/>{p.availability==='out_of_stock'&&<small>{t(locale,'Sold out when checked','確認時点で欠品')}</small>}</div>
- {image&&<ProductImageNote locale={locale} variant="compact"/>}
- {japanLinks.length>0&&<PurchaseSelection productId={p.id} locale={locale}/>}
+ {image&&kind!=='unconfirmed'&&<ProductImageNote locale={locale} variant="compact"/>}
+ {(japanLinks.length>0||kind==='catalog-reference')&&<PurchaseSelection productId={p.id} locale={locale}/>}
  <div class="card-actions"><a class="text-link" href={detail}>{t(locale,'Why this piece','選んだ理由を見る')} <span aria-hidden="true">→</span></a><MarketPurchaseLink productId={p.id} compact locale={locale}/></div>
 </article>
 <style>

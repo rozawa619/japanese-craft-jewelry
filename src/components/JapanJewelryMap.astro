@@ -3,7 +3,7 @@ import geometry from '../data/japan-map-geometry.json';
 import {japanMapAreas} from '../config/japan-map';
 import {catalogFor,labels,productsFor} from '../lib/catalog';
 import {contentFor,contentSlug} from '../lib/content';
-import {productDetailImageFor} from '../lib/product-detail-images';
+import {productThumbnailFor} from '../lib/product-detail-images';
 import {regionalRepresentatives} from '../config/region-selection';
 import {marketPricesFor,formatMarketPrice} from '../lib/market-prices';
 import {serializeJsonLd} from '../lib/structured-data';
@@ -20,7 +20,7 @@ const regions=geometry.prefectures.flatMap(prefecture=>{
  if(!items.length||!region||!note)return [];
  const configured=regionalRepresentatives[region.id];
  const representative=items.find(item=>item.id===configured)||items[0];
- const image=productDetailImageFor(representative.id);
+ const image=productThumbnailFor(representative.id);
  const japan=marketPricesFor(representative.id).japan;
  return [{id:region.id,name:region.name,url:pagePath(`places/${contentSlug(note)}/`,locale),count:items.length,countLabel:t(locale,`${items.length} ${items.length===1?'piece':'pieces'}`,`${items.length}点のジュエリー`),crafts:labels('crafts',[...new Set(items.flatMap(item=>item.craftIds))],locale),productId:representative.id,title:representative.title,productUrl:pagePath(`objects/${representative.slug}/`,locale),image:{src:path(image.path),alt:image.alt[locale],width:image.width,height:image.height},price:formatMarketPrice(japan,locale)}];
 });

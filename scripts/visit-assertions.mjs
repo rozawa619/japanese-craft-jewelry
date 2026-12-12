@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {officialProductLinks,storeMapLinks} from '../src/lib/visits.ts';
 import {storeMapEmbed} from '../src/lib/store-map-embeds.ts';
+import {purchaseEvidenceFor} from '../src/lib/purchase-evidence.ts';
 
 /** Read only: inspect names, safe destinations and unactivated Maps without opening Google or a retailer. */
 export async function assertVisitGuide(page,product,locale,catalog,visits){
@@ -8,9 +9,12 @@ export async function assertVisitGuide(page,product,locale,catalog,visits){
  const section=page.locator('[data-visit-guide]');assert.equal(await section.count(),1);
  assert.equal(await section.isVisible(),true);assert.equal(await section.getAttribute('data-visit-status'),entry.storeIds.length?'confirmed-stores':'unconfirmed-store');
  assert.equal(await page.locator('.purchase-outfit').evaluate(node=>!!(node.compareDocumentPosition(document.querySelector('[data-visit-guide]'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
- assert.equal(await section.evaluate(node=>!!(node.compareDocumentPosition(document.querySelector('.purchase-next'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
+ const evidence=purchaseEvidenceFor(product.id);
+ if(evidence.kind==='unconfirmed')assert.equal(await page.locator('.purchase-next').count(),0);
+ else assert.equal(await section.evaluate(node=>!!(node.compareDocumentPosition(document.querySelector('.purchase-next'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
  const expectedLinks=officialProductLinks(product.id,locale,catalog),official=section.locator('a[data-official-product-url]');
- assert.equal(await official.count(),expectedLinks.length);assert.ok(expectedLinks.length>0);
+ assert.equal(await official.count(),expectedLinks.length);
+ assert.equal(expectedLinks.length>0,evidence.kind!=='unconfirmed');
  for(const expected of expectedLinks){
   const link=section.locator('a[data-official-product-url="'+expected.id+'"]');
   assert.equal(await link.getAttribute('href'),expected.url);

@@ -74,9 +74,36 @@ test('catalog-only, unrelated-store and unsubstantiated-store claims fail separa
  f.visits.products[0].storeIds=['test-store'];f.evidence.products[0].sourceIds=['test-item-source'];assert.ok(errors(f).length>0);
 });
 
-test('an explicitly out-of-stock or draft product is not rescued by an old purchase record',()=>{
+test('a stale order record cannot claim current orderability for sold-out or draft jewelry',()=>{
  const f=fixture();f.catalog.products[0].availability='out_of_stock';assert.ok(errors(f).length>0);
  f.catalog.products[0].availability='in_stock';f.catalog.products[0].publishStatus='draft';assert.ok(errors(f).length>0);
+});
+
+test('a sold-out product can stay published with its exact official catalog reference',()=>{
+ const f=fixture();
+ f.catalog.products[0].availability='out_of_stock';
+ f.evidence.products[0].kind='catalog-reference';
+ const url='https://maker.example/items/test-jewelry?variant=184';
+ f.catalog.links[0].officialProductUrl=url;
+ f.sources[0].url=url;
+ f.evidence.products[0].listingSelection={sourceId:'test-item-source',label:{ja:'藍色',en:'Indigo'}};
+ assert.deepEqual(errors(f),[]);
+ f.catalog.links[0].officialProductUrl='https://maker.example/items/test-jewelry?variant=185';
+ assert.match(errors(f).join('\n'),/actual product or priced catalog source/);
+});
+
+test('a withdrawn exact item stays published with provenance when its order link disappears',()=>{
+ const f=fixture();
+ f.catalog.products[0].availability='unknown';
+ f.evidence.products[0].kind='unconfirmed';
+ f.evidence.products[0].linkId=null;
+ f.catalog.links[0].officialProductUrl=null;
+ assert.deepEqual(errors(f),[]);
+ f.catalog.links[0].officialProductUrl='https://maker.example/items/another-product';
+ assert.match(errors(f).join('\n'),/no active product destination/);
+ f.catalog.links[0].officialProductUrl=null;
+ f.evidence.products[0].sourceIds=['test-unrelated-source'];
+ assert.match(errors(f).join('\n'),/recorded product source/);
 });
 
 test('missing and duplicate product evidence cannot pad or bypass published coverage',()=>{

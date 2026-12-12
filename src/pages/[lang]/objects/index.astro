@@ -10,7 +10,7 @@ import {locales,t} from '../../../lib/i18n';
 import {pagePath} from '../../../config/site';
 import {materialCollections} from '../../../lib/material-collections';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang},props:{locale:lang}}))}
-const {locale}=Astro.props;const catalog=catalogFor(locale),products=productsFor(locale).sort((a,b)=>Number(a.availability==='out_of_stock')-Number(b.availability==='out_of_stock'));
+const {locale}=Astro.props;const catalog=catalogFor(locale),products=productsFor(locale);
 const groups=[{key:'type',name:t(locale,'Type','種類'),items:catalog.productTypes.filter(item=>products.some(p=>p.productType.includes(item.id)))},{key:'prefecture',name:t(locale,'Maker region','工房の関連産地'),items:catalog.prefectures.filter(item=>products.some(p=>p.prefectureIds.includes(item.id)))},{key:'material',name:t(locale,'Material','素材'),items:catalog.materials.filter(item=>products.some(p=>p.materialIds.includes(item.id)))},{key:'craft',name:t(locale,'Craft','技法'),items:catalog.crafts.filter(item=>products.some(p=>p.craftIds.includes(item.id)))}];
 groups.push({key:'budget',name:t(locale,'Japan reference price','国内参考価格の予算'),items:[
  {id:'up-to-5000',name:t(locale,'Up to JPY 5,000','5,000円以下')},

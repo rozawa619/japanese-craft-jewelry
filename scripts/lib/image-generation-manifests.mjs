@@ -36,7 +36,7 @@ export const trainedAlgorithmicMedia='http://cv.iptc.org/newscodes/digitalsource
 
 /** Load reviewed solo records; missing optional releases cannot supply images. */
 export function loadSoloGenerationManifests(root){
- const manifests=[],records=[],byProductId=new Map();
+ const manifests=[],records=[],byProductId=new Map(),byAssetId=new Map();
  for(const entry of soloManifests){
   const file=resolve(root,entry.path);
   if(!existsSync(file)){
@@ -59,9 +59,11 @@ export function loadSoloGenerationManifests(root){
      throw Error('Invalid generation replacement for '+record.productId);
     }
    }
+   if(byAssetId.has(record.assetId))throw Error('Ambiguous solo generation asset: '+record.assetId);
    productsInManifest.add(record.productId);
+   byAssetId.set(record.assetId,record);
    byProductId.set(record.productId,record);records.push(record);
   }
  }
- return {manifests,records,byProductId};
+ return {manifests,records,byProductId,byAssetId};
 }

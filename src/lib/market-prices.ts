@@ -1,5 +1,6 @@
 import {catalog} from './catalog.ts';
 import {safeHttps,isAllowedDestination} from './affiliate.ts';
+import {allowProductDestination,isEditorialOnly,knownPurchaseEvidenceFor} from './purchase-evidence.ts';
 import type {Catalog} from './schema.ts';
 import type {Locale} from './i18n.ts';
 
@@ -21,7 +22,7 @@ const known=(amount:unknown,currency:unknown):amount is number=>typeof amount===
 /** Read canonical market facts, not catalogFor(locale)'s display-price overlay.
  * localizedPrices.ja is a researched Japan storefront price, never an FX result.
  * Components handle UI formatting and locale-bound ad eligibility separately. */
-export function marketPricesFor(productId:string,source:MarketCatalog=catalog):MarketPrices {
+export function marketPricesFor(productId:string,source:MarketCatalog=catalog,{includeHistoricalPrices=false}:{includeHistoricalPrices?:boolean}={}):MarketPrices {
  const product=source.products.find(product=>product.id===productId);
  if(!product)return {japan:null,international:null,japanLinks:[],internationalLinks:[]};
  const localized=product.localizedPrices?.ja;
@@ -36,7 +37,7 @@ export function marketPricesFor(productId:string,source:MarketCatalog=catalog):M
  const links=(market:PriceMarket):OfficialMarketLink[]=>{
   const seen=new Set<string>();
   return source.links.filter(link=>{
-   if(link.productId!==productId)return false;
+   if(link.productId!==productId||!allowProductDestination(productId,link.id))return false;
    // An explicit Japanese destination is independent of the UI language.
    // Shared JPY/unpriced maker catalogs stay shared. A shared foreign-currency
    // storefront is never relabeled as a Japanese domestic destination.
@@ -52,7 +53,8 @@ export function marketPricesFor(productId:string,source:MarketCatalog=catalog):M
   });
  };
  const withUnit=(price:MarketPrice|null):MarketPrice|null=>price&&product.priceUnit?{...price,unit:product.priceUnit}:price;
- return {japan:withUnit(japan),international:withUnit(international),japanLinks:links('japan'),internationalLinks:links('international')};
+ const displayPrice=includeHistoricalPrices||!isEditorialOnly(knownPurchaseEvidenceFor(productId)?.kind);
+ return {japan:displayPrice?withUnit(japan):null,international:displayPrice?withUnit(international):null,japanLinks:links('japan'),internationalLinks:links('international')};
 }
 
 export function formatMarketPrice(value:MarketPrice|null,locale:Locale='en'):string {

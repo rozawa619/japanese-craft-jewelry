@@ -7,7 +7,7 @@ import { loadEnvFile } from 'node:process';
 import { createHash } from 'node:crypto';
 import { resolveRetailerLink, policyForLink, linksInLocale } from '../src/lib/affiliate.ts';
 import {collectVisitValidationErrors,officialProductLinks,storeMapLinks} from '../src/lib/visits.ts';
-import {purchaseEvidenceFor} from '../src/lib/purchase-evidence.ts';
+import {isEditorialOnly,purchaseEvidenceFor} from '../src/lib/purchase-evidence.ts';
 import {materialCollections} from '../src/lib/material-collections.ts';
 import {validateMarketRetailerAnchor} from './market-link-policy.mjs';
 
@@ -165,6 +165,8 @@ for (const [file, page] of pages) {
   const objectRoute=routePath.slice(base.length).match(/^(en|ja)\/objects\/([^/]+)\/$/);
   if(objectRoute&&!redirect){
     const locale=objectRoute[1],product=catalog.products.find(product=>product.slug===objectRoute[2]);
+    const evidence=product?purchaseEvidenceFor(product.id):undefined;
+    const editorialOnly=isEditorialOnly(evidence?.kind);
     const intro=tags.find(tag=>'data-product-intro' in tag.attrs);
     const price=tags.find(tag=>'data-product-price' in tag.attrs);
     const primary=tags.find(tag=>'data-product-primary-cta' in tag.attrs);
@@ -172,45 +174,50 @@ for (const [file, page] of pages) {
     const firstRetailer=tags.find(tag=>tag.name==='a'&&'data-sponsored' in tag.attrs);
     if(!intro||!price||!primary||!details)fail(file,'product purchase flow markers are incomplete');
     if(details&&(details.name!=='details'||'open' in details.attrs))fail(file,'technical specifications must use an initially closed details panel');
-    if(details&&[price,primary,firstRetailer].some(tag=>!tag||tag.index>=details.index))fail(file,'price and primary retailer action must precede technical specifications');
+    if(details&&[price,primary,...(editorialOnly?[]:[firstRetailer])].some(tag=>!tag||tag.index>=details.index))fail(file,'price and primary retailer action must precede technical specifications');
     const entry=visitData.products.find(entry=>entry.productId===product?.id);
     const visit=tags.find(tag=>'data-visit-guide' in tag.attrs);
     const outfit=tags.find(tag=>(tag.attrs.class||'').split(/\s+/).includes('purchase-outfit'));
     const next=tags.find(tag=>(tag.attrs.class||'').split(/\s+/).includes('purchase-next'));
     if(!entry||!visit)fail(file,'every product needs its official URL and sourced visit/fallback guide');
-    if(visit&&(!outfit||!next||visit.index<outfit.index||visit.index>next.index))fail(file,'visit guide should follow the outfit and precede the final CTA');
-    if(entry&&product){
-      const evidence=purchaseEvidenceFor(product.id);
+    if(visit&&(!outfit||visit.index<outfit.index||(evidence?.kind==='unconfirmed'?!!next:!next||visit.index>next.index)))fail(file,'visit guide should follow the outfit and precede any final CTA');
+    if(entry&&product&&evidence){
       const confirmations=tags.filter(tag=>'data-purchase-evidence' in tag.attrs);
       const [confirmation]=confirmations;
       if(confirmations.length!==1||confirmation.attrs['data-purchase-evidence']!==evidence.kind||confirmation.attrs['data-purchase-checked-at']!==evidence.checkedAt||!intro||!primary||confirmation.index<=intro.index||confirmation.index>=primary.index)fail(file,'purchase confirmation and its date must appear once, beside the primary action');
       const imageNotes=tags.filter(tag=>tag.attrs['data-product-image-note']==='full');
       const [imageNote]=imageNotes;
-      if(imageNotes.length!==1||imageNote.name!=='p'||!confirmation||!primary||imageNote.index<=confirmation.index||imageNote.index>=primary.index)fail(file,'AI image guidance must appear once between the purchase evidence and the primary action');
+      if(evidence.kind==='unconfirmed'?imageNotes.length>0:imageNotes.length!==1||imageNote.name!=='p'||!confirmation||!primary||imageNote.index<=confirmation.index||imageNote.index>=primary.index)fail(file,'AI image guidance must appear beside a verified official link');
+      const expectedOfficial=officialProductLinks(product.id,locale,catalog);
+      if(editorialOnly&&(price?.attrs['data-price-amount']!==undefined||tags.some(tag=>'data-product-sticky-cta' in tag.attrs)))fail(file,'editorial-only products cannot present a current price or sticky order bar');
       if(primary){
         const primaryEnd=tokenSource.indexOf('</div>',primary.index);
         const actions=tags.filter(tag=>tag.name==='a'&&tag.index>primary.index&&tag.index<primaryEnd);
         const selections=confirmation?tags.filter(tag=>tag.index>confirmation.index&&tag.index<primary.index&&'data-purchase-selection' in tag.attrs):[];
         if(evidence.listingSelection){
-          if(selections.length!==1||selections[0].attrs['data-purchase-selection']!==evidence.linkId||!actions.some(action=>action.attrs['data-market-link-id']===evidence.linkId))fail(file,'the verified listing selection must be visible beside its purchase link');
+          if(selections.length!==1||selections[0].attrs['data-purchase-selection']!==evidence.linkId||!actions.some(action=>(action.attrs['data-market-link-id']??action.attrs['data-catalog-reference'])===evidence.linkId))fail(file,'the verified listing selection must be visible beside its verified link');
         }else if(selections.length)fail(file,'a listing selection requires verified evidence');
         const catalogRoute=evidence.kind==='retail-and-catalog';
         const routeLabels={
           'retail-and-catalog':locale==='ja'?'公式カタログを見る':'Official catalog',
           'online-order':locale==='ja'?'公式通販を見る':'Official shop',
           'reservation-inquiry':locale==='ja'?'公式の予約案内を見る':'Official reservation details',
+          'catalog-reference':locale==='ja'?'公式の商品情報を見る':'Official product information',
         };
+        if(evidence.kind==='unconfirmed'&&actions.length)fail(file,'unconfirmed products must not have a product action');
+        if(evidence.kind==='catalog-reference'&&(actions.length!==1||actions[0]?.attrs['data-catalog-reference']!==evidence.linkId||actions[0]?.attrs.href!==expectedOfficial[0]?.url||actions[0]?.attrs['data-sponsored']!==undefined||actions[0]?.attrs['data-purchase-market']!==undefined))fail(file,'editorial catalog CTA must use the exact ordinary official reference');
         for(const action of actions){
-          const expected=action.attrs['data-market-link-id']===evidence.linkId?routeLabels[evidence.kind]:(locale==='ja'?'日本向け公式ページ':'Japan official listing');
+          const linkId=action.attrs['data-market-link-id']??action.attrs['data-catalog-reference'];
+          const expected=linkId===evidence.linkId?routeLabels[evidence.kind]:(locale==='ja'?'日本向け公式ページ':'Japan official listing');
           const labelStart=tokenSource.indexOf('>',action.index)+1;
           if(!tokenSource.startsWith(expected+' ',labelStart))fail(file,'primary action label must reflect the confirmed purchase route for its link');
         }
         const shortcut=tags.find(tag=>'data-price-visit-link' in tag.attrs);
         if(catalogRoute&&(!shortcut||shortcut.index<primaryEnd||shortcut.attrs.href!=='#'+visit?.attrs.id||!entry.storeIds.length))fail(file,'catalog-based buying needs a nearby shortcut to its verified stockists');
       }
-      const official=tags.filter(tag=>tag.name==='a'&&'data-official-product-url' in tag.attrs),expected=officialProductLinks(product.id,locale,catalog);
-      if(!expected.length||official.length!==expected.length)fail(file,'missing explicit language-matched official product URL');
-      for(const link of expected){const tag=official.find(tag=>tag.attrs['data-official-product-url']===link.id);if(!tag||tag.attrs.href!==link.url||(tag.attrs.rel||'').split(/\s+/).includes('sponsored'))fail(file,'explicit official URL must stay ordinary and on the verified merchant host')}
+      const official=tags.filter(tag=>tag.name==='a'&&'data-official-product-url' in tag.attrs);
+      if((evidence.kind!=='unconfirmed'&&!expectedOfficial.length)||official.length!==expectedOfficial.length)fail(file,'official product URLs must reflect the verified product status');
+      for(const link of expectedOfficial){const tag=official.find(tag=>tag.attrs['data-official-product-url']===link.id);if(!tag||tag.attrs.href!==link.url||(tag.attrs.rel||'').split(/\s+/).includes('sponsored'))fail(file,'explicit official URL must stay ordinary and on the verified merchant host')}
       const homes=tags.filter(tag=>tag.name==='a'&&'data-official-home-url' in tag.attrs);
       if(homes.length!==(entry.officialHomeUrl?1:0)||entry.officialHomeUrl&&homes[0]?.attrs.href!==new URL(entry.officialHomeUrl).href)fail(file,'official brand/retailer home URL disagrees with visit records');
       const cards=tags.filter(tag=>'data-store-id' in tag.attrs).map(tag=>tag.attrs['data-store-id']);

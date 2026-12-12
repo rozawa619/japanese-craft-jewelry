@@ -1,7 +1,7 @@
 ---
 productId: "naoko-otsuka-mashiko-ceramic-shard-necklace-a"
 locale: "en"
-publishStatus: "draft"
+publishStatus: "published"
 ---
 
 Publication is on hold. The seller's page showed that the item was no longer carried online on December 12, 2026. Store stock for variant A is unconfirmed.

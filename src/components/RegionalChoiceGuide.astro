@@ -3,7 +3,7 @@ import raw from '../data/region-choice-notes.json';
 import TypeChoiceImage from './TypeChoiceImage.astro';
 import {labels} from '../lib/catalog';
 import {marketPricesFor,formatMarketPrice} from '../lib/market-prices';
-import {productDetailImageFor} from '../lib/product-detail-images';
+import {productThumbnailFor} from '../lib/product-detail-images';
 import {typeChoicesFor} from '../lib/type-choices';
 import {pagePath} from '../config/site';
 import {t,type Locale} from '../lib/i18n';
@@ -16,7 +16,7 @@ const groups=typeChoicesFor(products,prefectureId).map(group=>{
  const {items}=group;
  const prices=items.flatMap(product=>{const value=marketPricesFor(product.id).japan;return value?[value]:[]}).sort((a,b)=>a.amount-b.amount);
  const minimum=prices[0],maximum=prices.at(-1);
- return {...group,image:productDetailImageFor(group.representative.id),minimum,maximum,unknown:items.length-prices.length};
+ return {...group,image:productThumbnailFor(group.representative.id),minimum,maximum,unknown:items.length-prices.length};
 });
 ---
 <section class="regional-choice" data-regional-choice={prefectureId} aria-labelledby={'regional-choice-'+prefectureId}>
