@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T03:17:01.077Z",
+  "updatedAt": "2026-12-12T03:39:38.598Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -1561,15 +1561,23 @@
     "originals": "docs/empty-area-v430-originals.json"
   },
   "edgeTransport": {
-    "status": "awaiting_cloudflare_redirect_verification",
+    "status": "awaiting_cloudflare_rules_simulation",
     "record": "docs/cloudflare-https-transport-2026-12-12.md",
-    "checkedAt": "2026-12-12T03:16:43.964Z",
+    "checkedAt": "2026-12-12T03:39:20.425Z",
     "custom": {
       "https": "verified",
       "permanentHttpRedirect": "not_observed",
       "hsts": "not_observed",
       "operatorReported301AndQueryPreservation": true,
-      "checkedPaths": 4
+      "checkedPaths": 4,
+      "operatorConfirmedActiveRule": true,
+      "diagnostic": {
+        "checkedAt": "2026-12-12T03:38:10.581Z",
+        "cloudflareColo": "NRT",
+        "visitScheme": "http",
+        "nextAction": "GET the actual HTTP URL in Cloudflare Rules simulator; inspect Single Redirect under All configurations.",
+        "simulatorUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb"
+      }
     },
     "legacy": {
       "permanentHttpRedirect": 301,

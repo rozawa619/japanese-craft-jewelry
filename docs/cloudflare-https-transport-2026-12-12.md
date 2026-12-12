@@ -17,6 +17,12 @@
 
 Cloudflareの対象ゾーンで、転送ルールのデプロイ状態、有効状態、対象URL `http://soracraftjewelry.com/*` を確認する。有効な状態で応答に反映されなければ、CloudflareのRules simulatorで実際のHTTP URLを試すと、対象ルールが一致するか確認できる。HSTSは公開応答で転送を確認してから適用する。広告、Maps同意、解析許可先はサンプルで従来どおりだった。 [転送ルールの公開手順](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-dashboard/) · [Rules simulatorの案内](https://developers.cloudflare.com/rules/url-forwarding/)
 
+## 2026-12-12 12:37・12:39 JSTの再確認
+
+運営者から、指定したルールがデプロイ済み・有効で、クエリ保持もオンだと確認を受けた。公開側では独自ドメインの4経路で引き続きHTTP 200、`Location` なし。HTTPSは4経路で直接200、HSTSなし。東京拠点のCloudflare応答で `visit_scheme=http` と `tls=off` を確認し、同じホストの別IPと毎回異なるクエリでも転送は観測されなかった。旧Pagesは4経路でクエリを保持した301と既存HSTSを返した。広告スクリプト・同意前のMaps iframe・解析許可先のサンプルに変化はなかった。
+
+次の切り分けはCloudflareのRules simulatorで `GET http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb` を実行し、`All configurations` でSingle Redirectの一致状況を確かめること。公開側だけでは原因を確定できない。対象ルールが不一致なら、`(http.host eq "soracraftjewelry.com" and not ssl)` と、動的転送先 `concat("https://soracraftjewelry.com", http.request.uri.path)` を使う301（クエリ保持オン）も同じホストに限定できる。HSTSは転送を確認できるまで保留。 [Rules simulatorの手順](https://developers.cloudflare.com/rules/simulator/how-to/) · [Single Redirectの設定](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/settings/) · [sslフィールド](https://developers.cloudflare.com/ruleset-engine/rules-language/fields/reference/ssl/)
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)
