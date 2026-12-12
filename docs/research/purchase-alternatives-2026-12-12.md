@@ -12,6 +12,18 @@
 | [汽水域 鳥海山の真鍮ネックレス](https://soracraftjewelry.com/ja/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/) · `0430002`、鳥海山の稜線 | モンベルの該当品番は503で、公式の通販休止案内を再確認。過去の入荷待ち情報から現行の受付は判定できない。 [旧商品URL](https://webshop.montbell.jp/goods/disp.php?product_id=0430002) · [モンベル公式の案内](https://webshop.montbell.jp/) | 工房の通販案内からSTORES・Creema・iichiを確認。受注・発送の案内は作品全般で、この稜線と同じネックレスの受付は確認できなかった。よはくやの同シリーズは臥牛山。Q1が12月12日の工房併設店営業を案内していたが、作品の店頭在庫は未確認。 [工房の通販案内](https://www.kisui-iki.com/blank-3) · [STORES](https://kisui-iki-craft.stores.jp/) · [Creemaの販売中一覧](https://www.creema.jp/c/tadenone/item/onsale) · [よはくやの臥牛山](https://yohakuya.stores.jp/items/5ea906b25157624bbdf2525e) · [Q1の営業案内](https://yamagata-q1.com/news-topics/2026/000927.php) |
 | [汽水域 蔵王・御釜の真鍮ネックレス](https://soracraftjewelry.com/ja/objects/kisuiki-yamagata-zao-okama-brass-necklace/) · `0430004`、火口湖・御釜の輪郭、約42cm | モンベルの該当品番は503で同じ休止案内を表示。 [旧商品URL](https://webshop.montbell.jp/goods/disp.php?product_id=0430004) · [モンベル公式の案内](https://webshop.montbell.jp/) | 工房のギャラリー、STORES、Creemaおよびiichiで、御釜の輪郭と同じネックレスの受付は未確認。iichiで見つかった汽水域の「光のカタチ」はバングル。Q1は工房併設店を案内しており、対象の店頭在庫は未確認。 [工房のギャラリー](https://www.kisui-iki.com/gallery) · [STORES](https://kisui-iki-craft.stores.jp/) · [Creemaの販売中一覧](https://www.creema.jp/c/tadenone/item/onsale) · [iichiの別作品](https://www.iichi.com/listing/item/1962601) · [Q1の店舗案内](https://yamagata-q1.com/floor/2i-2j.php) |
 
+## 優先3商品の現地在庫を再照合
+
+2026-12-12 JST。作り手・催事主催者・施設の公開資料を、催事での出品や工房併設店での販売が商品単位で明示されているかという観点で再確認した。照合結果は運用記録にとどめ、SORAの商品ページには現地購入の案内を追加しない。
+
+| 対象 | 公式資料で分かったこと | 同じ品番・色を現地で買えるか |
+| --- | --- | --- |
+| 藤村トンボ玉工房のイヤリング `643cd06ad8e56a0032267d80`。青緑地に黄橙の花、銀色のネジ式、左右一組 | 近鉄の催事案内の「装身具」欄に出展。ウイング館9階、12月15日15時まで。公式通販の旧商品情報から照合条件を確認できる。 [近鉄の公式催事案内](https://abenoharukas.d-kintetsu.co.jp/pages/202612syokunin/) · [公式日程](https://abenoharukas.d-kintetsu.co.jp/eventschedule/) · [工房の公式案内](https://sites.google.com/view/fujimuratombodama/) | **未確認。** 同じ色柄・金具の出品、会場在庫、当日販売を示す個別の商品案内は確認できなかった。 |
+| 汽水域の鳥海山ネックレス `0430002`。鳥海山の稜線、真鍮 | Q1の営業案内と工房公式の店舗紹介により、工房併設店の営業と一般販売を確認。旧モンベルの商品資料は鳥海山の仕様を示す。工房のギャラリーのシリーズ紹介と、Q1の通販には鳥海山の店頭在庫の記載を確認できなかった。 [Q1の営業案内](https://yamagata-q1.com/news-topics/2026/000927.php) · [工房の店舗紹介](https://www.kisui-iki.com/1f-shop) · [元の公式商品URL](https://webshop.montbell.jp/goods/disp.php?product_id=0430002) | **未確認。** 鳥海山の個別在庫・注文可否の確定には、作り手の店舗からの回答が必要。 |
+| 汽水域の蔵王ネックレス `0430004`。御釜の輪郭、真鍮、約42cm | 工房公式ギャラリーでは「蔵王山」の真鍮ネックレスの写真・台紙を確認し、旧公式商品資料と照合した。ギャラリーは工房作品の紹介で、掲載商品ごとの現在庫は工房へ問い合わせる案内。 [工房の公式ギャラリー](https://www.kisui-iki.com/gallery) · [元の公式商品URL](https://webshop.montbell.jp/goods/disp.php?product_id=0430004) · [工房の公式窓口](https://www.kisui-iki.com/contact) | **未確認。** 作品資料と、販売可能な店頭在庫は別に扱う。 |
+
+公開情報で確定できない3点は、作り手の公式窓口への確認が必要。今回の公開情報調査では、電話やメールなどでの確認は未実施。近鉄は調査・研究に関する問い合わせを回答対象外と案内している。 [近鉄のお問い合わせ](https://abenoharukas.d-kintetsu.co.jp/inquiry/) · [大阪府の藤村トンボ玉工房案内](https://www.pref.osaka.lg.jp/o110070/mono/dento/dento09.html) · [汽水域の公式窓口](https://www.kisui-iki.com/contact)
+
 ## ほかの18商品
 
 | 商品と照合条件 | 再確認の結果・別ページ |

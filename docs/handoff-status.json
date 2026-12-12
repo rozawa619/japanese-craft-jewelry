@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:16:14.733Z",
+  "updatedAt": "2026-12-12T11:20:55.681Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -15,7 +15,7 @@
     "specification": "069-purchase-availability-followup",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
-    "nextAction": "Use the 21-product alternatives ledger, starting with Fujimura clip-ons and the two Kisui-iki necklaces. Reopen buying links only after confirming a current order for the exact listed variant.",
+    "nextAction": "For the three priority pieces, obtain a maker or authorized seller response before marking exact on-site stock. Record on-site findings in the research ledger. Keep public purchase routes limited to verified maker or authorized retailer offers.",
     "currentGitHeadCommand": "git rev-parse HEAD",
     "verificationReport": "specs/069-purchase-availability-followup/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
@@ -1264,6 +1264,49 @@
       "liveBilingualPages": 84,
       "liveImagesMatched": 82,
       "liveMobileChecks": 12
+    },
+    "priorityOnsiteAvailability": {
+      "checkedAt": "2026-12-12T11:19:44.873Z",
+      "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+      "version": "0.44.6",
+      "ledger": "docs/research/purchase-alternatives-2026-12-12.md",
+      "validation": "specs/069-purchase-availability-followup/validation.md",
+      "officialChannelsOnly": true,
+      "onsiteGuideAdded": false,
+      "deploymentRequired": false,
+      "onsiteAvailabilityConfirmed": 0,
+      "products": [
+        {
+          "productId": "fujimura-tombodama-dangle-clip-ons",
+          "onsiteStock": "unverified",
+          "statusSource": "official event lists maker",
+          "supplierInquiry": "not-sent"
+        },
+        {
+          "productId": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+          "onsiteStock": "unverified",
+          "statusSource": "official venue lists operating maker shop",
+          "supplierInquiry": "not-sent"
+        },
+        {
+          "productId": "kisuiki-yamagata-zao-okama-brass-necklace",
+          "onsiteStock": "unverified",
+          "statusSource": "official venue lists operating maker shop",
+          "supplierInquiry": "not-sent"
+        }
+      ],
+      "sources": {
+        "event": "https://abenoharukas.d-kintetsu.co.jp/pages/202612syokunin/",
+        "atelier": "https://www.kisui-iki.com/1f-shop",
+        "gallery": "https://www.kisui-iki.com/gallery",
+        "dayNotice": "https://yamagata-q1.com/news-topics/2026/000927.php"
+      },
+      "bothHosts": {
+        "localizedProductPages": 12,
+        "matchingImageResponses": 12,
+        "mobileBrowserChecks": 12,
+        "viewportWidth": 390
+      }
     }
   },
   "snapshotVersion": "0.44.6",
