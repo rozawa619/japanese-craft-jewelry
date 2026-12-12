@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:19:33.220Z",
+  "updatedAt": "2026-12-12T11:09:06.977Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -12,12 +12,12 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "068-stable-catalog-availability",
+    "specification": "069-purchase-availability-followup",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
-    "nextAction": "Preserve the published piece when stock changes. Resume exact-model and purchase-route verification from the per-link ledger and the list of unavailable or unresolved products.",
+    "nextAction": "Use the 27-item follow-up ledger to revisit temporarily closed stores and exact variants. Retain the existing designs and media, and link orders only when the exact original item is currently offered.",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/068-stable-catalog-availability/validation.md",
+    "verificationReport": "specs/069-purchase-availability-followup/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
     "snsReferralReport": "docs/sns-referral-2026-12-11.md",
     "historicalVerification": {
@@ -81,16 +81,16 @@
     }
   },
   "production": {
-    "version": "0.44.5",
-    "applicationCommit": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
+    "version": "0.44.6",
+    "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
     "actions": {
-      "id": 48961768810,
-      "headSha": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
+      "id": 48966824065,
+      "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48961768810",
-      "deploymentCompletedAt": "2026-12-12T10:13:44Z",
-      "observedAt": "2026-12-12T10:19:33.220Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824065",
+      "deploymentCompletedAt": "2026-12-12T11:09:01Z",
+      "observedAt": "2026-12-12T11:09:06.977Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -738,18 +738,18 @@
       "gungendo-iwami-tin-annular-eclipse-necklace-25584001En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/gungendo-iwami-tin-annular-eclipse-necklace-25584001/"
     },
     "report": "docs/deployment-results.json",
-    "verification": "specs/068-stable-catalog-availability/validation.md",
-    "outputManifest": "docs/stable-catalog-availability-v68-live.json",
-    "outputManifestStatus": "all_public_product_pages_and_active_image_bytes_checked",
+    "verification": "specs/069-purchase-availability-followup/validation.md",
+    "outputManifest": "docs/purchase-availability-followup-v69-live.json",
+    "outputManifestStatus": "27_reviewed_products_and_their_images_checked_on_both_public_hosts",
     "previousFullOutputManifest": "docs/sns-referral-2026-12-11-pages-manifest.json",
     "buildArtifact": {
-      "id": 16611563134,
+      "id": 16613632143,
       "name": "github-pages",
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16611563134/zip",
-      "bytes": 119106723,
-      "digest": "sha256:13ce8dc1a2d804a919dc75bcddcdb54b776d1c3a335e042543f4d7f8347597d7",
-      "expiresAt": "2026-12-13T10:13:22Z",
-      "headSha": "331734ab958b8f4a36ca62dae63ff3c7e7d16103"
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16613632143/zip",
+      "bytes": 119105419,
+      "digest": "sha256:16830dee3aa09bb96dee9d9a4894778d738800e82cc147f5b5088fbfe569d0e7",
+      "expiresAt": "2026-12-13T11:08:36Z",
+      "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36"
     },
     "ci": {
       "workflowFilesChanged": 0,
@@ -760,14 +760,14 @@
     },
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48961768824",
+      "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824078",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150592935280,
-      "completedAt": "2026-12-12T10:13:27Z",
-      "liveSampleRequests": 1072,
-      "method": "Every localized product page, active image and two archived images checked using public HTTPS GET.",
-      "record": "docs/stable-catalog-availability-v68-live.json"
+      "workersCheckId": 150608793792,
+      "completedAt": "2026-12-12T11:08:35Z",
+      "liveSampleRequests": 54,
+      "method": "All 54 localized product pages in the 27-item follow-up and 53 related images checked using public HTTPS GET.",
+      "record": "docs/purchase-availability-followup-v69-live.json"
     }
   },
   "snapshot": {
@@ -777,10 +777,10 @@
     "regions": 47,
     "activeCrafts": 249,
     "catalogCrafts": 250,
-    "sources": 2314,
+    "sources": 2322,
     "stores": 208,
     "productsWithStores": 443,
-    "onlineEvidence": 510,
+    "onlineEvidence": 506,
     "retailCatalogEvidence": 9,
     "publicImages": 1069,
     "stylingImages": 534,
@@ -788,11 +788,11 @@
     "newProducts": 0,
     "newRegions": 0,
     "newImageFiles": 0,
-    "existingImageBytesRetained": 1060,
+    "existingImageBytesRetained": 1069,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
-    "productsWithVerifiedListingSelections": 477,
+    "productsWithVerifiedListingSelections": 474,
     "productsInVideoShowcase": 11,
     "matchedPublicVideoPosts": 14,
     "videoShowcaseByPrefecture": {
@@ -931,11 +931,11 @@
     "prefecturesWithAtLeastNine": 47,
     "prefecturesAtNine": 0,
     "newMapAreas": 0,
-    "catalogReferenceEvidence": 12,
-    "unconfirmedPurchaseEvidence": 4,
-    "restoredProducts": 4,
-    "returnedOriginalVariant": 1,
-    "restoredImageFiles": 9
+    "catalogReferenceEvidence": 13,
+    "unconfirmedPurchaseEvidence": 7,
+    "restoredProducts": 0,
+    "returnedOriginalVariant": 0,
+    "restoredImageFiles": 0
   },
   "currentImagePolicy": {
     "fictionalNationalitySetting": "Japanese",
@@ -1075,7 +1075,8 @@
     "065-image-source-accuracy",
     "066-official-photo-comparison",
     "067-official-photo-followup",
-    "068-stable-catalog-availability"
+    "068-stable-catalog-availability",
+    "069-purchase-availability-followup"
   ],
   "historicalOnlyScripts": [
     {
@@ -1212,9 +1213,38 @@
         "sales_paused": 2,
         "display_only": 1
       }
+    },
+    "purchaseAvailabilityFollowup": {
+      "specification": "069-purchase-availability-followup",
+      "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+      "record": "specs/069-purchase-availability-followup/validation.md",
+      "publicEvidence": "docs/purchase-availability-followup-v69-live.json",
+      "ledger": "docs/research/purchase-unavailable-2026-12-12.md",
+      "checked": 27,
+      "confirmedOrders": 6,
+      "changedOrderDestinations": 0,
+      "purchaseRoutesTemporarilyWithheld": 3,
+      "catalogReferenceReclassified": 1,
+      "explicitProductSaleEnd": 0,
+      "outOfStockOrWaiting": 9,
+      "merchantSalesPause": 4,
+      "displayOnlyOrNonmatchingOrderControl": 2,
+      "originalSellerNoLongerHandles": 2,
+      "otherUnresolved": 4,
+      "summary": {
+        "generatedFiles": 3213,
+        "generatedHtml": 2050,
+        "canonicalUrls": 2034,
+        "publishedProducts": 536,
+        "scopedProducts": 27,
+        "liveProductPagesChecked": 108,
+        "liveImageResponsesMatched": 106,
+        "localMobileChecks": 40,
+        "liveMobileChecks": 40
+      }
     }
   },
-  "snapshotVersion": "0.44.5",
+  "snapshotVersion": "0.44.6",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
@@ -1578,27 +1608,27 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-12T10:19:33.220Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48961768810",
-    "applicationCommit": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
-    "artifactId": 16611563134,
-    "outputManifest": "docs/stable-catalog-availability-v68-live.json",
+    "recordedAt": "2026-12-12T11:09:06.977Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824065",
+    "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+    "artifactId": 16613632143,
+    "outputManifest": "docs/purchase-availability-followup-v69-live.json",
     "generatedFiles": 3213,
     "canonicalUrls": 2034,
-    "liveImageResponsesMatched": 2138,
+    "liveImageResponsesMatched": 106,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48961768824",
+      "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824078",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150592935280,
-      "completedAt": "2026-12-12T10:13:27Z",
-      "liveSampleRequests": 1072,
-      "method": "Every localized product page, active image and two archived images checked using public HTTPS GET.",
-      "record": "docs/stable-catalog-availability-v68-live.json"
+      "workersCheckId": 150608793792,
+      "completedAt": "2026-12-12T11:08:35Z",
+      "liveSampleRequests": 54,
+      "method": "All 54 localized product pages in the 27-item follow-up and 53 related images checked using public HTTPS GET.",
+      "record": "docs/purchase-availability-followup-v69-live.json"
     },
-    "responseEvidence": "docs/stable-catalog-availability-v68-live.json",
-    "browserReport": "specs/068-stable-catalog-availability/validation.md"
+    "responseEvidence": "docs/purchase-availability-followup-v69-live.json",
+    "browserReport": "specs/069-purchase-availability-followup/validation.md"
   },
   "areaLocationReview": {
     "reviewedAt": "2026-12-09",

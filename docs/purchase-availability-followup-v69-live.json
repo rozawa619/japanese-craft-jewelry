@@ -1,0 +1,3285 @@
+{
+  "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+  "version": "0.44.6",
+  "specification": "069-purchase-availability-followup",
+  "recordedAt": "2026-12-12T11:09:06.977Z",
+  "actions": {
+    "id": 48966824065,
+    "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824065",
+    "deploymentCompletedAt": "2026-12-12T11:09:01Z",
+    "observedAt": "2026-12-12T11:09:06.977Z"
+  },
+  "buildArtifact": {
+    "id": 16613632143,
+    "name": "github-pages",
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16613632143/zip",
+    "bytes": 119105419,
+    "digest": "sha256:16830dee3aa09bb96dee9d9a4894778d738800e82cc147f5b5088fbfe569d0e7",
+    "expiresAt": "2026-12-13T11:08:36Z",
+    "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36"
+  },
+  "customDomain": {
+    "origin": "https://soracraftjewelry.com",
+    "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824078",
+    "workersBuildConclusion": "success",
+    "workersCheckId": 150608793792,
+    "completedAt": "2026-12-12T11:08:35Z",
+    "liveSampleRequests": 54,
+    "method": "All 54 localized product pages in the 27-item follow-up and 53 related images checked using public HTTPS GET.",
+    "record": "docs/purchase-availability-followup-v69-live.json"
+  },
+  "summary": {
+    "generatedFiles": 3213,
+    "generatedHtml": 2050,
+    "canonicalUrls": 2034,
+    "publishedProducts": 536,
+    "scopedProducts": 27,
+    "liveProductPagesChecked": 108,
+    "liveImageResponsesMatched": 106,
+    "localMobileChecks": 40,
+    "liveMobileChecks": 40
+  },
+  "audit": {
+    "ledger": "docs/research/purchase-unavailable-2026-12-12.md",
+    "checked": 27,
+    "confirmedOrders": 6,
+    "changedOrderDestinations": 0,
+    "purchaseRoutesTemporarilyWithheld": 3,
+    "catalogReferenceReclassified": 1,
+    "explicitProductSaleEnd": 0,
+    "outOfStockOrWaiting": 9,
+    "merchantSalesPause": 4,
+    "displayOnlyOrNonmatchingOrderControl": 2,
+    "originalSellerNoLongerHandles": 2,
+    "otherUnresolved": 4
+  },
+  "changes": [
+    {
+      "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-11-28",
+        "hrefs": [
+          "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+        ]
+      },
+      "after": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+        ]
+      }
+    },
+    {
+      "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-11-24",
+        "hrefs": [
+          "https://www.urushikoubou-iwaya.jp/item/e017/"
+        ]
+      },
+      "after": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://www.urushikoubou-iwaya.jp/item/e017/"
+        ]
+      }
+    },
+    {
+      "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-03",
+        "hrefs": [
+          "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+        ]
+      },
+      "after": {
+        "kind": "catalog-reference",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+        ]
+      }
+    },
+    {
+      "id": "tsushima-pearl-three-akoya-7mm-necklace",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-03",
+        "hrefs": [
+          "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+        ]
+      },
+      "after": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+        ]
+      }
+    },
+    {
+      "id": "fujimura-tombodama-dangle-clip-ons",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-08",
+        "hrefs": [
+          "https://fujimuratombo.stores.jp/items/643cd06ad8e56a0032267d80"
+        ]
+      },
+      "after": {
+        "kind": "unconfirmed",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          null
+        ]
+      }
+    },
+    {
+      "id": "fujimura-tombodama-ruri-blue-earrings",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-11-28",
+        "hrefs": [
+          "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+        ]
+      },
+      "after": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+        ]
+      }
+    },
+    {
+      "id": "fujimura-tombodama-silver-brooch",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-11-27",
+        "hrefs": [
+          "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+        ]
+      },
+      "after": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+        ]
+      }
+    },
+    {
+      "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-03",
+        "hrefs": [
+          "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+        ]
+      },
+      "after": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+        ]
+      }
+    },
+    {
+      "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-02",
+        "hrefs": [
+          "https://webshop.montbell.jp/goods/disp.php?product_id=0430002"
+        ]
+      },
+      "after": {
+        "kind": "unconfirmed",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          null
+        ]
+      }
+    },
+    {
+      "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+      "before": {
+        "kind": "online-order",
+        "checkedAt": "2026-12-02",
+        "hrefs": [
+          "https://webshop.montbell.jp/goods/disp.php?product_id=0430004"
+        ]
+      },
+      "after": {
+        "kind": "unconfirmed",
+        "checkedAt": "2026-12-12",
+        "hrefs": [
+          null
+        ]
+      }
+    }
+  ],
+  "upstream": [
+    {
+      "url": "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html",
+      "status": 200,
+      "finalUrl": "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html",
+      "redirected": false
+    },
+    {
+      "url": "https://egaho.base.shop/items/147933458",
+      "status": 404,
+      "finalUrl": "https://egaho.base.shop/items/147933458",
+      "redirected": false
+    },
+    {
+      "url": "https://tokyo-shippou.com/products/detail/124",
+      "status": 403,
+      "finalUrl": "https://tokyo-shippou.com/products/detail/124",
+      "redirected": false
+    },
+    {
+      "url": "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708",
+      "status": 200,
+      "finalUrl": "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708",
+      "redirected": false
+    },
+    {
+      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430002&top_sk=%25",
+      "status": 503,
+      "finalUrl": "https://webshop.montbell.jp/goods/disp.php?product_id=0430002&top_sk=%25",
+      "redirected": false
+    },
+    {
+      "url": "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588",
+      "status": 200,
+      "finalUrl": "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588",
+      "redirected": false
+    },
+    {
+      "url": "https://webshop.montbell.jp/goods/disp.php?product_id=0430004",
+      "status": 503,
+      "finalUrl": "https://webshop.montbell.jp/goods/disp.php?product_id=0430004",
+      "redirected": false
+    },
+    {
+      "url": "https://www.mistore.jp/moodmark/product/MM-0420882008213.html",
+      "status": 200,
+      "finalUrl": "https://www.mistore.jp/moodmark/product/MM-0420882008213.html",
+      "redirected": false
+    },
+    {
+      "url": "https://www.creema.jp/item/16173010/detail",
+      "status": 200,
+      "finalUrl": "https://www.creema.jp/item/16173010/detail",
+      "redirected": false
+    },
+    {
+      "url": "https://fujimuratombo.stores.jp/items/643cd06ad8e56a0032267d80",
+      "status": 404,
+      "finalUrl": "https://fujimuratombo.stores.jp/items/643cd06ad8e56a0032267d80",
+      "redirected": false
+    },
+    {
+      "url": "https://www.yukieglass.net/?pid=192213845",
+      "status": 200,
+      "finalUrl": "https://www.yukieglass.net/?pid=192213845",
+      "redirected": false
+    },
+    {
+      "url": "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec",
+      "status": 200,
+      "finalUrl": "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec",
+      "redirected": false
+    },
+    {
+      "url": "https://tanbayatochigimeiten.jp/view/item/000000000313",
+      "status": 404,
+      "finalUrl": "https://tanbayatochigimeiten.jp/view/error/001-001",
+      "redirected": true
+    },
+    {
+      "url": "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d",
+      "status": 200,
+      "finalUrl": "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d",
+      "redirected": false
+    },
+    {
+      "url": "https://notojofu.shop/items/66e434a96c5f9e05525665b4",
+      "status": 200,
+      "finalUrl": "https://notojofu.shop/items/66e434a96c5f9e05525665b4",
+      "redirected": false
+    },
+    {
+      "url": "https://www.anahitastyle.com/view/item/000000027267",
+      "status": 404,
+      "finalUrl": "https://www.anahitastyle.com/view/error/001-001",
+      "redirected": true
+    },
+    {
+      "url": "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c",
+      "status": 200,
+      "finalUrl": "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c",
+      "redirected": false
+    },
+    {
+      "url": "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a",
+      "status": 200,
+      "finalUrl": "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a",
+      "redirected": false
+    },
+    {
+      "url": "https://sanchomo-shop.jp/?pid=190040883",
+      "status": 200,
+      "finalUrl": "https://sanchomo-shop.jp/?pid=190040883",
+      "redirected": false
+    },
+    {
+      "url": "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7",
+      "status": 200,
+      "finalUrl": "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7",
+      "redirected": false
+    },
+    {
+      "url": "https://minne.com/items/35489977",
+      "status": 200,
+      "finalUrl": "https://minne.com/items/35489977?_session_init=1",
+      "redirected": true
+    },
+    {
+      "url": "https://ruichi.dizzy459.com/items/67313582",
+      "status": 200,
+      "finalUrl": "https://ruichi.dizzy459.com/items/67313582",
+      "redirected": false
+    },
+    {
+      "url": "https://www.urushikoubou-iwaya.jp/item/e017/",
+      "status": 200,
+      "finalUrl": "https://www.urushikoubou-iwaya.jp/item/e017/",
+      "redirected": false
+    },
+    {
+      "url": "https://atelierozaki.theshop.jp/items/167974172",
+      "status": 200,
+      "finalUrl": "https://atelierozaki.theshop.jp/items/167974172",
+      "redirected": false
+    },
+    {
+      "url": "https://utuwashigoto.thebase.in/items/95959231",
+      "status": 200,
+      "finalUrl": "https://utuwashigoto.thebase.in/items/95959231",
+      "redirected": false
+    },
+    {
+      "url": "https://minne.com/items/43429064",
+      "status": 200,
+      "finalUrl": "https://minne.com/items/43429064?_session_init=1",
+      "redirected": true
+    },
+    {
+      "url": "https://shop.hamaco.co.jp/items/149190950",
+      "status": 200,
+      "finalUrl": "https://shop.hamaco.co.jp/items/149190950",
+      "redirected": false
+    }
+  ],
+  "local": {
+    "custom": {
+      "mode": "local-custom",
+      "startedAt": "2026-12-12T11:06:40.664Z",
+      "finishedAt": "2026-12-12T11:06:40.737Z",
+      "results": [
+        {
+          "host": "custom",
+          "origin": "https://soracraftjewelry.com/",
+          "pages": [
+            {
+              "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://atelierozaki.theshop.jp/items/167974172"
+              ]
+            },
+            {
+              "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://atelierozaki.theshop.jp/items/167974172"
+              ]
+            },
+            {
+              "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+              ]
+            },
+            {
+              "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+              ]
+            },
+            {
+              "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-dangle-clip-ons",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-dangle-clip-ons",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-ruri-blue-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-ruri-blue-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-silver-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-silver-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "hamamatsuya-18k-pierced",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+              ]
+            },
+            {
+              "id": "hamamatsuya-18k-pierced",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+              ]
+            },
+            {
+              "id": "hatakeyama-sterling-shine-mini-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-11-24",
+              "purchaseUrls": [
+                "https://tokyo-shippou.com/products/detail/124"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hatakeyama-sterling-shine-mini-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-11-24",
+              "purchaseUrls": [
+                "https://tokyo-shippou.com/products/detail/124"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://www.urushikoubou-iwaya.jp/item/e017/"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://www.urushikoubou-iwaya.jp/item/e017/"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.creema.jp/item/16173010/detail"
+              ]
+            },
+            {
+              "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.creema.jp/item/16173010/detail"
+              ]
+            },
+            {
+              "id": "menoya-izumo-magatama-n15-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "menoya-izumo-magatama-n15-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "nakajima-openwork-rose-drop-pendant-i420",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+              ]
+            },
+            {
+              "id": "nakajima-openwork-rose-drop-pendant-i420",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+              ]
+            },
+            {
+              "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/35489977"
+              ]
+            },
+            {
+              "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/35489977"
+              ]
+            },
+            {
+              "id": "osafune-habaki-mito-pure-silver-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://sanchomo-shop.jp/?pid=190040883"
+              ]
+            },
+            {
+              "id": "osafune-habaki-mito-pure-silver-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://sanchomo-shop.jp/?pid=190040883"
+              ]
+            },
+            {
+              "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://ruichi.dizzy459.com/items/67313582"
+              ]
+            },
+            {
+              "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://ruichi.dizzy459.com/items/67313582"
+              ]
+            },
+            {
+              "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/43429064"
+              ]
+            },
+            {
+              "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/43429064"
+              ]
+            },
+            {
+              "id": "tsushima-pearl-three-akoya-7mm-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "tsushima-pearl-three-akoya-7mm-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://utuwashigoto.thebase.in/items/95959231"
+              ]
+            },
+            {
+              "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://utuwashigoto.thebase.in/items/95959231"
+              ]
+            },
+            {
+              "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+              ]
+            },
+            {
+              "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+              ]
+            },
+            {
+              "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+              ]
+            },
+            {
+              "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+              ]
+            },
+            {
+              "id": "yukieglass-mint-veil-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.yukieglass.net/?pid=192213845"
+              ]
+            },
+            {
+              "id": "yukieglass-mint-veil-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.yukieglass.net/?pid=192213845"
+              ]
+            }
+          ],
+          "imageMatches": 53,
+          "failures": []
+        }
+      ]
+    },
+    "pages": {
+      "mode": "local-pages",
+      "startedAt": "2026-12-12T11:08:20.358Z",
+      "finishedAt": "2026-12-12T11:08:20.415Z",
+      "results": [
+        {
+          "host": "pages",
+          "origin": "https://rozawa619.github.io/japanese-craft-jewelry/",
+          "pages": [
+            {
+              "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://atelierozaki.theshop.jp/items/167974172"
+              ]
+            },
+            {
+              "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://atelierozaki.theshop.jp/items/167974172"
+              ]
+            },
+            {
+              "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+              ]
+            },
+            {
+              "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+              ]
+            },
+            {
+              "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-dangle-clip-ons",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-dangle-clip-ons",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-ruri-blue-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-ruri-blue-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-silver-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "fujimura-tombodama-silver-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "hamamatsuya-18k-pierced",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+              ]
+            },
+            {
+              "id": "hamamatsuya-18k-pierced",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+              ]
+            },
+            {
+              "id": "hatakeyama-sterling-shine-mini-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-11-24",
+              "purchaseUrls": [
+                "https://tokyo-shippou.com/products/detail/124"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "hatakeyama-sterling-shine-mini-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-11-24",
+              "purchaseUrls": [
+                "https://tokyo-shippou.com/products/detail/124"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://www.urushikoubou-iwaya.jp/item/e017/"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://www.urushikoubou-iwaya.jp/item/e017/"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.creema.jp/item/16173010/detail"
+              ]
+            },
+            {
+              "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.creema.jp/item/16173010/detail"
+              ]
+            },
+            {
+              "id": "menoya-izumo-magatama-n15-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "menoya-izumo-magatama-n15-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "nakajima-openwork-rose-drop-pendant-i420",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+              ]
+            },
+            {
+              "id": "nakajima-openwork-rose-drop-pendant-i420",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+              ]
+            },
+            {
+              "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+              "locale": "en",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "unconfirmed",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": []
+            },
+            {
+              "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/35489977"
+              ]
+            },
+            {
+              "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/35489977"
+              ]
+            },
+            {
+              "id": "osafune-habaki-mito-pure-silver-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://sanchomo-shop.jp/?pid=190040883"
+              ]
+            },
+            {
+              "id": "osafune-habaki-mito-pure-silver-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://sanchomo-shop.jp/?pid=190040883"
+              ]
+            },
+            {
+              "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://ruichi.dizzy459.com/items/67313582"
+              ]
+            },
+            {
+              "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://ruichi.dizzy459.com/items/67313582"
+              ]
+            },
+            {
+              "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/43429064"
+              ]
+            },
+            {
+              "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://minne.com/items/43429064"
+              ]
+            },
+            {
+              "id": "tsushima-pearl-three-akoya-7mm-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "tsushima-pearl-three-akoya-7mm-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "online-order",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [
+                "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+              ],
+              "referenceUrls": []
+            },
+            {
+              "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://utuwashigoto.thebase.in/items/95959231"
+              ]
+            },
+            {
+              "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://utuwashigoto.thebase.in/items/95959231"
+              ]
+            },
+            {
+              "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+              ]
+            },
+            {
+              "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+              ]
+            },
+            {
+              "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+              ]
+            },
+            {
+              "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+              ]
+            },
+            {
+              "id": "yukieglass-mint-veil-earrings",
+              "locale": "en",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.yukieglass.net/?pid=192213845"
+              ]
+            },
+            {
+              "id": "yukieglass-mint-veil-earrings",
+              "locale": "ja",
+              "status": "passed",
+              "kind": "catalog-reference",
+              "checkedAt": "2026-12-12",
+              "purchaseUrls": [],
+              "referenceUrls": [
+                "https://www.yukieglass.net/?pid=192213845"
+              ]
+            }
+          ],
+          "imageMatches": 53,
+          "failures": []
+        }
+      ]
+    },
+    "mobile": {
+      "pages": [
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/ja/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:63322/en/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/en/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:63322/ja/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        }
+      ],
+      "device": "Chrome mobile simulation"
+    }
+  },
+  "live": {
+    "mode": "live",
+    "startedAt": "2026-12-12T11:09:01.903Z",
+    "finishedAt": "2026-12-12T11:09:06.977Z",
+    "results": [
+      {
+        "host": "custom",
+        "origin": "https://soracraftjewelry.com/",
+        "pages": [
+          {
+            "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://atelierozaki.theshop.jp/items/167974172"
+            ]
+          },
+          {
+            "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://atelierozaki.theshop.jp/items/167974172"
+            ]
+          },
+          {
+            "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+            ]
+          },
+          {
+            "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+            ]
+          },
+          {
+            "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-dangle-clip-ons",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-dangle-clip-ons",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-ruri-blue-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-ruri-blue-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-silver-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-silver-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "hamamatsuya-18k-pierced",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+            ]
+          },
+          {
+            "id": "hamamatsuya-18k-pierced",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+            ]
+          },
+          {
+            "id": "hatakeyama-sterling-shine-mini-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-11-24",
+            "purchaseUrls": [
+              "https://tokyo-shippou.com/products/detail/124"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hatakeyama-sterling-shine-mini-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-11-24",
+            "purchaseUrls": [
+              "https://tokyo-shippou.com/products/detail/124"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://www.urushikoubou-iwaya.jp/item/e017/"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://www.urushikoubou-iwaya.jp/item/e017/"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.creema.jp/item/16173010/detail"
+            ]
+          },
+          {
+            "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.creema.jp/item/16173010/detail"
+            ]
+          },
+          {
+            "id": "menoya-izumo-magatama-n15-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "menoya-izumo-magatama-n15-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "nakajima-openwork-rose-drop-pendant-i420",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+            ]
+          },
+          {
+            "id": "nakajima-openwork-rose-drop-pendant-i420",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+            ]
+          },
+          {
+            "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/35489977"
+            ]
+          },
+          {
+            "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/35489977"
+            ]
+          },
+          {
+            "id": "osafune-habaki-mito-pure-silver-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://sanchomo-shop.jp/?pid=190040883"
+            ]
+          },
+          {
+            "id": "osafune-habaki-mito-pure-silver-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://sanchomo-shop.jp/?pid=190040883"
+            ]
+          },
+          {
+            "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://ruichi.dizzy459.com/items/67313582"
+            ]
+          },
+          {
+            "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://ruichi.dizzy459.com/items/67313582"
+            ]
+          },
+          {
+            "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/43429064"
+            ]
+          },
+          {
+            "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/43429064"
+            ]
+          },
+          {
+            "id": "tsushima-pearl-three-akoya-7mm-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "tsushima-pearl-three-akoya-7mm-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://utuwashigoto.thebase.in/items/95959231"
+            ]
+          },
+          {
+            "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://utuwashigoto.thebase.in/items/95959231"
+            ]
+          },
+          {
+            "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+            ]
+          },
+          {
+            "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+            ]
+          },
+          {
+            "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+            ]
+          },
+          {
+            "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+            ]
+          },
+          {
+            "id": "yukieglass-mint-veil-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.yukieglass.net/?pid=192213845"
+            ]
+          },
+          {
+            "id": "yukieglass-mint-veil-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.yukieglass.net/?pid=192213845"
+            ]
+          }
+        ],
+        "imageMatches": 53,
+        "failures": []
+      },
+      {
+        "host": "pages",
+        "origin": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "pages": [
+          {
+            "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://atelierozaki.theshop.jp/items/167974172"
+            ]
+          },
+          {
+            "id": "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://atelierozaki.theshop.jp/items/167974172"
+            ]
+          },
+          {
+            "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+            ]
+          },
+          {
+            "id": "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.mistore.jp/moodmark/product/MM-0420882008213.html"
+            ]
+          },
+          {
+            "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "chichibu-meisen-hall-embroidered-silk-leaf-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://meisenkan.stores.jp/items/5f06ba6574b4e40d8bc282ec"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-dangle-clip-ons",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-dangle-clip-ons",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-ruri-blue-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-ruri-blue-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/674188849b0fd5084a5d643a"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-silver-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "fujimura-tombodama-silver-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://fujimuratombo.stores.jp/items/64a1465062bb052f43b979e7"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hakata-japan-hosokenjo-tie-pin-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "hamamatsuya-18k-pierced",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+            ]
+          },
+          {
+            "id": "hamamatsuya-18k-pierced",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.hamamatsuya.co.jp/item/muku/accessory_2.html"
+            ]
+          },
+          {
+            "id": "hatakeyama-sterling-shine-mini-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-11-24",
+            "purchaseUrls": [
+              "https://tokyo-shippou.com/products/detail/124"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "hatakeyama-sterling-shine-mini-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-11-24",
+            "purchaseUrls": [
+              "https://tokyo-shippou.com/products/detail/124"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://www.urushikoubou-iwaya.jp/item/e017/"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "iwaya-yame-20mm-red-urushi-bead-pendant",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://www.urushikoubou-iwaya.jp/item/e017/"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-chokai-brass-mountain-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "kisuiki-yamagata-zao-okama-brass-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.creema.jp/item/16173010/detail"
+            ]
+          },
+          {
+            "id": "maridama-wakayama-kishu-purple-temari-clip-ons",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.creema.jp/item/16173010/detail"
+            ]
+          },
+          {
+            "id": "menoya-izumo-magatama-n15-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "menoya-izumo-magatama-n15-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "nakajima-openwork-rose-drop-pendant-i420",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+            ]
+          },
+          {
+            "id": "nakajima-openwork-rose-drop-pendant-i420",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.nakajima-zougan.jp/ec-shop2/products/detail/708"
+            ]
+          },
+          {
+            "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+            "locale": "en",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "unconfirmed",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": []
+          },
+          {
+            "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/35489977"
+            ]
+          },
+          {
+            "id": "ohnishi-tobe-blue-green-floral-pierced-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/35489977"
+            ]
+          },
+          {
+            "id": "osafune-habaki-mito-pure-silver-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://sanchomo-shop.jp/?pid=190040883"
+            ]
+          },
+          {
+            "id": "osafune-habaki-mito-pure-silver-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://sanchomo-shop.jp/?pid=190040883"
+            ]
+          },
+          {
+            "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://ruichi.dizzy459.com/items/67313582"
+            ]
+          },
+          {
+            "id": "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://ruichi.dizzy459.com/items/67313582"
+            ]
+          },
+          {
+            "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/43429064"
+            ]
+          },
+          {
+            "id": "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://minne.com/items/43429064"
+            ]
+          },
+          {
+            "id": "tsushima-pearl-three-akoya-7mm-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "tsushima-pearl-three-akoya-7mm-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "online-order",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [
+              "https://tsushimapearl.stores.jp/items/548543d53cd482efa000011c"
+            ],
+            "referenceUrls": []
+          },
+          {
+            "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://utuwashigoto.thebase.in/items/95959231"
+            ]
+          },
+          {
+            "id": "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://utuwashigoto.thebase.in/items/95959231"
+            ]
+          },
+          {
+            "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+            ]
+          },
+          {
+            "id": "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588"
+            ]
+          },
+          {
+            "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+            ]
+          },
+          {
+            "id": "yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://notojofu.shop/items/66e434a96c5f9e05525665b4"
+            ]
+          },
+          {
+            "id": "yukieglass-mint-veil-earrings",
+            "locale": "en",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.yukieglass.net/?pid=192213845"
+            ]
+          },
+          {
+            "id": "yukieglass-mint-veil-earrings",
+            "locale": "ja",
+            "status": "passed",
+            "kind": "catalog-reference",
+            "checkedAt": "2026-12-12",
+            "purchaseUrls": [],
+            "referenceUrls": [
+              "https://www.yukieglass.net/?pid=192213845"
+            ]
+          }
+        ],
+        "imageMatches": 53,
+        "failures": []
+      }
+    ],
+    "mobile": {
+      "pages": [
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/iwaya-yame-20mm-red-urushi-bead-pendant/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/hakata-japan-hosokenjo-tie-pin-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/fujimura-tombodama-dangle-clip-ons/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/tsushima-pearl-three-akoya-7mm-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fujimura-tombodama-ruri-blue-earrings/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/fujimura-tombodama-silver-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/chichibu-meisen-hall-embroidered-silk-leaf-brooch/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kisuiki-yamagata-chokai-brass-mountain-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kisuiki-yamagata-zao-okama-brass-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        }
+      ],
+      "device": "Chrome mobile simulation"
+    }
+  }
+}
