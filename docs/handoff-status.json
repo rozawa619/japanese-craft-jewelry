@@ -1561,28 +1561,30 @@
     "originals": "docs/empty-area-v430-originals.json"
   },
   "edgeTransport": {
-    "status": "awaiting_confirmed_public_301",
+    "status": "awaiting_post_deploy_rules_simulation",
     "record": "docs/cloudflare-https-transport-2026-12-12.md",
-    "checkedAt": "2026-12-12T05:49:27.580Z",
+    "checkedAt": "2026-12-12T05:52:22Z",
     "custom": {
       "https": "verified",
       "permanentHttpRedirect": "not_observed",
       "hsts": "not_observed",
       "operatorReported301AndQueryPreservation": true,
-      "checkedPaths": 4,
+      "checkedPaths": 5,
       "operatorConfirmedActiveRule": true,
+      "operatorReportedRevisedRedirectDeployment": true,
       "diagnostic": {
         "checkedAt": "2026-12-12T03:38:10.581Z",
         "cloudflareColo": "NRT",
         "visitScheme": "http",
-        "nextAction": "Inspect Single Redirect under All configurations. If unmatched, follow the zone's Rules → Overview edit procedure in the transport record. Verify HTTP 301 with the exact HTTPS Location before applying HSTS.",
+        "nextAction": "Inspect the revised Single Redirect under All configurations. If matched while public HTTP still returns 200, use the simulation result and recorded Ray ID for Cloudflare diagnosis. Verify HTTP 301 with the exact HTTPS Location before applying HSTS.",
+        "postDeployPublicRayId": "a68a7676dc66d760-NRT",
         "simulatorUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb"
       }
     },
     "legacy": {
       "permanentHttpRedirect": 301,
       "hsts": "max-age=31556952",
-      "checkedPaths": 4
+      "checkedPaths": 5
     }
   }
 }

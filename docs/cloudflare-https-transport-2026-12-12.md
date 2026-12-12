@@ -42,6 +42,21 @@ Cloudflareで `soracraftjewelry.com` を選び、**Rules → Overview** から�
 
 2026-12-12 14:48・14:49 JSTの再確認では、独自ドメインの4経路はHTTP 200で `Location` なし、HTTPS 200でHSTSなし。旧Pagesの4経路はパスとクエリを保持する301、HTTPS 200、HSTS `max-age=31556952`。両ホストで広告スクリプトと同意前のMaps iframeはなく、商品詳細に地図の同意操作があった。修正後の301を確認してからHSTSを適用する。
 
+## 2026-12-12 14:51・14:52 JSTの修正デプロイ後確認
+
+運営者から上記の条件と転送先でルールを修正・デプロイしたと報告を受けた。転送を自動でたどらないGETで両ホストを再検証した。
+
+| 配信 | HTTP | HTTPS |
+| --- | --- | --- |
+| `soracraftjewelry.com` | 既存5経路は200、`Location` なし。公開IPv4・IPv6の4アドレスへ直接指定しても同じ。新しい未存在パスは404。 | 既存5経路は直接200、HSTSなし。 |
+| 旧GitHub Pages | 既存5経路は301。パス、`%2B`、`%26`、日本語のエンコード値、同名キーが重複するクエリを保持。 | 既存5経路は直接200、HSTSは `max-age=31556952`。 |
+
+両ホストの検査対象に広告スクリプトと同意前のMaps iframeはなく、商品詳細に地図の同意操作があった。解析用JavaScriptは実行していない。独自ドメインの公開301を前提とするHSTSは保留。
+
+公開側の診断例は、14:52:22 JSTの `GET http://soracraftjewelry.com/ja/sora/?transport-check=case069-20261212145222&value=a%2Bb`。東京拠点のRay IDは `a68a7676dc66d760-NRT`、応答はHTTP 200、`CF-Cache-Status: HIT`、`Location` なし。新しい未存在パスも同拠点でHTTP 404、`Location` なし（Ray ID `a68a7677bbfd5317-NRT`）。Single RedirectsはCache Rulesより先に評価されるため、キャッシュ応答だけでは原因を確定できない。 [評価順序](https://developers.cloudflare.com/ruleset-engine/reference/phases-list/) · [Ray IDの説明](https://developers.cloudflare.com/fundamentals/reference/cloudflare-ray-id/)
+
+次は、修正後のルールを管理画面のRules simulatorで調べ、**All configurations** に表示される対象ルールの一致状況と転送先を確認する。対象ルールが出なければ、選択中のゾーンとルールの編集履歴を確認する。一致しても公開側が200を返す場合は、シミュレーション結果・上記URL・日時・Ray IDを使ってCloudflareに調査を依頼できる。 [Rules simulator](https://developers.cloudflare.com/rules/simulator/how-to/) · [編集履歴](https://developers.cloudflare.com/fundamentals/account/account-security/audit-logs/) · [問い合わせ方法](https://developers.cloudflare.com/support/contacting-cloudflare-support/)
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)
