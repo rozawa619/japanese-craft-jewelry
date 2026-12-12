@@ -9,7 +9,7 @@
 - 原本：`public/images/styling-jp-itohen-kokura-ori-lilac-twisted-candy-earrings-v44.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-itohen-kokura-ori-lilac-twisted-candy-earrings-v44.webp
 - セリフ：「ねえ、今日はどこまで歩こうか？」
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・映像サンプル確認済み、模様・相対サイズ・音声・公開未確認、Instagram下書き更新済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -82,24 +82,50 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 
 ## Instagramリール紹介文
 
-2026-12-12 JST・生成前下書き。公開URLは未確認。
+2026-12-12 JST・添付動画の映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。検索語は同日のローカル検証記録に基づく。
 
 ```text
 Meet me in Kitakyushu, Fukuoka. 💜
 
-Soft lilac stripes and a hint of sweetness — ITOHEN’s twisted-candy earrings, featuring handwoven Kokura-ori textile set in resin.
-Discover the piece via the link in my bio. Search for “ITOHEN lilac”.
+Hey, how far should we walk together today?
+
+A little sweetness for our date.
+
+Today's accessories are ITOHEN's lilac twisted-candy earrings, featuring traditional handwoven Kokura-ori textile beautifully preserved in glossy resin.
+
+Soft purple stripes bring a playful yet elegant touch to Japanese craftsmanship.
+
+Let's discover something beautiful together today.
+
+Discover this piece via the link in my bio. Search for “ITOHEN lilac”.
 
 福岡・北九州で待ち合わせ。
-ライラック色の縞がやさしく映える、ITOHEN「小倉織 ねじり飴ピアス ライラック」。
-手織りの小倉織を樹脂に閉じ込め、飴のような形に仕立てた耳飾りです。
+
+「ねえ、今日はどこまで歩こうか？」
+
+今日のアクセサリーは、ITOHENの「小倉織 ねじり飴ピアス ライラック」。
+
+伝統工芸の小倉織を樹脂に閉じ込め、ねじり飴のような可愛らしいデザインに。
+
+優しいライラック色が、白いブラウスにさりげなく映える。
+
+あなたと一緒なら、どこまでも歩いていけそう。💜
 
 プロフィールのリンクから「ITOHEN ライラック」で探してみてね。
 
-AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+AIで描いた旅のワンシーン｜AI-generated video
+
 #SORA旅先で待ち合わせ #小倉織 #Fukuoka #JapaneseJewelry #TextileJewelry
 ```
 
 ## 集客CTAの確認
 
 2026-12-12 JST：現行公開相当のローカル日英SORA検索索引（各533件）と `src/lib/sora-product-search.ts` の実関数で「ITOHEN ライラック」「ITOHEN lilac」を検証し、JA/EN双方で該当 `itohen-kokura-ori-lilac-twisted-candy-earrings` 1件だけに一致。新たな本番アクセスはしていない。TikTokは専用リンク欄がないため裸ドメインの手入力、Instagramは登録済みプロフィールリンクを案内。スマホ検索UIの不具合はサイト担当の [引継ぎ](../../SITE_PARALLEL_AI_HANDOFF_2026-12-12.md) にあり、修正公開未確認。生成・公開は行っていないため、状態を `prompt_ready` のまま維持する。
+
+## Instagram用添付動画確認（2026-12-12 JST）
+
+2026-12-12 JST: Opened actual attachment authenticated_video_12e686af75d83b28fe8fc06a8c78a003d977862db3cbb71986567408f4ed726d.mp4. ffprobe confirms 512x910, 30 fps, 300 frames, 10.000 s, audio stream 9.981667 s. Decoded and inspected frames at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s, including full-resolution opening, 3.5 s and final images. Compared exact latest main source v44 blob 138ff3767cac1aab4e31718ec173d58d8a4ce8e8 and authoritative per-product record src/data/prefectures/fukuoka/products/itohen-kokura-ori-lilac-twisted-candy-earrings.json. Tied-back hair, ivory textured top, beige background and single visible tapered lilac striped drop identify Fukuoka episode 1 rather than current Itoshima episode. Both eyes, mouth, full head and entire visible earring fit in all sampled frames, with clear margins; no obvious extra jewelry. Lilac hue, diagonal striped drop, hook and position broadly resemble original. Drop looks somewhat shorter relative to face and stripe details are less distinct; pose differs, so precise scale and stripe geometry are not certified. Hair, face and attire broadly resemble original and remain stable in samples; natural smile, no obvious newly added isolated dark spots in inspected frames. Mouth moves at 1–3.5s, closes at 5s and later smile develops; actual speech completion cannot be inferred. Audio not auditioned: actual words, pronunciation, pitch, repetition, reverb, timing and lip sync unverified. Full continuous visual review, generator/model/mode/prompt unverified. Candidate generated_unreviewed pending fine scale/pattern and audio acceptance; preserve stricter concurrent revision decisions if any. Caption updates existing pre-generation draft, uses planned dialogue rather than transcript, three English hashtags and bilingual profile CTA. Existing episode records verify both exact search terms matched one product in local JA/EN index on 2026-12-12; production/mobile search behavior and SNS publication not newly verified. Product facts refer to catalog item, visual is AI styling. Preserve current Itoshima episode and existing TikTok records.
+
+## Instagram作成後の次の作業
+
+Review fine stripe geometry and source-relative drop length and hook; retain good full-head/earring framing. Audition actual Japanese dialogue, timing, pronunciation, repetition, echo and lip sync before final acceptance. Instagram draft updated after visual review; published URL unverified. Preserve current Itoshima episode and earlier records.
