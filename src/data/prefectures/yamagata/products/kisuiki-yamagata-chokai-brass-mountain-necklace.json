@@ -32,7 +32,7 @@
     "priceCurrency": "JPY",
     "priceUnit": "one-item",
     "priceCheckedAt": "2026-12-02",
-    "availability": "listed",
+    "availability": "unknown",
     "merchantIds": [
       "kisuiki-montbell-friend-market"
     ],
@@ -41,7 +41,8 @@
       "kisuiki-yamagata-chokai-brass-mountain-necklace-craft",
       "kisuiki-yamagata-chokai-brass-mountain-necklace-guide",
       "kisuiki-yamagata-chokai-brass-mountain-necklace-store",
-      "kisuiki-yamagata-chokai-brass-mountain-necklace-offer"
+      "kisuiki-yamagata-chokai-brass-mountain-necklace-offer",
+      "montbell-order-service-suspension-20261212"
     ],
     "lastVerifiedAt": "2026-12-02",
     "imageAssetIds": [],
@@ -49,7 +50,7 @@
     "editorialSummary": "A tiny brass skyline holds the long low sweep of the mountain at the neck.",
     "whoItMaySuit": "A small mountain keepsake to wear with ordinary shirts.",
     "whatToCheck": [
-      "Orders for the online offer are accepted on backorder. Confirm the delivery timeline on the seller’s page."
+      "Montbell has suspended its online store. The workshop lists a shop in Yamagata City. Ask there about this exact necklace before visiting."
     ],
     "size": "Plate 10 × 5 mm. Chain about 42 cm.",
     "findings": "Brass plate and gold-plated brass chain.",
@@ -61,7 +62,7 @@
     "editorialSummary": "稜線の長く緩やかな流れを、襟元の小さなプレートで見せるネックレスです。",
     "whoItMaySuit": "日常のシャツに小さな山の形を合わせたい日に。",
     "whatToCheck": [
-      "通販は入荷待ちで注文を受け付けています。配送時期は販売ページをご確認ください。"
+      "モンベルの公式通販は休止中です。山形市の工房併設店へ行く場合は、このネックレスを見られるか事前にご確認ください。"
     ],
     "size": "プレート10×5mm、チェーン約42cm。",
     "findings": "プレートは真鍮、チェーンは真鍮に金メッキ。",
@@ -75,7 +76,7 @@
       "productId": "kisuiki-yamagata-chokai-brass-mountain-necklace",
       "merchantId": "kisuiki-montbell-friend-market",
       "programId": null,
-      "officialProductUrl": "https://webshop.montbell.jp/goods/disp.php?product_id=0430002",
+      "officialProductUrl": null,
       "affiliateUrl": null,
       "applicationStatus": "not_applied",
       "affiliateLinkVerifiedAt": null
@@ -98,20 +99,14 @@
   },
   "purchaseEvidence": {
     "productId": "kisuiki-yamagata-chokai-brass-mountain-necklace",
-    "checkedAt": "2026-12-02",
-    "kind": "online-order",
-    "linkId": "kisuiki-yamagata-chokai-brass-mountain-necklace-official",
+    "checkedAt": "2026-12-12",
+    "kind": "unconfirmed",
+    "linkId": null,
     "storeIds": [],
     "sourceIds": [
+      "montbell-order-service-suspension-20261212",
       "kisuiki-yamagata-chokai-brass-mountain-necklace-offer"
-    ],
-    "listingSelection": {
-      "sourceId": "kisuiki-yamagata-chokai-brass-mountain-necklace-offer",
-      "label": {
-        "en": "Mount Chokai brass ridge necklace, #0430002, backorder accepted",
-        "ja": "鳥海山の稜線ネックレス・真鍮・#0430002・入荷待ち受付可"
-      }
-    }
+    ]
   },
   "editorialImage": {
     "assetId": "ai-styling-jp-kisuiki-yamagata-chokai-brass-mountain-necklace-v47",
@@ -141,13 +136,14 @@
       "kisuiki-yamagata-chokai-brass-mountain-necklace-craft",
       "kisuiki-yamagata-chokai-brass-mountain-necklace-guide",
       "kisuiki-yamagata-chokai-brass-mountain-necklace-store",
-      "kisuiki-yamagata-chokai-brass-mountain-necklace-offer"
+      "kisuiki-yamagata-chokai-brass-mountain-necklace-offer",
+      "montbell-order-service-suspension-20261212"
     ],
     "en": {
       "questions": [
         {
           "question": "Can it be ordered now?",
-          "answer": "The listing explicitly accepts backorders. It does not specify a confirmed arrival date."
+          "answer": "Montbell has suspended its online store. The workshop lists a shop in Yamagata City. Ask there about this exact necklace before visiting."
         },
         {
           "question": "What dimensions does the maker list?",
@@ -163,7 +159,7 @@
       "questions": [
         {
           "question": "今注文できますか？",
-          "answer": "販売ページは入荷待ちの注文を受け付けています。確定の到着日は表示されていません。"
+          "answer": "モンベルの公式通販は休止中です。山形市の工房併設店へ行く場合は、このネックレスを見られるか事前にご確認ください。"
         },
         {
           "question": "公式に記載された大きさは？",
@@ -191,7 +187,7 @@
       },
       "decision": {
         "bestFor": "A small mountain keepsake to wear with ordinary shirts.",
-        "consider": "Orders for the online offer are accepted on backorder. Confirm the delivery timeline on the seller’s page."
+        "consider": "Montbell has suspended its online store. The workshop lists a shop in Yamagata City. Ask there about this exact necklace before visiting."
       }
     },
     "ja": {
@@ -208,7 +204,7 @@
       },
       "decision": {
         "bestFor": "日常のシャツに小さな山の形を合わせたい日に。",
-        "consider": "通販は入荷待ちで注文を受け付けています。配送時期は販売ページをご確認ください。"
+        "consider": "モンベルの公式通販は休止中です。山形市の工房併設店へ行く場合は、このネックレスを見られるか事前にご確認ください。"
       }
     }
   },

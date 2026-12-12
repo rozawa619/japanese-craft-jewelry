@@ -8,6 +8,8 @@
 
 ### 最近のサイト変更
 
+購入不可・要確認だった27商品を再調査しました。注文できる6商品は既存の公式URLの確認日を更新し、欠品・受付休止・取扱いなし・注文先不明を一覧に記録しています。 [仕様069](specs/069-purchase-availability-followup/spec.md) · [再確認結果](docs/research/purchase-unavailable-2026-12-12.md)
+
 掲載中の商品は売り切れや販売終了でも、元の品番・色で紹介します。購入リンクの再照合、過去に非公開になった商品の復旧、掲載継続を検討するための一覧は[仕様068](specs/068-stable-catalog-availability/spec.md)を参照してください。 [購入不可・要確認一覧](docs/research/purchase-unavailable-2026-12-12.md) · [全購入リンクの点検台帳](docs/research/purchase-link-audit-2026-12-12.tsv)
 
 実物写真の判定を保留していた197商品を、同じ品番・色の公式資料で再確認しました。判定、出典、差し替えた画像、保留の理由は県ID・商品IDで探せます。 [仕様067](specs/067-official-photo-followup/spec.md) · [再照合台帳](docs/research/official-photo-followup-2026-12-12.tsv) · [検証](specs/067-official-photo-followup/validation.md)
