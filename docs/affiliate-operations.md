@@ -1,6 +1,6 @@
 # 承認後の広告リンク設定
 
-申請と審査の進捗は[Creema提携の運用履歴](affiliate-creema-2026-12-12.md)を参照してください。現在は全商品が通常の販売店リンクです。承認後は設定を更新すると、共通の`RetailerLink`と`Disclosure`が広告リンクと開示を表示します。
+申請と審査の進捗は[Creemaの運用履歴](affiliate-creema-2026-12-12.md)と[BEAMSの提携状況](research/affiliate-catalog-match-2026-12-12.md#beamsの提携状況)を参照してください。現在は全商品が通常の販売店リンクです。承認後は設定を更新すると、共通の`RetailerLink`と`Disclosure`が広告リンクと開示を表示します。
 
 - 提携プログラムは[共通カタログ](../src/data/shared/catalog.json)の`programs`、販売店は同じファイルの`merchants`です。
 - 商品単位のリンクは`src/data/prefectures/<県ID>/products/<商品ID>.json`の`links`にあります。複数県に掲載する商品は`product.prefectureIds`の先頭の県、県IDがない商品は`src/data/shared/products/`を開きます。検証やビルドで生成する`src/data/catalog.json`を直接編集すると、次の生成で変更が消えます。[商品・地域の編集ガイド](editing-guide.md)

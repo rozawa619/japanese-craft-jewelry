@@ -4,6 +4,14 @@
 
 [Creemaの導入・運用履歴](../affiliate-creema-2026-12-12.md)に、ユーザー決定、試験掲載の候補と申請状況を記録しています。
 
+## BEAMSの提携状況
+
+2026-12-12（JST）、SORAのLinkShareサイトアカウントで **BEAMS Online Shop（MID 44010）が申請済み・承認待ち**であることを確認しました。 [BEAMSの公式案件](https://www.linkshare.ne.jp/ecsite/individual/44010.html)
+
+試験掲載の第一候補は矢留彫金工房「秋田銀線細工 いぶりがっこ ネックレス」（GOLD、ONE SIZE、品番56-42-0300-390）。SORA本番の日本語商品詳細がHTTP 200を返し、標準のBEAMS商品URLがHTMLに含まれることを確認しました。取得したBEAMSの商品ページでは税込12,100円と在庫表示を確認しました。 [SORAの商品ページ](https://soracraftjewelry.com/ja/objects/yadome-akita-iburigakko-filigree-necklace/)・[BEAMSの商品ページ](https://www.beams.co.jp/item/beams_japan/accessory/56420300390/)
+
+承認後に対象商品の販売状況と掲載条件を確認し、LinkShareのリンクビルダーで商品詳細へ直接遷移する広告リンクを取得します。取得後は[広告リンクの運用ガイド](../affiliate-operations.md)に沿って、遷移先と日英の広告開示を1商品で検証します。
+
 ## 申込先の優先順位
 
 SORAの掲載品との重なりを基準にすると、第一候補はリンクシェアです。Creema 31点、BEAMS 4点、楽天市場 6点の計41点が、リンクシェアで公開案件のある販売先に結びつきます。Creemaの公開条件は会員の初回購入金額の2%です。作品単位のリンク発行対応は提携管理画面で確認します。BEAMSは販売金額の2%と商品リンク作成対応を掲載しています。個人向け楽天案件は1円から銀行振込、振込手数料無料と案内しています。 [Creema案件](https://www.linkshare.ne.jp/ecsite/individual/42832.html)・[BEAMS案件](https://www.linkshare.ne.jp/ecsite/individual/44010.html)・[楽天市場案件](https://www.linkshare.ne.jp/rakuten_program/)

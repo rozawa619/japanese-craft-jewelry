@@ -57,7 +57,7 @@
 
 - Cloudflare Web Analyticsは独自ドメインのpublic/rootビルドだけに限定したCSP許可を用意し、Cloudflare側の自動挿入で運用する。広告・地図同意とは別。地域除外、有効化、実通信とCSP検証は[運用記録](docs/cloudflare-web-analytics-2026-12-11.md)に従い、未実施を完了扱いしない。
 
-- 提携状況は[Creema提携の運用履歴](docs/affiliate-creema-2026-12-12.md)を確認する。広告はprogram/item両承認、対象merchant、HTTPS・完全一致host・実確認日・localeを満たす共通resolverのみ。欠落・停止時は通常URLへ戻す。
+- 提携状況は[広告リンクの運用ガイド](docs/affiliate-operations.md)から確認する。広告はprogram/item両承認、対象merchant、HTTPS・完全一致host・実確認日・localeを満たす共通resolverのみ。欠落・停止時は通常URLへ戻す。
 - AdSenseはoff。環境flag・架空ID・自作CMPで有効化しない。認定CMP、実ID、所有確認、同意/配信、CSP/Privacy、host適合は別の未完了作業。
 - 店舗Google Mapsはregistryの固定Share URLのみ。初回の明示許可後は日英の登録済み地図を30日自動表示し、未選択/拒否/期限切れではGoogle通信0、オフで全iframe停止。確認済みの埋め込みがない店舗は公式案内と外部地図を表示する。地図専用choice/version/savedAt/expiresAtのみ保存し、不正/旧版/期限切れ値は削除。保存不可はページ限り。複数タブ/戻る/再訪で撤回を尊重する。
 - MapsはPC330px/スマホ280pxの枠高を基本とし、Google帰属・fullscreen・公式/外部fallbackを保つ。maps-v17の地図設定と広告Privacy v14/広告CMPは別物である。
