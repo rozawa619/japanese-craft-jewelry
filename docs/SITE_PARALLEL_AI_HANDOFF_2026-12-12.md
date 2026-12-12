@@ -2,7 +2,7 @@
 
 **公開後の追記**　P0の修正は v0.44.1 に反映しました。P1の対応範囲、両配信の確認、残課題は[検証記録](../specs/064-sora-mobile-search/validation.md)に記録しました。以下は引継ぎ時点の監査です。
 
-サイトの公開版とSHAは[現在の公開記録](deployment-results.json)を参照してください。v0.44.3の実物写真との照合、差し替え、未確認の品番・写真は[仕様066の検証](../specs/066-official-photo-comparison/validation.md)にまとめました。
+サイトの公開版とSHAは[現在の公開記録](deployment-results.json)を参照してください。保留197商品の再確認、画像差し替え、現在の保留理由は[仕様067の検証](../specs/067-official-photo-followup/validation.md)と[再照合台帳](research/official-photo-followup-2026-12-12.tsv)にまとめました。全国532商品の初回照合は[仕様066の検証](../specs/066-official-photo-comparison/validation.md)で確認できます。
 
 ## 0. 作業分担（最優先）
 

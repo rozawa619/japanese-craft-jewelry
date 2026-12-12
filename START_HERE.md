@@ -8,7 +8,9 @@
 
 ### 最近のサイト変更
 
-公式の実物写真との照合と差し替えは[仕様066](specs/066-official-photo-comparison/spec.md)にあります。公式URL、目視の判定、残る確認は[商品別の照合台帳](docs/research/official-photo-audit-2026-12-12.tsv)から県ID・商品IDで探せます。商品リンクと店舗案内の前回の修正は[仕様065](specs/065-image-source-accuracy/validation.md)を参照してください。
+実物写真の判定を保留していた197商品を、同じ品番・色の公式資料で再確認しました。判定、出典、差し替えた画像、保留の理由は県ID・商品IDで探せます。 [仕様067](specs/067-official-photo-followup/spec.md) · [再照合台帳](docs/research/official-photo-followup-2026-12-12.tsv) · [検証](specs/067-official-photo-followup/validation.md)
+
+全国532商品の最初の照合と差し替えは[仕様066](specs/066-official-photo-comparison/validation.md)、当時の商品別判定は[初回の照合台帳](docs/research/official-photo-audit-2026-12-12.tsv)、商品リンクと店舗案内の修正は[仕様065](specs/065-image-source-accuracy/validation.md)にあります。
 
 SNSプロフィールから独自ドメインの商品案内へ統一する手順と、アカウント側の設定状況は[集客導線の運用記録](docs/sns-referral-2026-12-11.md)を参照する。
 
@@ -18,7 +20,7 @@ SNSプロフィールから独自ドメインの商品案内へ統一する手�
 
 商品・工房・店舗・県内地図を都道府県ごとに編集できるようにしました。今回の保守を引き継ぐ場合は[仕様062](specs/062-prefecture-maintenance/spec.md)と[県別データの編集入口](src/data/README.md)を開いてください。
 
-公開版は **v0.44.3** です。全国532商品を対象に公式写真を調査し、差が確認できた95商品のAI画像136枚を更新しました。 [公開記録](docs/deployment-results.json) · [公開検証](specs/066-official-photo-comparison/validation.md)
+実際に配信している版とSHAは[公開記録](docs/deployment-results.json)を確認してください。v0.44.3では全国532商品の公式写真を調査し、差が確認できた95商品のAI画像136枚を更新しました。 [v0.44.3の公開検証](specs/066-official-photo-comparison/validation.md)
 
 v0.44.1ではSORAのスマホ検索欄と日英の検索語を改善しました。 [公開検証](specs/064-sora-mobile-search/validation.md)
 
@@ -93,7 +95,7 @@ pnpm dev
 
 ## 画像原本・過去の納品物
 
-[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。v0.44.3で採用した画像は[画像照合066の採用原本](docs/handoff-assets.md#画像照合066の採用原本)を参照してください。公開中のAI画像1,062枚（着用530・商品単体532）は`public/images/`にあります。
+[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。今回の着用と商品単体の元PNGは[画像照合067の採用原本](docs/handoff-assets.md#画像照合067の採用原本)を参照してください。現行のAI画像1,062枚（着用530・商品単体532）は`public/images/`にあります。
 
 023の`apply-japanese-model-styling.mjs`は完了済み22枚の移行専用、`check-japanese-model-preservation.mjs`は旧画像を残した当時のcheckout専用です。fresh cloneの起動や通常編集の必須手順にはしません。新しい画像変更は新しい仕様/manifestで記録し、023の固定集合・過去の証拠を書き換えて通しません。
 

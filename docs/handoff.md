@@ -1,6 +1,10 @@
 # 現在の状態と保守の引継ぎ
 
-2026-12-05。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+2026-12-12 JST。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+
+## 2026-12-12 保留商品の公式写真の再照合
+
+前回の公式写真監査で保留した197商品を再照合しました。優先10件では同じ品番・仕様の実物写真を8件で確認し、4件で画像を修正、4件で主要な特徴が現行画像と一致しました。同一写真を特定できなかった優先2件の理由や、その他の商品ごとの判定も台帳で確認できます。 [再照合と検証](../specs/067-official-photo-followup/validation.md) · [商品別台帳](research/official-photo-followup-2026-12-12.tsv) · [画像原本](handoff-assets.md#画像照合067の採用原本)
 
 ## 2026-12-04 県内地図の修正と検証
 
@@ -40,7 +44,7 @@
 | [伊勢丹 BLUE HANNA 鳥ブローチ](https://www.mistore.jp/moodmark/product/MM-0420882008213.html) | 4,300円 |
 | [BEAMS JAPAN 京都](https://www.beams.co.jp/shop/jk/) | 店舗案内 |
 
-実物写真の判定を保留した商品は[商品別の照合台帳](research/official-photo-audit-2026-12-12.tsv)を参照する。同じ品番・色の公式写真を表示できた商品から再確認する。実機Safari・SNS内ブラウザーの検証と収益化の運用は、それぞれの現行記録を参照する。
+実物写真の判定を保留した商品は[商品別の再照合台帳](research/official-photo-followup-2026-12-12.tsv)を参照する。同じ品番・色の公式写真を表示できた商品から再確認する。初回の判定は[公式写真照合台帳](research/official-photo-audit-2026-12-12.tsv)に記録している。実機Safari・SNS内ブラウザーの検証と収益化の運用は、それぞれの現行記録を参照する。
 
 ## 完了しているもの
 
@@ -49,10 +53,10 @@
 | サイト | Japanese Craft Jewelry。全国の工芸ジュエリーを選ぶJA/EN紹介メディア。運営者SORA |
 | 公開URL | [日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[English](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | リポジトリ | [rozawa619/japanese-craft-jewelry](https://github.com/rozawa619/japanese-craft-jewelry)・main |
-| 最新公開アプリ | **v0.44.3**、アプリSHA `aa8ee0e79562eecffd73ab5c26570eee382938cc`。独自ドメインと旧Pagesへ配信。 [公開記録](deployment-results.json) |
+| 最新公開アプリ | 独自ドメインと旧Pagesの配信版・アプリSHAは[公開記録](deployment-results.json)を参照 |
 | Gitからの再開方法 | [仕様024](../specs/024-git-ai-handoff/spec.md)が基本手順。[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)に現行機能と再開順を記録 |
 | 内容 | 公開532／登録542商品。全47都道府県が各10点以上です。店舗案内付き440商品 |
-| 画像 | AI画像1,062枚（着用530・商品単体532）。人物は架空の日本人成人女性。 [実物写真との照合・公開検証](../specs/066-official-photo-comparison/validation.md) |
+| 画像 | AI画像1,062枚（着用530・商品単体532）。人物は架空の日本人成人女性。 [保留商品の再照合・検証](../specs/067-official-photo-followup/validation.md) |
 | AI画像の確認案内 | v0.22.1で日英の商品詳細と着用AI画像付きのカードに表示。実物の色・模様・形・金具は販売元の商品情報へ案内する。 [仕様031](../specs/031-product-image-disclosure/spec.md) |
 | 販売元の選択名と販売単位 | v0.22.2で10商品の日英購入導線に選択名・カタログ掲載名を表示。凛然 星華 琥珀の国内・海外価格に1組の販売単位を表示。 [仕様032](../specs/032-purchase-selections/spec.md) |
 | 動画で紹介した商品 | v0.23.1の日英 `/sora/` で、公開14投稿に対応する京都4・神奈川7商品へ案内。神奈川7商品の購入案内を公式情報と再照合。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |

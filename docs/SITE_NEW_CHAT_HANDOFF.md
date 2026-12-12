@@ -28,14 +28,14 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 
 ## 現在の公開版
 
-| 項目 | 2026-12-12（JST）公式写真照合後 |
+| 項目 | 2026-12-12（JST）公式写真再照合 |
 | --- | --- |
-| アプリ | **v0.44.3**、アプリSHA `aa8ee0e79562eecffd73ab5c26570eee382938cc` |
+| アプリ | 最新のアプリ版とSHAは[公開記録](deployment-results.json) |
 | 配信 | 独自ドメインと旧Pages。 [両配信のビルドと公開記録](deployment-results.json) |
-| 照合 | [今回の公開検証](../specs/066-official-photo-comparison/validation.md)・[商品別の照合台帳](research/official-photo-audit-2026-12-12.tsv) |
+| 照合 | 保留197商品の[再照合と検証](../specs/067-official-photo-followup/validation.md)・[再照合台帳](research/official-photo-followup-2026-12-12.tsv)・[初回の照合](../specs/066-official-photo-comparison/validation.md) |
 | 商品・地域 | 登録542点、公開532点、下書き10点。全47都道府県が各10点以上です。全271エリア中90エリアが未掲載です。 |
-| 工芸・購入先 | 公開技法247件、出典2,293件。208店舗、店舗案内付き440商品。購入根拠は通販522点、予約問い合わせ1点、店舗とカタログ9点。 |
-| 画像 | AI画像1,062枚（着用530・商品単体532）。 [今回修正した画像の原本](handoff-assets.md#画像照合066の採用原本) |
+| 工芸・購入先 | 公開技法247件、出典2,294件。208店舗、店舗案内付き440商品。購入根拠は通販522点、予約問い合わせ1点、店舗とカタログ9点。 |
+| 画像 | AI画像1,062枚（着用530・商品単体532）。 [今回修正した画像の原本](handoff-assets.md#画像照合067の採用原本) |
 | 広告 | 実アフィリエイトは未申請で通常の公式リンクを使用。AdSenseはオフ。 [提携準備](affiliate-readiness.md)・[運営上の残条件](remaining-task-audit-v17.md) |
 
 Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図から産地を選び、商品一覧の絞り込み、工芸・素材のページ、商品詳細へ進めます。商品詳細には価格、公式通販または取扱店の案内、出典を掲載します。店舗のGoogle Mapsは利用者の許可に応じて表示します。サイトの運営範囲は紹介と外部の販売先への案内です。 [技術構成](architecture.md)
@@ -44,6 +44,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 
 | 仕様 | 公開した変更 |
 | --- | --- |
+| [067](../specs/067-official-photo-followup/spec.md) | 保留した197商品を再照合。優先10件のうち8件で同じ品番・仕様の実物写真を確認 |
 | [062](../specs/062-prefecture-maintenance/spec.md) | 県別編集の正本、依存関係・外部接続の安全性、スマホとアクセシビリティの修正 |
 | [027](../specs/027-regional-craft-picks/spec.md) | 青森・岩手・山形・大分の4県4商品を追加 |
 | [028](../specs/028-purchase-routes/spec.md) | 公式通販とカタログ・取扱店の購入案内を明示 |
@@ -138,7 +139,7 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/SITE_NEW_CHAT
 日本語 https://rozawa619.github.io/japanese-craft-jewelry/ja/
 英語 https://rozawa619.github.io/japanese-craft-jewelry/en/
 
-まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。引継ぎ時点はv0.44.3です。実物写真の照合と保留理由は仕様066、商品リンクと店舗案内の修正は仕様065、旅行先の優先順と未掲載エリアは仕様061で確認できます。全国532点を掲載しています。県内地図のエリア選択中は該当商品のみを表示します。全47都道府県が各10点以上です。県内地図は全271エリアで、90エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
+まず最新のmainを確認し、引継ぎ書、START_HERE.md、AGENTS.md、docs/handoff-status.json、docs/deployment-results.jsonを実際に読んでください。mainのHEAD、実公開アプリのバージョンとSHA、GitHub Actions、公開URLの状態を照合してください。実物写真の再確認と残る保留理由は仕様067、全国での初回照合は仕様066、商品リンクと店舗案内の修正は仕様065、旅行先の優先順と未掲載エリアは仕様061で確認できます。全国532点を掲載しています。県内地図のエリア選択中は該当商品のみを表示します。全47都道府県が各10点以上です。県内地図は全271エリアで、90エリアが未掲載です。実機iPhoneとSNS内ブラウザーは未検証です。以降の変更がある場合はGitHubの最新記録と公開URLを確認してください。
 
 最初はコードと公開設定を変更せず、現在地、確認できたことと未確認事項、次の優先候補とおすすめの1件を報告してください。各候補に効果、変更対象、依存条件、検証方法を添えてください。次の作業はこちらで指定します。
 

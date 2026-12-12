@@ -92,6 +92,12 @@ node scripts/fetch-handoff-asset.mjs originals-0.44.3-part-2
 node scripts/fetch-handoff-asset.mjs originals-0.44.3-part-3
 ~~~
 
+## 画像照合067の採用原本
+
+v0.44.4で採用した元PNGの取得は[配布一覧](handoff-assets.json)から始めます。配布IDは `originals-0.44.4` を基本とし、分冊は末尾に `-part-<番号>` が付きます。各画像の取得先とZIP内のパスは[着用生成記録](image-generation-styling-v67.json)と[単体生成記録](image-generation-solo-v67.json)の `sourceArchiveId` と `pngArchivePath` を参照してください。
+
+`node scripts/fetch-handoff-asset.mjs --list` で実際の配布IDを確認し、`node scripts/fetch-handoff-asset.mjs <配布ID>` で取得します。ZIP内の `manifest.json` と生成記録のSHA-256から、採用した元PNGや再編集の入力を照合できます。 [仕様067の検証](../specs/067-official-photo-followup/validation.md)
+
 ## 元PNGが必要なとき
 
 現在の公開画像を編集参照にする場合は、Git内の`public/images/`と[人物生成manifest](image-generation-japanese-v23.json)を先に確認します。原本のPNGを使う場合だけ、0.18のZIPを別の作業用ディレクトリへ展開してください。AIツールがある環境で編集対象を表示してから使い、生成記録へ入力/出力/採否を残します。
