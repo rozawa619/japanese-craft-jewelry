@@ -1,5 +1,9 @@
 # 提携申請の準備状況
 
+## 現在の第一候補（2026-12-12）
+
+SORAではリンクシェアのCreema案件（MID 42832）から進めます。[Creemaの導入・運用履歴](affiliate-creema-2026-12-12.md)に媒体登録情報、試験掲載候補、申請状況を記録しました。申請準備済みで、現在は未申請です。[販売先の照合記録](research/affiliate-catalog-match-2026-12-12.md)
+
 ## BECOS英語版の確認（2026-11-22）
 
 公式募集はWebサイトとSNSからの紹介を案内し、成果報酬は上限10%と記載しています。公式募集からGoAffProの入口への案内を確認しました。申込画面の契約本文、日本居住者の参加条件、商品単位の成果対象、計測期間・取消・支払、SNSでの具体的なリンク条件とAI画像の扱いは未確認です。 [公式募集](https://en.thebecos.com/pages/become-a-becos-affiliate) · [申込画面](https://becos-en.goaffpro.com/)
