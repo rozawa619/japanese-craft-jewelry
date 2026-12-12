@@ -67,7 +67,7 @@ specs/               仕様・設計・タスク・検証の対応
 
 表の`prefectures/`と`shared/`は`src/data/`配下です。複数県に属する商品は`product.prefectureIds`の先頭の県に置きます。県がない商品と市町村未確認の作り手・店舗は`shared/`の該当ファイルで扱います。これらに未確認の地名やコードを補う必要はありません。
 
-`scripts/lib/site-data.mjs`が47県と全国共通の正本を読み込み、ID・県フォルダー・商品ファイル名・エリアの図形IDを検証して、`catalog.json`、`translations/ja.json`、`visits.json`など計14ファイルを同じ入力から生成します。Astroの起動・開発中の編集・検証コマンドで更新されるため、これらの生成ファイルを編集・コミットする必要はありません。`shared/catalog-order.json`は集約時の既存順を保持し、表示順は`config/selection.ts`で決めます。県単位の初期確認は`pnpm check:prefecture yamagata`です。
+`scripts/lib/site-data.mjs`が47県と全国共通の正本を読み込み、ID・県フォルダー・商品ファイル名・エリアの図形IDを検証して、`catalog.json`、`translations/ja.json`、`visits.json`、`editorial-images.json`、`product-detail-images.json`など計14ファイルを同じ入力から生成します。Astroの起動・検証コマンドで再生成します。商品画像の参照を変える箇所は、商品JSONの `editorialImage` と `detailImage` です。`shared/catalog-order.json`は集約時の既存順を保持し、表示順は`config/selection.ts`で決めます。県単位の初期確認は`pnpm check:prefecture yamagata`です。
 
 本文やQ&Aでは価格・販売URLを重複記載せず、確認済みの仕様を展開する`{size}`、`{findings}`、`{fastening}`を使えます。不明な仕様は空欄にし、AI画像から補いません。
 

@@ -20,6 +20,7 @@ SORAは日本各地の工芸ジュエリーを日英で紹介するサイトで�
 | Codexで編集・検証を頼む | [Codex用の依頼文](docs/ai-handoff.md#codexで実装検証引継ぎを頼む)と[開発手順](docs/frontier-engineering.md) |
 | 自分で初回起動する | [セットアップ](docs/setup.md#新しいcloneまたはzipから起動) |
 | 県別の商品・工房・店舗を更新する | [県別データ](src/data/README.md)で県IDと商品IDを特定し、[編集ガイドの実例](docs/editing-guide.md#1-商品名と紹介文を変える)へ進む。県に属する商品は `src/data/prefectures/<県ID>/products/<商品ID>.json` にある |
+| 商品画像の参照を変える | 商品JSONの `editorialImage` と `detailImage` が編集元。画像のバイトは `public/images/`、権利と出所は[画像台帳](docs/assets.json)を確認する。 `src/data/editorial-images.json` は生成される一覧 |
 | 検索・地図・UIを修正する | [サイト引継ぎ](docs/SITE_NEW_CHAT_HANDOFF.md)・[構造](docs/architecture.md)・[仕様索引](specs/README.md) |
 | 購入先・広告・公開設定を確認する | [購入先の確認台帳](docs/research/purchase-alternatives-2026-12-12.md)・[広告運用](docs/affiliate-operations.md)・[公開手順](docs/setup.md) |
 
@@ -29,7 +30,7 @@ SORAは日本各地の工芸ジュエリーを日英で紹介するサイトで�
 
 [変更別の検証](docs/verification-guide.md)から対象を選びます。文書更新は `pnpm check:docs`、県別データは `pnpm check:prefecture yamagata` の県IDを対象に替えて実行します。完了時は、変更内容、検証結果、残りを記録し、Gitの更新と実際のサイト公開を[引継ぎ台帳](docs/handoff-status.json)・[公開記録](docs/deployment-results.json)で確認できるようにします。
 
-元画像や過去の配布物が必要な場合は[画像原本の案内](docs/handoff-assets.md)を参照します。過去のサイト変更は[履歴](docs/archive/site-change-history-through-069.md)から調べられます。
+元画像や過去の配布物が必要な場合は[画像原本の案内](docs/handoff-assets.md)を参照します。過去のサイト変更は[履歴](docs/archive/site-change-history-through-069.md)で調べられます。表示ページを取得できないときは[履歴のプレーンテキスト版](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/docs/archive/site-change-history-through-069.md)を使えます。
 
 ## SNSの担当と同時に作業する
 
