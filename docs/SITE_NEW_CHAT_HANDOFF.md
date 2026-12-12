@@ -20,6 +20,7 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 | 公開サイト | 独自ドメイン：[日本語](https://soracraftjewelry.com/ja/)・[英語](https://soracraftjewelry.com/en/) ／ 旧GitHub Pages：[日本語](https://rozawa619.github.io/japanese-craft-jewelry/ja/)・[英語](https://rozawa619.github.io/japanese-craft-jewelry/en/) |
 | SNSプロフィールからの商品案内 | [日本語](https://soracraftjewelry.com/ja/sora/#video-jewelry)・[英語](https://soracraftjewelry.com/en/sora/#video-jewelry)・[媒体別URL](../specs/033-sora-video-jewelry/spec.md)・[登録状況](sns-referral-2026-12-11.md) |
 | 検索向けファイル | [サイトマップ](https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml)・[robots.txt](https://rozawa619.github.io/japanese-craft-jewelry/robots.txt) |
+| AIと進める保守 | [作業別の入口とファイル形式](frontier-engineering.md)・[仕様の索引](../specs/README.md) |
 | 別チャットへの依頼文 | [コピー用の引継ぎ文](#新チャット貼付用のプロンプト) |
 
 1. 最新の `main` を取得し、[START_HERE.md](../START_HERE.md)、[AGENTS.md](../AGENTS.md)、[引継ぎ状態](handoff-status.json)、[公開記録](deployment-results.json)を読みます。作業用のチェックアウトでは `git status --short` と `git rev-parse HEAD` を先に確認します。
@@ -36,9 +37,9 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 | 商品・地域 | 登録542点、公開536点、下書き6点。全47都道府県が各10点以上です。 |
 | 工芸・購入先 | 公開技法249件、出典2,322件。208店舗、店舗案内付き443商品。通販506点、予約問い合わせ1点、店舗とカタログ9点、公式資料13点、購入案内保留7点。 |
 | 画像 | AI画像1,069枚（着用534・商品単体535）。 [過去に修正した画像の原本](handoff-assets.md#画像照合067の採用原本) |
+| 広告 | 公開中の広告設定と申請進捗は[広告運用](affiliate-operations.md)で確認できます。 |
 
 購入可否は掲載継続と独立して更新します。売り切れや販売終了後も同じ作品を紹介します。27商品の再調査では6商品の正しい注文先を再確認し、能登上布の欠品と、現在注文を受け付けていない3件の案内を修正しました。保留理由・候補リンク・出典は商品別の台帳にあります。 [仕様068](../specs/068-stable-catalog-availability/spec.md) · [仕様069](../specs/069-purchase-availability-followup/spec.md) · [購入不可・要確認一覧](research/purchase-unavailable-2026-12-12.md) · [購入リンクの初回点検台帳](research/purchase-link-audit-2026-12-12.tsv)
-| 広告 | 実アフィリエイトは未申請で通常の公式リンクを使用。AdSenseはオフ。 [提携準備](affiliate-readiness.md)・[運営上の残条件](remaining-task-audit-v17.md) |
 
 Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図から産地を選び、商品一覧の絞り込み、工芸・素材のページ、商品詳細へ進めます。商品詳細には価格、公式通販または取扱店の案内、出典を掲載します。店舗のGoogle Mapsは利用者の許可に応じて表示します。サイトの運営範囲は紹介と外部の販売先への案内です。 [技術構成](architecture.md)
 

@@ -4,9 +4,9 @@
 
 ## 最初の5分
 
-1. [START_HERE.md](START_HERE.md)を読む。次に[引継ぎ状態](docs/handoff-status.json)と[公開アプリの記録](docs/deployment-results.json)を確認する。
+1. [START_HERE.md](START_HERE.md)から今回の作業に対応する入口を選ぶ。[引継ぎ状態](docs/handoff-status.json)と[公開アプリの記録](docs/deployment-results.json)で対象を確認する。
 2. `git status --short`と`git rev-parse HEAD`で作業対象・未保存変更を確認する。公開appのSHA、現在のGit HEAD、過去の納品ZIPを区別する。他者の変更を上書きしない。
-3. 残り92エリアの商品調査は[仕様061](specs/061-remaining-travel-area-jewelry/spec.md)。エリアの着用画像は[仕様060](specs/060-tourism-area-jewelry/spec.md)、既存商品の所在地確認は[仕様058](specs/058-verified-area-locations/spec.md)、エリア選択と件数は[仕様057](specs/057-prefecture-area-results/spec.md)。地図の設計は[仕様048](specs/048-prefecture-region-maps/spec.md)、Git引継ぎは[024](specs/024-git-ai-handoff/spec.md)、購入導線は[028](specs/028-purchase-routes/spec.md)。次の実装対象はユーザーの今回の依頼から決める。
+3. [開発手順](docs/frontier-engineering.md)で完成条件・変更範囲・検証を決める。該当する既存仕様は[仕様索引](specs/README.md)から開く。新規の仕様はKiro形式の要件・設計・タスクを使う。
 4. [setup](docs/setup.md)でNode・pnpm・env・base・Chromeを揃え、[architecture](docs/architecture.md)と[editing-guide](docs/editing-guide.md)で変更する正本を特定する。`docs/`のJSONもbuild入力なので削除しない。
 5. [verification-guide](docs/verification-guide.md)から影響に合う検査を選び、仕様・実装・検証・引継ぎを対応させる。全旧版を通読したり過去の検査を全再実行したりすることは開始条件ではない。
 
@@ -19,8 +19,7 @@
 
 ## 正本と編集
 
-- 商品・工房・販売店・地域・技法・素材・広告program/linkはcatalogの独立した配列とIDで関連付ける。数値・URLを本文や部品へ重複入力しない。
-- 英語/共有事実はcatalog、日本語表示はtranslations/ja、紹介はproduct-storiesと日英Markdown、比較はselection-notes、選び方はproduct-buying-guides。変更単位はediting-guideを確認する。
+- 商品・工房・販売店・地域・技法・素材・広告の正本は[県別・共有データ](src/data/README.md)にあり、IDで関連付ける。英語の事実、日本語の表示、紹介・比較・選び方、購入根拠は商品IDのファイルからたどる。日英の商品本文は[商品本文](src/content/products/)。集約されるcatalog等のJSONはビルド用。数値・URLを本文や部品へ重複入力しない。
 - id/slugを不用意に変えない。変更時は全参照・URL移行・画像・比較・地域・sitemapを検査する。
 - 国内JPYと海外ストアの実額は別市場。表示言語と購入市場を混同せず、FX換算や片耳価格の勝手な倍額化をしない。
 - 新商品はdraftから。日英本文・選定/比較・3問・出典・同一商品の購入根拠・店舗案内または正直な案内・画像の公開基準を確認する。掲載済み商品の注文可否は、その商品の公開状態とは独立して更新する。

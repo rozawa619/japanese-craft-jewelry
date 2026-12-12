@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { allowsStylingOnly, isSoloImagePath } from '../src/lib/product-image-policy.ts';
 import { catalogSchema } from '../src/lib/schema.ts';
 import { collectSiteData, projectRoot, readProductRecords } from './lib/site-data.mjs';
 
@@ -18,7 +19,8 @@ const knownSources = new Set<string>((await import('../docs/research/sources.jso
 for (const { path, bundle } of owned) {
   const { product, ja, detailImage, editorialImage, story, buyingGuide, selectionNotes, visit, purchaseEvidence } = bundle;
   if (product.publishStatus !== 'published') continue;
-  assert.ok(ja && detailImage && story && buyingGuide && selectionNotes && visit && purchaseEvidence, 'Missing published product data: ' + path);
+  assert.ok(ja && story && buyingGuide && selectionNotes && visit && purchaseEvidence, 'Missing published product data: ' + path);
+  assert.ok(detailImage ? isSoloImagePath(detailImage.path) : editorialImage && allowsStylingOnly(product.id), 'Missing or invalid published product detail image: ' + path);
   for (const image of [detailImage, editorialImage].filter(Boolean)) {
     assert.match(image.path, /^images\/[a-z0-9-]+\.webp$/, 'Invalid image path: ' + path);
     assert.ok(existsSync(resolve(projectRoot, 'public', image.path)), 'Missing image file: ' + image.path);

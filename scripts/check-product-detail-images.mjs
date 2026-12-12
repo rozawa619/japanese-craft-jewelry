@@ -5,7 +5,7 @@ import{fileURLToPath}from'node:url';
 import{createRequire}from'node:module';
 import{createHash}from'node:crypto';
 import{collectEditorialImageErrors}from'../src/lib/editorial-images.ts';
-import{allowsStylingOnly}from'../src/lib/product-detail-images.ts';
+import{allowsStylingOnly,isSoloImagePath}from'../src/lib/product-image-policy.ts';
 import{loadSoloGenerationManifests,trainedAlgorithmicMedia}from'./lib/image-generation-manifests.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const require=createRequire(import.meta.url),sharp=createRequire(require.resolve('astro/package.json'))('sharp');
@@ -30,7 +30,7 @@ await check('Every applicable published product has a documented AI detail illus
 });
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 for(const[id,image]of Object.entries(registry))await check('AI detail file '+id,async()=>{
- if(!/^images\/solo-[a-z0-9-]+-v\d+\.webp$/.test(image.path))throw Error('Invalid image path');
+ if(!isSoloImagePath(image.path))throw Error('Invalid image path');
  const bytes=readFileSync(resolve(root,'public',image.path)),metadata=await sharp(bytes).metadata();
  if(metadata.format!=='webp'||metadata.width!==image.width||metadata.height!==image.height||image.width!==image.height||image.width<512)throw Error('Encoded dimensions/format differ from registry');
  if(!metadata.xmp?.toString().includes(trainedAlgorithmicMedia))throw Error('AI source metadata missing');

@@ -13,6 +13,7 @@ SORAが日本各地の工芸ジュエリーを選んで紹介する、日本語�
 | 別AIがそのまま続きを始める | [START_HERE](START_HERE.md) → [AGENTS](AGENTS.md) → [機械可読の状態](docs/handoff-status.json) |
 | 現在の公開/完了/残条件 | [引継ぎ状態](docs/handoff.md)・[公開appとActions](docs/deployment-results.json) |
 | 起動・本番同等build・公開・復旧 | [セットアップ](docs/setup.md) |
+| 要件・設計・タスク・検証をつなぐ | [フロンティアエンジニアリング](docs/frontier-engineering.md) · [仕様索引](specs/README.md) |
 | 商品/価格/本文/店舗/画像を更新 | [編集ガイド](docs/editing-guide.md)・[データ案内](src/data/README.md) |
 | 構造と変更の影響を確認 | [architecture](docs/architecture.md)・[検証ガイド](docs/verification-guide.md) |
 | 全prompt・画像原本・過去納品ZIP | [GitHub配布資料の案内](docs/handoff-assets.md)・[URL/SHA一覧](docs/handoff-assets.json) |
@@ -26,7 +27,7 @@ SORAのSNSプロフィール用ページから、特集商品と旅先ごとの�
 
 v0.34.0では掲載4点だった県を優先して111点を追加し、47都道府県すべてが各7点以上、全国で338点になりました。 [追加商品の一次情報](docs/research/seven-per-prefecture-2026-12-02.md)
 
-公開536／登録542商品、下書き6商品。公開に紐づく技法249／全250件、出典2,314件。208店舗を登録し、443商品に訪問案内があります。購入案内は通販510点、予約問い合わせ1点、店舗とカタログ9点です。公式資料を案内する商品は12点、購入案内を保留した商品は4点です。AI画像1,069枚（着用534・商品単体535）。
+現在の掲載数、成立している購入案内、店舗、画像の集計は[引継ぎ台帳](docs/handoff-status.json)の `snapshot` と[公開記録](docs/deployment-results.json)で確認できます。
 
 掲載中の作品は売り切れ後も紹介を続けます。日英の商品ページと元の品番・色を維持し、購入案内は同一作品の現行情報に合わせます。 [編集方針と実装](specs/068-stable-catalog-availability/spec.md) · [購入不可・要確認一覧](docs/research/purchase-unavailable-2026-12-12.md)
 
@@ -40,7 +41,7 @@ v0.34.0では掲載4点だった県を優先して111点を追加し、47都道�
 
 日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [操作と検証](specs/052-compact-product-pagination/validation.md)
 
-AdSenseはoff、実アフィリエイトは未申請/通常リンクです。実ID/CMP/本人情報/契約/商用ホスト等は[運営上の残条件](docs/remaining-task-audit-v17.md)。申請や契約を資料だけで済んだことにしません。
+広告リンクの公開設定と提携申請の進捗は[広告運用](docs/affiliate-operations.md)を参照してください。広告表示・同意の残条件は[運営上の残条件](docs/remaining-task-audit-v17.md)で確認できます。
 
 ## まず起動する
 

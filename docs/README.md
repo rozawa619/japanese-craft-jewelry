@@ -7,6 +7,7 @@
 | 目的 | 資料 |
 | --- | --- |
 | 読む順序・起動・次の作業 | [START_HERE](../START_HERE.md)・[コピー用prompt](ai-handoff.md#コピーして使う) |
+| 作業別の正本・新規仕様の形式・検証 | [フロンティアエンジニアリング](frontier-engineering.md)・[仕様索引](../specs/README.md) |
 | 現在の状態・完了/残条件 | [handoff-status.json](handoff-status.json)・[handoff](handoff.md) |
 | 実公開app/Actions・過去の納品 | [deployment-results](deployment-results.json) |
 | 公式の実物写真との照合 | [仕様066](../specs/066-official-photo-comparison/spec.md)・[商品別台帳](research/official-photo-audit-2026-12-12.tsv)・[公式URL12件の再確認](research/official-url-recheck-2026-12-12.md) |
