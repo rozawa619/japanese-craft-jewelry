@@ -17,3 +17,7 @@ v0.44.6を独自ドメインと旧GitHub Pagesに公開した。実装コミッ�
 | スマートフォン表示 | 変更した10商品の日英で、ローカル320px・390pxの40表示と、公開の両ホスト390pxの40表示をChromeで確認 |
 
 販売先の休止後に再開する場合は、管理一覧から元のURLを開き、掲載の品番・色・金具・長さと注文欄を再照合する。 [仕様](spec.md) · [公開後の検証データ](../../docs/purchase-availability-followup-v69-live.json) · [公開記録](../../docs/deployment-results.json) · [引継ぎ台帳](../../docs/handoff-status.json)
+
+## 残る21商品の追加調査
+
+工房の直販と正規取扱店を再確認し、優先3商品を含め同一仕様で新たに注文できる経路は0件だった。現在公開中の購入案内を維持し、両ホストの日英84ページと画像82応答を照合した。優先3商品のスマートフォン幅は両ホストの日英12件を確認した。 [21商品の調査結果](../../docs/research/purchase-alternatives-2026-12-12.md) · [公開確認データ](../../docs/research/purchase-alternatives-2026-12-12-live.json)

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:09:06.977Z",
+  "updatedAt": "2026-12-12T11:16:14.733Z",
   "entryPoint": "START_HERE.md",
   "project": {
     "name": "Japanese Craft Jewelry",
@@ -15,7 +15,7 @@
     "specification": "069-purchase-availability-followup",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
-    "nextAction": "Use the 27-item follow-up ledger to revisit temporarily closed stores and exact variants. Retain the existing designs and media, and link orders only when the exact original item is currently offered.",
+    "nextAction": "Use the 21-product alternatives ledger, starting with Fujimura clip-ons and the two Kisui-iki necklaces. Reopen buying links only after confirming a current order for the exact listed variant.",
     "currentGitHeadCommand": "git rev-parse HEAD",
     "verificationReport": "specs/069-purchase-availability-followup/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
@@ -1242,6 +1242,28 @@
         "localMobileChecks": 40,
         "liveMobileChecks": 40
       }
+    },
+    "purchaseAvailabilityAlternativeSearch": {
+      "checkedAt": "2026-12-12T11:16:14.733Z",
+      "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+      "version": "0.44.6",
+      "specification": "069-purchase-availability-followup",
+      "ledger": "docs/research/purchase-alternatives-2026-12-12.md",
+      "proof": "docs/research/purchase-alternatives-2026-12-12-live.json",
+      "productsReviewed": 21,
+      "priorityProducts": [
+        "fujimura-tombodama-dangle-clip-ons",
+        "kisuiki-yamagata-chokai-brass-mountain-necklace",
+        "kisuiki-yamagata-zao-okama-brass-necklace"
+      ],
+      "confirmedAlternativeOrderRoutes": 0,
+      "updatedPurchaseDestinations": 0,
+      "productsWithNewPermanentEndEvidence": 0,
+      "publishedProducts": 536,
+      "deploymentRequired": false,
+      "liveBilingualPages": 84,
+      "liveImagesMatched": 82,
+      "liveMobileChecks": 12
     }
   },
   "snapshotVersion": "0.44.6",

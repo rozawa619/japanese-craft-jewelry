@@ -8,6 +8,8 @@
 
 ### 最近のサイト変更
 
+購入確認が残った21商品の別販路を調べました。藤村のイヤリングと汽水域のネックレス2点を優先し、別仕様・展示・現地在庫の未確認を商品別に記録しました。 [別販路の調査結果と公開確認](docs/research/purchase-alternatives-2026-12-12.md)
+
 購入不可・要確認だった27商品を再調査しました。注文できる6商品は既存の公式URLの確認日を更新し、欠品・受付休止・取扱いなし・注文先不明を一覧に記録しています。 [仕様069](specs/069-purchase-availability-followup/spec.md) · [再確認結果](docs/research/purchase-unavailable-2026-12-12.md)
 
 掲載中の商品は売り切れや販売終了でも、元の品番・色で紹介します。購入リンクの再照合、過去に非公開になった商品の復旧、掲載継続を検討するための一覧は[仕様068](specs/068-stable-catalog-availability/spec.md)を参照してください。 [購入不可・要確認一覧](docs/research/purchase-unavailable-2026-12-12.md) · [全購入リンクの点検台帳](docs/research/purchase-link-audit-2026-12-12.tsv)

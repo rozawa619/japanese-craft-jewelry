@@ -1,5 +1,7 @@
 # 購入不可・要確認だった27商品の再確認
 
+注文先の確認が残った21商品は、工房の直販・正規取扱店を追加で調査した。最新の判断と優先3商品の確認先は[21商品の別販路調査](purchase-alternatives-2026-12-12.md)を参照する。
+
 2026-12-12 JST。品番・色・金具・長さを掲載時の仕様と照合し、作り手の公式通販や正規取扱店の別ページを調べた。注文受付は対象の選択肢とカート表示で確認した。注文や予約は送信していない。SORAでは全27商品の紹介を続ける。 [前回の27商品一覧](https://github.com/rozawa619/japanese-craft-jewelry/blob/d7fd10b281bc81c59977efd87b0cc5ac8f793a6b/docs/research/purchase-unavailable-2026-12-12.md) · [全購入リンクの初回点検](purchase-link-audit-2026-12-12.tsv)
 
 | 再確認結果 | 商品数 |
