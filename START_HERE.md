@@ -18,7 +18,9 @@ SNSプロフィールから独自ドメインの商品案内へ統一する手�
 
 商品・工房・店舗・県内地図を都道府県ごとに編集できるようにしました。今回の保守を引き継ぐ場合は[仕様062](specs/062-prefecture-maintenance/spec.md)と[県別データの編集入口](src/data/README.md)を開いてください。
 
-公開版は **v0.44.1** です。SORAのスマホ検索欄と日英の検索語を改善しました。全国533点を両配信で掲載しています。 [公開記録](docs/deployment-results.json) · [公開検証](specs/064-sora-mobile-search/validation.md)
+公開版は **v0.44.2** です。公式情報に基づき、商品画像・商品リンク・店舗案内を修正しました。全国532点を両配信で掲載しています。 [公開記録](docs/deployment-results.json) · [公開検証](specs/065-image-source-accuracy/validation.md)
+
+v0.44.1ではSORAのスマホ検索欄と日英の検索語を改善しました。 [公開検証](specs/064-sora-mobile-search/validation.md)
 
 v0.36.1で日英の商品一覧を8点ずつ表示し、比較表を折りたたみました。 [公開検証](specs/052-compact-product-pagination/validation.md)
 
@@ -91,7 +93,7 @@ pnpm dev
 
 ## 画像原本・過去の納品物
 
-[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。原本が必要な画像編集時だけダウンロードしてください。v0.43.0の画像原本は[画像の引継ぎ資料](docs/handoff-assets.md#商品追加061の採用原本)から取得できます。公開中のAI画像1064枚（着用531・商品単体533）は`public/images/`にあります。
+[画像原本と配布資料](docs/handoff-assets.md)からGitHub上のZIPを取得できます。[配布一覧](docs/handoff-assets.json)にURL・容量・SHA256を記録し、`node scripts/fetch-handoff-asset.mjs --list`で一覧を表示できます。原本が必要な画像編集時だけダウンロードしてください。v0.44.2の原本は[画像の引継ぎ資料](docs/handoff-assets.md#画像照合065の採用原本)にあります。公開中のAI画像1,062枚（着用530・商品単体532）は`public/images/`にあります。
 
 023の`apply-japanese-model-styling.mjs`は完了済み22枚の移行専用、`check-japanese-model-preservation.mjs`は旧画像を残した当時のcheckout専用です。fresh cloneの起動や通常編集の必須手順にはしません。新しい画像変更は新しい仕様/manifestで記録し、023の固定集合・過去の証拠を書き換えて通しません。
 
