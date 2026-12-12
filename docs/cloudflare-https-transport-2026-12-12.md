@@ -80,7 +80,28 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 
 ### 独自ドメイン限定の代替転送
 
-Single Redirectと別の評価段階で試す場合は、対象ゾーンの **Rules → Settings → Bulk Redirects** で専用リストを作成する。転送元 `http://soracraftjewelry.com/`、転送先 `https://soracraftjewelry.com/`、ステータス `301`。**Preserve query string**、**Subpath matching**、**Preserve path suffix** をオン、**Include subdomains** をオフにする。リストを選ぶ **Bulk Redirect Rule** を作って **Save and Deploy** する。転送元に明示した `http://` がHTTPだけに適用する条件になる。設定した場合は、公開GETでHTTPSの直アクセスと、HTTPからのパス・クエリを保持した301の両方を検証する。 [Bulk Redirectの設定](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/create-dashboard/) · [URLの照合と保持](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/how-it-works/)
+運営者の環境ではHTTPリクエストログを利用できないため、別の評価段階で動くBulk Redirectの設定手順を確認した。
+
+1. Cloudflareで `soracraftjewelry.com` を選び、**Rules → Settings → Bulk Redirects** を開く。アカウントの **Bulk redirects** からも開ける。
+2. **Create Bulk Redirect List** で `sora_apex_https` を作り、**Or, manually add URL redirects** で次の1件を追加する。
+
+   | 入力欄 | 値 |
+   | --- | --- |
+   | Source URL | `http://soracraftjewelry.com/` |
+   | Target URL | `https://soracraftjewelry.com/` |
+   | Status | `301` |
+   | Edit parameters → Preserve query string | オン |
+   | Edit parameters → Include subdomains | オフ |
+   | Edit parameters → Subpath matching | オン |
+   | Edit parameters → Preserve path suffix | オン |
+
+3. **Next** で内容を確認して **Continue to Redirect Rules** に進む。ルール名を入力し、作ったリストを選び、**Save and Deploy** する。既存のSingle Redirectは有効のままで始められる。Single Redirectが一致して応答を返した場合は先に適用される。公開GETでは有効な転送先を確認し、応答だけを根拠に適用元のルールを断定しない。
+
+転送元の `http://` と **Include subdomains** オフで、対象を独自ドメインのHTTPに絞る。リストとルールはアカウントに保存される。ルールは全プランで利用できる。 [Bulk Redirectの設定](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/create-dashboard/) · [URLの照合と保持](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/how-it-works/) · [対応プランと評価順序](https://developers.cloudflare.com/rules/url-forwarding/)
+
+2026-12-12 14:58 JSTの設定前確認で、独自ドメインは5経路ともHTTP 200、`Location` なし、HTTPS 200、HSTSなし。旧Pagesは5経路でパス・クエリを保持する301とHTTPS 200、HSTS `max-age=31556952` を確認した。いずれの検査でも広告の配信と同意前のMaps iframeは確認されず、商品ページには同意操作があった。
+
+設定後は、トップ、日英の商品検索、英語のPrivacy、商品詳細の公開GETでHTTP 301を確認する。転送先の `Location` が元のパスとクエリ（`%2B`、`%26`、日本語のエンコード値、重複キーを含む）を維持し、HTTPSの直接GETが200を返したら、独自ドメインのHSTSを適用する。両ホストで広告・Maps同意・既存の旧Pages HSTSも再確認する。
 
 ## 適用順序
 
