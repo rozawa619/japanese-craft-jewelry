@@ -56,3 +56,50 @@ Cute, elegant adult Japanese female voice, native pitch accent and gentle rising
 ## 次の作業
 
 Generate Fukuoka episode 1 from unchanged v44 original via Flow Ingredients (Frames only if actual preview fits whole head, eyes, mouth and earring with comfortable margins) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for single visible lilac striped drop, original scale, pattern, hook, placement, hair, face, outfit, skin and framing. Audition exact dialogue, timing, repetition, echo and lip sync. Preserve previous statuses. Prioritize remaining published unused Fukuoka products and then unstarted TOP10 prefectures Nara, Yamanashi, Aichi; recheck ranking and coverage on each new episode.
+
+## TikTok紹介文
+
+2026-12-12 JST・生成前下書き。現行公開商品・元画像と予定セリフから制作。実動画・実発話・公開は未確認。生成と検品後に実際の映像に合わせて確定する。価格、在庫、提携を断定しない。
+
+```text
+ねえ、今日はどこまで歩こうか？💜
+
+福岡・北九州で待ち合わせ。
+ライラック色の縞が、耳元にやさしく映える。
+ITOHEN「小倉織 ねじり飴ピアス ライラック」。
+手織りの小倉織を、ねじり飴のような樹脂に閉じ込めた耳飾りです。
+
+気になったら、プロフィール記載の soracraftjewelry.com をブラウザで開いて「動画で見た商品を探す」から「ITOHEN ライラック」で検索してね。
+
+Hey, how far should we walk today?
+Meet me in Kitakyushu, Fukuoka.
+Discover ITOHEN’s lilac twisted-candy earrings, featuring handwoven Kokura-ori textile set in resin.
+Open soracraftjewelry.com in your browser and search for “ITOHEN lilac” to discover the piece.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+#SORA旅先で待ち合わせ #小倉織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## Instagramリール紹介文
+
+2026-12-12 JST・生成前下書き。公開URLは未確認。
+
+```text
+Meet me in Kitakyushu, Fukuoka. 💜
+
+Soft lilac stripes and a hint of sweetness — ITOHEN’s twisted-candy earrings, featuring handwoven Kokura-ori textile set in resin.
+Discover the piece via the link in my bio. Search for “ITOHEN lilac”.
+
+福岡・北九州で待ち合わせ。
+ライラック色の縞がやさしく映える、ITOHEN「小倉織 ねじり飴ピアス ライラック」。
+手織りの小倉織を樹脂に閉じ込め、飴のような形に仕立てた耳飾りです。
+
+プロフィールのリンクから「ITOHEN ライラック」で探してみてね。
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+#SORA旅先で待ち合わせ #小倉織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## 集客CTAの確認
+
+2026-12-12 JST：現行公開相当のローカル日英SORA検索索引（各533件）と `src/lib/sora-product-search.ts` の実関数で「ITOHEN ライラック」「ITOHEN lilac」を検証し、JA/EN双方で該当 `itohen-kokura-ori-lilac-twisted-candy-earrings` 1件だけに一致。新たな本番アクセスはしていない。TikTokは専用リンク欄がないため裸ドメインの手入力、Instagramは登録済みプロフィールリンクを案内。スマホ検索UIの不具合はサイト担当の [引継ぎ](../../SITE_PARALLEL_AI_HANDOFF_2026-12-12.md) にあり、修正公開未確認。生成・公開は行っていないため、状態を `prompt_ready` のまま維持する。

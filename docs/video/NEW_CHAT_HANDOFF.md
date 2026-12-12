@@ -1,6 +1,6 @@
 # SORA｜旅先で待ち合わせ — 新チャットへの完全引継ぎ入口
 
-**最終更新 2026-12-10（JST）｜アクセサリー副業プロジェクト**
+**最終更新 2026-12-12（JST）｜アクセサリー副業プロジェクト**
 
 新しいチャットや別のAIは、このページを最初に開き、**毎回GitHubの最新 `main` を読む**。進行中の回と次の作業は[制作台帳](production-status.json)の `currentEpisodeId` と `nextAction` で確認する。回ごとの記録は `episodePath`、現行指示文は `currentPromptVersion` を参照する。添付やTikTokを閲覧できない場合は該当項目を未確認として扱う。 [コピペ用の引継ぎ文](#6-新しいチャットや別のaiに渡す引継ぎ文)
 
@@ -15,6 +15,7 @@
 - **京都編の7商品と制作順**。 [京都編の候補表](kyoto-series-plan.json)
 - **現在のInstagram公開先**は [@ayanosesora](https://www.instagram.com/ayanosesora/)（2026-12-11のプロフィール画面で確認）。旧アカウント名の投稿記録は履歴として保つ。紹介文は[Instagramリール紹介文テンプレート](instagram-caption-template.md)を参照。
 - **全体サイト作業の入口**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/START_HERE.md
+- **並行作業の分担**：動画制作・検品・SNS実画面・流入計測はこちら。サイトの課題と修正は別AIに [サイト引継ぎ](../SITE_PARALLEL_AI_HANDOFF_2026-12-12.md) を渡し、同時作業時は最新mainと他者変更を保護する。
 - **サイト側のAI向け規則**：https://github.com/rozawa619/japanese-craft-jewelry/blob/main/AGENTS.md
 - **日本語公開サイト**：https://soracraftjewelry.com/ja/
 - **英語公開サイト**：https://soracraftjewelry.com/en/
@@ -24,12 +25,15 @@
 
 ### 再開メモ
 
-**2026-12-10（JST）確認時点。再開時は必ず最新 main を優先。** 青森編は7商品すべてに着手済み。現在は秋田編。公開10商品のうち4商品に着手（残り6）。現行は [秋田編第4話 Glass Jewelry grain plate pierce コバルトブルー](episodes/akita-grain-akita-cobalt-blue-plate-glass-stud-earrings.md)。
+**2026-12-12（JST）確認時点。再開時は必ず最新 main を優先。** 訪日者の訪問率TOP10都道府県を優先する方針に変更済み。現行は[福岡編第1話 ITOHEN 小倉織 ねじり飴ピアス ライラック](episodes/fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings.md)。未着手のTOP10県の優先順は福岡、奈良、山梨、愛知。選定時に最新順位・制作記録・未使用商品を再照合する。
 
-- currentEpisodeId: `akita-grain-akita-cobalt-blue-plate-glass-stud-earrings`
+- currentEpisodeId: `fukuoka-itohen-kokura-ori-lilac-twisted-candy-earrings`
 - currentPromptVersion: `v1-ready`
-- nextAction: 原本1枚でFlow優先（実プレビューに余白が収まる場合のみFrames、それ以外はIngredients）またはGemini新規チャットで生成し、商品・顔・音声を検品する。生成・公開未確認。nextPlannedEpisodeId: 未選定。
-- セリフ：「会えたから、今日はいい日になりそう。」
+- nextAction: 原本1枚でFlow優先（実プレビューに余白が収まる場合のみFrames、それ以外はIngredients）またはGemini新規チャットで生成し、商品・顔・音声を検品する。`prompt_ready`、日英SNS紹介文は下書き済み。生成・公開未確認。
+- セリフ：「ねえ、今日はどこまで歩こうか？」
+- [公式サイト誘導動画](site-promo-2026-12-12.md) は別作品として完成済み、SNS投稿未確認。県別制作台帳の各話と混同しない。
+
+### 秋田編の旧再開時点の履歴（2026-12-10、状態は最新台帳で再確認）
 
 | 秋田編 | 状態 | 注意点 |
 | --- | --- | --- |
@@ -38,7 +42,7 @@
 | [第3話 あきた米3粒](episodes/akita-yadome-akita-three-rice-grain-silver-filigree-necklace.md) | revision_needed / v2-ready | 原本比約2.2倍のペンダントと襟元変化。ユーザーが新規生成しても改善しなかったと明言。添付ミスと扱わない |
 | [第4話 コバルトブルーピアス](episodes/akita-grain-akita-cobalt-blue-plate-glass-stud-earrings.md) | prompt_ready / v1-ready | 原本と両ツール指示文準備済み |
 
-全制作記録58件（published 6、generated_unreviewed 31、prompt_ready 3、revision_needed 17、unknown 1）。制作記録数と実投稿数は別。最新の各話と下書きは台帳・episodeを優先し、旧TikTok照合14件と現行アカウントの未照合を区別する。Instagramの確認済み個別URLは公開台帳上0件。過去の地域・修正記録は削除せず台帳から参照。
+2026-12-12確認時、全制作記録65件（published 6、generated_unreviewed 34、prompt_ready 4、revision_needed 20、unknown 1）。制作記録数と実投稿数は別。最新の各話と下書きは台帳・episodeを優先し、旧TikTok照合14件と現行アカウントの未照合を区別する。Instagramの確認済み個別URLは公開台帳上0件。過去の地域・修正記録は削除せず台帳から参照。
 
 **データ構造変更（サイトv0.44.0）**：旧 src/data/catalog.json と editorial-images.json はmainの取得時に404となる。現行の正本は [県別データの入口](../../src/data/README.md) と `src/data/prefectures/<県ID>/products/<商品ID>.json` 内の product・ja・editorialImage・links・purchaseEvidence。makers.json、stores.json、shared/catalog-order.json を必要に応じて読む。旧パスの404だけで作業を止めない。公開保留の商品は除く。
 
@@ -132,8 +136,8 @@ https://github.com/rozawa619/japanese-craft-jewelry/blob/main/docs/video/NEW_CHA
 最新mainのAGENTS.md、START_HERE.md、docs/video/production-status.json、spec.md、flow-template.md、tiktok-publication-registry.json、instagram-caption-template.md、kyoto-series-plan.json（いずれもdocs/video配下）、対象episodesを確認してください。currentEpisodeId・nextAction・currentPromptVersion・seriesFocusを優先し、最初に現在回・要修正・未使用候補・SNS照合状況を簡潔に報告してください。
 サイトv0.44.0以降、旧catalog.json/editorial-images.jsonは正本ではありません。src/data/README.md、src/data/prefectures/<県ID>/products/<商品ID>.jsonのproduct・ja・editorialImage・links・purchaseEvidence、県別makers.json/stores.json、shared/catalog-order.jsonを使用してください。公開済み商品だけを選び、保留品を除外します。
 
-【現在の状況：2026-12-10時点の参考】
-青森7商品着手済み。秋田4/10商品着手、残り6。第1話矢羽根はFlowで改善したが細部・音声未確認、第2話紅白市松はv3-readyで要修正、第3話あきた米3粒は新規生成しても過大サイズ（原本比約2.2倍）と襟元変化が直らず要修正。第4話コバルトブルーピアスがcurrentEpisodeId、v1-ready。セリフ「会えたから、今日はいい日になりそう。」。今回の生成・公開は未確認。常に最新mainを優先し、過去回を勝手に完了にしないでください。
+【現在の状況：2026-12-12時点の参考】
+訪日者の訪問率TOP10地域を優先し、福岡編第1話 ITOHEN 小倉織 ねじり飴ピアス ライラックがcurrentEpisodeId、prompt_ready/v1-ready。セリフ「ねえ、今日はどこまで歩こうか？」。原本・両ツール指示文・日英TikTok/Instagram紹介文の下書き準備済み。生成・公開は未確認。未着手TOP10県の優先順は福岡、奈良、山梨、愛知。後続は最新台帳を確認。公式サイト誘導動画は別作品として完成済みで投稿は未確認。常に最新mainを優先し、過去回を勝手に完了にしないでください。
 
 【次の動画作ろう】
 未使用商品1件を選び、商品ID・女性画像assetId/path・過去画像差し替え・制作/公開/候補台帳と過去episodeを照合。類似した顔・画像も目視確認。アフィリエイト適格性は根拠がある候補を優先し、未申請/未提携と区別。サイトの着用原本を加工せずチャットに直接表示し、商品ページとraw画像の直接URLを出す。9:16の中央・必要なら人物側に寄せた範囲を確認。Flow/Gemini両方の独立した英語コピペ用プロンプトを毎回出す。生成ツールは私が選ぶので事前に質問しない。新作指示なら前回の要修正を残したまま次へ進む。
@@ -149,6 +153,7 @@ Flowを優先候補とするが両版提示。実際の9:16開始プレビュー
 
 【TikTok紹介文作って／インスタ紹介文作って】
 添付実動画と商品・女性原本を照合し、完成本文を1つのコピペ用ブロックにする。TikTokは自然なセリフまたは場面、地域、工房名・正確な商品名、魅力、視聴者への質問、日英両方、AI生成注記。Instagramは英語「Meet me in …」から、日本語「…で待ち合わせ。」、商品・工芸紹介、AI注記。両方ともタグ5個を基本に、#SORA旅先で待ち合わせ、日本語の地域/工芸1個、英語3個（地域、#JapaneseJewelry、工芸/品目）を使い海外リーチを重視。AIで描いた旅のワンシーン｜AI-generated video。原本と異なる動画は採用を勧めず、商品説明は実商品を根拠にする。
+現在のInstagramはプロフィールのリンク、TikTokはクリックできる専用サイト欄がないためプロフィール記載の soracraftjewelry.com を手入力するよう案内。公式サイトの「動画で見た商品を探す」で該当商品に一致する検索語を日英で検証して記載する。生成前の紹介文は下書きと明記し、実動画確認後に確定する。
 
 【GitHub記録】
 作業ごとに最新mainの制作台帳と該当episodeを更新。両プロンプト、原本、商品、検品、紹介文、修正、次の作業を記録し、過去履歴を保持。添付が現行回と異なる場合は該当回のみ更新し進行を巻き戻さない。生成・検品・下書き・実投稿を区別。実投稿URLと商品/画像を照合できた場合のみ公開台帳とサイトSNSリンクに登録。公開サイトそのものの変更は別依頼時。過去の添付MP4は新チャットで開けない場合があるため未確認とし、必要なら再添付を依頼する。

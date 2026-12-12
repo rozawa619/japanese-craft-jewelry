@@ -24,7 +24,7 @@
 - 公開アカウント：[TikTok @ayanosesora](https://www.tiktok.com/@ayanosesora)
 - 旧プロフィール @soracraftdiaryでは、神奈川7商品と京都4商品の公開カードを照合済み。現行 @ayanosesora の個別投稿URLとの照合は未確認。 [TikTok投稿照合台帳](tiktok-publication-registry.json)
 - 照合の根拠は公開欄のキャプションとサムネイル。公開動画の全編と音声は別に確認する。
-- 新作を選ぶ前に、サイトの `catalog.json` / `editorial-images.json` と照合。動画が生成済み/過去に登場した可能性がある商品、同じ女性原本画像の流用は、ユーザー明示指定なしに再提案しない。
+- 新作を選ぶ前に、[県別商品正本](../../src/data/README.md) の `product.id`/`publishStatus` と `editorialImage.assetId`/`path` を照合。動画が生成済み/過去に登場した可能性がある商品、同じ女性原本画像の流用は、ユーザー明示指定なしに再提案しない。旧 `catalog.json` / `editorial-images.json` は生成データであり、現行Gitの編集正本ではない。
 - 実投稿URLが得られたら、**TikTok上の投稿→サイトの商品ID→女性画像ID**を一致させて照合台帳とepisodeを更新する。
 - 台帳の `knownPostLinks` にある確認済みの投稿は、サイトを次に公開するとき `/sora/#video-jewelry` に反映されます。日英と媒体別のプロフィール向けURLは[サイト仕様033](../../specs/033-sora-video-jewelry/spec.md)にあります。
 
@@ -34,10 +34,14 @@
 
 コピペ用の本文はepisodeの `Instagramリール紹介文` に保存し、台帳の `instagramCaption` で下書きとInstagramの公開URLを管理します。
 
+公式サイトへのCTAは、Instagramはプロフィールリンクから検索、TikTokは自己紹介に表示された `soracraftjewelry.com` の手入力から検索を案内する。商品名・工房名の検索語を日英で示す。 [SNS運用記録](../sns-referral-2026-12-11.md) ・ [投稿文テンプレート](instagram-caption-template.md)
+
+県別各話とは別の [公式サイト誘導動画の制作記録（2026-12-12）](site-promo-2026-12-12.md) も参照。
+
 ## 判断の優先順位
 
 1. 現在のユーザーの明示的な変更依頼
-2. 商品の公開状態・商品ID・画像の最新事実: [catalog](../../src/data/catalog.json)、[editorial-images](../../src/data/editorial-images.json)、[神奈川ページ](../../src/content/places/ja/kanagawa.md)
+2. 商品の公開状態・商品ID・画像の最新事実: [県別商品正本と共有データの入口](../../src/data/README.md)、[神奈川ページ](../../src/content/places/ja/kanagawa.md)
 3. 動画の固定ルール: [spec.md](spec.md)
 4. 話ごとの固定文面・進捗: [episodes/](episodes/) と [production-status.json](production-status.json)
 5. 過去のチャットや推測。矛盾時は上位を優先し、変更理由を更新履歴へ記録

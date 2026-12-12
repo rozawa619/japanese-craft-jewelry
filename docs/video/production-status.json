@@ -1551,7 +1551,7 @@
         "itohen-kokura-ori-lilac-twisted-candy-earrings"
       ],
       "status": "prompt_ready",
-      "summary": "Fukuoka episode 1 ITOHEN lilac Kokura-ori earrings dual prompts prepared under TOP10-first policy.",
+      "summary": "Fukuoka episode 1 ITOHEN lilac Kokura-ori earrings dual prompts and bilingual TikTok/Instagram referral caption drafts prepared under TOP10-first policy; generation and publication unverified.",
       "femaleImageAssetId": "ai-styling-jp-itohen-kokura-ori-lilac-twisted-candy-earrings-v44",
       "femaleImagePath": "public/images/styling-jp-itohen-kokura-ori-lilac-twisted-candy-earrings-v44.webp",
       "femaleImageDimensions": "1536x1024",
@@ -1562,7 +1562,15 @@
       "postUrl": null,
       "verification": "2026-12-12 JST: Latest main handoff, AGENTS, START_HERE, production ledger, spec v1.17, template v2.8, SNS registry, Kyoto plan, data README, catalog order and src/config/region-selection.ts reviewed. User explicitly prioritizes site TOP10 prefectures over Yamagata. Ranking is 2025 inbound visit rate, not jewelry sales: Tokyo, Osaka, Chiba, Kyoto, Fukuoka, Kanagawa, Nara, Yamanashi, Hokkaido, Aichi. Six already have production entries or registry/plan coverage; Fukuoka rank 5 is highest-ranked entirely unstarted prefecture; propose remaining unstarted Nara, Yamanashi, Aichi in rank order, with any new unused products in previously started TOP10 regions to be checked before declaring full coverage. Fukuoka directory contains 13 product files; six candidate records checked, five published and one draft; four published originals visually compared. Selected ITOHEN lilac drop for full head and smile, distinctive local textile and better portrait framing than cropped crown/face candidates. Exact unchanged WebP blob 138ff3767cac1aab4e31718ec173d58d8a4ce8e8, 1536x1024. Central 576x1024 crop x=480–1056 fits eyes, mouth and entire visible earring (approx x=938–969 y=494–665), hair approx x=510–1050 with little right clearance; headroom ~70px. Shifted x=490–1066 leaves ~16px right hair margin; use wider Ingredients unless actual Frames preview fits. Product ID, asset ID, image path and dialogue absent from latest ledger, registry, Kyoto plan and ten recent episode records. Official ITOHEN page verified via web on 2026-12-12 (crawl last month), JPY5500, resin approx 1x5cm, lilac, surgical stainless piercing fitting option; add-to-cart present but actual stock/checkout unverified. Related Creema items found but exact lilac piercing SKU and affiliate program not verified. No affiliate link/application, catalog change or image editing. New independent domain homepage inaccessible via web; TOP10 verified from main source config, product URL constructed using established slug, live page unverified. Exhaustive historical face comparisons, current SNS grids, actual Flow preview, source-to-product exact fidelity, generation/audio/publication unverified.",
       "nextAction": "Generate Fukuoka episode 1 from unchanged v44 original via Flow Ingredients (Frames only if actual preview fits whole head, eyes, mouth and earring with comfortable margins) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for single visible lilac striped drop, original scale, pattern, hook, placement, hair, face, outfit, skin and framing. Audition exact dialogue, timing, repetition, echo and lip sync. Preserve previous statuses. Prioritize remaining published unused Fukuoka products and then unstarted TOP10 prefectures Nara, Yamanashi, Aichi; recheck ranking and coverage on each new episode.",
-      "statusReason": "Prompts prepared; generation and publication unverified."
+      "statusReason": "Prompts and pre-generation bilingual caption drafts prepared; actual generation, audio/visual review and publication unverified.",
+      "tiktokCaption": {
+        "status": "draft",
+        "postUrl": null
+      },
+      "instagramCaption": {
+        "status": "draft",
+        "postUrl": null
+      }
     }
   ],
   "observedLinks": [
@@ -2257,6 +2265,10 @@
     {
       "date": "2026-12-12",
       "summary": "Saved Akita episode 9 Instagram draft and eight-frame visual review; full bead visible but crown and lower margin need improvement. Preserved current episode and prior statuses."
+    },
+    {
+      "date": "2026-12-12",
+      "summary": "Prepared Fukuoka episode 1 bilingual pre-generation TikTok and Instagram caption drafts; both Japanese and English exact CTA queries matched one published ITOHEN lilac product in each local SORA search index. Preserved currentEpisodeId, v1-ready prompts and prompt_ready state; no generation, posting or site changes."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
