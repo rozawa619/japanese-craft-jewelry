@@ -51,7 +51,7 @@ const report={checkedAt:new Date().toISOString(),origin,base,sourceInputs:{start
 const check=async(name,action)=>{try{const detail=await action();report.checks.push({name,status:'passed',...(detail===undefined?{}:{detail})});console.log('PASS '+name)}catch(error){const message=error.stack||String(error);report.checks.push({name,status:'failed',message});report.failures.push({name,message});console.error('FAIL '+name+': '+message)}};
 async function assertMoney(locator,expected,locale){
  assert.equal(await locator.count(),1,'Each market needs one quoted amount in this price context.');
- const text=normalize(await locator.innerText());
+ const text=normalize((await locator.innerText())||(await locator.textContent())||'');
  if(!expected){
   assert.doesNotMatch(text,/[0-9]|JPY|USD/,'Unknown price must not look like a calculated amount.');
   assert.equal(await locator.getAttribute('data-price-amount'),null,'An unconfirmed current price cannot be used as a filterable amount.');
@@ -82,7 +82,7 @@ async function assertMarketLinks(scope,product,market){
   assert.equal(await reference.getAttribute('data-catalog-reference'),link.id);
   assert.equal(await reference.getAttribute('href'),href);
   assert.equal(await reference.getAttribute('data-sponsored'),null);
-  assert.deepEqual((await reference.getAttribute('rel')||'').split(/s+/).sort(),['noopener','noreferrer']);
+  assert.deepEqual((await reference.getAttribute('rel')||'').split(/\s+/).sort(),['noopener','noreferrer']);
   return [href];
  }
  assert.ok(await links.count()>0,'Missing '+market+' purchase link for '+product.id);
@@ -111,7 +111,7 @@ async function screenshot(page,name){
 }
 async function assertDomesticContextPrice(scope,product,locale){
  const expected=japanPrice(product),record=await assertMoney(quoted(scope,'japan'),expected,locale);
- if(expected)assert.match(await scope.innerText(),locale==='ja'?/国内|日本/:/Japan/);
+ if(expected)assert.match((await scope.innerText())||(await scope.textContent())||'',locale==='ja'?/国内|日本/:/Japan/);
  return record;
 }
 async function assertDetail(page,product,locale,width){

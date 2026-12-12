@@ -2,7 +2,7 @@
 
 2026-12-12 JST。掲載した工芸品は注文状況にかかわらず紹介を継続する。以下は、後日それぞれの掲載を見直す際の管理用一覧。明示の売切れ、受付休止、展示販売のみ、リンク消失を区別する。通販の結果から店頭在庫や恒久的な製造終了は判断しない。関連する別色・別金具には在庫がある場合がある。 [商品別の全点検台帳](purchase-link-audit-2026-12-12.tsv)
 
-## 同じ仕様を現在注文できないことを確認した商品（12商品）
+## 確認した通販先で同じ仕様を現在注文できない商品（12商品）
 
 | 産地ID | 掲載商品 | 掲載仕様 | 現在の状態 | 根拠 |
 | --- | --- | --- | --- | --- |
@@ -10,9 +10,9 @@
 | ehime | [砥部焼アクセサリー　ブルーフラワー×グリーンフラワー](https://soracraftjewelry.com/ja/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/) | ピアス（選択肢4384742） | 販売受付休止 | 大西陶芸の同じ品番35489977・選択4384742はピアス。minneの商品画面に5点残と表示されるが、ショップは販売休止と明示し、カートが無効で構造化オファーもSoldOut。数量記載と購入可否を区別。恒久終売や店頭の対象品在庫は未確認。 [確認先](https://minne.com/items/35489977) |
 | ehime | [雫ネックレス](https://soracraftjewelry.com/ja/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/) | ブルーピンク系／オーバル、ラウンド | 売り切れ・在庫なし | 作り手「雫ネックレス」のブルーピンク系／オーバル、ラウンドの指定variant 41179995537588はavailable=false、商品画面で対象選択済みかつ「売り切れ」。同ページの他色もavailable=false。税込141,600円の表示で恒久販売終了の明示はなし。 [確認先](https://uwajima-shinju.com/products/20-571%E9%9B%AB%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9?variant=41179995537588) |
 | hiroshima | [シルバー925 ローズイヤーカフ（ばら6mm、線2mmと1mm）片耳用](https://soracraftjewelry.com/ja/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/) | ばら6mm・線2mmと1mm・片耳用・無料の簡易ラッピング | 販売受付休止 | 作り手の同じ品番43429064の銀925・ばら6mm・線2mmと1mm・片耳。minneの画面に残り1個と表示されるが、ショップは販売休止を明示し、カートが無効で構造化オファーもSoldOut。無料の簡易ラッピング5747898を確認。恒久終売とは判定しない。 [確認先](https://minne.com/items/43429064) |
-| hokkaido | [幸愛硝子 Mint Veil｜若葉の薄衣 1/2](https://soracraftjewelry.com/ja/objects/yukieglass-mint-veil-earrings/) | Mint Veil 若葉の薄衣 1/2（Chronicle-005） | 正しいイヤリングの注文選択なし | The supplied page names Mint Veil 1/2, model Chronicle-005, and describes the pierced earrings. [確認先](https://www.yukieglass.net/?pid=192213845) |
-| kagawa | [シルバーbutterflyペンダント](https://soracraftjewelry.com/ja/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/) | シルバー漆ペンダント・京都オパール（67245645） | 売り切れ・在庫なし | 登録67245645はシルバー漆ペンダント（京都オパール、約40×23mm、約7g、幅2mmの45cmチェーン、税込56,760円）で、紹介の蝶とは別。作り手の67313582が蝶と透かしの同じ作品で、公式商品本文と新作欄の両方でSOLD OUT。銀925・漆、約40×45mm・約11g、45cm（ペンダント部含む）・幅1.6mmの銀925 4面カットあずき、税込27,500円の表示。蝶の説明には京都オパールの記載がない。 [確認先](https://ruichi.dizzy459.com/items/67313582) |
-| kanagawa | [ピアス(18K)](https://soracraftjewelry.com/ja/objects/hamamatsuya-18k-yosegi-earrings/) | ピアス（18K） | 売り切れ・在庫なし | The maker’s own product list separates the named 18K pierced earrings from surgical stainless-steel and clip-on listings. The identified 18K entry displays JPY 4,500 and 欠品中. [確認先](https://www.hamamatsuya.co.jp/item/muku/accessory_2.html) |
+| hokkaido | [幸愛硝子 Mint Veil｜若葉の薄衣 1/2](https://soracraftjewelry.com/ja/objects/yukieglass-mint-veil-earrings/) | Mint Veil 若葉の薄衣 1/2（Chronicle-005） | 対象のピアスを注文する選択肢なし | 公式の商品説明はChronicle-005のピアスと一致。現在の注文欄はネックレス用のため、ピアスの資料として案内。 [確認先](https://www.yukieglass.net/?pid=192213845) |
+| kagawa | [シルバーbutterflyペンダント](https://soracraftjewelry.com/ja/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/) | 銀925・漆の蝶型透かしペンダント（67313582） | 売り切れ・在庫なし | 旧リンク67245645は別のシルバー漆ペンダント。作り手の67313582が紹介している蝶と透かしの作品で、公式商品本文と新作欄の両方でSOLD OUT。約40×45mm・約11g、45cm（ペンダント部含む）・幅1.6mmの銀925 4面カットあずき、税込27,500円の表示。 [確認先](https://ruichi.dizzy459.com/items/67313582) |
+| kanagawa | [ピアス(18K)](https://soracraftjewelry.com/ja/objects/hamamatsuya-18k-yosegi-earrings/) | ピアス（18K） | 売り切れ・在庫なし | 作り手の公式一覧で18K、サージカルステンレス、イヤリングを区別できる。18Kは4,500円の掲載で「欠品中」。 [確認先](https://www.hamamatsuya.co.jp/item/muku/accessory_2.html) |
 | kumamoto | [天草陶花　一輪を運ぶ鳥のブローチ](https://soracraftjewelry.com/ja/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/) | 伊勢丹 MM-0420882008213、白磁ブローチ1点 | 売り切れ・在庫なし | 伊勢丹MOO:D MARKの同一SKU MM-0420882008213。ブルーハンナ「天草陶花 一輪を運ぶ鳥のブローチ」白磁、税込4,300円の個別販売枠に「入荷待ち」、数量は「-」。現時点で同ページの注文不可。 [確認先](https://www.mistore.jp/moodmark/product/MM-0420882008213.html) |
 | kyoto | [ペンダント 雫型 透かし薔薇](https://soracraftjewelry.com/ja/objects/nakajima-openwork-rose-drop-pendant-i420/) | 商品コードi420・雫型 透かし薔薇・箱のみ・納品書不要 | 売り切れ・在庫なし | 中嶋象嵌公式のペンダント 雫型 透かし薔薇 i420、税込22,000円。同一商品の販売枠に「ただいま品切れ中です」。共通のカート完了ダイアログは注文ボタンではない。 [確認先](https://www.nakajima-zougan.jp/ec-shop2/products/detail/708) |
 | nara | [《国産宝石》Sv925＆K10 レインボーガーネットリング 3.51ct](https://soracraftjewelry.com/ja/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/) | 天川産レインボーガーネット3.51ctの一点物、基準15号 | 売り切れ・在庫なし | 作り手直販の品番167974172、天川産レインボーガーネット3.51ct・銀925/K10の一点物。商品詳細でSOLD OUT、公開データ `item_unpurchasable_reason: out_of_stock`。現在同ページは999,999円を表示するが販売用の実価格を確かめられないため、サイトの現在価格を置き換えない。恒久販売終了の明示はなし。 [確認先](https://atelierozaki.theshop.jp/items/167974172) |
@@ -24,17 +24,15 @@
 
 | 産地ID | 掲載商品 | 掲載仕様 | 現在の状態 | 根拠 |
 | --- | --- | --- | --- | --- |
-
-| mie | [パールリング_303995](https://soracraftjewelry.com/ja/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/) | 303995・12号・ラッピングなし・保証書お名前なし | 現在の注文可否未確認 | 登録/items/149190950は公式本文と構造化商品名で品番306055、税込128,000円。意図した303995・12号との同一性なし。作り手の公式通販で「303995」をSKU検索した結果は該当なし。別の公式品番ページは発見できず、製造終了や店頭在庫までは断定しない。 [確認先](https://shop.hamaco.co.jp/items/149190950) |
-| shared | [くしゅくしゅ久留米絣と切子ビーズ](https://soracraftjewelry.com/ja/objects/egaho-gathered-kurume-kasuri-ear-jewelry/) | くしゅくしゅ久留米絣と切子ビーズ | 元の注文ページを確認できず | The exact historical product page is currently unavailable. The platform message is generic and does not establish whether it is sold out, discontinued, or unpublished. [確認先](https://egaho.base.shop/items/147933458) |
-| shimane | [【限定】出雲型勾玉ネックレス　N-15](https://soracraftjewelry.com/ja/objects/menoya-izumo-magatama-n15-necklace/) | 【限定】出雲型勾玉ネックレス　N-15 | 元の注文ページを確認できず | The exact original N-15 detail destination now returns the official current non-handling notice. No active order path there was found. [確認先](https://www.anahitastyle.com/view/item/000000027267) |
-| tochigi | [大塚菜緒子　益子焼陶片ネックレス](https://soracraftjewelry.com/ja/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/) | 大塚菜緒子　益子焼陶片ネックレス | 元の注文ページを確認できず | The original retailer now displays its exact non-handling notice for item code 000000000313. Current variant A orders could not be verified. [確認先](https://tanbayatochigimeiten.jp/view/item/000000000313) |
+| mie | [パールリング_303995](https://soracraftjewelry.com/ja/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/) | 303995・12号・ラッピングなし・保証書お名前なし | 現在の注文可否未確認 | 旧リンクでは商品名と構造化データが品番306055を示していた。公式通販で品番303995を検索したが該当ページなし。製造終了や店頭在庫は未確認。 [旧リンクの確認先](https://shop.hamaco.co.jp/items/149190950) |
+| shared | [くしゅくしゅ久留米絣と切子ビーズ](https://soracraftjewelry.com/ja/objects/egaho-gathered-kurume-kasuri-ear-jewelry/) | くしゅくしゅ久留米絣と切子ビーズ | 元の注文ページを確認できず | 元の商品ページは現在開けない。案内は共通文面のため、品切れ・終売・掲載停止の理由は不明。 [確認先](https://egaho.base.shop/items/147933458) |
+| shimane | [【限定】出雲型勾玉ネックレス　N-15](https://soracraftjewelry.com/ja/objects/menoya-izumo-magatama-n15-necklace/) | 【限定】出雲型勾玉ネックレス　N-15 | 元の注文ページを確認できず | 同じN-15の詳しいページに、現在は取扱いがない旨を表示。注文先を確認できなかった。 [確認先](https://www.anahitastyle.com/view/item/000000027267) |
+| tochigi | [大塚菜緒子　益子焼陶片ネックレスA](https://soracraftjewelry.com/ja/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/) | 益子焼陶片ネックレスA | 元の注文ページを確認できず | 正規取扱店の品番000000000313は、現在は取扱いがない旨を表示。Aの注文先を確認できなかった。 [確認先](https://tanbayatochigimeiten.jp/view/item/000000000313) |
 
 ## 公式ページのアクセスや対象仕様の注文可否を確定できなかった商品（11商品）
 
 | 産地ID | 掲載商品 | 掲載仕様 | 現在の状態 | 根拠 |
 | --- | --- | --- | --- | --- |
-
 | fukuoka | [ピンブローチ(ネクタイ)](https://soracraftjewelry.com/ja/objects/hakata-japan-hosokenjo-tie-pin-brooch/) | ピンブローチ（ネクタイ）・細献上：白黒 | HTTP 403、本文で現在の注文可否を確認できず | 作り手公式ストアの同じ品番ページを索引で閲覧。細献上の白黒を明示し、索引採取時は残り1点とカート、税込3,300円。新規直接GETは403のため現時点の在庫は保留。 [確認先](https://hakatajapan.stores.jp/items/62737ec87d11610f0051f80d) |
 | fukuoka | [漆玉ペンダント２０mm・レッド](https://soracraftjewelry.com/ja/objects/iwaya-yame-20mm-red-urushi-bead-pendant/) | 漆玉ペンダント20mm・レッド・1本 | 同一性または注文可否の追加確認が必要 | 作り手e017、漆玉20mmと明示。通常のブラウザーでレッドを選択できるが、数量4は選択前後で同じで、色別の識別値・在庫応答は確認できなかった。商品全体の数値を赤の在庫に流用していない。 [確認先](https://www.urushikoubou-iwaya.jp/item/e017/) |
 | ishikawa | [ブローチ 浮布〔clear cloth〕 / 四角 亀甲 白](https://soracraftjewelry.com/ja/objects/yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch/) | 浮布 四角・亀甲・白のブローチ1点 | HTTP 403、本文で現在の注文可否を確認できず | 織元公式カテゴリの索引に「浮布／四角 亀甲 白」税込3,520円があり、別色のSOLD OUTと区別できる。商品とカテゴリは新規直接GETが403。織元の布小物ページと正規取扱COREZOは現行だが、この仕様の現時点の注文操作は未確認。 [確認先](https://notojofu.shop/items/66e434a96c5f9e05525665b4) |

@@ -1,0 +1,1601 @@
+{
+  "version": "0.44.5",
+  "specification": "068-stable-catalog-availability",
+  "applicationCommit": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
+  "recordedAt": "2026-12-12T10:19:33.220Z",
+  "actions": {
+    "id": 48961768810,
+    "headSha": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48961768810",
+    "deploymentCompletedAt": "2026-12-12T10:13:44Z",
+    "observedAt": "2026-12-12T10:19:33.220Z"
+  },
+  "buildArtifact": {
+    "id": 16611563134,
+    "name": "github-pages",
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16611563134/zip",
+    "bytes": 119106723,
+    "digest": "sha256:13ce8dc1a2d804a919dc75bcddcdb54b776d1c3a335e042543f4d7f8347597d7",
+    "expiresAt": "2026-12-13T10:13:22Z",
+    "headSha": "331734ab958b8f4a36ca62dae63ff3c7e7d16103"
+  },
+  "customDomain": {
+    "origin": "https://soracraftjewelry.com",
+    "applicationCommit": "331734ab958b8f4a36ca62dae63ff3c7e7d16103",
+    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48961768824",
+    "workersBuildConclusion": "success",
+    "workersCheckId": 150592935280,
+    "completedAt": "2026-12-12T10:13:27Z",
+    "liveSampleRequests": 1072,
+    "method": "Every localized product page, active image and two archived images checked using public HTTPS GET.",
+    "record": "docs/stable-catalog-availability-v68-live.json"
+  },
+  "summary": {
+    "generatedFiles": 3213,
+    "generatedHtml": 2050,
+    "canonicalUrls": 2034,
+    "publishedProducts": 536,
+    "activeImagesPerHost": 1069,
+    "liveProductPagesChecked": 2144,
+    "liveImageResponsesMatched": 2138,
+    "archivedImageResponsesMatched": 4,
+    "localMobileChecks": 84,
+    "liveMobileChecks": 84,
+    "marketPriceBrowserChecks": 56,
+    "officialLinksScreened": 542,
+    "uniqueMerchantUrls": 541
+  },
+  "catalog": {
+    "publishedProducts": 536,
+    "catalogProducts": 542,
+    "draftProducts": 6,
+    "sources": 2314,
+    "activeCrafts": 249,
+    "stores": 208,
+    "productsWithStores": 443,
+    "publicImages": 1069,
+    "stylingImages": 534,
+    "soloImages": 535,
+    "onlineEvidence": 510,
+    "reservationInquiryEvidence": 1,
+    "retailCatalogEvidence": 9,
+    "catalogReferenceEvidence": 12,
+    "unconfirmedPurchaseEvidence": 4,
+    "productsWithVerifiedListingSelections": 477,
+    "restoredProducts": 4,
+    "returnedOriginalVariant": 1,
+    "newProducts": 0,
+    "newImageFiles": 0,
+    "restoredImageFiles": 9,
+    "existingImageBytesRetained": 1060,
+    "revisedStylingImages": 0,
+    "revisedSoloImages": 0,
+    "retiredProductImages": 0,
+    "publishedProductsByPrefecture": {
+      "kanagawa": 13,
+      "tokyo": 15,
+      "saga": 13,
+      "ishikawa": 11,
+      "kyoto": 12,
+      "aichi": 12,
+      "chiba": 11,
+      "osaka": 16,
+      "nara": 12,
+      "fukuoka": 11,
+      "yamanashi": 10,
+      "hokkaido": 11,
+      "toyama": 10,
+      "mie": 12,
+      "akita": 10,
+      "fukui": 12,
+      "gifu": 12,
+      "hiroshima": 12,
+      "kagoshima": 11,
+      "tokushima": 10,
+      "tottori": 10,
+      "okinawa": 11,
+      "kumamoto": 12,
+      "shimane": 12,
+      "aomori": 10,
+      "iwate": 10,
+      "yamagata": 10,
+      "oita": 11,
+      "miyagi": 11,
+      "fukushima": 10,
+      "ibaraki": 10,
+      "tochigi": 11,
+      "gunma": 10,
+      "saitama": 13,
+      "niigata": 10,
+      "nagano": 16,
+      "shizuoka": 13,
+      "shiga": 13,
+      "hyogo": 12,
+      "wakayama": 12,
+      "okayama": 10,
+      "yamaguchi": 10,
+      "kagawa": 11,
+      "ehime": 10,
+      "kochi": 10,
+      "nagasaki": 10,
+      "miyazaki": 11
+    },
+    "minimumProductsPerPrefecture": 10,
+    "top10ProductCounts": [
+      {
+        "rank": 1,
+        "prefectureId": "tokyo",
+        "count": 15
+      },
+      {
+        "rank": 2,
+        "prefectureId": "osaka",
+        "count": 16
+      },
+      {
+        "rank": 3,
+        "prefectureId": "chiba",
+        "count": 11
+      },
+      {
+        "rank": 4,
+        "prefectureId": "kyoto",
+        "count": 12
+      },
+      {
+        "rank": 5,
+        "prefectureId": "fukuoka",
+        "count": 11
+      },
+      {
+        "rank": 6,
+        "prefectureId": "kanagawa",
+        "count": 13
+      },
+      {
+        "rank": 7,
+        "prefectureId": "nara",
+        "count": 12
+      },
+      {
+        "rank": 8,
+        "prefectureId": "yamanashi",
+        "count": 10
+      },
+      {
+        "rank": 9,
+        "prefectureId": "hokkaido",
+        "count": 11
+      },
+      {
+        "rank": 10,
+        "prefectureId": "aichi",
+        "count": 12
+      }
+    ]
+  },
+  "research": {
+    "ledger": "docs/research/purchase-link-audit-2026-12-12.tsv",
+    "unavailable": "docs/research/purchase-unavailable-2026-12-12.md",
+    "date": "2026-12-12",
+    "productsBefore": 532,
+    "productsPublished": 536,
+    "linksAudited": 542,
+    "uniqueUrls": 541,
+    "http": {
+      "200": 532,
+      "403": 8,
+      "503": 2
+    },
+    "orders": {
+      "orderable": 503,
+      "unknown": 12,
+      "retail_reference": 9,
+      "preorder": 8,
+      "sold_out": 7,
+      "sales_paused": 2,
+      "display_only": 1
+    },
+    "identity": {
+      "exact": 540,
+      "wrong_item": 2
+    },
+    "manualLinkReviews": 156,
+    "restoredPages": 4,
+    "originalVariantRestored": 1,
+    "sourceUpdates": 15,
+    "definitiveUnavailable": 12,
+    "withheldLinks": 4,
+    "pendingPrimaryLinks": 11,
+    "activeRoutes": {
+      "online-order": 510,
+      "catalog-reference": 12,
+      "retail-and-catalog": 9,
+      "unconfirmed": 4,
+      "reservation-inquiry": 1
+    },
+    "protectedImages": [
+      {
+        "id": "hamamatsuya-18k-pierced",
+        "role": "wearing",
+        "path": "public/images/hamamatsuya-18k-yosegi-styling-v9.webp",
+        "assetId": "ai-hamamatsuya-18k-yosegi-styling-v9",
+        "sha256": "16a0228ee5e1d5dc7c93384a587c8c0b5389509e79b451add67b03b9754c92b0",
+        "restoredFrom": "63cc96790b44b56a28cff81b358e14b283d83b5d",
+        "manifest": "docs/image-generation-v9.json"
+      },
+      {
+        "id": "menoya-izumo-magatama-n15-necklace",
+        "role": "wearing",
+        "path": "public/images/styling-menoya-izumo-magatama-n15-necklace-v16.webp",
+        "assetId": "ai-styling-menoya-izumo-magatama-n15-necklace-v16",
+        "sha256": "536ddc22a6f7b049805f6b4a91ae9047c9ae3ee668abd0e61d5e34f902324878",
+        "restoredFrom": "95b68afb2f67a53b39c123ac6aae0acd9fc2a2a2",
+        "manifest": "docs/image-generation-v16.json"
+      },
+      {
+        "id": "menoya-izumo-magatama-n15-necklace",
+        "role": "solo",
+        "path": "public/images/solo-menoya-izumo-magatama-n15-necklace-v16.webp",
+        "assetId": "ai-solo-menoya-izumo-magatama-n15-necklace-v16",
+        "sha256": "e0676f40cc80ff51d1fb03fc8f21e4283327ea7157ff097163167f01a28da21a",
+        "restoredFrom": "95b68afb2f67a53b39c123ac6aae0acd9fc2a2a2",
+        "manifest": "docs/image-generation-solo-v16.json"
+      },
+      {
+        "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+        "role": "wearing",
+        "path": "public/images/styling-jp-egaho-gathered-kurume-kasuri-ear-jewelry-v23.webp",
+        "assetId": "ai-styling-jp-egaho-gathered-kurume-kasuri-ear-jewelry-v23",
+        "sha256": "001fee4ab251ea06e5229ea4b60c113c7d3b294023e6cc7dee80c271515ae5e9",
+        "restoredFrom": "bd6fde0396836313dfcefb0ca173ee326ce7cf30",
+        "manifest": "docs/image-generation-japanese-v23.json"
+      },
+      {
+        "id": "egaho-gathered-kurume-kasuri-ear-jewelry",
+        "role": "solo",
+        "path": "public/images/solo-egaho-gathered-kurume-kasuri-ear-jewelry-v14.webp",
+        "assetId": "ai-solo-egaho-gathered-kurume-kasuri-ear-jewelry-v14",
+        "sha256": "1951d05ab7724f61521eb21affa49ce5191c626c53a7232666aa42c16cfe0d57",
+        "restoredFrom": "bd6fde0396836313dfcefb0ca173ee326ce7cf30",
+        "manifest": "docs/image-generation-solo-v14.json"
+      },
+      {
+        "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+        "role": "wearing",
+        "path": "public/images/styling-jp-naoko-otsuka-mashiko-ceramic-shard-necklace-a-v56.webp",
+        "assetId": "ai-styling-jp-naoko-otsuka-mashiko-ceramic-shard-necklace-a-v56",
+        "sha256": "cce21ac0727223e1fffb8dcd6fe0bf0fca42d9e8e1f29d9a716bf9120fc04a62",
+        "restoredFrom": "99916709a74d47cd9aa13a97a79e9cdd0c0f4de0",
+        "manifest": "docs/image-generation-styling-v56.json"
+      },
+      {
+        "id": "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+        "role": "solo",
+        "path": "public/images/solo-naoko-otsuka-mashiko-ceramic-shard-necklace-a-v56.webp",
+        "assetId": "ai-solo-naoko-otsuka-mashiko-ceramic-shard-necklace-a-v56",
+        "sha256": "02a26e80a8e065fc575f4e0eb957813a833913ef8f39717b48b8670d22e99669",
+        "restoredFrom": "99916709a74d47cd9aa13a97a79e9cdd0c0f4de0",
+        "manifest": "docs/image-generation-solo-v56.json"
+      },
+      {
+        "id": "yukieglass-mint-veil-earrings",
+        "role": "previous-variant-archive",
+        "path": "public/images/styling-jp-yukieglass-mint-veil-earrings-v65.webp",
+        "assetId": "ai-styling-jp-yukieglass-mint-veil-earrings-v65",
+        "sha256": "2dbaa2c8c34a13b59926cfb8a83051401eb2aa05e6bed1755a7804b5527df6ba"
+      },
+      {
+        "id": "yukieglass-mint-veil-earrings",
+        "role": "previous-variant-archive",
+        "path": "public/images/solo-yukieglass-mint-veil-earrings-v66.webp",
+        "assetId": "ai-solo-yukieglass-mint-veil-earrings-v66",
+        "sha256": "6d000b8efd84da3b4b30908c6aa2b5a8da0d946ebbc4075fa0b98cf5c48bea84"
+      },
+      {
+        "id": "yukieglass-mint-veil-earrings",
+        "role": "wearing",
+        "path": "public/images/yukie-mint-glass-styling-v9.webp",
+        "assetId": "ai-yukie-mint-glass-styling-v9",
+        "sha256": "a48b1ffc189f52a29e29624a905d0143780130b6f8a0e524547b90df0742e8f3",
+        "restoredFrom": "99916709a74d47cd9aa13a97a79e9cdd0c0f4de0",
+        "manifest": "docs/image-generation-v9.json"
+      },
+      {
+        "id": "yukieglass-mint-veil-earrings",
+        "role": "solo",
+        "path": "public/images/solo-yukieglass-mint-veil-earrings-v14.webp",
+        "assetId": "ai-solo-yukieglass-mint-veil-earrings-v14",
+        "sha256": "a56e9b910654fc3f4b95398eabd43c11afdd04bc9b870fe5b00b0aca45465715",
+        "restoredFrom": "99916709a74d47cd9aa13a97a79e9cdd0c0f4de0",
+        "manifest": "docs/image-generation-solo-v14.json"
+      }
+    ],
+    "touchedProducts": [
+      "ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant",
+      "hamaco-ise-303995-akoya-diamond-platinum-ring-size-12",
+      "aoki-ihara-blue-pearl-indigo-akoya-necklace",
+      "aoki-okayama-blue-pearl-karen-three-akoya-necklace",
+      "aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace",
+      "ninomiya-kanzan-arita-red-heart-wire-necklace",
+      "nakajima-openwork-rose-drop-pendant-i420",
+      "blue-hanna-amakusa-porcelain-bird-flower-brooch",
+      "osafune-habaki-mito-pure-silver-necklace",
+      "atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15",
+      "utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch",
+      "yamashita-uwajima-shizuku-three-pearl-platinum-necklace",
+      "ohnishi-tobe-blue-green-floral-pierced-earrings",
+      "silver-craft-maru-fukuyama-6mm-rose-ear-cuff",
+      "maridama-wakayama-kishu-purple-temari-clip-ons",
+      "hamamatsuya-18k-pierced",
+      "menoya-izumo-magatama-n15-necklace",
+      "egaho-gathered-kurume-kasuri-ear-jewelry",
+      "naoko-otsuka-mashiko-ceramic-shard-necklace-a",
+      "yukieglass-mint-veil-earrings"
+    ]
+  },
+  "local": {
+    "custom": {
+      "startedAt": "2026-12-12T10:09:50.645Z",
+      "endedAt": "2026-12-12T10:09:51.254Z",
+      "mode": "local-custom",
+      "published": 536,
+      "results": [
+        {
+          "name": "custom",
+          "origin": "https://soracraftjewelry.com/",
+          "pages": 1072,
+          "images": 1069,
+          "historyImages": 2,
+          "errors": []
+        }
+      ]
+    },
+    "pages": {
+      "startedAt": "2026-12-12T10:11:21.775Z",
+      "endedAt": "2026-12-12T10:11:22.516Z",
+      "mode": "local-pages",
+      "published": 536,
+      "results": [
+        {
+          "name": "pages",
+          "origin": "https://rozawa619.github.io/japanese-craft-jewelry/",
+          "pages": 1072,
+          "images": 1069,
+          "historyImages": 2,
+          "errors": []
+        }
+      ]
+    },
+    "mobile": {
+      "pages": [
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/ja/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 320,
+          "url": "http://127.0.0.1:53142/en/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/ja/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "http://127.0.0.1:53142/en/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        }
+      ],
+      "device": "Chrome mobile simulation"
+    },
+    "prices": {
+      "checks": 56,
+      "passed": 56,
+      "failed": 0,
+      "publishedProducts": 536,
+      "uniqueProductsChecked": 7,
+      "dualMarketProducts": 9,
+      "unknownPricePublishedProducts": 16,
+      "unknownPriceDetailSample": "hamamatsuya-18k-pierced",
+      "productDetailChecks": 42,
+      "regionsChecked": 47,
+      "regionContextChecks": 282,
+      "axeScreens": 18,
+      "axeViolations": 0,
+      "screenshots": 6,
+      "pageErrors": 0,
+      "consoleErrors": 0
+    }
+  },
+  "live": {
+    "startedAt": "2026-12-12T10:13:52.889Z",
+    "endedAt": "2026-12-12T10:14:45.407Z",
+    "mode": "live",
+    "published": 536,
+    "results": [
+      {
+        "name": "custom",
+        "origin": "https://soracraftjewelry.com/",
+        "pages": 1072,
+        "images": 1069,
+        "historyImages": 2,
+        "errors": []
+      },
+      {
+        "name": "pages",
+        "origin": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "pages": 1072,
+        "images": 1069,
+        "historyImages": 2,
+        "errors": []
+      }
+    ],
+    "mobile": {
+      "pages": [
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/ja/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://soracraftjewelry.com/en/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/hamaco-ise-303995-akoya-diamond-platinum-ring-size-12/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/ruichi-takamatsu-kyoto-opal-lacquer-butterfly-pendant/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/aoki-ihara-blue-pearl-indigo-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/aoki-okayama-blue-pearl-karen-three-akoya-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/ninomiya-kanzan-arita-red-heart-wire-necklace/",
+          "kind": "online-order",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/nakajima-openwork-rose-drop-pendant-i420/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/blue-hanna-amakusa-porcelain-bird-flower-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/osafune-habaki-mito-pure-silver-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/atelier-ozaki-tenkawa-rainbow-garnet-signet-ring-15/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/utsuwa-shigoto-shigaraki-woodpecker-ceramic-brooch/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/yamashita-uwajima-shizuku-three-pearl-platinum-necklace/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/ohnishi-tobe-blue-green-floral-pierced-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/silver-craft-maru-fukuyama-6mm-rose-ear-cuff/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/maridama-wakayama-kishu-purple-temari-clip-ons/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/hamamatsuya-18k-yosegi-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/menoya-izumo-magatama-n15-necklace/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/egaho-gathered-kurume-kasuri-ear-jewelry/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/naoko-otsuka-mashiko-ceramic-shard-necklace-a/",
+          "kind": "unconfirmed",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/yukieglass-mint-veil-earrings/",
+          "kind": "catalog-reference",
+          "confirmedActionCount": 0
+        },
+        {
+          "locale": "ja",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        },
+        {
+          "locale": "en",
+          "width": 390,
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/maruyama-yosegi-non-pierced-c/",
+          "kind": "retail-and-catalog",
+          "confirmedActionCount": 2
+        }
+      ],
+      "device": "Chrome mobile simulation"
+    }
+  }
+}
