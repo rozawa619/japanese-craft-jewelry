@@ -60,3 +60,42 @@ Cute, elegant adult Japanese female voice, native pitch accent and warm nostalgi
 ## 次の作業
 
 Generate Akita episode 10 from unchanged v47 original via wider Flow Ingredients (Frames only if actual preview fits full head, eyes, mouth and brooch with margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final frame for original green motifs, red-brown disc, relative scale, placement, attire, face and framing. Audition actual dialogue, timing, echo, repetition and lip sync. Preserve previous statuses. All ten published Akita products now have production entries; future new episode requires next region selection or newly published Akita item.
+
+## TikTok添付動画の検品（2026-12-12 JST）
+
+2026-12-12 JST: Opened actual attachment authenticated_video_572056b738af5b94630ca6d9875272bda7ef5aca65577251f874825d749e9d77.mp4. OpenCV/ffprobe confirm 10.000 s, 512x910, 300 frames at 30 fps, audio stream 9.981667 s. Reviewed decoded samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.967 s, plus full-resolution 1 s frame. Fetched latest main handoff, ledger, authoritative product JSON with editorialImage, SNS registry and exact original v47 blob c280717c6fd6dfc9eb22ce85c0146d35d1e5a853. Considered prior brooch episode records, including Yabane, Urokomon and Ryusui. Side-parted dark shoulder-length hair, ivory blazer and inner top, beige wall and single round reddish-brown disc with green repeating balance-weight motifs on screen-right lapel identify Akita episode 10. Both eyes, mouth and entire brooch fit throughout sampled frames, with good clearance below and about 55 px to the right at 1 s. Crown visible but right outer hair touches/clips frame edge throughout sampled frames; comfortable full-head side margins not met. Brooch shape, motif, color, approximate relative scale and attachment broadly consistent with original, though exact grain and motif layout/edges cannot be certified. Natural gentle smile and no obvious isolated dark spots or additional jewelry in inspected frames. Face, hair and outfit broadly resemble source; exact fidelity and full continuous visual review unverified. Audio not auditioned: actual words, pronunciation, timing, repetition, reverb and lip sync unverified. Actual generator/model/mode/prompt unknown. Caption uses planned line rather than transcript; product facts from current authoritative record. Three English tags plus Japanese craft and brand. No actual post URL verified. Mark revision_needed for insufficient right hair margin, not publication. All ten published Akita products now have generation evidence in episode records, including rejected or unreviewed candidates; not all accepted/published.
+
+## TikTok紹介文（下書き・2026-12-12 JST）
+
+```text
+また一緒に、ここに来たいな。💚
+
+秋田・角館で待ち合わせ。
+
+上品なアイボリーのジャケットに、鮮やかなグリーンのアクセントを添えて。
+
+今日のアクセサリーは、冨岡商店の「KAVERS 分銅繋ぎブローチ」。
+
+角館の伝統工芸「樺細工」。
+山桜の樹皮の温かみと、美しい幾何学模様が魅力です。
+
+次は、ふたりでどこを旅しようか？
+
+I'd love to come back here with you someday. 💚
+
+A sweet little date in Kakunodate, Akita, Japan.
+
+Today's accessory is the KAVERS Bundo-tsunagi brooch by Tomioka, featuring vivid green geometric patterns on natural cherry bark.
+
+A beautiful blend of traditional Japanese craftsmanship and modern elegance.
+
+Where should we travel together next?
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #樺細工 #Akita #JapaneseJewelry #Kabazaiku
+```
+
+## 次の作業（TikTok追記）
+
+Retain episode 10 as comparison candidate. If regenerating, use unchanged v47 original with wider fixed portrait, sufficient crown and both-side margins and full brooch; preserve exact green motif, grain, scale and lapel placement. Review fine design continuity and actual Japanese audio/lip sync before acceptance. TikTok draft saved; publication unverified. Preserve current Fukuoka episode and all other statuses.
