@@ -1561,9 +1561,9 @@
     "originals": "docs/empty-area-v430-originals.json"
   },
   "edgeTransport": {
-    "status": "awaiting_post_deploy_rules_simulation",
+    "status": "awaiting_cloudflare_live_rule_diagnosis",
     "record": "docs/cloudflare-https-transport-2026-12-12.md",
-    "checkedAt": "2026-12-12T05:52:22Z",
+    "checkedAt": "2026-12-12T05:56:29.328Z",
     "custom": {
       "https": "verified",
       "permanentHttpRedirect": "not_observed",
@@ -1572,12 +1572,15 @@
       "checkedPaths": 5,
       "operatorConfirmedActiveRule": true,
       "operatorReportedRevisedRedirectDeployment": true,
+      "operatorReportedRevisedRuleMatchedInSimulator": true,
       "diagnostic": {
         "checkedAt": "2026-12-12T03:38:10.581Z",
         "cloudflareColo": "NRT",
         "visitScheme": "http",
-        "nextAction": "Inspect the revised Single Redirect under All configurations. If matched while public HTTP still returns 200, use the simulation result and recorded Ray ID for Cloudflare diagnosis. Verify HTTP 301 with the exact HTTPS Location before applying HSTS.",
+        "nextAction": "Correlate the public Ray IDs with HTTP request logs and MatchedRules when available, or provide the recorded evidence to Cloudflare. A host-only Bulk Redirect is documented as a fallback. Verify HTTP 301 with the exact HTTPS Location before applying HSTS.",
         "postDeployPublicRayId": "a68a7676dc66d760-NRT",
+        "latestPublicRayId": "a68a7c4c9dd53f16-NRT",
+        "latestPublicRayCheckedAt": "2026-12-12T05:56:21Z",
         "simulatorUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb"
       }
     },

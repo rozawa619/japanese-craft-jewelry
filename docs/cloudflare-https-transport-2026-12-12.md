@@ -57,6 +57,31 @@ Cloudflareで `soracraftjewelry.com` を選び、**Rules → Overview** から�
 
 次は、修正後のルールを管理画面のRules simulatorで調べ、**All configurations** に表示される対象ルールの一致状況と転送先を確認する。対象ルールが出なければ、選択中のゾーンとルールの編集履歴を確認する。一致しても公開側が200を返す場合は、シミュレーション結果・上記URL・日時・Ray IDを使ってCloudflareに調査を依頼できる。 [Rules simulator](https://developers.cloudflare.com/rules/simulator/how-to/) · [編集履歴](https://developers.cloudflare.com/fundamentals/account/account-security/audit-logs/) · [問い合わせ方法](https://developers.cloudflare.com/support/contacting-cloudflare-support/)
 
+## 2026-12-12 14:55・14:56 JSTの公開応答とルール照合
+
+運営者のRules simulatorでは、修正後のSingle Redirectが一致した。台帳の旧Ray IDと同じURL、新ルールをシミュレーションしたURL、未存在パスを、転送をたどらないHTTP GETで再検証した。
+
+| 2026-12-12のJST | 対象 | 公開応答 | Cloudflare Ray ID |
+| --- | --- | --- | --- |
+| 14:52:22 | `/ja/sora/?transport-check=case069-20261212145222&value=a%2Bb` | HTTP 200、キャッシュHIT | `a68a7676dc66d760-NRT` |
+| 14:56:21 | 上記と同じパス・クエリ | HTTP 200、キャッシュHIT | `a68a7c4bb814deb6-NRT` |
+| 14:56:21 | `/ja/sora/?transport-check=verify&value=a%2Bb` | HTTP 200、キャッシュHIT | `a68a7c4c9dd53f16-NRT` |
+| 14:56:21 | 新しい未存在パス | HTTP 404 | `a68a7c4ddf814e57-NRT` |
+
+いずれも `Location` なし。独立検証でもIPv4・IPv6の4アドレスが東京拠点で同じ応答を返し、`/cdn-cgi/trace` は `visit_scheme=http`、`tls=off` だった。ブラウザを経由しない平文HTTPがCloudflareに到達しており、新しいパスでも転送されていない。既存ページのキャッシュHITやシミュレーションの一致だけでは、本番で実行されたルールを特定できない。
+
+独自ドメインの代表経路はHTTPS 200、HSTSなし。旧PagesはHTTP 301でパス・クエリを保持し、HTTPS 200と既存HSTS `max-age=31556952` を確認した。両ホストの検査対象で広告スクリプトは配信されず、Maps iframeは同意操作の前に含まれていなかった。HSTSは独自ドメインの公開301が確認されるまで保留。
+
+### 本番ログをRay IDで照合する
+
+HTTPリクエストログをすでに取得している場合は、Cloudflareの **Observability → Logs → HTTP requests** で対象ドメインを選ぶ。時間範囲を12月12日14:52 JST前後（05:52 UTC）に絞り、`RayID = a68a7676dc66d760` で検索する。最新の検査は14:56 JST前後に絞り、`a68a7c4c9dd53f16` を使う。確認項目は `ZoneName`、`ClientRequestScheme`、`ClientRequestURI`、`EdgeResponseStatus`、`CacheCacheStatus` と、取得済みなら `MatchedRules` 内の転送ルールID・ルールセットのバージョン。実リクエストとシミュレーションのルールを比較する。ルール項目が取得できない場合は、欠落理由をログだけで断定しない。
+
+管理画面のログにはこの作業環境から接続できなかった。HTTPリクエストログを利用できない場合、Cloudflareへの調査には一致したシミュレーション結果と、上の日時・URL・Ray ID・ステータスを使う。 [ログ検索](https://developers.cloudflare.com/observability/logs/log-explorer/log-search/) · [HTTPログ項目](https://developers.cloudflare.com/logs/logpush/logpush-job/datasets/zone/http_requests/#matchedrules) · [問い合わせ方法](https://developers.cloudflare.com/support/contacting-cloudflare-support/)
+
+### 独自ドメイン限定の代替転送
+
+Single Redirectと別の評価段階で試す場合は、対象ゾーンの **Rules → Settings → Bulk Redirects** で専用リストを作成する。転送元 `http://soracraftjewelry.com/`、転送先 `https://soracraftjewelry.com/`、ステータス `301`。**Preserve query string**、**Subpath matching**、**Preserve path suffix** をオン、**Include subdomains** をオフにする。リストを選ぶ **Bulk Redirect Rule** を作って **Save and Deploy** する。転送元に明示した `http://` がHTTPだけに適用する条件になる。設定した場合は、公開GETでHTTPSの直アクセスと、HTTPからのパス・クエリを保持した301の両方を検証する。 [Bulk Redirectの設定](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/create-dashboard/) · [URLの照合と保持](https://developers.cloudflare.com/rules/url-forwarding/bulk-redirects/how-it-works/)
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)
