@@ -13,7 +13,7 @@ const {image,locale,compact=false,priority=false,videos=[],uniformFrame=false}=A
     <span class="wearing-video-toggle"><span aria-hidden="true">▶</span> {t(locale,'Watch AI styling videos','AI着用動画を見る')}</span>
    </summary>
    <div class="wearing-video-panel">
-    <p>{t(locale,'AI-generated styling videos, not footage of the actual jewelry. Check the official product page for the real design.','AIによる着用イメージ動画です。実物のデザインは公式商品ページでご確認ください。')}</p>
+    <p>{t(locale,'These AI-generated videos show styling ideas. Check the seller’s official product information for details.','AIによる着用イメージ動画です。詳しくは販売元の公式商品情報をご確認ください。')}</p>
     <div class="wearing-video-links">
      {videos.map((video,i)=><a href={video.url} target="_blank" rel="noopener noreferrer" data-wearing-video-platform={video.platform}>{video.platform}{videos.filter(v=>v.platform===video.platform).length>1?' '+(videos.slice(0,i+1).filter(v=>v.platform===video.platform).length):''} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>)}
     </div>

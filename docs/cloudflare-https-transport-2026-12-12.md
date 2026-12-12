@@ -103,6 +103,12 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 
 設定後は、トップ、日英の商品検索、英語のPrivacy、商品詳細の公開GETでHTTP 301を確認する。転送先の `Location` が元のパスとクエリ（`%2B`、`%26`、日本語のエンコード値、重複キーを含む）を維持し、HTTPSの直接GETが200を返したら、独自ドメインのHSTSを適用する。両ホストで広告・Maps同意・既存の旧Pages HSTSも再確認する。
 
+### 2026-12-12 15:02・15:07・15:14 JSTのBulk Redirectデプロイ後確認
+
+運営者からリストとルールの **Save and Deploy** を完了したと報告を受けた。公開応答では独自ドメインの4経路はHTTP 200、`Location` なし、HTTPS 200、HSTSなし。旧Pagesの4経路は保存されたパス・クエリ付きのHTTP 301、HTTPS 200、既存HSTS `max-age=31556952`。両ホストの対象ページで広告スクリプトと同意前の埋め込み地図がないことを確認した。独自ドメインへのHSTSは保留。管理ログが使えないため、公開応答と設定の不一致の調査には時刻、URLとRay IDを引き継ぐ。
+
+15:18:16 JSTに `http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb` へ直接GETした結果もHTTP 200、`Location` なし。Ray IDは `a68a9c679df3e377-NRT`。
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)

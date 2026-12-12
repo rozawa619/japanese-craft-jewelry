@@ -5,8 +5,8 @@ interface Props { locale:Locale; variant?:'full'|'compact'|'sticky' }
 const {locale,variant='full'}=Astro.props;
 const messages={
  full:t(locale,'The images are AI-generated. Check the seller’s product information for the actual color, pattern, shape, and hardware.','画像はAIで作成したイメージです。実物の色・模様・形・金具は、販売元の商品情報でご確認ください。'),
- compact:t(locale,'AI illustration. See the official listing for the actual piece.','AIイメージです。実物は公式の商品情報でご確認ください。'),
- sticky:t(locale,'AI image · See official listing','AIイメージ・実物は公式へ'),
+ compact:t(locale,'AI illustration. Check the seller’s product information for details.','AIイメージです。詳しくは販売元の商品情報をご確認ください。'),
+ sticky:t(locale,'AI image · Official product information','AIイメージ・商品情報は公式へ'),
 };
 ---
 <p class:list={['product-image-note',variant]} data-product-image-note={variant}>{messages[variant]}</p>

@@ -41,8 +41,17 @@ function unambiguousVideos(posts:readonly VideoMatch[],isEligible:(video:PublicV
  return videos.filter(video=>video.platform!=='TikTok'||productByVideo.get(video.key)===video.productId);
 }
 function matchesImage(post:VideoMatch,current:EditorialImage|undefined):boolean{
- return !!current&&((current.assetId===post.imageAssetId&&current.path===post.siteImagePath)||
- archivedImages.some(asset=>asset.id===post.imageAssetId&&asset.source==='public/'+post.siteImagePath&&asset.replacedBy===current.assetId));
+ if(!current||!post.imageAssetId||!post.siteImagePath)return false;
+ if(current.assetId===post.imageAssetId)return current.path===post.siteImagePath;
+ if(archivedImages.get(post.imageAssetId)?.source!=='public/'+post.siteImagePath)return false;
+ const visited=new Set<string>();
+ let id:string|undefined=post.imageAssetId;
+ while(id&&!visited.has(id)){
+  if(id===current.assetId)return true;
+  visited.add(id);
+  id=archivedImages.get(id)?.replacedBy;
+ }
+ return false;
 }
 export function wearingVideosFor(product:Pick<Product,'id'|'publishStatus'>,posts:readonly VideoMatch[]=recordedPosts):WearingVideo[]{
  if(product.publishStatus!=='published')return [];
@@ -55,7 +64,7 @@ export function wearingVideosFor(product:Pick<Product,'id'|'publishStatus'>,post
  }
  return result;
 }
-const archivedImages=assetLedger.assets.filter(asset=>asset.status==='archived');
+const archivedImages=new Map(assetLedger.assets.filter(asset=>asset.status==='archived').map(asset=>[asset.id,asset]));
 
 export function videoJewelryFor<T extends Pick<Product,'id'|'publishStatus'>>(
  products:readonly T[], posts:readonly VideoMatch[]=recordedPosts,

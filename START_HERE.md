@@ -8,6 +8,8 @@
 
 ### 最近のサイト変更
 
+画像と公式の商品・店舗を確認する手順と修正根拠は[仕様065](specs/065-image-source-accuracy/spec.md)と[検証記録](specs/065-image-source-accuracy/validation.md)にあります。生成元PNGは[画像原本・配布資料](docs/handoff-assets.md#画像照合065の採用原本)から取得できます。
+
 SNSプロフィールから独自ドメインの商品案内へ統一する手順と、アカウント側の設定状況は[集客導線の運用記録](docs/sns-referral-2026-12-11.md)を参照する。
 
 依存関係のセキュリティ保守（css-whatの3件）は[修正・検証記録](docs/dependency-security-2026-12-11.md)。公開・Dependabotの状態はそこから確認する。

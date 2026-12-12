@@ -80,11 +80,21 @@ if(baseline){
     const active=registry[id];
     if(active?.path===old.path){productBindingsRetained.push(id);continue;}
     const original=ledger.assets.find(asset=>asset.status==='archived'&&asset.source==='public/'+old.path);
-    const revision=generation.byAssetId.get(active?.assetId);
-    if(!original||original.archivedSha256!==old.sha256||original.replacedBy!==active?.assetId||
-     !revision?.productIds.includes(id)||revision.publicPath!=='public/'+active.path||
-     revision.record.replaces?.assetId!==original.id||revision.record.replaces?.sha256!==old.sha256||
-     revision.record.replaces?.publicPath!==original.source)throw new Error('An existing product styling binding was replaced without a recorded archived original: '+id);
+    const visited=new Set();
+    let prior=original&&{assetId:original.id,publicPath:original.source,sha256:old.sha256};
+    while(prior&&active&&prior.assetId!==active.assetId&&!visited.has(prior.assetId)){
+     visited.add(prior.assetId);
+     const archive=ledger.assets.find(asset=>asset.id===prior.assetId&&asset.status==='archived');
+     const revision=generation.byAssetId.get(archive?.replacedBy);
+     const replaced=revision?.record.replaces;
+     if(archive?.source!==prior.publicPath||archive?.archivedSha256!==prior.sha256||
+      !revision?.productIds.includes(id)||replaced?.assetId!==prior.assetId||
+      replaced.publicPath!==prior.publicPath||replaced.sha256!==prior.sha256){prior=undefined;break;}
+     prior={assetId:revision.record.assetId,publicPath:revision.publicPath,sha256:revision.record.sha256};
+    }
+    if(!active||prior?.assetId!==active.assetId||prior?.publicPath!=='public/'+active.path){
+     throw new Error('An existing product styling binding was replaced without a recorded archive chain: '+id);
+    }
     productBindingsRevised.push(id);
    }
    report.baseline.push({path:old.path,status:'passed',sha256:old.sha256,productBindingsRetained,productBindingsRevised});
