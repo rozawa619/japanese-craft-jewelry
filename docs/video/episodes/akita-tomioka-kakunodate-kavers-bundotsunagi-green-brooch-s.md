@@ -9,7 +9,7 @@
 - 原本：`public/images/styling-jp-tomioka-kakunodate-kavers-bundotsunagi-green-brooch-s-v47.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tomioka-kakunodate-kavers-bundotsunagi-green-brooch-s-v47.webp
 - セリフ：「また一緒に、ここに来たいな。」
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v1-ready（動画生成・サンプル検品済み、右側の髪に見切れ、音声未確認、Instagram下書き済み）
 
 ## 縦画角・重複・収益化確認
 
@@ -99,3 +99,47 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業（TikTok追記）
 
 Retain episode 10 as comparison candidate. If regenerating, use unchanged v47 original with wider fixed portrait, sufficient crown and both-side margins and full brooch; preserve exact green motif, grain, scale and lapel placement. Review fine design continuity and actual Japanese audio/lip sync before acceptance. TikTok draft saved; publication unverified. Preserve current Fukuoka episode and all other statuses.
+
+## Instagramリール紹介文
+
+2026-12-12 JST。下書き・公開未確認。セリフは制作指示に基づく演出で実音声の書き起こしではない。プロフィール導線はSNS運用記録で確認、今回の検索語の動作は未検証。
+
+```text
+Meet me in Kakunodate, Akita. 💚
+
+I'd love to come back here with you someday.
+
+Today's accessory is the KAVERS Bundo-tsunagi brooch by Tomioka Shoten.
+
+Vibrant green geometric patterns meet the natural warmth of cherry bark, bringing a modern touch to traditional Japanese craftsmanship.
+
+Some places become special because of the person you share them with.
+
+Discover this piece via the link in my bio. Search for “KAVERS Bundo-tsunagi”.
+
+秋田・角館で待ち合わせ。
+
+「また一緒に、ここに来たいな。」
+
+今日のアクセサリーは、冨岡商店のKAVERS 分銅繋ぎブローチ。
+
+角館の伝統工芸「樺細工」の温かみと、鮮やかな緑色の幾何学模様が魅力的。
+
+白いジャケットに、日本の工芸ならではの個性を添えて。
+
+あなたと訪れた場所が、少しずつ大切な思い出になっていくね。💚
+
+プロフィールのリンクから「KAVERS 分銅繋ぎ」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #樺細工 #Akita #JapaneseJewelry #JapaneseCraft
+```
+
+## Instagram用添付動画確認（2026-12-12 JST）
+
+2026-12-12 JST: Opened uploaded authenticated_video_572056b738af5b94630ca6d9875272bda7ef5aca65577251f874825d749e9d77(1).mp4. ffprobe/OpenCV confirm 512x910, 30 fps, 300 frames, 10.000 s; audio stream 9.981667 s. Inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s and full-resolution opening, 3.5s and final frames. Compared latest main original v47 blob c280717c6fd6dfc9eb22ce85c0146d35d1e5a853 and migrated per-product record src/data/prefectures/akita/products/tomioka-kakunodate-kavers-bundotsunagi-green-brooch-s.json. Ivory blazer/top, dark side-parted hair, warm beige background and single round red-brown brooch with bright green repeating balance-weight motifs identify Akita episode 10, not current Fukuoka episode. Both eyes, mouth and entire brooch visible in all samples; crown has modest clearance, but outer hair touches/clips right edge. At opening brooch approximately x375–458, y718–803; right margin ~54px (10.5% width), bottom ~107px (11.8% height). These accessory margins meet target at opening. Brooch shape, green pattern layout and approximate face-relative scale broadly resemble original; some fine motif edges and color/texture differ, exact motif count/geometry and physical fidelity not certified. No obvious extra jewelry or new isolated dark spots. Face, hair and clothing broadly stable within samples; gentle natural smile. Mouth moves in early samples and settles later; audio not auditioned, so actual line, pronunciation, repetition, reverb, timing and lip sync unverified. Full continuous visual review and generator/model/mode/prompt unverified. Strict full hair-outline criterion unmet; recommend revision_needed if not already assigned. Caption uses planned dialogue not transcript, latest template three English tags plus bilingual profile CTA. docs/sns-referral-2026-12-11.md confirms registered Instagram profile link and tested site referral route; proposed search phrases based on exact catalog product name, actual search results for these phrases not independently tested. No publication verified; preserve current Fukuoka episode and concurrent statuses.
+
+## Instagram作成後の次の作業
+
+Review or regenerate Akita episode 10 from unchanged v47 source with slightly wider fixed portrait, full hair outline and comfortable margins, retaining full brooch visibility and source motif/scale. Verify exact fine pattern, actual audio, timing, repetition, echo and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve current Fukuoka episode and other statuses.
