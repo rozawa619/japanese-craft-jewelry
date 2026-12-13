@@ -126,3 +126,7 @@ node --experimental-strip-types scripts/check-japanese-model-styling.mjs --origi
 ## 0.44.8の画像原本
 
 追加した着用と単体の元PNG62枚は、`originals-0.44.8-part-1` から `originals-0.44.8-part-4` までの4分冊です。[配布一覧](handoff-assets.json)からIDを選び、`node scripts/fetch-handoff-asset.mjs originals-0.44.8-part-1` のように取得します。[着用の生成記録](image-generation-styling-v73.json)と[単体の生成記録](image-generation-solo-v73.json)に、商品の仕様、照合した写真、原本と公開用WebPの対応を記録しました。
+
+## 0.44.9の画像原本
+
+追加した元PNG64枚は4分冊です。利用するファイルIDを[原本配布一覧](handoff-assets.json)で確認し、例えば `node scripts/fetch-handoff-asset.mjs originals-0.44.9-part-1` で取得できます。ZIP内には元PNGのSHA-256があります。 [着用画像の生成記録](image-generation-styling-v74.json) · [単体画像の生成記録](image-generation-solo-v74.json)
