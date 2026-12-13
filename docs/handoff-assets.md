@@ -118,6 +118,7 @@ node --experimental-strip-types scripts/check-japanese-model-styling.mjs --origi
 ## 現状の画面を確認する
 
 023の公開後のChrome検証で撮影した[PCホーム](previews/home-desktop.png)と[スマホホーム](previews/home-mobile.png)をGitにも保存しました。今後の変更時は実際のサイトと照合し、古い画面を将来の見た目の正本として固定しません。
+
 ## 0.44.7の画像原本
 
 `node scripts/fetch-handoff-asset.mjs originals-0.44.7` で、着用と単体の元PNG48枚を取得できます。ZIP内の `manifest.json` に生成時のファイル名とSHA-256があります。[着用の生成記録](image-generation-styling-v72.json)と[単体の生成記録](image-generation-solo-v72.json)で、商品ID、照合した写真、公開画像をたどれます。

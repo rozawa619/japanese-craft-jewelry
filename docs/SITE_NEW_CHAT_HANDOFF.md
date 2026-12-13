@@ -34,9 +34,9 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 | アプリ | 最新のアプリ版とSHAは[公開記録](deployment-results.json) |
 | 配信 | 独自ドメインと旧Pages。 [両配信のビルドと公開記録](deployment-results.json) |
 | 照合 | 保留197商品の[再照合と検証](../specs/067-official-photo-followup/validation.md)・[再照合台帳](research/official-photo-followup-2026-12-12.tsv)・[初回の照合](../specs/066-official-photo-comparison/validation.md) |
-| 商品・地域 | 登録542点、公開536点、下書き6点。全47都道府県が各10点以上です。 |
+| 商品・地域 | 0.44.7では登録566点、公開560点、下書き6点。北海道と神奈川が各15点に達しました。 [県別の不足数と未掲載エリア](research/prefecture-fifteen-catalog-2026-12-13.json) |
 | 工芸・購入先 | 公開技法249件、出典2,322件。208店舗、店舗案内付き443商品。通販506点、予約問い合わせ1点、店舗とカタログ9点、公式資料13点、購入案内保留7点。 |
-| 画像 | AI画像1,069枚（着用534・商品単体535）。 [過去に修正した画像の原本](handoff-assets.md#画像照合067の採用原本) |
+| 画像 | 0.44.7ではAI画像1,117枚（着用558・商品単体559）。 [今回の画像原本](handoff-assets.md#0447の画像原本) |
 | 広告 | 公開中の広告設定と申請進捗は[広告運用](affiliate-operations.md)で確認できます。 |
 
 購入可否は掲載継続と独立して更新します。売り切れや販売終了後も同じ作品を紹介します。27商品の再調査では6商品の正しい注文先を再確認し、能登上布の欠品と、現在注文を受け付けていない3件の案内を修正しました。保留理由・候補リンク・出典は商品別の台帳にあります。 [仕様068](../specs/068-stable-catalog-availability/spec.md) · [仕様069](../specs/069-purchase-availability-followup/spec.md) · [購入不可・要確認一覧](research/purchase-unavailable-2026-12-12.md) · [購入リンクの初回点検台帳](research/purchase-link-audit-2026-12-12.tsv)

@@ -13,9 +13,11 @@ run('Entry, current state and every required source are Git-contained',()=>{
  assert.ok(state.completedSpecifications.includes(specification),specification);
  const developmentPaths=['guide','specificationIndex','markdownGuide','aiHandoff','requirements','design','tasks','validation','chatgptHandoffReport','chatgptConnectorReport']
   .map(field=>state.developmentWorkflow?.[field]).filter(file=>file!==undefined);
+ const requirements='specs/'+specification+'/requirements.md';
+ const siteSpec=fs.existsSync(path.resolve(root,requirements))?requirements:'specs/'+specification+'/spec.md';
  const required=[
   state.entryPoint,'AGENTS.md','docs/ai-handoff.md','docs/setup.md','docs/handoff-assets.md','docs/verification-guide.md',
-  'specs/'+specification+'/spec.md',verificationReport,state.assets.latestVerifiedOriginals,...Object.values(state.sourceOfTruth),
+  siteSpec,verificationReport,state.assets.latestVerifiedOriginals,...Object.values(state.sourceOfTruth),
   ...developmentPaths,
   ...(state.production.githubPagesFileManifest?[state.production.githubPagesFileManifest]:[]),
  ];

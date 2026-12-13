@@ -1,21 +1,21 @@
 {
-  "version": "0.44.6",
-  "specification": "069-purchase-availability-followup",
+  "version": "0.44.7",
+  "specification": "072-prefecture-fifteen-catalog",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-12T11:09:06.977Z",
-  "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+  "recordedAt": "2026-12-13T01:53:45.229Z",
+  "applicationCommit": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4",
   "actions": {
-    "id": 48966824065,
-    "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
+    "id": 49053212867,
+    "headSha": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824065",
-    "deploymentCompletedAt": "2026-12-12T11:09:01Z",
-    "observedAt": "2026-12-12T11:09:06.977Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49053212867",
+    "deploymentCompletedAt": "2026-12-13T01:52:35Z",
+    "observedAt": "2026-12-13T01:53:45.229Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/d7fd10b281bc81c59977efd87b0cc5ac8f793a6b/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/43b9ef8e3f5eb5b16dbd1c9a9ec541367e316ddf/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -662,28 +662,28 @@
     "gungendo-iwami-tin-annular-eclipse-necklace-25584001En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/gungendo-iwami-tin-annular-eclipse-necklace-25584001/"
   },
   "content": {
-    "publishedProducts": 536,
-    "catalogProducts": 542,
+    "publishedProducts": 560,
+    "catalogProducts": 566,
     "draftProducts": 6,
     "regions": 47,
-    "activeCrafts": 249,
-    "catalogCrafts": 250,
-    "sources": 2322,
-    "stores": 208,
-    "productsWithStores": 443,
-    "onlineEvidence": 506,
+    "activeCrafts": 263,
+    "catalogCrafts": 264,
+    "sources": 2399,
+    "stores": 218,
+    "productsWithStores": 458,
+    "onlineEvidence": 530,
     "retailCatalogEvidence": 9,
-    "publicImages": 1069,
-    "stylingImages": 534,
-    "soloImages": 535,
-    "newProducts": 0,
+    "publicImages": 1117,
+    "stylingImages": 558,
+    "soloImages": 559,
+    "newProducts": 24,
     "newRegions": 0,
-    "newImageFiles": 0,
+    "newImageFiles": 48,
     "existingImageBytesRetained": 1069,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
-    "productsWithVerifiedListingSelections": 474,
+    "productsWithVerifiedListingSelections": 498,
     "productsInVideoShowcase": 11,
     "matchedPublicVideoPosts": 14,
     "videoShowcaseByPrefecture": {
@@ -746,8 +746,17 @@
     "singleItemPrefectures": 0,
     "twoItemPrefectures": 0,
     "minimumProductsPerPrefecture": 10,
-    "newProductTypes": {},
-    "newProductsWithStores": 0,
+    "newProductTypes": {
+      "bracelet": 2,
+      "brooch": 4,
+      "clip-on-earrings": 1,
+      "ear-cuff": 4,
+      "hair-ornament": 4,
+      "necklace": 4,
+      "pierced-earrings": 1,
+      "ring": 4
+    },
+    "newProductsWithStores": 15,
     "tokyoPublishedProducts": 15,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
@@ -756,7 +765,7 @@
     "retiredProductImages": 0,
     "osakaPublishedProducts": 16,
     "chibaPublishedProducts": 11,
-    "shimanePublishedProducts": 11,
+    "shimanePublishedProducts": 12,
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
     "expandedPrefectures": [],
@@ -766,28 +775,28 @@
     "sevenOrMorePrefectures": 47,
     "remainingBelowSeven": {},
     "publishedProductsByPrefecture": {
-      "kanagawa": 13,
+      "kanagawa": 15,
       "tokyo": 15,
-      "saga": 13,
+      "saga": 14,
       "ishikawa": 11,
-      "kyoto": 12,
-      "aichi": 12,
+      "kyoto": 13,
+      "aichi": 13,
       "chiba": 11,
       "osaka": 16,
       "nara": 12,
       "fukuoka": 11,
-      "yamanashi": 10,
-      "hokkaido": 11,
-      "toyama": 10,
-      "mie": 12,
+      "yamanashi": 11,
+      "hokkaido": 15,
+      "toyama": 11,
+      "mie": 13,
       "akita": 10,
-      "fukui": 12,
+      "fukui": 13,
       "gifu": 12,
-      "hiroshima": 12,
-      "kagoshima": 11,
+      "hiroshima": 13,
+      "kagoshima": 12,
       "tokushima": 10,
       "tottori": 10,
-      "okinawa": 11,
+      "okinawa": 12,
       "kumamoto": 12,
       "shimane": 12,
       "aomori": 10,
@@ -795,22 +804,22 @@
       "yamagata": 10,
       "oita": 11,
       "miyagi": 11,
-      "fukushima": 10,
+      "fukushima": 12,
       "ibaraki": 10,
       "tochigi": 11,
-      "gunma": 10,
+      "gunma": 11,
       "saitama": 13,
       "niigata": 10,
       "nagano": 16,
       "shizuoka": 13,
       "shiga": 13,
-      "hyogo": 12,
-      "wakayama": 12,
+      "hyogo": 13,
+      "wakayama": 13,
       "okayama": 10,
       "yamaguchi": 10,
-      "kagawa": 11,
+      "kagawa": 12,
       "ehime": 10,
-      "kochi": 10,
+      "kochi": 12,
       "nagasaki": 10,
       "miyazaki": 11
     },
@@ -821,50 +830,53 @@
     "prefecturesAtEight": 0,
     "prefecturesWithAtLeastNine": 47,
     "prefecturesAtNine": 0,
-    "newMapAreas": 0,
+    "newMapAreas": 13,
     "catalogReferenceEvidence": 13,
     "unconfirmedPurchaseEvidence": 7,
     "restoredProducts": 0,
     "returnedOriginalVariant": 0,
-    "restoredImageFiles": 0
+    "restoredImageFiles": 0,
+    "prefecturesWithAtLeastFifteen": 5,
+    "prefecturalShortfallToFifteen": 148
   },
-  "outputManifest": "docs/purchase-availability-followup-v69-live.json",
-  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.44.6-sha256.json",
-  "verification": "specs/069-purchase-availability-followup/validation.md",
+  "outputManifest": "docs/delivery-proofs/catalog-v0.44.7-live.json",
+  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.44.7-sha256.json",
+  "verification": "specs/072-prefecture-fifteen-catalog/validation.md",
   "verificationSummary": {
-    "generatedFiles": 3213,
-    "generatedHtml": 2050,
-    "canonicalUrls": 2034,
-    "publishedProducts": 536,
-    "scopedProducts": 27,
-    "liveProductPagesChecked": 108,
-    "liveImageResponsesMatched": 106,
-    "localMobileChecks": 40,
-    "liveMobileChecks": 40
+    "generatedFiles": 3341,
+    "generatedHtml": 2130,
+    "canonicalUrls": 2114,
+    "publishedProducts": 560,
+    "scopedProducts": 24,
+    "liveProductPagesChecked": 96,
+    "liveImageResponsesMatched": 96,
+    "liveAreaPagesChecked": 52,
+    "localMobileChecks": 26,
+    "localMapChecks": 117
   },
-  "outputManifestStatus": "27_reviewed_products_and_their_images_checked_on_both_public_hosts",
-  "previousFullOutputManifest": "docs/sns-referral-2026-12-11-pages-manifest.json",
+  "outputManifestStatus": "full_pages_and_scoped_dual_host_match",
+  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.44.6-sha256.json",
   "buildArtifact": {
-    "id": 16613632143,
+    "id": 16651025530,
     "name": "github-pages",
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16613632143/zip",
-    "bytes": 119105419,
-    "digest": "sha256:16830dee3aa09bb96dee9d9a4894778d738800e82cc147f5b5088fbfe569d0e7",
-    "expiresAt": "2026-12-13T11:08:36Z",
-    "headSha": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36"
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16651025530/zip",
+    "bytes": 128982801,
+    "digest": "sha256:d5fc6bc78e178be9bfb48d94475298dc4c5ae4057fb90b5bdd0dad44e4086c68",
+    "expiresAt": "2026-12-14T01:52:11Z",
+    "headSha": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4"
   },
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
     "areas": 271,
-    "empty": 90,
+    "empty": 77,
     "municipalities": 1741,
     "counts": [
       {
         "id": "kanagawa",
         "areas": 6,
         "empty": 1,
-        "mapped": 16,
+        "mapped": 19,
         "unmapped": 0
       },
       {
@@ -878,7 +890,7 @@
         "id": "saga",
         "areas": 5,
         "empty": 1,
-        "mapped": 13,
+        "mapped": 14,
         "unmapped": 0
       },
       {
@@ -892,14 +904,14 @@
         "id": "kyoto",
         "areas": 5,
         "empty": 2,
-        "mapped": 12,
+        "mapped": 13,
         "unmapped": 0
       },
       {
         "id": "aichi",
         "areas": 6,
-        "empty": 2,
-        "mapped": 11,
+        "empty": 1,
+        "mapped": 12,
         "unmapped": 1
       },
       {
@@ -934,28 +946,28 @@
         "id": "yamanashi",
         "areas": 4,
         "empty": 3,
-        "mapped": 10,
+        "mapped": 11,
         "unmapped": 0
       },
       {
         "id": "hokkaido",
         "areas": 6,
-        "empty": 1,
-        "mapped": 11,
+        "empty": 0,
+        "mapped": 15,
         "unmapped": 0
       },
       {
         "id": "toyama",
         "areas": 4,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 11,
         "unmapped": 0
       },
       {
         "id": "mie",
         "areas": 5,
         "empty": 1,
-        "mapped": 12,
+        "mapped": 13,
         "unmapped": 0
       },
       {
@@ -969,7 +981,7 @@
         "id": "fukui",
         "areas": 4,
         "empty": 0,
-        "mapped": 12,
+        "mapped": 13,
         "unmapped": 0
       },
       {
@@ -982,15 +994,15 @@
       {
         "id": "hiroshima",
         "areas": 7,
-        "empty": 2,
-        "mapped": 11,
+        "empty": 1,
+        "mapped": 12,
         "unmapped": 1
       },
       {
         "id": "kagoshima",
         "areas": 7,
-        "empty": 1,
-        "mapped": 11,
+        "empty": 0,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1010,8 +1022,8 @@
       {
         "id": "okinawa",
         "areas": 7,
-        "empty": 2,
-        "mapped": 11,
+        "empty": 1,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1025,7 +1037,7 @@
         "id": "shimane",
         "areas": 3,
         "empty": 1,
-        "mapped": 11,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1066,8 +1078,8 @@
       {
         "id": "fukushima",
         "areas": 7,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1081,14 +1093,14 @@
         "id": "tochigi",
         "areas": 5,
         "empty": 0,
-        "mapped": 11,
+        "mapped": 12,
         "unmapped": 0
       },
       {
         "id": "gunma",
         "areas": 5,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1129,15 +1141,15 @@
       {
         "id": "hyogo",
         "areas": 10,
-        "empty": 4,
-        "mapped": 12,
+        "empty": 3,
+        "mapped": 13,
         "unmapped": 0
       },
       {
         "id": "wakayama",
         "areas": 7,
-        "empty": 3,
-        "mapped": 12,
+        "empty": 2,
+        "mapped": 13,
         "unmapped": 0
       },
       {
@@ -1157,8 +1169,8 @@
       {
         "id": "kagawa",
         "areas": 5,
-        "empty": 2,
-        "mapped": 11,
+        "empty": 1,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1171,8 +1183,8 @@
       {
         "id": "kochi",
         "areas": 6,
-        "empty": 4,
-        "mapped": 10,
+        "empty": 2,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1253,32 +1265,36 @@
   },
   "contentBasis": "The v0.43.0 product selection, evidence and images were retained. See the original area research and the v0.44.0 data parity verification.",
   "liveVerification": {
-    "recordedAt": "2026-12-12T11:09:06.977Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824065",
-    "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
-    "artifactId": 16613632143,
-    "outputManifest": "docs/purchase-availability-followup-v69-live.json",
-    "generatedFiles": 3213,
-    "canonicalUrls": 2034,
-    "liveImageResponsesMatched": 106,
+    "recordedAt": "2026-12-13T01:53:45.229Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49053212867",
+    "applicationCommit": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4",
+    "artifactId": 16651025530,
+    "outputManifest": "docs/delivery-proofs/catalog-v0.44.7-live.json",
+    "generatedFiles": 3341,
+    "canonicalUrls": 2114,
+    "liveImageResponsesMatched": 96,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824078",
+      "applicationCommit": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49053213017",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150608793792,
-      "completedAt": "2026-12-12T11:08:35Z",
-      "liveSampleRequests": 54,
-      "method": "All 54 localized product pages in the 27-item follow-up and 53 related images checked using public HTTPS GET.",
-      "record": "docs/purchase-availability-followup-v69-live.json"
+      "workersCheckId": 150887286695,
+      "completedAt": "2026-12-13T01:51:55Z",
+      "method": "Read-only public HTTPS checks for all 48 bilingual new product pages, 48 image files and 26 regional map pages.",
+      "counts": {
+        "product": 48,
+        "image": 48,
+        "area": 26
+      },
+      "record": "docs/delivery-proofs/catalog-v0.44.7-live.json"
     },
-    "responseEvidence": "docs/purchase-availability-followup-v69-live.json",
-    "browserReport": "specs/069-purchase-availability-followup/validation.md"
+    "responseEvidence": "docs/delivery-proofs/catalog-v0.44.7-live.json",
+    "browserReport": "docs/delivery-proofs/catalog-v0.44.7-live.json"
   },
   "preMergeVerification": {
     "status": "passed",
-    "method": "Both local builds, standard validation and SEO, full coverage of 27 bilingual product records and their images, and mobile samples covering all 10 changed purchase routes.",
-    "record": "specs/069-purchase-availability-followup/validation.md"
+    "method": "Local build, image provenance, SEO and mobile checks; 13 newly represented areas in both languages.",
+    "record": "specs/072-prefecture-fifteen-catalog/validation.md"
   },
   "externalReachability": {
     "id": 48250629737,
@@ -1556,14 +1572,18 @@
   },
   "customDomain": {
     "origin": "https://soracraftjewelry.com",
-    "applicationCommit": "1eede1075ba0fdc3f6688b5a6d8d60f409d29b36",
-    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48966824078",
+    "applicationCommit": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4",
+    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49053213017",
     "workersBuildConclusion": "success",
-    "workersCheckId": 150608793792,
-    "completedAt": "2026-12-12T11:08:35Z",
-    "liveSampleRequests": 54,
-    "method": "All 54 localized product pages in the 27-item follow-up and 53 related images checked using public HTTPS GET.",
-    "record": "docs/purchase-availability-followup-v69-live.json"
+    "workersCheckId": 150887286695,
+    "completedAt": "2026-12-13T01:51:55Z",
+    "method": "Read-only public HTTPS checks for all 48 bilingual new product pages, 48 image files and 26 regional map pages.",
+    "counts": {
+      "product": 48,
+      "image": 48,
+      "area": 26
+    },
+    "record": "docs/delivery-proofs/catalog-v0.44.7-live.json"
   },
   "maintenance": {
     "record": "specs/064-sora-mobile-search/validation.md",
@@ -1702,5 +1722,24 @@
         "liveMobileChecks": 40
       }
     }
+  },
+  "prefectureFifteenExpansion": {
+    "checkedOnJst": "2026-12-13",
+    "status": "published_verified",
+    "release": "0.44.7",
+    "research": "docs/research/prefecture-fifteen-catalog-2026-12-13.json",
+    "requirements": "specs/072-prefecture-fifteen-catalog/requirements.md",
+    "validation": "specs/072-prefecture-fifteen-catalog/validation.md",
+    "targetPerPrefecture": 15,
+    "addedProducts": 24,
+    "expandedPrefectures": 18,
+    "prefecturesAtTarget": 5,
+    "remainingPrefectureSlots": 148,
+    "newlyRepresentedAreas": 13,
+    "remainingEmptyAreas": 77,
+    "exemptArea": "tokyo/ogasawara",
+    "applicationCommit": "fc56f26f54f8bc5fee4deace8a6e919489ab3dc4",
+    "publicationProof": "docs/delivery-proofs/catalog-v0.44.7-live.json",
+    "originalsArchive": "originals-0.44.7"
   }
 }

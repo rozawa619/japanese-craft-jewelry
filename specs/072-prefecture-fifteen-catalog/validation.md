@@ -13,3 +13,10 @@
 - GitHub Pages向けのローカル検証は187テスト、2,130 HTML、SEO・画像・広告プライバシーに合格しました。Chromeの390px幅では初掲載13エリアの地図選択から商品詳細まで、日英26経路に合格しました。SORA検索は20件の幅別検査と4件の操作経路に合格しました。
 
 [商品別の照合と県別集計](../../docs/research/prefecture-fifteen-catalog-2026-12-13.json) · [画像原本](../../docs/handoff-assets.md)
+
+## 公開後
+
+- アプリ版0.44.7をGitHubのmainに反映しました。GitHub Pagesの公開ジョブと独自ドメインのビルドが成功しました。 [アプリのコミット](https://github.com/rozawa619/japanese-craft-jewelry/commit/fc56f26f54f8bc5fee4deace8a6e919489ab3dc4)
+- 両ホストで合計96の商品ページ、96の画像応答、52の県ページを確認しました。公式リンクの品番・選択肢、画像のSHA-256、地域との紐づけ、canonicalとプライバシー設定を照合しました。
+- GitHub Pagesの生成物3,341ファイルを公開URLとSHA-256で照合し、全件一致しました。 [公開ファイル一覧](../../docs/delivery-proofs/pages-v0.44.7-sha256.json)
+- ローカルの全47都道府県・日英の地図と操作を含む117検査に合格しました。髪飾りの絞り込みは、全国4点、福井1点と日英で確認しました。 [実測記録](../../docs/delivery-proofs/catalog-v0.44.7-live.json)
