@@ -9,7 +9,7 @@
 - 原本：`public/images/styling-jp-hakata-japan-hosokenjo-tie-pin-brooch-v67.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-hakata-japan-hosokenjo-tie-pin-brooch-v67.webp
 - セリフ：「今日はちょっと、おしゃれしてきたんだ。」
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・映像サンプル確認済み、細部・音声・公開未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -60,3 +60,49 @@ Cute, elegant adult Japanese female voice, native pitch accent and softly playfu
 ## 次の作業
 
 Generate Fukuoka episode 3 from unchanged v67 original via Flow Frames only if actual portrait preview fits full head, eyes, mouth and entire brooch with margins, otherwise Ingredients; or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for original tie silhouette, diagonal white stripes, scale, attachment, face, clothing and framing. Audition exact line, timing, echo, repetition and lip sync. Preserve prior statuses and TOP10-first policy.
+
+## Instagramリール紹介文
+
+2026-12-13 JST・添付動画の映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。検索語は商品正本に基づくが動作未検証。
+
+```text
+Meet me in Fukuoka, Japan. 🤎
+
+I dressed up a little just for you today.
+
+A classic jacket with a playful touch of Japanese craftsmanship.
+
+Today's accessory is a tiny necktie-shaped brooch by HAKATA JAPAN, featuring traditional Hakata-ori silk in an elegant black-and-white striped design.
+
+Sometimes, the smallest details make an outfit special.
+
+Do you like today's look?
+
+Discover this piece via the link in my bio. Search for “HAKATA JAPAN tie pin”.
+
+福岡・博多で待ち合わせ。
+
+「今日はちょっと、おしゃれしてきたんだ。」
+
+今日のアクセサリーは、HAKATA JAPANの博多織ピンブローチ「細献上・白黒」。
+
+伝統工芸の博多織を使った、遊び心のある小さなネクタイ型のブローチ。
+
+キャメル色のジャケットに、上品な白黒の縞模様を添えて。
+
+あなたに会える日は、いつもより少しだけおしゃれしたくなるの。🤎
+
+プロフィールのリンクから「HAKATA JAPAN 細献上」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #博多織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## Instagram用添付動画確認（2026-12-13 JST）
+
+2026-12-13 JST: Opened actual uploaded authenticated_video_0b31ea1be45fd5f29ba3d57bd697bce6fd79bab00322845b117c4bdf4c4e0033(1).mp4. OpenCV/ffprobe confirm 512x910, 30 fps, 300 frames, video duration 10.000 s, audio stream 9.981667 s. Visually inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s in a contact sheet. Compared exact current main original v67 blob e5250a50372e54b7924556659566035f8a2cc5b5 and product record src/data/prefectures/fukuoka/products/hakata-japan-hosokenjo-tie-pin-brooch.json. Short side-parted brown bob, camel blazer, gray button-up shirt, beige background and single black tie-shaped pin with fine diagonal pale stripes identify Fukuoka episode 3, not current Iwaya episode 4. Whole head, both eyes, mouth and entire brooch visible in all sampled frames with comfortable margins. Brooch knot, tapered silhouette, dark color, diagonal stripes, approximate size and lapel placement broadly resemble original; exact stripe count, woven texture and physical fidelity not certified at contact-sheet resolution. No obvious extra jewelry or newly added isolated dark spots at sampled resolution. Hair and clothes broadly stable across samples; natural smile. Mouth moves in early samples including 3.5 s, closed or smiling at later samples; actual speech timing and content cannot be inferred from still frames. Audio not auditioned: actual dialogue, pronunciation, repetition, echo, timing and lip sync unverified. Full frame-by-frame continuity, generator/model/mode/prompt and publication unverified. Caption uses planned dialogue rather than transcript and product facts from authoritative record; profile CTA uses catalog-based search terms, not newly tested. Three English tags follow current template. Preserve current episode 4 and concurrent status decisions.
+
+## Instagram作成後の次の作業
+
+Retain episode 3 clip as candidate; check fine stripe count, woven detail and source-relative scale, audition actual Japanese dialogue, pronunciation, timing, repetition, echo and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve current Iwaya episode.
