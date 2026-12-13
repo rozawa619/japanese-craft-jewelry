@@ -4,11 +4,17 @@ SORAを初めて扱う人は [START_HERE.md](../START_HERE.md) で作業の入�
 
 | 目的 | 使う場所 | 始め方 |
 | --- | --- | --- |
-| 現状を調べる、変更案を比較する | ChatGPTのチャット | GitHub上の `START_HERE.md` のURLを渡す。接続済みのGitHubでも参照できる |
+| 現状を調べる、変更案を比較する | ChatGPTのチャット | 接続済みのGitHubで[ファイル1枚から引き継ぐ](#ファイル1枚で引き継ぐ)、またはGitHub上の `START_HERE.md` のURLを渡す |
 | リポジトリを編集する、コマンドで検証する | Codex | Gitの作業フォルダーをプロジェクトとして開く。Codex CLIならリポジトリのルートで `codex` を起動する |
 | 自分で編集する | エディターとターミナル | [セットアップ](setup.md)、[編集ガイド](editing-guide.md)、[検証の選び方](verification-guide.md)の順で開く |
 
 ChatGPTの通常のGitHub接続は、許可されたリポジトリの検索と読み取りに使います。接続の可否は利用環境によります。Codexは指定した作業フォルダーでファイルを操作でき、ルートの `AGENTS.md` から共通ルールを読み取ります。GitHubへの反映は、作業者が使用できるGitの権限と今回の依頼範囲を確認します。 [ChatGPTのGitHub接続](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) · [Codexのプロジェクト設定](https://learn.chatgpt.com/docs/projects) · [AGENTS.mdの読み込み](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+
+## ファイル1枚で引き継ぐ
+
+1. ChatGPTの「設定」から「プラグイン」を開き、自分のワークスペースで公式のGitHub連携を利用でき、対象に `rozawa619/japanese-craft-jewelry` が含まれることを確認します。通常のチャットで利用できるかはプランとワークスペース設定によります。「管理者により無効化」と出る場合は、そのワークスペースでの連携確認はそこで止まります。 [GitHub連携の公式手順](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
+2. 新しいチャットに [START_HERE.md](../START_HERE.md) だけを添付します。対象リポジトリ、ブランチ、読む順番はファイルに載っています。アプリの入力画面でテキストが必要な場合は「この添付を入口に、GitHub連携で現状を把握してください」と添えます。 [添付の公式手順](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt)
+3. 回答で、GitHub連携から取得したパス、`main` のコミット、公開アプリの版・コミットが区別されているか確認します。取得経路が公開ウェブの場合は[公開URLでの検証](research/chatgpt-handoff-test-2026-12-12.md)の扱いです。連携の実行状況は[添付版の検証記録](research/chatgpt-github-attachment-2026-12-13.md)を参照します。
 
 ## コピーして使う
 
