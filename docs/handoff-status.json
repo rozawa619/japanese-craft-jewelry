@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T01:53:45.229Z",
+  "updatedAt": "2026-12-13T03:04:54.583Z",
   "entryPoint": "START_HERE.md",
   "developmentWorkflow": {
     "guide": "docs/frontier-engineering.md",
@@ -816,28 +816,28 @@
     }
   },
   "snapshot": {
-    "publishedProducts": 560,
-    "catalogProducts": 566,
+    "publishedProducts": 591,
+    "catalogProducts": 597,
     "draftProducts": 6,
     "regions": 47,
-    "activeCrafts": 263,
-    "catalogCrafts": 264,
-    "sources": 2399,
-    "stores": 218,
-    "productsWithStores": 458,
-    "onlineEvidence": 530,
+    "activeCrafts": 280,
+    "catalogCrafts": 281,
+    "sources": 2517,
+    "stores": 230,
+    "productsWithStores": 478,
+    "onlineEvidence": 561,
     "retailCatalogEvidence": 9,
-    "publicImages": 1117,
-    "stylingImages": 558,
-    "soloImages": 559,
-    "newProducts": 24,
+    "publicImages": 1179,
+    "stylingImages": 589,
+    "soloImages": 590,
+    "newProducts": 31,
     "newRegions": 0,
-    "newImageFiles": 48,
-    "existingImageBytesRetained": 1069,
+    "newImageFiles": 62,
+    "existingImageBytesRetained": 1117,
     "kanagawaWorkshopLinked": 8,
     "kanagawaRegionalRetailer": 4,
     "profileLandingPages": 2,
-    "productsWithVerifiedListingSelections": 498,
+    "productsWithVerifiedListingSelections": 529,
     "productsInVideoShowcase": 11,
     "matchedPublicVideoPosts": 14,
     "videoShowcaseByPrefecture": {
@@ -901,16 +901,13 @@
     "twoItemPrefectures": 0,
     "minimumProductsPerPrefecture": 10,
     "newProductTypes": {
-      "bracelet": 2,
-      "brooch": 4,
-      "clip-on-earrings": 1,
-      "ear-cuff": 4,
-      "hair-ornament": 4,
-      "necklace": 4,
-      "pierced-earrings": 1,
-      "ring": 4
+      "brooch": 7,
+      "hair-ornament": 7,
+      "necklace": 9,
+      "pierced-earrings": 2,
+      "ring": 6
     },
-    "newProductsWithStores": 15,
+    "newProductsWithStores": 20,
     "tokyoPublishedProducts": 15,
     "revisedStylingImages": 0,
     "revisedSoloImages": 0,
@@ -931,50 +928,50 @@
     "publishedProductsByPrefecture": {
       "kanagawa": 15,
       "tokyo": 15,
-      "saga": 14,
+      "saga": 16,
       "ishikawa": 11,
-      "kyoto": 13,
+      "kyoto": 14,
       "aichi": 13,
       "chiba": 11,
       "osaka": 16,
       "nara": 12,
       "fukuoka": 11,
-      "yamanashi": 11,
+      "yamanashi": 12,
       "hokkaido": 15,
       "toyama": 11,
-      "mie": 13,
-      "akita": 10,
+      "mie": 15,
+      "akita": 11,
       "fukui": 13,
       "gifu": 12,
-      "hiroshima": 13,
+      "hiroshima": 14,
       "kagoshima": 12,
-      "tokushima": 10,
-      "tottori": 10,
+      "tokushima": 11,
+      "tottori": 12,
       "okinawa": 12,
       "kumamoto": 12,
       "shimane": 12,
-      "aomori": 10,
-      "iwate": 10,
-      "yamagata": 10,
-      "oita": 11,
+      "aomori": 12,
+      "iwate": 12,
+      "yamagata": 11,
+      "oita": 12,
       "miyagi": 11,
-      "fukushima": 12,
+      "fukushima": 14,
       "ibaraki": 10,
       "tochigi": 11,
       "gunma": 11,
-      "saitama": 13,
-      "niigata": 10,
+      "saitama": 15,
+      "niigata": 12,
       "nagano": 16,
       "shizuoka": 13,
       "shiga": 13,
       "hyogo": 13,
       "wakayama": 13,
-      "okayama": 10,
+      "okayama": 12,
       "yamaguchi": 10,
       "kagawa": 12,
-      "ehime": 10,
+      "ehime": 13,
       "kochi": 12,
-      "nagasaki": 10,
+      "nagasaki": 13,
       "miyazaki": 11
     },
     "prefecturesWithAtLeastEight": 47,
@@ -984,14 +981,14 @@
     "prefecturesAtEight": 0,
     "prefecturesWithAtLeastNine": 47,
     "prefecturesAtNine": 0,
-    "newMapAreas": 13,
+    "newMapAreas": 15,
     "catalogReferenceEvidence": 13,
     "unconfirmedPurchaseEvidence": 7,
     "restoredProducts": 0,
     "returnedOriginalVariant": 0,
     "restoredImageFiles": 0,
-    "prefecturesWithAtLeastFifteen": 5,
-    "prefecturalShortfallToFifteen": 148
+    "prefecturesWithAtLeastFifteen": 8,
+    "prefecturalShortfallToFifteen": 118
   },
   "currentImagePolicy": {
     "fictionalNationalitySetting": "Japanese",
@@ -1367,12 +1364,12 @@
       }
     }
   },
-  "snapshotVersion": "0.44.7",
+  "snapshotVersion": "0.44.8",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
     "areas": 271,
-    "empty": 77,
+    "empty": 62,
     "municipalities": 1741,
     "counts": [
       {
@@ -1392,8 +1389,8 @@
       {
         "id": "saga",
         "areas": 5,
-        "empty": 1,
-        "mapped": 14,
+        "empty": 0,
+        "mapped": 16,
         "unmapped": 0
       },
       {
@@ -1406,8 +1403,8 @@
       {
         "id": "kyoto",
         "areas": 5,
-        "empty": 2,
-        "mapped": 13,
+        "empty": 1,
+        "mapped": 14,
         "unmapped": 0
       },
       {
@@ -1448,8 +1445,8 @@
       {
         "id": "yamanashi",
         "areas": 4,
-        "empty": 3,
-        "mapped": 11,
+        "empty": 2,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1469,15 +1466,15 @@
       {
         "id": "mie",
         "areas": 5,
-        "empty": 1,
-        "mapped": 13,
+        "empty": 0,
+        "mapped": 15,
         "unmapped": 0
       },
       {
         "id": "akita",
         "areas": 8,
         "empty": 5,
-        "mapped": 10,
+        "mapped": 11,
         "unmapped": 0
       },
       {
@@ -1497,8 +1494,8 @@
       {
         "id": "hiroshima",
         "areas": 7,
-        "empty": 1,
-        "mapped": 12,
+        "empty": 0,
+        "mapped": 13,
         "unmapped": 1
       },
       {
@@ -1512,14 +1509,14 @@
         "id": "tokushima",
         "areas": 3,
         "empty": 2,
-        "mapped": 10,
+        "mapped": 11,
         "unmapped": 0
       },
       {
         "id": "tottori",
         "areas": 3,
-        "empty": 1,
-        "mapped": 10,
+        "empty": 0,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1546,29 +1543,29 @@
       {
         "id": "aomori",
         "areas": 6,
-        "empty": 4,
-        "mapped": 9,
+        "empty": 3,
+        "mapped": 11,
         "unmapped": 1
       },
       {
         "id": "iwate",
         "areas": 4,
-        "empty": 1,
-        "mapped": 10,
+        "empty": 0,
+        "mapped": 12,
         "unmapped": 0
       },
       {
         "id": "yamagata",
         "areas": 4,
         "empty": 0,
-        "mapped": 10,
+        "mapped": 11,
         "unmapped": 0
       },
       {
         "id": "oita",
         "areas": 6,
-        "empty": 2,
-        "mapped": 11,
+        "empty": 1,
+        "mapped": 12,
         "unmapped": 0
       },
       {
@@ -1582,7 +1579,7 @@
         "id": "fukushima",
         "areas": 7,
         "empty": 2,
-        "mapped": 12,
+        "mapped": 14,
         "unmapped": 0
       },
       {
@@ -1609,15 +1606,15 @@
       {
         "id": "saitama",
         "areas": 10,
-        "empty": 4,
-        "mapped": 10,
+        "empty": 3,
+        "mapped": 12,
         "unmapped": 3
       },
       {
         "id": "niigata",
         "areas": 4,
-        "empty": 2,
-        "mapped": 6,
+        "empty": 1,
+        "mapped": 8,
         "unmapped": 4
       },
       {
@@ -1658,8 +1655,8 @@
       {
         "id": "okayama",
         "areas": 3,
-        "empty": 1,
-        "mapped": 9,
+        "empty": 0,
+        "mapped": 11,
         "unmapped": 1
       },
       {
@@ -1680,7 +1677,7 @@
         "id": "ehime",
         "areas": 3,
         "empty": 0,
-        "mapped": 10,
+        "mapped": 13,
         "unmapped": 0
       },
       {
@@ -1693,8 +1690,8 @@
       {
         "id": "nagasaki",
         "areas": 7,
-        "empty": 3,
-        "mapped": 10,
+        "empty": 0,
+        "mapped": 13,
         "unmapped": 0
       },
       {
@@ -1850,6 +1847,22 @@
     }
   },
   "prefectureFifteenExpansion": {
+    "checkedOnJst": "2026-12-13",
+    "status": "verified_source_pending_deployment",
+    "release": "0.44.8",
+    "research": "docs/research/prefecture-depth-followup-2026-12-13.json",
+    "requirements": "specs/073-catalog-depth-followup/requirements.md",
+    "validation": "specs/073-catalog-depth-followup/validation.md",
+    "targetPerPrefecture": 15,
+    "addedProducts": 31,
+    "expandedPrefectures": 18,
+    "prefecturesAtTarget": 8,
+    "remainingPrefectureSlots": 118,
+    "newlyRepresentedAreas": 15,
+    "remainingEmptyAreas": 62,
+    "exemptArea": "tokyo/ogasawara"
+  },
+  "previousPrefectureFifteenExpansion": {
     "checkedOnJst": "2026-12-13",
     "status": "published_verified",
     "release": "0.44.7",

@@ -1,0 +1,3107 @@
+{
+  "checkedOnJst": "2026-12-13",
+  "target": 15,
+  "before": {
+    "publishedProducts": 560,
+    "prefecturesAtTarget": 5,
+    "shortfall": 148,
+    "emptyAreas": 77
+  },
+  "after": {
+    "publishedProducts": 591,
+    "prefecturesAtTarget": 8,
+    "shortfall": 118,
+    "emptyAreas": 62
+  },
+  "newProductTypes": {
+    "brooch": 7,
+    "hair-ornament": 7,
+    "necklace": 9,
+    "pierced-earrings": 2,
+    "ring": 6
+  },
+  "newlyRepresentedAreas": [
+    {
+      "prefectureId": "saga",
+      "id": "east",
+      "name": {
+        "ja": "東部",
+        "en": "Eastern Saga"
+      },
+      "newProductIds": [
+        "atelier-ishida-kiyama-emerald-grass-green-glass-earrings"
+      ]
+    },
+    {
+      "prefectureId": "kyoto",
+      "id": "tango",
+      "name": {
+        "ja": "丹後",
+        "en": "Tango"
+      },
+      "newProductIds": [
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1"
+      ]
+    },
+    {
+      "prefectureId": "yamanashi",
+      "id": "fuji-tobu",
+      "name": {
+        "ja": "富士・東部",
+        "en": "Fuji & Eastern Yamanashi"
+      },
+      "newProductIds": [
+        "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395"
+      ]
+    },
+    {
+      "prefectureId": "mie",
+      "id": "chunansei",
+      "name": {
+        "ja": "中南勢",
+        "en": "Chūnansei"
+      },
+      "newProductIds": [
+        "comb-de-shio-tsu-brown-black-glass-silver-choker-ch-s-200902",
+        "comb-de-shio-tsu-ise-shima-sea-glass-ring-r-p-b240542"
+      ]
+    },
+    {
+      "prefectureId": "hiroshima",
+      "id": "hiroshima-west",
+      "name": {
+        "ja": "広島西",
+        "en": "Western Hiroshima"
+      },
+      "newProductIds": [
+        "fizz-glass-miyajima-blue-bubble-hair-tie"
+      ]
+    },
+    {
+      "prefectureId": "tottori",
+      "id": "central",
+      "name": {
+        "ja": "中部",
+        "en": "Central Tottori"
+      },
+      "newProductIds": [
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin"
+      ]
+    },
+    {
+      "prefectureId": "aomori",
+      "id": "kamikita",
+      "name": {
+        "ja": "上北",
+        "en": "Kamikita"
+      },
+      "newProductIds": [
+        "nonoc-towada-nanbu-hishizashi-violet-hair-tie"
+      ]
+    },
+    {
+      "prefectureId": "iwate",
+      "id": "southern-iwate",
+      "name": {
+        "ja": "県南",
+        "en": "Southern Iwate"
+      },
+      "newProductIds": [
+        "sese-ichinoseki-coin-matte-platinum-diamond-pendant",
+        "sese-ichinoseki-swallows-gift-gold-sapphire-ring"
+      ]
+    },
+    {
+      "prefectureId": "oita",
+      "id": "south",
+      "name": {
+        "ja": "南部",
+        "en": "Southern Ōita"
+      },
+      "newProductIds": [
+        "ohata-saiki-akoya-single-pearl-pendant-j0000000665059"
+      ]
+    },
+    {
+      "prefectureId": "saitama",
+      "id": "western-saitama",
+      "name": {
+        "ja": "西部",
+        "en": "Western Saitama"
+      },
+      "newProductIds": [
+        "desert-rose-hanno-ceramic-ebony-inlay-pendant",
+        "desert-rose-hanno-lily-of-the-valley-silver-necklace"
+      ]
+    },
+    {
+      "prefectureId": "niigata",
+      "id": "sado",
+      "name": {
+        "ja": "佐渡",
+        "en": "Sado Island"
+      },
+      "newProductIds": [
+        "watanabe-sado-red-jasper-bud-brooch-am0066",
+        "watanabe-sado-red-jasper-rose-brooch-am0069"
+      ]
+    },
+    {
+      "prefectureId": "okayama",
+      "id": "mimasaka",
+      "name": {
+        "ja": "美作",
+        "en": "Mimasaka"
+      },
+      "newProductIds": [
+        "atelieranon-mimasaka-mimosa-enamel-leaf-brooch",
+        "atelieranon-mimasaka-opal-enamel-pendant-brooch"
+      ]
+    },
+    {
+      "prefectureId": "nagasaki",
+      "id": "kenhoku",
+      "name": {
+        "ja": "県北",
+        "en": "Northern Nagasaki"
+      },
+      "newProductIds": [
+        "first-sasebo-blue-akoya-solitaire-necklace"
+      ]
+    },
+    {
+      "prefectureId": "nagasaki",
+      "id": "shimabara",
+      "name": {
+        "ja": "島原半島",
+        "en": "Shimabara Peninsula"
+      },
+      "newProductIds": [
+        "wakaran-shimabara-orizuru-pearl-necklace"
+      ]
+    },
+    {
+      "prefectureId": "nagasaki",
+      "id": "iki",
+      "name": {
+        "ja": "壱岐",
+        "en": "Iki"
+      },
+      "newProductIds": [
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set"
+      ]
+    }
+  ],
+  "prefectures": [
+    {
+      "prefectureId": "kanagawa",
+      "before": 15,
+      "published": 15,
+      "shortfall": 0,
+      "mapProductCount": 19,
+      "remainingEmptyAreas": [
+        {
+          "id": "ashigarakami",
+          "name": {
+            "ja": "足柄上",
+            "en": "Upper Ashigara"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "tokyo",
+      "before": 15,
+      "published": 15,
+      "shortfall": 0,
+      "mapProductCount": 15,
+      "remainingEmptyAreas": [
+        {
+          "id": "ogasawara",
+          "name": {
+            "ja": "小笠原諸島",
+            "en": "Ogasawara Islands"
+          },
+          "excludedFromThisPass": true
+        }
+      ]
+    },
+    {
+      "prefectureId": "saga",
+      "before": 14,
+      "published": 16,
+      "shortfall": 0,
+      "mapProductCount": 16,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "ishikawa",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "kyoto",
+      "before": 13,
+      "published": 14,
+      "shortfall": 1,
+      "mapProductCount": 14,
+      "remainingEmptyAreas": [
+        {
+          "id": "chutan",
+          "name": {
+            "ja": "中丹",
+            "en": "Chūtan"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "aichi",
+      "before": 13,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": [
+        {
+          "id": "chita",
+          "name": {
+            "ja": "知多",
+            "en": "Chita Peninsula"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "chiba",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "inba-katori",
+          "name": {
+            "ja": "印旛・香取",
+            "en": "Inba & Katori"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "uchibo",
+          "name": {
+            "ja": "内房",
+            "en": "Inner Boso Coast"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "osaka",
+      "before": 16,
+      "published": 16,
+      "shortfall": 0,
+      "mapProductCount": 16,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "nara",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "east",
+          "name": {
+            "ja": "東部",
+            "en": "Eastern Nara"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "gojo-totsukawa",
+          "name": {
+            "ja": "南西部",
+            "en": "Southwestern Nara"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "fukuoka",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "yamanashi",
+      "before": 11,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "eastern-kofu-basin",
+          "name": {
+            "ja": "峡東",
+            "en": "Eastern Kofu Basin"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kyonan",
+          "name": {
+            "ja": "峡南",
+            "en": "Kyonan"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "hokkaido",
+      "before": 15,
+      "published": 15,
+      "shortfall": 0,
+      "mapProductCount": 15,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "toyama",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "niikawa",
+          "name": {
+            "ja": "新川",
+            "en": "Niikawa"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "tonami-area",
+          "name": {
+            "ja": "砺波",
+            "en": "Tonami Area"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "mie",
+      "before": 13,
+      "published": 15,
+      "shortfall": 0,
+      "mapProductCount": 15,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "akita",
+      "before": 10,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "kazuno",
+          "name": {
+            "ja": "鹿角",
+            "en": "Kazuno"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kitaakita",
+          "name": {
+            "ja": "北秋田",
+            "en": "Kitaakita"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "yamamoto",
+          "name": {
+            "ja": "山本",
+            "en": "Yamamoto"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "yuri",
+          "name": {
+            "ja": "由利",
+            "en": "Yuri"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "ogachi",
+          "name": {
+            "ja": "雄勝",
+            "en": "Ogachi"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "fukui",
+      "before": 13,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "gifu",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "hiroshima",
+      "before": 13,
+      "published": 14,
+      "shortfall": 1,
+      "mapProductCount": 14,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "kagoshima",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "tokushima",
+      "before": 10,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "south",
+          "name": {
+            "ja": "南部",
+            "en": "Southern Tokushima"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "west",
+          "name": {
+            "ja": "西部・にし阿波",
+            "en": "Western Tokushima & Nishi-Awa"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "tottori",
+      "before": 10,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "okinawa",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "daito",
+          "name": {
+            "ja": "大東",
+            "en": "Daitō Islands"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "kumamoto",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "uki",
+          "name": {
+            "ja": "宇城",
+            "en": "Uki"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kikuchi",
+          "name": {
+            "ja": "菊池",
+            "en": "Kikuchi"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "aso",
+          "name": {
+            "ja": "阿蘇",
+            "en": "Aso"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kamimashiki",
+          "name": {
+            "ja": "上益城",
+            "en": "Kamimashiki"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "yatsushiro",
+          "name": {
+            "ja": "八代",
+            "en": "Yatsushiro"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "minamata-ashikita",
+          "name": {
+            "ja": "水俣・芦北",
+            "en": "Minamata & Ashikita"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kuma",
+          "name": {
+            "ja": "球磨",
+            "en": "Kuma"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "shimane",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "oki",
+          "name": {
+            "ja": "隠岐",
+            "en": "Oki Islands"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "aomori",
+      "before": 10,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "sanpachi",
+          "name": {
+            "ja": "三八",
+            "en": "Sanpachi"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "seihoku",
+          "name": {
+            "ja": "西北",
+            "en": "Seihoku"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "shimokita",
+          "name": {
+            "ja": "下北",
+            "en": "Shimokita Peninsula"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "iwate",
+      "before": 10,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "yamagata",
+      "before": 10,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "oita",
+      "before": 11,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "hohi",
+          "name": {
+            "ja": "豊肥",
+            "en": "Hōhi"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "miyagi",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "sennan",
+          "name": {
+            "ja": "仙南",
+            "en": "Sennan"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "osaki-area",
+          "name": {
+            "ja": "大崎",
+            "en": "Osaki Area"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kurihara-area",
+          "name": {
+            "ja": "栗原",
+            "en": "Kurihara Area"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "kesennuma-area",
+          "name": {
+            "ja": "気仙沼・本吉",
+            "en": "Kesennuma & Motoyoshi"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "fukushima",
+      "before": 12,
+      "published": 14,
+      "shortfall": 1,
+      "mapProductCount": 14,
+      "remainingEmptyAreas": [
+        {
+          "id": "southern-fukushima",
+          "name": {
+            "ja": "県南",
+            "en": "Southern Fukushima"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "minamiaizu",
+          "name": {
+            "ja": "南会津",
+            "en": "Minami-Aizu"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "ibaraki",
+      "before": 10,
+      "published": 10,
+      "shortfall": 5,
+      "mapProductCount": 10,
+      "remainingEmptyAreas": [
+        {
+          "id": "northern-ibaraki",
+          "name": {
+            "ja": "県北",
+            "en": "Northern Ibaraki"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "rokko",
+          "name": {
+            "ja": "鹿行",
+            "en": "Rokko"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "tochigi",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "gunma",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "central-gunma",
+          "name": {
+            "ja": "県央",
+            "en": "Central Gunma"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "agatsuma",
+          "name": {
+            "ja": "吾妻",
+            "en": "Agatsuma"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "saitama",
+      "before": 13,
+      "published": 15,
+      "shortfall": 0,
+      "mapProductCount": 15,
+      "remainingEmptyAreas": [
+        {
+          "id": "southwestern-saitama",
+          "name": {
+            "ja": "南西部",
+            "en": "Southwestern Saitama"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "central-saitama",
+          "name": {
+            "ja": "県央",
+            "en": "Central Saitama"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "northern-saitama",
+          "name": {
+            "ja": "北部",
+            "en": "Northern Saitama"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "niigata",
+      "before": 10,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "kaetsu",
+          "name": {
+            "ja": "下越",
+            "en": "Kaetsu, Northern Niigata"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "nagano",
+      "before": 16,
+      "published": 16,
+      "shortfall": 0,
+      "mapProductCount": 20,
+      "remainingEmptyAreas": [
+        {
+          "id": "kamiina",
+          "name": {
+            "ja": "上伊那",
+            "en": "Kamiina"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "shizuoka",
+      "before": 13,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": [
+        {
+          "id": "central-eastern-enshu",
+          "name": {
+            "ja": "中東遠",
+            "en": "Central & Eastern Enshu"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "shiga",
+      "before": 13,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": [
+        {
+          "id": "takashima",
+          "name": {
+            "ja": "高島",
+            "en": "Takashima"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "hyogo",
+      "before": 13,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": [
+        {
+          "id": "east-harima",
+          "name": {
+            "ja": "東播磨",
+            "en": "Eastern Harima"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "west-harima",
+          "name": {
+            "ja": "西播磨",
+            "en": "Western Harima"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "tajima",
+          "name": {
+            "ja": "但馬",
+            "en": "Tajima"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "wakayama",
+      "before": 13,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": [
+        {
+          "id": "naga",
+          "name": {
+            "ja": "那賀",
+            "en": "Naga"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "arida",
+          "name": {
+            "ja": "有田",
+            "en": "Arida"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "okayama",
+      "before": 10,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "yamaguchi",
+      "before": 10,
+      "published": 10,
+      "shortfall": 5,
+      "mapProductCount": 10,
+      "remainingEmptyAreas": [
+        {
+          "id": "west",
+          "name": {
+            "ja": "西部",
+            "en": "Western Yamaguchi"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "north",
+          "name": {
+            "ja": "北部",
+            "en": "Northern Yamaguchi"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "kagawa",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "chusan",
+          "name": {
+            "ja": "中讃",
+            "en": "Chūsan"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "ehime",
+      "before": 10,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "kochi",
+      "before": 12,
+      "published": 12,
+      "shortfall": 3,
+      "mapProductCount": 12,
+      "remainingEmptyAreas": [
+        {
+          "id": "aki",
+          "name": {
+            "ja": "安芸",
+            "en": "Aki"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "susaki",
+          "name": {
+            "ja": "須崎",
+            "en": "Susaki"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    },
+    {
+      "prefectureId": "nagasaki",
+      "before": 10,
+      "published": 13,
+      "shortfall": 2,
+      "mapProductCount": 13,
+      "remainingEmptyAreas": []
+    },
+    {
+      "prefectureId": "miyazaki",
+      "before": 11,
+      "published": 11,
+      "shortfall": 4,
+      "mapProductCount": 11,
+      "remainingEmptyAreas": [
+        {
+          "id": "hyuga-irigo",
+          "name": {
+            "ja": "日向・入郷",
+            "en": "Hyūga & Irigō"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "miyazaki-higashimorokata",
+          "name": {
+            "ja": "宮崎・東諸県",
+            "en": "Miyazaki & Higashimorokata"
+          },
+          "excludedFromThisPass": false
+        },
+        {
+          "id": "nishimoro",
+          "name": {
+            "ja": "西諸",
+            "en": "Nishimoro"
+          },
+          "excludedFromThisPass": false
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "cocosara-arita-dark-purple-square-porcelain-ring",
+      "prefectureId": "saga",
+      "areaId": "west",
+      "municipalityCode": "41401",
+      "previousAreaCount": 11,
+      "type": "ring",
+      "officialUrl": "https://www.cocosara.jp/items/75037647",
+      "priceJpy": 1200,
+      "orderEvidence": "Official BASE exact item 75037647 returned HTTP 200 and InStock in structured data, with add-to-cart offered. Listed 1,200 yen.",
+      "selection": {
+        "en": "Square dark-purple option, adjustable from Japanese size 9 · item 75037647",
+        "ja": "スクエア・ダークパープル、9号フリー（商品ID 75037647）"
+      },
+      "storeId": "cocosara-arita-shop",
+      "local": {
+        "en": "The porcelain jewelry maker lists its own shop in Nanbaru, Arita. Ask for the square dark-purple ring with the clear accent. Ask about this exact option before visiting.",
+        "ja": "有田町南原の窯元直営店で、ダークパープルのスクエアリングを指定して問い合わせできます。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "cocosara-arita-dark-purple-square-porcelain-ring-v73-1",
+        "cocosara-arita-dark-purple-square-porcelain-ring-v73-2",
+        "cocosara-arita-dark-purple-square-porcelain-ring-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "atelier-ishida-kiyama-emerald-grass-green-glass-earrings",
+      "prefectureId": "saga",
+      "areaId": "east",
+      "municipalityCode": "41341",
+      "previousAreaCount": 0,
+      "type": "pierced-earrings",
+      "officialUrl": "https://www.creema.jp/item/14744692/detail",
+      "priceJpy": 3000,
+      "orderEvidence": "Direct first-party Atelier Ishida listing on Creema. HTTP 200, structured InStock at 3,000 yen, live visible remaining one and enabled cart. Maker lists made-to-order and silicone or titanium stud options.",
+      "selection": {
+        "en": "Emerald and grass green, silicone post option · maker item 14744692",
+        "ja": "エメラルド＆グラスグリーン・シリコンピアス（作品14744692）"
+      },
+      "storeId": "atelier-ishida-kiyama-gallery",
+      "local": {
+        "en": "Atelier Ishida’s workshop gallery is in Kiyama. This green pair is made to order; ask whether a sample can be seen. Ask about this exact option before visiting.",
+        "ja": "基山の工房ギャラリーではガラスの装身具も紹介しています。この緑の組み合わせは受注制作なので、見本の有無をご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "atelier-ishida-kiyama-emerald-grass-green-glass-earrings-v73-1",
+        "atelier-ishida-kiyama-emerald-grass-green-glass-earrings-v73-2",
+        "atelier-ishida-kiyama-emerald-grass-green-glass-earrings-v73-3",
+        "atelier-ishida-kiyama-emerald-grass-green-glass-earrings-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "watanabe-sado-red-jasper-rose-brooch-am0069",
+      "prefectureId": "niigata",
+      "areaId": "sado",
+      "municipalityCode": "15224",
+      "previousAreaCount": 0,
+      "type": "brooch",
+      "officialUrl": "https://item.rakuten.co.jp/hisui/am0069/",
+      "priceJpy": 24178,
+      "orderEvidence": "HTTP 200, live browser showed order controls and listed 24,178 yen for exact original item AM0069.",
+      "selection": {
+        "en": "AM0069 rose with one small red jasper center",
+        "ja": "AM0069 赤玉石が中心に入るバラの形"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The retailer attributes this rose to Watanabe Meiseki in Sado. The offer is online through a specialist seller. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "販売店は佐渡の渡邉銘石の作品として紹介しています。通販先は銘石の専門店です。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "watanabe-sado-red-jasper-rose-brooch-am0069-v73-1",
+        "watanabe-sado-red-jasper-rose-brooch-am0069-v73-2",
+        "watanabe-sado-red-jasper-rose-brooch-am0069-v73-3",
+        "watanabe-sado-red-jasper-rose-brooch-am0069-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "watanabe-sado-red-jasper-bud-brooch-am0066",
+      "prefectureId": "niigata",
+      "areaId": "sado",
+      "municipalityCode": "15224",
+      "previousAreaCount": 0,
+      "type": "brooch",
+      "officialUrl": "https://item.rakuten.co.jp/hisui/am0066/",
+      "priceJpy": 24178,
+      "orderEvidence": "HTTP 200, live browser showed order controls and listed 24,178 yen for exact original item AM0066.",
+      "selection": {
+        "en": "AM0066 slender bud and stalk with red jasper at the end",
+        "ja": "AM0066 先端に赤玉石が入る細い蕾と茎"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The specialist lists this bud as a Sado Watanabe Meiseki piece. Check the online page for AM0066. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "佐渡の渡邉銘石作として確認できました。通販ではブローチAM0066の掲載をご覧ください。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "watanabe-sado-red-jasper-bud-brooch-am0066-v73-1",
+        "watanabe-sado-red-jasper-bud-brooch-am0066-v73-2",
+        "watanabe-sado-red-jasper-bud-brooch-am0066-v73-3",
+        "watanabe-sado-red-jasper-bud-brooch-am0066-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "tomioka-kakunodate-kavers-tazunazome-brooch-s",
+      "prefectureId": "akita",
+      "areaId": "senboku",
+      "municipalityCode": "05215",
+      "previousAreaCount": 4,
+      "type": "brooch",
+      "officialUrl": "https://tomioka-shoten.com/products/brooch-kvr_022-tazunazome?variant=41060698390628",
+      "priceJpy": 8800,
+      "orderEvidence": "Maker product .js returned HTTP 200 on 2026-12-13; variant 41060698390628 marked available, SKU 043043, JPY 8,800.",
+      "selection": {
+        "en": "KVR_022 Tazunazome · S · 043043",
+        "ja": "KVR_022 手綱染 S（043043）"
+      },
+      "storeId": "tomioka-art-and-craft-kazuki",
+      "local": {
+        "en": "Art & Craft Kazuki in Kakunodate lists the same 35 mm model in its official catalogue. Ask the shop about shelf stock before a special trip. Ask about this exact option before visiting.",
+        "ja": "角館のアート＆クラフト 香月の公式通販にも、同じ手綱染の35mmが掲載されています。店頭在庫は訪問前にご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "tomioka-kakunodate-kavers-tazunazome-brooch-s-v73-1",
+        "tomioka-kakunodate-kavers-tazunazome-brooch-s-v73-2",
+        "tomioka-kakunodate-kavers-tazunazome-brooch-s-v73-3",
+        "tomioka-kakunodate-kavers-tazunazome-brooch-s-v73-4",
+        "tomioka-kakunodate-kavers-tazunazome-brooch-s-v73-5"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "41060698390628",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 8800,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "kobayashi-hirosaki-nanako-brooch-ac00117",
+      "prefectureId": "aomori",
+      "areaId": "chunan",
+      "municipalityCode": "02202",
+      "previousAreaCount": 6,
+      "type": "brooch",
+      "officialUrl": "https://kobayashishikki.com/products/ac-00117?variant=49769765339395",
+      "priceJpy": 14300,
+      "orderEvidence": "Maker product .js returned HTTP 200 on 2026-12-13; variant 49769765339395 marked available, SKU ac-00117, JPY 14,300.",
+      "selection": {
+        "en": "Nanako-nuri brooch AC-00117",
+        "ja": "七々子塗のブローチ AC-00117"
+      },
+      "storeId": "kobayashi-shikki-hirosaki-direct",
+      "local": {
+        "en": "Kobayashi Shikki lists its address in Hirosaki. Ask specifically about AC-00117 before visiting. Ask about this exact option before visiting.",
+        "ja": "弘前市に小林漆器の直営店があります。来店の際はAC-00117の取扱いを店舗へご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "kobayashi-hirosaki-nanako-brooch-ac00117-v73-1",
+        "kobayashi-hirosaki-nanako-brooch-ac00117-v73-2",
+        "kobayashi-hirosaki-nanako-brooch-ac00117-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "49769765339395",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 14300,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "iriser-odaka-genseki-blue-faceted-glass-hair-tie",
+      "prefectureId": "fukushima",
+      "areaId": "soso",
+      "municipalityCode": "07212",
+      "previousAreaCount": 7,
+      "type": "hair-ornament",
+      "officialUrl": "https://iriser.store/products/irs-gs901-h?variant=50050512519464",
+      "priceJpy": 4620,
+      "orderEvidence": "Maker product .js returned HTTP 200 on 2026-12-13; variant 50050512519464 marked available, JPY 4,620. Paid extra gift-wrap is a separate variant.",
+      "selection": {
+        "en": "Genseki hair tie · Blue · no added gift wrap · IRP-AC-GS005-HT",
+        "ja": "Genseki ヘアゴム ブルー／追加ラッピングなし（IRP-AC-GS005-HT）"
+      },
+      "storeId": "iriser-gallery-shop-odaka",
+      "local": {
+        "en": "The Odaka Gallery & Shop is in the Odaka Exchange Center. Ask whether the blue Genseki hair tie is on the shelf. Ask about this exact option before visiting.",
+        "ja": "南相馬市の小高交流センター内に直営店があります。ブルーのヘアゴムの店頭在庫はご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "iriser-odaka-genseki-blue-faceted-glass-hair-tie-v73-1",
+        "iriser-odaka-genseki-blue-faceted-glass-hair-tie-v73-2",
+        "iriser-odaka-genseki-blue-faceted-glass-hair-tie-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "50050512519464",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 4620,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "coconut-fukushima-koa-inlay-necklace",
+      "prefectureId": "fukushima",
+      "areaId": "northern-fukushima",
+      "municipalityCode": "07201",
+      "previousAreaCount": 1,
+      "type": "necklace",
+      "officialUrl": "https://coconut23.theshop.jp/items/83310037",
+      "priceJpy": 7000,
+      "orderEvidence": "Direct first-party item listing returned HTTP 200 on 2026-12-13, JPY 7,000, schema.org/InStock, one remaining, live cart control and a five-day dispatch estimate.",
+      "selection": {
+        "en": "Hawaiian koa inlay pendant · item 83310037",
+        "ja": "ハワイアンコアインレイペンダント（商品ID 83310037）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "Coconut confirms its workshop is in Watari, Fukushima City. Public visiting conditions and exact shelf stock are unconfirmed. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "作り手は福島市渡利に工房を構えています。このペンダントの現地取扱いや一般向けの来店条件は確認できていません。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "coconut-fukushima-koa-inlay-necklace-v73-1",
+        "coconut-fukushima-koa-inlay-necklace-v73-2",
+        "coconut-fukushima-koa-inlay-necklace-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "sese-ichinoseki-coin-matte-platinum-diamond-pendant",
+      "prefectureId": "iwate",
+      "areaId": "southern-iwate",
+      "municipalityCode": "03209",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://sese.tokyo/products/coin-pendant-gold-platinum-whitegold-polish-matt-diamond?variant=48653652754678",
+      "priceJpy": 52000,
+      "orderEvidence": "First-party .js returned HTTP 200 on 2026-12-13; variant 48653652754678 SKU CO-PT-PD-M-DIA available at JPY 52,000. The maker lists this piece as made to order.",
+      "selection": {
+        "en": "Coin pendant · PT900 platinum · matte · diamond · CO-PT-PD-M-DIA",
+        "ja": "Coin ペンダント プラチナ／マット／ダイヤモンド（CO-PT-PD-M-DIA）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The maker is based in Senmaya, Ichinoseki. A public local stockist for this exact pendant was not confirmed. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "作り手は一関市千厩町を拠点としています。同じペンダントを扱う現地の来店可能な店舗は確認できていません。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "sese-ichinoseki-coin-matte-platinum-diamond-pendant-v73-1",
+        "sese-ichinoseki-coin-matte-platinum-diamond-pendant-v73-2",
+        "sese-ichinoseki-coin-matte-platinum-diamond-pendant-v73-3",
+        "sese-ichinoseki-coin-matte-platinum-diamond-pendant-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "48653652754678",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 52000,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "sese-ichinoseki-swallows-gift-gold-sapphire-ring",
+      "prefectureId": "iwate",
+      "areaId": "southern-iwate",
+      "municipalityCode": "03209",
+      "previousAreaCount": 0,
+      "type": "ring",
+      "officialUrl": "https://sese.tokyo/products/swallowsgift-ring-gold-platinum-polish-matt-sapphire?variant=48658746736886",
+      "priceJpy": 53000,
+      "orderEvidence": "First-party .js returned HTTP 200 on 2026-12-13; variant 48658746736886 SKU SG-K-RI-P-SAP available at JPY 53,000. The maker lists this ring as made to order.",
+      "selection": {
+        "en": "Swallow’s Gift ring · 18K yellow gold · polished · sapphire · SG-K-RI-P-SAP",
+        "ja": "Swallow’s Gift リング イエローゴールド／磨き／サファイア（SG-K-RI-P-SAP）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The maker is based in Senmaya, Ichinoseki. A public local stockist for this exact ring was not confirmed. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "作り手は一関市千厩町を拠点としています。同じリングを扱う現地の来店可能な店舗は確認できていません。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "sese-ichinoseki-swallows-gift-gold-sapphire-ring-v73-1",
+        "sese-ichinoseki-swallows-gift-gold-sapphire-ring-v73-2",
+        "sese-ichinoseki-swallows-gift-gold-sapphire-ring-v73-3",
+        "sese-ichinoseki-swallows-gift-gold-sapphire-ring-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "48658746736886",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 53000,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "nitta-yonezawa-ori-silk-scrunchie-1",
+      "prefectureId": "yamagata",
+      "areaId": "okitama",
+      "municipalityCode": "06202",
+      "previousAreaCount": 3,
+      "type": "hair-ornament",
+      "officialUrl": "https://michinoeki-yonezawa.jp/products/2910540000119?variant=51447117119784",
+      "priceJpy": 880,
+      "orderEvidence": "Authorized seller .js returned HTTP 200 on 2026-12-13 with variant 51447117119784 (①) available at JPY 880. Exact numbered shop image inspected in Chrome.",
+      "selection": {
+        "en": "Yonezawa-ori silk scrunchie · color ① · 2910540000119",
+        "ja": "米沢織シュシュ 色①（商品コード2910540000119）"
+      },
+      "storeId": "michinoeki-yonezawa-local-shop",
+      "local": {
+        "en": "Roadside Station Yonezawa has a public shop in Yonezawa. The exact scrunchie ① was verified online. Check shelf availability with the shop before traveling. Ask about this exact option before visiting.",
+        "ja": "道の駅米沢に実店舗があります。①の注文可否は公式通販で確認済みです。同じ色の店頭在庫は訪問前にご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "nitta-yonezawa-ori-silk-scrunchie-1-v73-1",
+        "nitta-yonezawa-ori-silk-scrunchie-1-v73-2",
+        "nitta-yonezawa-ori-silk-scrunchie-1-v73-3",
+        "nitta-yonezawa-ori-silk-scrunchie-1-v73-4",
+        "nitta-yonezawa-ori-silk-scrunchie-1-v73-5",
+        "nitta-yonezawa-ori-silk-scrunchie-1-v73-6"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "51447117119784",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 880,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "nonoc-towada-nanbu-hishizashi-violet-hair-tie",
+      "prefectureId": "aomori",
+      "areaId": "kamikita",
+      "municipalityCode": "02206",
+      "previousAreaCount": 0,
+      "type": "hair-ornament",
+      "officialUrl": "https://nonoc.shop/items/6b1260087e2505fc37503e17",
+      "priceJpy": 1540,
+      "orderEvidence": "Native Chrome on 2026-12-13 displayed the exact すみれ product, 1 remaining, ¥1,540 and an active カートに入れる button. The exact listing and its gallery were visually inspected.",
+      "selection": {
+        "en": "Plant-dyed Violet (Sumire) · 6b1260087e2505fc37503e17",
+        "ja": "草木染（すみれ）（商品ID 6b1260087e2505fc37503e17）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "nonoc makes its textile work in Towada. No official public stockist for this exact hair tie was confirmed. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "nonocは十和田市を拠点に制作しています。このヘアゴムの現地の一般向け取扱店は確認できていません。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "nonoc-towada-nanbu-hishizashi-violet-hair-tie-v73-1",
+        "nonoc-towada-nanbu-hishizashi-violet-hair-tie-v73-2",
+        "nonoc-towada-nanbu-hishizashi-violet-hair-tie-v73-3",
+        "nonoc-towada-nanbu-hishizashi-violet-hair-tie-v73-4"
+      ],
+      "recheck": {
+        "http": 403,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": false,
+        "method": "Fresh automatic fetch unavailable; regular browser verified the same item, price and active order control."
+      }
+    },
+    {
+      "id": "atelieranon-mimasaka-opal-enamel-pendant-brooch",
+      "prefectureId": "okayama",
+      "areaId": "mimasaka",
+      "municipalityCode": "33215",
+      "previousAreaCount": 0,
+      "type": "brooch",
+      "officialUrl": "https://atelieranon.thebase.in/items/52433989",
+      "priceJpy": 3000,
+      "orderEvidence": "Direct maker BASE product listing checked at HTTP 200. Its structured offer says InStock and JPY 3000. The page displays the enabled add-to-cart control for item 52433989.",
+      "selection": {
+        "en": "Opal-inspired enamel pendant brooch, maker listing 52433989",
+        "ja": "七宝のオパール風ペンダント型ブローチ（商品ページ番号52433989）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The artist’s studio is in Oigaoka, Mimasaka. In-person craft sessions require advance reservations. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "作り手のアトリエは美作市大井が丘にあり、制作体験は事前予約制です。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "atelieranon-mimasaka-opal-enamel-pendant-brooch-v73-1",
+        "atelieranon-mimasaka-opal-enamel-pendant-brooch-v73-2",
+        "atelieranon-mimasaka-opal-enamel-pendant-brooch-v73-3",
+        "atelieranon-mimasaka-opal-enamel-pendant-brooch-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "atelieranon-mimasaka-mimosa-enamel-leaf-brooch",
+      "prefectureId": "okayama",
+      "areaId": "mimasaka",
+      "municipalityCode": "33215",
+      "previousAreaCount": 0,
+      "type": "brooch",
+      "officialUrl": "https://atelieranon.thebase.in/items/52434304",
+      "priceJpy": 5500,
+      "orderEvidence": "Direct maker BASE product listing checked at HTTP 200. Its structured offer says InStock and JPY 5500. The page displayed the enabled add-to-cart control for item 52434304.",
+      "selection": {
+        "en": "Mimosa enamel leaf brooch, maker listing 52434304",
+        "ja": "七宝ミモザのブローチ（商品ページ番号52434304）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The Mimasaka studio hosts enamel-making sessions by advance reservation. For in-person viewing of this particular leaf brooch, contact the studio separately. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "美作の工房では七宝焼きの制作体験を完全予約制で受け付けています。この葉のブローチを見られるかは、工房へ別途確認してください。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "atelieranon-mimasaka-mimosa-enamel-leaf-brooch-v73-1",
+        "atelieranon-mimasaka-mimosa-enamel-leaf-brooch-v73-2",
+        "atelieranon-mimasaka-mimosa-enamel-leaf-brooch-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "shiroitani-nichinan-diamond-yosegi-hair-tie-1349985",
+      "prefectureId": "tottori",
+      "areaId": "west",
+      "municipalityCode": "31401",
+      "previousAreaCount": 6,
+      "type": "hair-ornament",
+      "officialUrl": "https://minne.com/items/1349985",
+      "priceJpy": 3850,
+      "orderEvidence": "The maker’s official Minne listing was viewed in desktop Chrome and showed 在庫あり, ¥3,850 and an enabled カートに入れる. Direct HTTP 200 agrees with structured InStock.",
+      "selection": {
+        "en": "Diamond-shaped wood mosaic hair tie, item 1349985; naturally varied woods",
+        "ja": "寄木のひし形ヘアゴム（minne作品1349985、樹種と木目には個体差あり）"
+      },
+      "storeId": "shiroitani-kobo-nichinan",
+      "local": {
+        "en": "The maker is based in Fukuzuka, Nichinan. Check the latest visitor arrangements with the studio before travelling. Ask about this exact option before visiting.",
+        "ja": "作り手の工房は日南町福塚です。見学や購入の可否は訪問前に工房へ確認してください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "shiroitani-nichinan-diamond-yosegi-hair-tie-1349985-v73-1",
+        "shiroitani-nichinan-diamond-yosegi-hair-tie-1349985-v73-2",
+        "shiroitani-nichinan-diamond-yosegi-hair-tie-1349985-v73-3",
+        "shiroitani-nichinan-diamond-yosegi-hair-tie-1349985-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395",
+      "prefectureId": "yamanashi",
+      "areaId": "fuji-tobu",
+      "municipalityCode": "19202",
+      "previousAreaCount": 0,
+      "type": "ring",
+      "officialUrl": "https://www.creema.jp/item/10928395/detail",
+      "priceJpy": 14300,
+      "orderEvidence": "Verified direct item 10928395 with enabled add-to-cart and size menu from 7 to 23 including 12, ¥14,300, domestic made-to-order listing. The live item is distinct from discontinued URL 10594431.",
+      "selection": {
+        "en": "Sterling-silver Fuji and sakura openwork ring, item 10928395, Japanese size 12 selection",
+        "ja": "富士山と桜の透かしリング SV925（Creema作品10928395、12号を選択可）"
+      },
+      "storeId": "foret-fujiyoshida-workshop",
+      "local": {
+        "en": "Foret lists a workshop-shop in Kamiyoshida. Arrange a visit in advance and ask to see the openwork ring design. Ask about this exact option before visiting.",
+        "ja": "上吉田のForet研究所は工房兼店舗です。訪問を予約し、透かしリングを見られるか確認してください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395-v73-1",
+        "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395-v73-2",
+        "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395-v73-3",
+        "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1",
+      "prefectureId": "kyoto",
+      "areaId": "tango",
+      "municipalityCode": "26465",
+      "previousAreaCount": 0,
+      "type": "hair-ornament",
+      "officialUrl": "https://shop.kuska.jp/en/products/garza-ribbon-barrette-tango-blue",
+      "priceJpy": 24200,
+      "orderEvidence": "The exact manufacturer’s direct product page was opened in native Chrome. It showed SKU Rbg-1, the selected Tango blue color, ¥24,200, low stock and an enabled Add to Cart button.",
+      "selection": {
+        "en": "Garza ribbon barrette in Tango Blue, SKU Rbg-1",
+        "ja": "ガルザリボンバレッタ 丹後ブルー（品番Rbg-1）"
+      },
+      "storeId": "kuska-tango-factory-shop-yosano",
+      "local": {
+        "en": "The Yosano factory shop is a direct local place to ask about Rbg-1 in Tango Blue. Ask about this exact option before visiting.",
+        "ja": "与謝野町の直営ファクトリーショップでは、品番Rbg-1の「丹後ブルー」について問い合わせられます。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1-v73-1",
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1-v73-2",
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1-v73-3",
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1-v73-4",
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1-v73-5"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "46599605289205",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 24200,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "desert-rose-hanno-ceramic-ebony-inlay-pendant",
+      "prefectureId": "saitama",
+      "areaId": "western-saitama",
+      "municipalityCode": "11209",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://desertrose.handcrafted.jp/items/30746299",
+      "priceJpy": 38500,
+      "orderEvidence": "Maker direct BASE item 30746299 returned HTTP 200 with InStock at ¥38,500 and enabled add-to-cart; exact product image was visually verified.",
+      "selection": {
+        "en": "Ceramic and ebony inlay pendant, maker listing 30746299, 45 cm chain",
+        "ja": "陶器 黒檀 インレイペンダント（公式作品番号30746299、チェーン45cm）"
+      },
+      "storeId": "desert-rose-hanno-studio",
+      "local": {
+        "en": "Desert Rose publishes its Hanno studio-shop address. Arrange a visit and ask specifically about the listed piece. Ask about this exact option before visiting.",
+        "ja": "Desert Roseは飯能の工房兼店舗を案内しています。予約の際に、この作品を見られるかもご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "desert-rose-hanno-ceramic-ebony-inlay-pendant-v73-1",
+        "desert-rose-hanno-ceramic-ebony-inlay-pendant-v73-2",
+        "desert-rose-hanno-ceramic-ebony-inlay-pendant-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "desert-rose-hanno-lily-of-the-valley-silver-necklace",
+      "prefectureId": "saitama",
+      "areaId": "western-saitama",
+      "municipalityCode": "11209",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://desertrose.handcrafted.jp/items/29824323",
+      "priceJpy": 19800,
+      "orderEvidence": "Maker direct BASE page returned HTTP 200 with exact offer InStock at ¥19,800 and enabled cart; the four silver bells were observed in its product image.",
+      "selection": {
+        "en": "Sterling-silver lily-of-the-valley necklace, maker listing 29824323, 45 cm chain",
+        "ja": "スズラン ネックレス（公式作品番号29824323、チェーン45cm）"
+      },
+      "storeId": "desert-rose-hanno-studio",
+      "local": {
+        "en": "The Hanno atelier takes visits by appointment. Ask for the lily-of-the-valley necklace with four silver flowers before visiting.",
+        "ja": "飯能のアトリエは予約制。銀の花が四つ並ぶすずらんネックレスを見たい場合は、来店の予約時にご確認ください。"
+      },
+      "sourceIds": [
+        "desert-rose-hanno-lily-of-the-valley-silver-necklace-v73-1",
+        "desert-rose-hanno-lily-of-the-valley-silver-necklace-v73-2",
+        "desert-rose-hanno-lily-of-the-valley-silver-necklace-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "comb-de-shio-tsu-ise-shima-sea-glass-ring-r-p-b240542",
+      "prefectureId": "mie",
+      "areaId": "chunansei",
+      "municipalityCode": "24201",
+      "previousAreaCount": 0,
+      "type": "ring",
+      "officialUrl": "https://shop.comb-de-shio.com/?pid=181115489",
+      "priceJpy": 3630,
+      "orderEvidence": "Official Color Me page PID 181115489 in desktop Chrome displayed the exact R-P-B240542 designation, ¥3,630 and a green enabled buy control; glass piece matches its own photo.",
+      "selection": {
+        "en": "Ise-Shima Sea glass ring, single blue piece R-P-B240542",
+        "ja": "伊勢志摩シリーズ 海/Sea、青の一点もの（品番R-P-B240542）"
+      },
+      "storeId": "comb-de-shio-tsu-atelier",
+      "local": {
+        "en": "The Tsu atelier takes visits by appointment. Ask about the available glass ring R-P-B240542, since individually made colors differ.",
+        "ja": "津のアトリエは予約制です。一点ずつ色が異なるため、青が重なるリングR-P-B240542を指定してご確認ください。"
+      },
+      "sourceIds": [
+        "comb-de-shio-tsu-ise-shima-sea-glass-ring-r-p-b240542-v73-1",
+        "comb-de-shio-tsu-ise-shima-sea-glass-ring-r-p-b240542-v73-2"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "comb-de-shio-tsu-brown-black-glass-silver-choker-ch-s-200902",
+      "prefectureId": "mie",
+      "areaId": "chunansei",
+      "municipalityCode": "24201",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://shop.comb-de-shio.com/?pid=153503996",
+      "priceJpy": 29700,
+      "orderEvidence": "Official Color Me exact page PID 153503996 returned HTTP 200 with selected glass + silver set at ¥29,700, enabled cart button markup, matching visible variant and official photograph.",
+      "selection": {
+        "en": "Glass and 3 mm silver choker set, exact CH-S-200902 default configuration",
+        "ja": "ガラス＋シルバーチョーカー3mmのセット（品番CH-S-200902の初期選択）"
+      },
+      "storeId": "comb-de-shio-tsu-atelier",
+      "local": {
+        "en": "Reserve a visit to the artist’s atelier-shop in Tsu. The shop carries the artist’s glass jewelry, and can confirm availability of this exact piece. Ask about this exact option before visiting.",
+        "ja": "津市の直営アトリエショップは要予約です。作り手のガラスアクセサリーを扱っており、この作品の在庫は事前に確認できます。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "comb-de-shio-tsu-brown-black-glass-silver-choker-ch-s-200902-v73-1",
+        "comb-de-shio-tsu-brown-black-glass-silver-choker-ch-s-200902-v73-2"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin",
+      "prefectureId": "tottori",
+      "areaId": "central",
+      "municipalityCode": "31370",
+      "previousAreaCount": 0,
+      "type": "brooch",
+      "officialUrl": "https://cocorostore.com/items/5e8f33b69df16351f4ba8625",
+      "priceJpy": 5170,
+      "orderEvidence": "Authorized COCOROSTORE original item with exact 因幡の白兎 selector showing price ¥5,170 and its own enabled cart. The same exact white rabbit was seen in the photo gallery; a separate similarly named folk toy is unrelated. Normal Chrome showed the white-rabbit option and its enabled cart.",
+      "selection": {
+        "en": "Tottori folk-toy mask pin, Inaba White Rabbit variant only",
+        "ja": "鳥取郷土玩具 お面PIN「因幡の白兎」のみ"
+      },
+      "storeId": "cocorostore-kurayoshi",
+      "local": {
+        "en": "The official COCOROSTORE shop in Kurayoshi is the project’s own retailer. Ask about the exact Inaba White Rabbit pin before travelling. Ask about this exact option before visiting.",
+        "ja": "倉吉のCOCOROSTOREはこの作品の企画・販売元です。白兎のピンを店頭で見られるか、来店前にご確認ください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin-v73-1",
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin-v73-2",
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin-v73-3",
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin-v73-4",
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin-v73-5"
+      ],
+      "recheck": {
+        "http": 403,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": false,
+        "method": "Fresh automatic fetch unavailable; regular browser verified the same item, price and active order control."
+      }
+    },
+    {
+      "id": "fizz-glass-miyajima-blue-bubble-hair-tie",
+      "prefectureId": "hiroshima",
+      "areaId": "hiroshima-west",
+      "municipalityCode": "34213",
+      "previousAreaCount": 0,
+      "type": "hair-ornament",
+      "officialUrl": "https://fizzglass.stores.jp/items/60879709da019c3eeb2806c5",
+      "priceJpy": 2200,
+      "orderEvidence": "Live Chrome on the maker’s exact official STORES item showed the blue option at JPY 2,200, one remaining, with an enabled cart on that option. No order was placed.",
+      "selection": {
+        "en": "Blue, item 60879709da019c3eeb2806c5",
+        "ja": "青（商品ID 60879709da019c3eeb2806c5）"
+      },
+      "storeId": "fizz-glass-miyajima-shop",
+      "local": {
+        "en": "Find the glass studio at 557-1 Miyajima-cho. The blue tie’s shop inventory is not verified. Ask about this exact option before visiting.",
+        "ja": "宮島町557-1に、工房とショップがあります。青の店頭在庫はご来店前にお確かめください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "fizz-glass-miyajima-blue-bubble-hair-tie-v73-1",
+        "fizz-glass-miyajima-blue-bubble-hair-tie-v73-2",
+        "fizz-glass-miyajima-blue-bubble-hair-tie-v73-3",
+        "fizz-glass-miyajima-blue-bubble-hair-tie-v73-4"
+      ],
+      "recheck": {
+        "http": 403,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": false,
+        "method": "Fresh automatic fetch unavailable; regular browser verified the same item, price and active order control."
+      }
+    },
+    {
+      "id": "kouboutake-awa-ai-silk-scrunchie",
+      "prefectureId": "tokushima",
+      "areaId": "east",
+      "municipalityCode": "36201",
+      "previousAreaCount": 10,
+      "type": "hair-ornament",
+      "officialUrl": "https://kouboutake.theshop.jp/items/40653283",
+      "priceJpy": 2500,
+      "orderEvidence": "The maker’s live BASE store showed the exact item at JPY 2,500 with an enabled cart and no colour selector. Its official offer data also reported InStock on the direct HTTP 200 response.",
+      "selection": {
+        "en": "Indigo silk scrunchie, listing 40653283",
+        "ja": "高級シュシュ（商品ID 40653283）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The seller’s page identifies a Tokushima City maker. The dye workshop is in Aizumi and has a separate address. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "販売者情報は徳島市の工房です。生地の染めを手がける工場は藍住町にあります。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "kouboutake-awa-ai-silk-scrunchie-v73-1",
+        "kouboutake-awa-ai-silk-scrunchie-v73-2",
+        "kouboutake-awa-ai-silk-scrunchie-v73-3",
+        "kouboutake-awa-ai-silk-scrunchie-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "ohata-saiki-akoya-single-pearl-pendant-j0000000665059",
+      "prefectureId": "oita",
+      "areaId": "south",
+      "municipalityCode": "44205",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://item.rakuten.co.jp/onsenken-oita/j0000000665059/",
+      "priceJpy": 8498,
+      "orderEvidence": "Live Chrome loaded the exact 8,498 yen item in the Oita official regional shop on Rakuten with enabled add-to-cart. Same seller lists the matching code and orderability on dShopping. The manufacturer endorses Rakuten as a current sales channel. No order was placed.",
+      "selection": {
+        "en": "Natural-white 6.5 mm Akoya, approx. 40 cm curb chain, item J0000000665059",
+        "ja": "ナチュラルホワイト系6.5mm珠、約40cm喜平チェーン（商品コードJ0000000665059）"
+      },
+      "storeId": "ohata-pearl-saiki-shop",
+      "local": {
+        "en": "The grower’s officially listed shop is in Kasumigaura, Saiki. Ask about model J0000000665059 before you make the trip. Ask about this exact option before visiting.",
+        "ja": "佐伯市霞ヶ浦に作り手の店舗があります。J0000000665059の店頭在庫は訪問前にお問い合わせください。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "ohata-saiki-akoya-single-pearl-pendant-j0000000665059-v73-1",
+        "ohata-saiki-akoya-single-pearl-pendant-j0000000665059-v73-2",
+        "ohata-saiki-akoya-single-pearl-pendant-j0000000665059-v73-3",
+        "ohata-saiki-akoya-single-pearl-pendant-j0000000665059-v73-4",
+        "ohata-saiki-akoya-single-pearl-pendant-j0000000665059-v73-5"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "first-sasebo-blue-akoya-solitaire-necklace",
+      "prefectureId": "nagasaki",
+      "areaId": "kenhoku",
+      "municipalityCode": "42202",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://minne.com/items/22151810",
+      "priceJpy": 6000,
+      "orderEvidence": "Exact maker Minne page opened in live Chrome, showing JPY 6,000, remaining 5 and an enabled cart. No order was placed.",
+      "selection": {
+        "en": "Blue-dyed 8–8.5 mm Akoya single pearl, item 22151810",
+        "ja": "ブルー系染色の8〜8.5mmアコヤ単珠（作品ID 22151810）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The maker’s primary profile gives Kujukushima in Sasebo as its base. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "作り手の公式プロフィールで拠点を佐世保市・九十九島と確認できます。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "first-sasebo-blue-akoya-solitaire-necklace-v73-1",
+        "first-sasebo-blue-akoya-solitaire-necklace-v73-2"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "seashore-ozu-akoya-natural-white-fork-ring-rng-nw-8085",
+      "prefectureId": "ehime",
+      "areaId": "nanyo",
+      "municipalityCode": "38207",
+      "previousAreaCount": 8,
+      "type": "ring",
+      "officialUrl": "https://www.uwakaishinju.co.jp/products/rng-nw-8085?variant=47418057818387",
+      "priceJpy": 14300,
+      "orderEvidence": "Official Shopify exact product data returned HTTP 200 and variant 47418057818387 available=true at JPY 14,300. Two of the primary gallery photos were inspected visually in Chrome.",
+      "selection": {
+        "en": "Natural-white semi-baroque Akoya and silver fork, SKU rng-NW-8085 / 6813",
+        "ja": "ナチュラルホワイトのセミバロック系アコヤ真珠、銀色（品番rng-NW-8085、6813）"
+      },
+      "storeId": "seashore-ozu-shop",
+      "local": {
+        "en": "The company’s Akoya jewellery shop is at 391 Ozu. The maker is based in Uwajima. Ask about this exact option before visiting.",
+        "ja": "大洲391に直営店、宇和島市に作り手の拠点があります。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "seashore-ozu-akoya-natural-white-fork-ring-rng-nw-8085-v73-1",
+        "seashore-ozu-akoya-natural-white-fork-ring-rng-nw-8085-v73-2",
+        "seashore-ozu-akoya-natural-white-fork-ring-rng-nw-8085-v73-3",
+        "seashore-ozu-akoya-natural-white-fork-ring-rng-nw-8085-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "47418057818387",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 14300,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "seashore-ozu-three-akoya-silver-bar-ring-6650",
+      "prefectureId": "ehime",
+      "areaId": "nanyo",
+      "municipalityCode": "38207",
+      "previousAreaCount": 8,
+      "type": "ring",
+      "officialUrl": "https://www.uwakaishinju.co.jp/products/rng-3p-pw5055?variant=50207051481363",
+      "priceJpy": 4950,
+      "orderEvidence": "Official Shopify HTTP 200 exact variant=50207051481363 returned available=true and JPY 4,950. The option-specific silver-tone photo was opened in Chrome and visually inspected.",
+      "selection": {
+        "en": "Rhodium colour (silver tone) 6650, SKU rng-3p-pw5055-rh",
+        "ja": "ロジウム（シルバー）6650（品番rng-3p-pw5055-rh）"
+      },
+      "storeId": "seashore-ozu-shop",
+      "local": {
+        "en": "The brand’s shop is at 391 Ozu and carries Akoya jewellery. The maker is based in Uwajima. Ask about this exact option before visiting.",
+        "ja": "大洲391の直営店でアコヤ真珠のアクセサリーを扱います。作り手の拠点は宇和島市です。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "seashore-ozu-three-akoya-silver-bar-ring-6650-v73-1",
+        "seashore-ozu-three-akoya-silver-bar-ring-6650-v73-2",
+        "seashore-ozu-three-akoya-silver-bar-ring-6650-v73-3",
+        "seashore-ozu-three-akoya-silver-bar-ring-6650-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": "50207051481363",
+        "exactVariantAvailable": true,
+        "exactVariantPriceJpy": 4950,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "wakaran-shimabara-orizuru-pearl-necklace",
+      "prefectureId": "nagasaki",
+      "areaId": "shimabara",
+      "municipalityCode": "42203",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://www.wakaran-shop.com/product-page/orizuru",
+      "priceJpy": 22000,
+      "orderEvidence": "The exact maker listing loaded live in Chrome and showed an enabled cart and Buy Now at JPY 22,000. The only selector was quantity. Structured offer stated InStock. No order placed.",
+      "selection": {
+        "en": "ORIZURU silver crane and three-pearl necklace set, red cord styling shown",
+        "ja": "ORIZURU（銀色の折鶴・真珠3粒。写真は赤い撚り紐での着用例）"
+      },
+      "storeId": "wakaran-yamanouchi-shimabara-shop",
+      "local": {
+        "en": "The wa.ka.ran jeweller has a documented Shimabara shop at 500 Yorozu-machi. Ask about this exact option before visiting.",
+        "ja": "wa.ka.ranを展開する宝飾店は島原市万町500にあります。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "wakaran-shimabara-orizuru-pearl-necklace-v73-1",
+        "wakaran-shimabara-orizuru-pearl-necklace-v73-2",
+        "wakaran-shimabara-orizuru-pearl-necklace-v73-3",
+        "wakaran-shimabara-orizuru-pearl-necklace-v73-4"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "fm-ehime-tobe-porcelain-beer-edamame-stud-set",
+      "prefectureId": "ehime",
+      "areaId": "chuyo",
+      "municipalityCode": "38201",
+      "previousAreaCount": 1,
+      "type": "pierced-earrings",
+      "officialUrl": "https://fmmarche.jp/shopdetail/000000000392/",
+      "priceJpy": 3908,
+      "orderEvidence": "Live Chrome showed the exact listing at JPY 3,908 with active basket. HTTP 200 official HTML also shows the pierced option enabled (option value 7). The official item says orders are made after existing stock runs out. No order was placed.",
+      "selection": {
+        "en": "Pierced stud set, selectable menu option 7, listing 000000000392",
+        "ja": "ピアスセット（選択肢7、商品番号000000000392）"
+      },
+      "storeId": null,
+      "local": {
+        "en": "The project’s official release and Tobe town confirm the makers. One participating pottery is in Kubono-cho, Matsuyama. The maker’s address is confirmed. A public shop for this item could not be confirmed.",
+        "ja": "企画元と砥部町の公式案内で作り手を確認しました。制作に参加した窯元の一つは松山市窪野町にあります。作り手の所在地を確認済みです。この商品の取扱店は確認できていません。"
+      },
+      "sourceIds": [
+        "fm-ehime-tobe-porcelain-beer-edamame-stud-set-v73-1",
+        "fm-ehime-tobe-porcelain-beer-edamame-stud-set-v73-2",
+        "fm-ehime-tobe-porcelain-beer-edamame-stud-set-v73-3"
+      ],
+      "recheck": {
+        "http": 200,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": true,
+        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+      }
+    },
+    {
+      "id": "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set",
+      "prefectureId": "nagasaki",
+      "areaId": "iki",
+      "municipalityCode": "42210",
+      "previousAreaCount": 0,
+      "type": "necklace",
+      "officialUrl": "https://happy256.stores.jp/items/62a919739a70621c759e76b6",
+      "priceJpy": 550000,
+      "orderEvidence": "Live Chrome on Jewelry Osuka’s public STORES page showed the exact 8.0–8.5 mm 42 cm strand with K14WG screw-spring clip earrings, one set remaining, active cart, and JPY 550,000. No order was placed.",
+      "selection": {
+        "en": "Uncoloured 8.0–8.5 mm Akoya, 42 cm strand plus K14WG screw-spring clip-ons, item 62a919739a70621c759e76b6",
+        "ja": "無調色8.0〜8.5mm、42cmネックレス・K14WGネジばね式イヤリング（商品ID 62a919739a70621c759e76b6）"
+      },
+      "storeId": "kamimura-iki-pearl-gallery",
+      "local": {
+        "en": "The grower’s public gallery is in Iki. The exact online set is offered by Jewelry Osuka in Aizuwakamatsu, Fukushima. Ask about this exact option before visiting.",
+        "ja": "壱岐には養殖元のギャラリーがあります。このセットを通販に掲載するジュエリーオースカは福島県会津若松市の店舗です。ご希望の仕様の店頭在庫は来店前にご確認ください。"
+      },
+      "sourceIds": [
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set-v73-1",
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set-v73-2",
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set-v73-3",
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set-v73-4",
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set-v73-5",
+        "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set-v73-6"
+      ],
+      "recheck": {
+        "http": 403,
+        "exactVariant": null,
+        "exactVariantAvailable": null,
+        "exactVariantPriceJpy": null,
+        "priceInResponse": false,
+        "method": "Fresh automatic fetch unavailable; regular browser verified the same item, price and active order control."
+      }
+    }
+  ],
+  "researchReports": {
+    "north": {
+      "checkedOnJst": "2026-12-13",
+      "scope": [
+        "akita",
+        "aomori",
+        "iwate",
+        "yamagata",
+        "ibaraki",
+        "niigata",
+        "miyagi",
+        "tochigi",
+        "chiba",
+        "toyama",
+        "fukushima",
+        "gunma"
+      ],
+      "coverage": {
+        "productLevelPrefectures": [
+          "akita",
+          "aomori",
+          "iwate",
+          "yamagata",
+          "ibaraki",
+          "niigata",
+          "miyagi",
+          "tochigi",
+          "toyama",
+          "fukushima"
+        ],
+        "directoryOnlyPrefectures": [
+          "chiba",
+          "gunma"
+        ],
+        "note": "Product-level means a specific product, color, variant, or model was investigated, including unavailable inventory, negative evidence, and exact product page access errors. It does not mean that every candidate or map area in that prefecture was verified."
+      },
+      "exactPhotoReferences": {
+        "tomioka-kakunodate-kavers-tazunazome-brooch-s": "https://cdn.shopify.com/s/files/1/0597/5484/0164/products/022_30375890-083a-4feb-98a0-1f10bbee980a.jpg?v=1667488653",
+        "kobayashi-hirosaki-nanako-brooch-ac00117": "https://cdn.shopify.com/s/files/1/0841/3983/5651/files/ac-00117-scaled.jpg?v=1791357560",
+        "iriser-odaka-genseki-blue-faceted-glass-hair-tie": "https://cdn.shopify.com/s/files/1/0729/3553/8984/files/IRS-GS901-H_04_35ade7c7-1a2d-4740-8567-a0cf93eda6e4.jpg?v=1731231448",
+        "coconut-fukushima-koa-inlay-necklace": "https://baseec-img-mng.akamaized.net/images/item/origin/8c1fc3b157d07d4e8487f1445340a92b.jpg",
+        "sese-ichinoseki-coin-matte-platinum-diamond-pendant": "https://cdn.shopify.com/s/files/1/0716/4860/8502/files/coin-pendant-platinum-matt-diamond.jpg?v=1756110338",
+        "sese-ichinoseki-swallows-gift-gold-sapphire-ring": "https://cdn.shopify.com/s/files/1/0716/4860/8502/files/swallowsgift-ring-gold-polish-sapphire_6acafdad-c7a8-4aba-8ffe-25b8f24b91e1.jpg?v=1755854316",
+        "nitta-yonezawa-ori-silk-scrunchie-1": "https://cdn.shopify.com/s/files/1/0459/2340/1895/files/8_d4686a69-0d4f-41f2-87c4-0b8bca3e4645.png?v=1771488032",
+        "nonoc-towada-nanbu-hishizashi-violet-hair-tie": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/production/5d9dfd0b220e7513b046a3c4/365b31fd-0b8b-48ac-9063-eefd30f2705e/fit=cover,w=920,h=920"
+      },
+      "initiallyEmptyAreaCandidates": [
+        {
+          "prefectureId": "aomori",
+          "areaId": "kamikita",
+          "candidateIds": [
+            "nonoc-towada-nanbu-hishizashi-violet-hair-tie"
+          ]
+        },
+        {
+          "prefectureId": "iwate",
+          "areaId": "southern-iwate",
+          "candidateIds": [
+            "sese-ichinoseki-coin-matte-platinum-diamond-pendant",
+            "sese-ichinoseki-swallows-gift-gold-sapphire-ring"
+          ]
+        }
+      ],
+      "held": [
+        {
+          "prefectureId": "akita",
+          "areaId": "yuri",
+          "candidate": "Yuri gotenmari ornament releases and local maker goods",
+          "officialUrls": [
+            "https://yurihonjo-kanko.jp/news/gotenmari_goods/",
+            "https://www.jreast.co.jp/akita/meettheheart/column/article08.html",
+            "https://kagerow.jp/"
+          ],
+          "reason": "The dated local release documents locally sold hanging charms, and the workshop site confirms a local address. No exact wearable item with fresh official online purchasing was verified."
+        },
+        {
+          "prefectureId": "akita",
+          "candidate": "Akita iburigakko motif, silver color",
+          "officialUrls": [
+            "https://ec.shinokuni-store.com/item-detail/1184119"
+          ],
+          "reason": "Seller route exists, but this is the same design already represented in another finish. Listed as a follow-up if an independent design becomes available."
+        },
+        {
+          "prefectureId": "aomori",
+          "areaId": "seihoku",
+          "candidate": "Mitsumame Tsugaru kogin pony-hook/hair jewelry",
+          "officialUrls": [
+            "https://mitumame-aomori.com/",
+            "https://3mameko.thebase.in/",
+            "https://www.pref.aomori.lg.jp/soshiki/sangyo/chikikigyo/dento-kogei_aomori.html"
+          ],
+          "reason": "The brand and Goshogawara craft attribution are corroborated. Its current direct store did not offer an exact orderable hair or other wearable accessory."
+        },
+        {
+          "prefectureId": "aomori",
+          "areaId": "sanpachi",
+          "candidate": "Hachinohe Atelier Hanada or Tsuzureya Nanbu hishizashi wearable accessory",
+          "officialUrls": [
+            "https://hishizashi-hanada.jimdofree.com/",
+            "https://hishizashi.com/tsuzureya/",
+            "https://www.pref.aomori.lg.jp/soshiki/sangyo/chikikigyo/aomori_dento-kogei_nanbuhishizashi.html"
+          ],
+          "reason": "Primary sources identify local workshops, but no exact wearable item with current stock and an order route was located."
+        },
+        {
+          "prefectureId": "iwate",
+          "areaId": "southern-iwate",
+          "candidate": "Kyoya / ENNichi bracelets",
+          "officialUrls": [
+            "https://kyo-ya.net/company/",
+            "https://www.ennichi-shop.com/hpgen/HPB/categories/25455.html"
+          ],
+          "reason": "The workshop offers a local deer-leather bracelet experience. No exact finished wearable listing for the selected workshop item was verified."
+        },
+        {
+          "prefectureId": "ibaraki",
+          "areaId": "rokko",
+          "candidate": "La Ciel Jewelry Screw Ring and Nuance Ring, shop IDs 178006505 and 176483229",
+          "officialUrls": [
+            "https://nori-na.jp/?pid=178006505",
+            "https://nori-na.jp/?pid=176483229",
+            "https://nori-na.jp/?mode=f4",
+            "https://laciel.jp/",
+            "https://note.com/nori_na5/n/n3ef8bfedea3f"
+          ],
+          "reason": "Official ring pages show variants and order controls, and the local bistro carries the brand. The maker says the working atelier moved to Mallorca, Spain. Japanese production for either exact current item was not verified."
+        },
+        {
+          "prefectureId": "ibaraki",
+          "areaId": "rokko",
+          "candidate": "Quatre / nagomi* item 75340096",
+          "officialUrls": [
+            "https://quatre.thebase.in/items/75340096",
+            "https://quatre.thebase.in/about"
+          ],
+          "reason": "The item responds and offers product selection; the item title has changed from the older public listing. No first-party information tied the exact variant to a local maker or one of the seller’s specific physical outlets."
+        },
+        {
+          "prefectureId": "ibaraki",
+          "candidate": "Raison D’Être raised arabesque rings, spinel 2550104 and black star 2550114",
+          "officialUrls": [
+            "https://raison.buyshop.jp/about",
+            "https://raison.buyshop.jp/items/2550104",
+            "https://raison.buyshop.jp/items/2550114"
+          ],
+          "reason": "Maker confirms a Sakuragawa workshop. The fresh exact pages marked both rings SOLD OUT even though the catalogue describes a made-to-order range."
+        },
+        {
+          "prefectureId": "ibaraki",
+          "areaId": "northern-ibaraki",
+          "candidate": "Studio Silica glass craft and Sagano Jewelry",
+          "officialUrls": [
+            "https://www.studiosilica.com/about",
+            "https://www.studiosilica.com/experience.burner.html",
+            "https://www.sagano-jewelry.com/"
+          ],
+          "reason": "Official local workshops were identified. An exact wearable online order route with matching photograph and selection was not available in the sources checked."
+        },
+        {
+          "prefectureId": "niigata",
+          "areaId": "kaetsu",
+          "candidate": "Murakami carved tsuishu pendant, item 37322096",
+          "officialUrls": [
+            "https://kendenten.official.ec/items/37322096",
+            "https://tuishu.jp/"
+          ],
+          "reason": "The exact official authorized listing shows all options sold out. The maker showcase did not confirm another current exact ordering route."
+        },
+        {
+          "prefectureId": "niigata",
+          "areaId": "sado",
+          "candidate": "Sado outline hair ties, Sado Hosho and local glass/metal shops",
+          "officialUrls": [
+            "https://www.youtube.com/watch?v=Lpcw-Q7SFjk",
+            "https://sado-pon.com/spot/sb0016/"
+          ],
+          "reason": "Sources establish historic accessories or local shop presence without a current exact orderable item. The team checked a separate jasper pendant lead independently."
+        },
+        {
+          "prefectureId": "miyagi",
+          "areaId": "kesennuma-area",
+          "candidate": "Aqua Labo aqua drop charm 001–010",
+          "officialUrls": [
+            "https://www.aqua-labo-kesennuma.com/online-shop/"
+          ],
+          "reason": "The official page has precise, orderable product modules and gallery photographs, but the pieces are keyring charms and specify that some details may vary. The selection is for wearable jewelry."
+        },
+        {
+          "prefectureId": "tochigi",
+          "candidate": "Hadara antler earrings, necklaces, and rings; Kanuma Kumiko; Dai Nikko craft",
+          "officialUrls": [
+            "https://hadara.base.shop/",
+            "https://hadara.base.shop/categories/7379889",
+            "https://www.city.kanuma.tochigi.jp/0637/info-0000010461-3.html",
+            "https://kumiko.ensin-japan.com/",
+            "https://supershop.dainikkoucraft.com/"
+          ],
+          "reason": "Hadara’s handmade antler jewelry and Kanuma shop are corroborated. The official shop says online sales are paused, and the numbered necklaces and rings examined were sold out. The other current sites show accessories unrelated to wearable jewelry or no current wearable SKU."
+        },
+        {
+          "prefectureId": "chiba",
+          "areaId": "inba-katori",
+          "candidate": "MARIE Sakurashi workshop and MaterialGuild",
+          "officialUrls": [
+            "https://www.accessorykouboumarie.com/",
+            "https://www.guild1002.com/services-1"
+          ],
+          "reason": "MARIE’s primary site says current online selling is paused, and MaterialGuild’s relevant service describes custom work without a verified model or color in this search. Directory and workshop checks only."
+        },
+        {
+          "prefectureId": "toyama",
+          "areaId": "niikawa",
+          "candidate": "COMRADE DESIGN BUMP AHEAD ring BAH-R01",
+          "officialUrls": [
+            "https://www.comradedesign.jp/shop/products/detail.php?product_id=4",
+            "https://www.comradedesign.jp/",
+            "https://www.comradedesign.jp/contents/category/about/"
+          ],
+          "reason": "First-party storefront shows BAH-R01 and confirms the Uozu maker/shop. The exact product URL returned HTTP 403 and an active offer or exact gallery could not be verified."
+        },
+        {
+          "prefectureId": "toyama",
+          "areaId": "tonami-area",
+          "candidate": "Inami carving jewelry",
+          "officialUrls": [
+            "https://inamishop.jp/",
+            "https://www.pref.toyama.jp/documents/39012/inamichokoku.pdf#page=1"
+          ],
+          "reason": "Official catalog and prefectural craft records confirm the local craft. The current catalog results investigated did not show an exact orderable wearable design."
+        },
+        {
+          "prefectureId": "fukushima",
+          "areaId": "minamiaizu",
+          "candidate": "Minami-Aizu woven craft wearable accessory",
+          "officialUrls": [
+            "https://gokujo-aizu.com/gokujo_admin/wp-content/uploads/2026/03/b147b37ee46d72553982bdda5fe4ec2d.pdf#page=12"
+          ],
+          "reason": "Regional maker and tourism references checked. No exact in-scope orderable pendant, ring or hair ornament tied to Minami-Aizu was confirmed this pass."
+        },
+        {
+          "prefectureId": "gunma",
+          "candidate": "Ueno village craft fashion listings and Shinto/Yoshioka craft shops",
+          "officialUrls": [
+            "https://uenomura.com/accessories/",
+            "https://www.imai-kougei.site/",
+            "https://www.ikaho-kankou.com/sightseeing/shintouyoshioka/"
+          ],
+          "reason": "Directory sources revealed woodcraft, local textile shops and an earring museum. An exact wearable offer with a current first-party cart was not reached in this pass."
+        }
+      ]
+    },
+    "central": {
+      "checkedOnJst": "2026-12-13",
+      "scope": "Focused second-round research for 15 central and western prefectures. Ten exact listings were checked against photographs; for locations without an eligible exact item, the distinct reasons are recorded below. Candidate counts are before the image-and-publication gate.",
+      "prefectureReview": [
+        {
+          "prefectureId": "tottori",
+          "baselineCount": 10,
+          "verifiedCount": 2,
+          "previouslyEmptyAreasWithCandidates": [
+            "central"
+          ],
+          "researchLevel": "Exact variant research in central Tottori and an additional direct maker listing in western Tottori; distinctive finished pieces selected and photos checked."
+        },
+        {
+          "prefectureId": "okayama",
+          "baselineCount": 10,
+          "verifiedCount": 2,
+          "previouslyEmptyAreasWithCandidates": [
+            "mimasaka"
+          ],
+          "researchLevel": "Exact artist listings and official city workshop profile checked; additional glass and local accessory candidates reviewed."
+        },
+        {
+          "prefectureId": "ishikawa",
+          "baselineCount": 11,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Coverage and existing handoff review; no new exact stock-and-image check in this round."
+        },
+        {
+          "prefectureId": "yamanashi",
+          "baselineCount": 11,
+          "verifiedCount": 1,
+          "previouslyEmptyAreasWithCandidates": [
+            "fuji-tobu"
+          ],
+          "researchLevel": "Exact silver openwork ring at the manufacturer’s Creema store and direct shop; maker studio in Fujiyoshida confirmed. Kyonan and eastern Kōfu basin remain open."
+        },
+        {
+          "prefectureId": "shiga",
+          "baselineCount": 13,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Exploratory research for Takashima reed textiles and accessory retailers; no suitable exact item established."
+        },
+        {
+          "prefectureId": "nara",
+          "baselineCount": 12,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Exploratory southwest-area searches; reviewed the location of a similarly named maker and did not assign its Nara City address to Gojō."
+        },
+        {
+          "prefectureId": "gifu",
+          "baselineCount": 12,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Coverage and existing handoff review; no new exact stock-and-image check in this round."
+        },
+        {
+          "prefectureId": "fukui",
+          "baselineCount": 13,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Coverage and existing handoff review; no new exact stock-and-image check in this round."
+        },
+        {
+          "prefectureId": "kyoto",
+          "baselineCount": 13,
+          "verifiedCount": 1,
+          "previouslyEmptyAreasWithCandidates": [
+            "tango"
+          ],
+          "researchLevel": "Exact Tango barrette and factory shop confirmed; alternative Tango listing sold out; exact Chūtan listings available online but the current maker-location claim remains unverified."
+        },
+        {
+          "prefectureId": "aichi",
+          "baselineCount": 13,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Prior-wave Chita hold reviewed; no new exact stock-and-image check in this round."
+        },
+        {
+          "prefectureId": "mie",
+          "baselineCount": 13,
+          "verifiedCount": 2,
+          "previouslyEmptyAreasWithCandidates": [
+            "chunansei"
+          ],
+          "researchLevel": "Exact photographed glass ring and silver choker variant checked. Maker’s Tsu atelier and craft-method information were confirmed."
+        },
+        {
+          "prefectureId": "shizuoka",
+          "baselineCount": 13,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Coverage and prior-wave queue review for central/eastern Enshū; no new exact stock-and-image check this round."
+        },
+        {
+          "prefectureId": "saitama",
+          "baselineCount": 13,
+          "verifiedCount": 2,
+          "previouslyEmptyAreasWithCandidates": [
+            "western-saitama"
+          ],
+          "researchLevel": "Two separately designed exact Hanno necklaces, cart and workshop confirmed. Northern-area custom jewelry route reviewed; the other blank areas remain open."
+        },
+        {
+          "prefectureId": "hyogo",
+          "baselineCount": 13,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Focused exploratory Toyooka/Tajima ring search and prior-wave Harima holds review; no new exact stock-and-image check."
+        },
+        {
+          "prefectureId": "wakayama",
+          "baselineCount": 13,
+          "verifiedCount": 0,
+          "previouslyEmptyAreasWithCandidates": [],
+          "researchLevel": "Coverage and prior-wave queue review for Naga and Arida; no new exact stock-and-image check this round."
+        }
+      ],
+      "verifiedCandidateIds": [
+        "atelieranon-mimasaka-opal-enamel-pendant-brooch",
+        "atelieranon-mimasaka-mimosa-enamel-leaf-brooch",
+        "shiroitani-nichinan-diamond-yosegi-hair-tie-1349985",
+        "foret-fujiyoshida-fuji-sakura-openwork-ring-10928395",
+        "kuska-yosano-garza-tango-blue-silk-ribbon-barrette-rbg-1",
+        "desert-rose-hanno-ceramic-ebony-inlay-pendant",
+        "desert-rose-hanno-lily-of-the-valley-silver-necklace",
+        "comb-de-shio-tsu-ise-shima-sea-glass-ring-r-p-b240542",
+        "comb-de-shio-tsu-brown-black-glass-silver-choker-ch-s-200902",
+        "ko-ma-kurayoshi-inaba-white-rabbit-leather-pin"
+      ],
+      "holds": [
+        {
+          "prefectureId": "tottori",
+          "areaId": "central",
+          "productOrMaker": "saon ネックレス・リング",
+          "reason": "Two saon retail product IDs, 28111498 and 28098375, show the exact pieces are sold out. Their family listing cannot establish an active exact order.",
+          "sources": [
+            "https://saon2521.thebase.in/items/28111498",
+            "https://saon2521.thebase.in/items/28098375"
+          ]
+        },
+        {
+          "prefectureId": "tottori",
+          "areaId": "central",
+          "productOrMaker": "とっと工房 ガラス作品 garasu-001",
+          "reason": "Exact maker page says sales are forthcoming. No currently enabled purchase was observed.",
+          "sources": [
+            "https://tottokoubou.jp/SHOP/garasu-001.html"
+          ]
+        },
+        {
+          "prefectureId": "tottori",
+          "areaId": "central",
+          "productOrMaker": "COCOROSTORE kamikazari 因州和紙",
+          "reason": "Official ¥1,650 product is a do-it-yourself washi earring kit, despite its name. The finished-jewelry selection is independent of workshop kits.",
+          "sources": [
+            "https://cocorostore.com/items/5ea97f4fbd21783f66002c68"
+          ]
+        },
+        {
+          "prefectureId": "tottori",
+          "areaId": "central",
+          "productOrMaker": "ko-ma 蘚類（コケ）ピアス 革・¥7,700",
+          "reason": "Ready candidate for a later wave. The exact active cart and named Tottori maker and Kurayoshi retailer were checked. The match was visually inspected: two dark brown cut leather bundles with teal wrapping along short stems and titanium hooks. The rabbit adds coverage to the same area this round.",
+          "sources": [
+            "https://cocorostore.com/items/62bd0906d191237c3fb05dce",
+            "https://cocorostore.jp/contact/",
+            "https://www.ko-macraft.jp/about"
+          ]
+        },
+        {
+          "prefectureId": "okayama",
+          "areaId": "mimasaka",
+          "productOrMaker": "azovii / ガラス工房とよもと",
+          "reason": "azovii’s official online-shop page says products are being prepared. Garage glass artist Toyomoto is geographically supported by local tourism, but a specific live online order for an accessory was not verified.",
+          "sources": [
+            "https://azovii.com/online-shop/",
+            "https://www.mimasaka-no-kuni.jp/spot/%E3%82%AC%E3%83%A9%E3%82%B9%E5%B7%A5%E6%88%BF%E3%81%A8%E3%82%88%E3%82%82%E3%81%A8"
+          ]
+        },
+        {
+          "prefectureId": "kyoto",
+          "areaId": "tango",
+          "productOrMaker": "a.point 植物を用いたアクセサリー a-point-06",
+          "reason": "Local maker’s catalog and corresponding authorized retailer point to the suitable exact item, but the retailer’s exact link currently reports OutOfStock.",
+          "sources": [
+            "https://a-point.smafo.biz/store",
+            "https://item.rakuten.co.jp/mayuko/a-point-06/"
+          ]
+        },
+        {
+          "prefectureId": "kyoto",
+          "areaId": "chutan",
+          "productOrMaker": "Aepyornis Fragment of glacier3 / 香水瓶",
+          "reason": "Two original one-off pendants appear orderable at the maker BASE pages, but only an older directory and a recent public event associate the maker with Maizuru. The maker’s official sales profile does not establish a current production workshop or local retailer; the commercial-law page supplies the platform’s address.",
+          "sources": [
+            "https://aepyornis.base.ec/items/47735465",
+            "https://aepyornis.base.ec/items/60185599",
+            "https://aepyornis.base.ec/about",
+            "https://aepyornis.base.ec/law",
+            "https://nishipla.jp/event/event-1830/",
+            "https://el.e-shops.jp/local/sh/3099.html"
+          ]
+        },
+        {
+          "prefectureId": "nara",
+          "areaId": "gojo-totsukawa",
+          "productOrMaker": "こころ工房",
+          "reason": "Found by place-name overlap. Published address is Gojō-nishi in Nara City, so it does not establish a Gojō/Totsukawa craft route. No ordinary exact product with local access was verified.",
+          "sources": [
+            "https://www.kokorokobo.com/"
+          ]
+        },
+        {
+          "prefectureId": "shiga",
+          "areaId": "takashima",
+          "productOrMaker": "高島の葦布・工芸体験",
+          "reason": "Takashima City’s visitor guide lists a range of reed accessories. The visits and textile pages do not establish a currently orderable exact finished accessory with a photograph.",
+          "sources": [
+            "https://www.city.takashima.lg.jp/material/files/group/81/kansenguidebook.pdf#page=14",
+            "https://takashima-kanko.jp/spot/2026/06/nuno_ni_shitai.html"
+          ]
+        },
+        {
+          "prefectureId": "saitama",
+          "areaId": "northern-saitama",
+          "productOrMaker": "ジュエリーよしだ 熊谷店",
+          "reason": "Official Kumagaya store location is documented. The offerings reviewed were custom services with no exact current accessory SKU established.",
+          "sources": [
+            "https://www.jewelry-yoshida.com/shop.html"
+          ]
+        },
+        {
+          "prefectureId": "hyogo",
+          "areaId": "tajima",
+          "productOrMaker": "かねさき 豊岡 KAZARIの指輪",
+          "reason": "Official pages document the ring collection and local maker. The current route appears consultative; an exact orderable variant was not confirmed.",
+          "sources": [
+            "https://www.kanesaki.jp/wedding/engagement_ring/kazari/"
+          ]
+        }
+      ]
+    },
+    "south": {
+      "checkedAtJst": "2026-12-13",
+      "scope": "Southern and western prefectures assigned for second national expansion; ordered by the 10-item priority prefectures then exact opportunities in empty map areas. This is an evidence ledger with product-level checks and exploration distinguished. Local shelf stock is separate from active online order and a published shop location.",
+      "verified": [
+        {
+          "productId": "fizz-glass-miyajima-blue-bubble-hair-tie",
+          "prefectureId": "hiroshima",
+          "areaId": "hiroshima-west",
+          "municipalityCode": "34213",
+          "option": "青",
+          "sku": "60879709da019c3eeb2806c5",
+          "priceJpy": 2200,
+          "offer": "https://fizzglass.stores.jp/items/60879709da019c3eeb2806c5",
+          "order": "Live official shop, blue at one remaining and enabled cart.",
+          "address": "廿日市市宮島町557-1 (工房兼店舗). Exact blue shelf stock unverified.",
+          "locationSource": "https://dive-hiroshima.com/explore/4195/",
+          "photo": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/607a6409d5e9c9439fed8ffd/58a310a08f6e287f011b.jpeg/fit=cover,w=920,h=920",
+          "appearance": "Blue-option photo inspected live. Thick translucent pale sea-green rounded square with raised cobalt blue centre, visible bubbles and straight black latex band."
+        },
+        {
+          "productId": "kouboutake-awa-ai-silk-scrunchie",
+          "prefectureId": "tokushima",
+          "areaId": "east",
+          "municipalityCode": "36201",
+          "option": "阿波藍の絹シュシュ",
+          "sku": "40653283",
+          "priceJpy": 2500,
+          "offer": "https://kouboutake.theshop.jp/items/40653283",
+          "order": "Live official BASE enabled cart, one configuration at check. Live direct HTTP 200 Product offer InStock.",
+          "address": "作り手の所在地: 徳島市川内町。生地の染め場は藍住町。該当商品の公開取扱店は確認できず。",
+          "locationSource": "https://kouboutake.theshop.jp/law",
+          "photo": "https://baseec-img-mng.akamaized.net/images/item/origin/f977f11ac0bdf38fc240a7fb568b5195.jpg",
+          "appearance": "Official photo inspected live. Deep navy and lighter denim-blue irregular gathered silk with subtle tonal flowers; no bow or gems in sample. 12 cm."
+        },
+        {
+          "productId": "ohata-saiki-akoya-single-pearl-pendant-j0000000665059",
+          "prefectureId": "oita",
+          "areaId": "south",
+          "municipalityCode": "44205",
+          "option": "ナチュラルホワイト系6.5mm、喜平チェーン約40 cm",
+          "sku": "J0000000665059",
+          "priceJpy": 8498,
+          "offer": "https://item.rakuten.co.jp/onsenken-oita/j0000000665059/",
+          "order": "Enabled exact cart at producer-referred Rakuten channel in Chrome. Same seller's dShopping J0000000665059 had enabled checkout link, same dimensions and price.",
+          "manufacturerSalesChannel": "https://www.oohatapearl.co.jp/ec/",
+          "sameSellerAlternate": "https://dshopping.docomo.ne.jp/products/207J0000000665059",
+          "address": "佐伯市大字霞ヶ浦556-2 (事業者直営店). Exact model shelf stock unverified.",
+          "locationSource": "https://www.oohatapearl.co.jp/",
+          "photo": "https://shop.r10s.jp/onsenken-oita/cabinet/item39/j0000000665059_1.jpg",
+          "appearance": "Gallery observed live; single near-round warm ivory pearl close to a thin silver-coloured curb chain, no oversized bail or side stones."
+        },
+        {
+          "productId": "first-sasebo-blue-akoya-solitaire-necklace",
+          "prefectureId": "nagasaki",
+          "areaId": "kenhoku",
+          "municipalityCode": "42202",
+          "option": "ブルー系染色8〜8.5mm アコヤ一粒・SV925",
+          "sku": "22151810",
+          "priceJpy": 6000,
+          "offer": "https://minne.com/items/22151810",
+          "order": "Live official maker Minne store with enabled cart and remaining 5.",
+          "address": "佐世保市・九十九島、作り手が養殖・加工・製作を明記。該当商品の一般向け取扱店は確認できず。",
+          "locationSource": "https://minne.com/@moyashikko05/profile",
+          "photo": "https://image.minne.com/minne/mobile_app_product/680x680cq85/6e1dc8ed8b315282090a82df975df78ee91dc8b3.jpeg/productimages/230302957/w1600xh1600/b677f7aa71af930f56a4e21e1d171d77cd39689f.jpeg?1761648137",
+          "appearance": "Exact image inspected live. Glossy near-round dark blue-grey dyed Akoya, green/rose/violet overtones, small fluted, tapered silver bail with connector ring, fine silver chain, no gems."
+        },
+        {
+          "productId": "seashore-ozu-akoya-natural-white-fork-ring-rng-nw-8085",
+          "prefectureId": "ehime",
+          "areaId": "nanyo",
+          "municipalityCode": "38207",
+          "option": "無調色ナチュラルホワイト、SV925ロジウムメッキ",
+          "sku": "rng-NW-8085 / 6813",
+          "priceJpy": 14300,
+          "offer": "https://www.uwakaishinju.co.jp/products/rng-nw-8085?variant=47418057818387",
+          "order": "HTTP 200 official product JS offered exact variant 47418057818387 available=true.",
+          "orderSource": "https://www.uwakaishinju.co.jp/products/rng-nw-8085.js",
+          "address": "大洲市大洲391 (直営店)。メーカーは宇和島市。Exact shelf stock unverified.",
+          "locationSource": "https://www.uwakaishinju.co.jp/blogs/news/ozushop-open",
+          "photo": "https://cdn.shopify.com/s/files/1/0789/5679/0035/files/rng-NW-8085-02.jpg?v=1700038414",
+          "alternatePhoto": "https://cdn.shopify.com/s/files/1/0789/5679/0035/files/rng-NW-8085-04.jpg?v=1752540052",
+          "appearance": "Two official photos inspected live. One large natural-white Akoya with a narrow silver open curly arch opposite, narrower band, discreet fine shiny texture at the widened arch, no coloured gem."
+        },
+        {
+          "productId": "seashore-ozu-three-akoya-silver-bar-ring-6650",
+          "prefectureId": "ehime",
+          "areaId": "nanyo",
+          "municipalityCode": "38207",
+          "option": "ロジウム（シルバー）6650",
+          "sku": "rng-3p-pw5055-rh / 6650",
+          "priceJpy": 4950,
+          "offer": "https://www.uwakaishinju.co.jp/products/rng-3p-pw5055?variant=50207051481363",
+          "order": "HTTP 200 official product JS exact variant 50207051481363 available=true with a distinct variant-linked photo. Gold is a separate variant.",
+          "orderSource": "https://www.uwakaishinju.co.jp/products/rng-3p-pw5055.js",
+          "address": "大洲市大洲391 (直営店)。メーカーは宇和島市。Exact shelf stock unverified.",
+          "locationSource": "https://www.uwakaishinju.co.jp/blogs/news/ozushop-open",
+          "photo": "https://cdn.shopify.com/s/files/1/0789/5679/0035/files/0131rng-pw3p-freesizeRh_01.jpg?v=1752539903",
+          "appearance": "Exact silver variant photo inspected live. Three close-spaced off-white pearls across a plain polished slim silver-tone plated brass band, no visible stones or prongs."
+        },
+        {
+          "productId": "wakaran-shimabara-orizuru-pearl-necklace",
+          "prefectureId": "nagasaki",
+          "areaId": "shimabara",
+          "municipalityCode": "42203",
+          "option": "ORIZURU (no variant selector; red cord illustrated, silver chain also included)",
+          "sku": "ORIZURU exact official slug; no public SKU",
+          "priceJpy": 22000,
+          "offer": "https://www.wakaran-shop.com/product-page/orizuru",
+          "order": "Live Chrome enabled purchase and cart; only quantity selectable. HTTP 200 exact product JSON-LD reported InStock. Product accordion gave silver and pearl dimensions.",
+          "address": "島原市万町500 (メーカー宝飾店). Exact stock unverified.",
+          "locationSource": "https://www.wakaran-shop.com/about",
+          "secondaryLocationSource": "https://www.nagahori.co.jp/store/result?address1=&address2=%E9%95%B7%E5%B4%8E%E7%9C%8C",
+          "photo": "https://static.wixstatic.com/media/8ffe45_ae20599b3ab34edf88116f0d3c07f4b1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+          "appearance": "Exact hero photo inspected live. Two angular silver openwork origami cranes overlapping, three graduated near-round white pearls in a vertical drop, red-and-fine-orange twisted cord."
+        },
+        {
+          "productId": "fm-ehime-tobe-porcelain-beer-edamame-stud-set",
+          "prefectureId": "ehime",
+          "areaId": "chuyo",
+          "municipalityCode": "38201",
+          "option": "ピアスセット option 7",
+          "sku": "000000000392 / 7",
+          "priceJpy": 3908,
+          "offer": "https://fmmarche.jp/shopdetail/000000000392/",
+          "order": "Live Chrome showed ¥3,908 with enabled basket. Direct EUC-JP official HTML showed exact pierced option 7 enabled; official text accepts made-to-order after ready stock sells. No stock count asserted.",
+          "origin": "FM愛媛×砥部町の製作、川口沙織とワトサン製陶の矢野修一が参加。",
+          "makerSource": "https://prtimes.jp/main/html/rd/p/000000121.000086916.html",
+          "address": "松山市窪野町乙14-3は参加した工房の所在地。該当商品の取扱店は確認できず。",
+          "locationSource": "https://www.town.tobe.ehime.jp/soshikikarasagasu/shoukoukannkouka/kankou/9/kamamoto/3377.html",
+          "photo": "https://makeshop-multi-images.akamaized.net/fmmarche/itemimages/000000000392_5lBazYJ.png",
+          "appearance": "Exact official front gallery inspected live, vintage off-white rounded squares with three aligned olive dots and nearly round bright golden yellow discs with ivory foam at top, two of each. Use the pierced fitting only."
+        },
+        {
+          "productId": "wakana-iki-kamimura-akoya-8mm-necklace-clip-on-set",
+          "prefectureId": "nagasaki",
+          "areaId": "iki",
+          "municipalityCode": "42210",
+          "option": "無調色8.0〜8.5mm、42cm真珠ネックレス、K14WGネジばね式イヤリング",
+          "sku": "62a919739a70621c759e76b6",
+          "priceJpy": 550000,
+          "offer": "https://happy256.stores.jp/items/62a919739a70621c759e76b6",
+          "order": "Live Chrome showed one remaining, enabled cart, and ¥550,000 for the exact two-piece set. The recorded price is the separate retailer price. No order was made.",
+          "brandLine": "https://www.saintepure.co.jp/jewelry/details/wakana2set-8mmup/",
+          "makerVerification": "https://www.saintepure.co.jp/jewelry/wakana/about/",
+          "makerNote": "Brand explicitly mandates Kamimura-grown pearls for all WAKANA; grower and public retail gallery at Iki. Merchant Osuka in Aizu-Wakamatsu, Fukushima is different from the local gallery.",
+          "retailerVerification": "https://www.jewelry-osuka.com/pearl/",
+          "address": "壱岐市郷ノ浦町半城本村触1347 (上村真珠ギャラリー), exact set shelf stock unverified.",
+          "locationSource": "https://www.ikikankou.com/souvenir/10073",
+          "photo": "https://imagedelivery.net/QondspN4HIUvB_R16-ddAQ/6060120c1e746b3a53f890a6/2150e075c40bf803993b.jpg/fit=cover,w=920,h=920",
+          "appearance": "Exact hero photo inspected live and then directly opened from gallery context. Cool ivory-white lustrous round pearl full strand, close neckline 42 cm, no pendant, and two single-pearl clip earrings with understated white-metal mount."
+        }
+      ],
+      "holds": [
+        {
+          "prefectureId": "tokushima",
+          "areaId": "west",
+          "candidate": "Ao みっつの夢、藍染やまうち",
+          "status": "exact-online-order-not-found",
+          "reason": "三好・にし阿波の工房と藍染の紹介を確認。一般に注文可能な完成済み装身具で品番・色を特定できる通販ページは未確認。",
+          "sources": [
+            "https://r.goope.jp/ao-3-dreams/",
+            "https://nishi-awa.jp/brand-item/craft/3628/",
+            "https://aizome-yamauchi.com/"
+          ]
+        },
+        {
+          "prefectureId": "tokushima",
+          "areaId": "south",
+          "candidate": "ぽぅ〜Handwerker〜",
+          "status": "exact-online-order-not-found",
+          "reason": "県事業の作り手紹介で藍やつまみ細工を確認。作品紹介と店舗情報では個別の同一色・品番の通販注文は確認できない。",
+          "sources": [
+            "https://awap-tokushima.com/hushtokushimaweb/poxu/",
+            "https://poxuhandwerker.wixsite.com/poxuhandwerker"
+          ]
+        },
+        {
+          "prefectureId": "yamaguchi",
+          "areaId": "west",
+          "candidate": "Shimizu 輪工房、椿工房、下関指輪工房",
+          "status": "experience-or-inquiry-only",
+          "reason": "下関市の工房と鍛造や手作り指輪は公式サイトで確認済み。個別品番を注文できる通販ではなく体験予約・オーダー相談が中心。",
+          "sources": [
+            "https://www.shimizu-rin.com/",
+            "https://www.shimizu-rin.com/shop.html",
+            "https://www.tsubakikoubou.com/atelier.html",
+            "https://yubiwakobo.jp/"
+          ]
+        },
+        {
+          "prefectureId": "yamaguchi",
+          "areaId": "west",
+          "candidate": "tobiusagi、クアック工房",
+          "status": "exact-online-order-not-found",
+          "reason": "工房の所在地または出店先と通販プロフィールは確認。商品ページで同じ仕上げの指輪や髪飾りを注文できるところまで照合できていない。",
+          "sources": [
+            "https://www.tobiusagi.jp/online-shop",
+            "https://www.creema.jp/c/tobiusagi/item/onsale",
+            "https://www.creema.jp/c/atelier-quack"
+          ]
+        },
+        {
+          "prefectureId": "yamaguchi",
+          "areaId": "north",
+          "candidate": "萩のべっぴんさん・萩椿の華（水引かんざし）",
+          "status": "local-only",
+          "reason": "観光協会で萩市東田町115の水引専門店と完成髪飾りの取扱いを確認。同店のみ販売と明記され、品番を通販で注文できない。",
+          "sources": [
+            "https://www.hagishi.com/search/detail.php?d=600061"
+          ]
+        },
+        {
+          "prefectureId": "yamaguchi",
+          "areaId": "north",
+          "candidate": "濱中孝子／大屋窯の陶磁ジュエリー",
+          "status": "exact-online-order-not-found",
+          "reason": "萩の窯とギャラリーの販売、および作家の指輪・首飾りを一次資料で確認。リングの開催時受注を示す過去記事はあるが現行の注文・価格を指定できる公開通販は見つからなかった。",
+          "sources": [
+            "https://www.ooyagama.com/takakohamanaka",
+            "https://www.ooyagama.com/post/takako-hamanaka-jewelry-2023",
+            "https://www.hagishi.com/search/detail.php?d=700060"
+          ]
+        },
+        {
+          "prefectureId": "yamaguchi",
+          "areaId": "north",
+          "candidate": "萩ガラス工房",
+          "status": "no-finished-accessory-in-live-catalog",
+          "reason": "工房と正規通販は確認できたが、ガラスアクセサリーは体験制作の案内。公式通販で注文できる完成装身具は見つからなかった。",
+          "sources": [
+            "https://www.hagi-glass.jp/workshop/",
+            "https://hagi-glass.ocnk.net/",
+            "https://www.hagishi.com/search/detail.php?d=200007"
+          ]
+        },
+        {
+          "prefectureId": "yamaguchi",
+          "areaId": "east",
+          "candidate": "NOICHI 願魂 とんぼ玉 本革紐ネックレス 龍虹（緑）LN2-SA-3a",
+          "status": "non-local-manufacture",
+          "reason": "周南の店舗と現行通販は確認。両方の紐長さは注文可能だが、公式商品の明細は生産国：中国。今回の地元産工芸アクセサリーから除外。",
+          "sources": [
+            "https://noichi.shop/products/ngi-nec-k-33",
+            "https://noichi.shop/products/ngi-nec-k-33.js",
+            "https://noichi.info/shop/"
+          ]
+        },
+        {
+          "prefectureId": "ehime",
+          "areaId": "nanyo",
+          "candidate": "とおん舎 大洲和紙ブローチ",
+          "status": "display-only",
+          "reason": "作り手ページと大洲和紙は確認。ミンネの森林モチーフは展示ページで同一仕様の現行注文は未確認。",
+          "sources": [
+            "https://toonsha.shopinfo.jp/",
+            "https://minne.com/items/1064656"
+          ]
+        },
+        {
+          "prefectureId": "ehime",
+          "areaId": "nanyo",
+          "candidate": "五十崎社中の和紙ジュエリー",
+          "status": "exact-online-order-not-found",
+          "reason": "シリーズと公式通販の個別ページを確認。チェックした作品はSOLD OUT。旧カタログから現行注文可能とは判断しない。",
+          "sources": [
+            "https://shop.ikazaki.jp/",
+            "https://www.ikazaki.jp/product/docments/WASHI_JEWERLY_20180803.pdf"
+          ]
+        },
+        {
+          "prefectureId": "ehime",
+          "areaId": "chuyo",
+          "candidate": "工房釉瑠璃の髪飾り",
+          "status": "ordinary-checkout-not-found",
+          "reason": "工房自身と砥部町の窯元ページで作り手と所在地は確認。一般通販の個別決済を確認できず、寄附の返礼品だけでは今回の注文根拠にしない。",
+          "sources": [
+            "https://tobe-yuluri.com/about/",
+            "https://www.town.tobe.ehime.jp/soshikikarasagasu/shoukoukannkouka/kankou/9/kamamoto/3290.html"
+          ]
+        },
+        {
+          "prefectureId": "nagasaki",
+          "areaId": "shimabara",
+          "candidate": "しろとうみ／ウエダジュエリーの指輪",
+          "status": "exact-online-order-not-found",
+          "reason": "島原市上の町908に店舗と作り手は確認。公開されるオーダー事例と通常の時計類から、特定の既成指輪のオンライン注文や色を確認できない。",
+          "sources": [
+            "https://ueda-jewelry.com/"
+          ]
+        },
+        {
+          "prefectureId": "nagasaki",
+          "areaId": "iki",
+          "candidate": "TSUKINO PEARL 双子真珠の月のパール K18",
+          "status": "out-of-stock",
+          "reason": "壱岐市公式観光で勝本の店は確認。公式リトリートの同タイプ近似品 kairi001 は現行 Shopify variant 40938315776088 available=false。寄附ページや別の品番へ切り替えない。",
+          "sources": [
+            "https://www.ikikankou.com/souvenir/10371",
+            "https://shop.okcs.co.jp/products/kairi001",
+            "https://shop.okcs.co.jp/products/kairi001.js",
+            "https://www.furusato-tax.jp/product/detail/42210/5463351/5"
+          ]
+        },
+        {
+          "prefectureId": "nagasaki",
+          "areaId": "iki",
+          "candidate": "壱岐真珠 BASE 62362272、156896658",
+          "status": "local-maker-or-stockist-unverified",
+          "reason": "壱岐アコヤの商品と販売表示は見つかったが公式販売者は兵庫県尼崎市。壱岐の同品取扱店または具体的な製作拠点を確認できず。",
+          "sources": [
+            "https://ikipearls.base.ec/items/62362272",
+            "https://ikipearls.base.ec/items/156896658",
+            "https://ikipearls.base.ec/law"
+          ]
+        },
+        {
+          "prefectureId": "nagasaki",
+          "areaId": "iki",
+          "candidate": "工房アオトミドリ（壱岐シーグラス）",
+          "status": "exact-online-order-not-found",
+          "reason": "壱岐で採集したガラスの展示販売と住所を一次情報で確認。アクセサリーの個別通常通販は見つからず。",
+          "sources": [
+            "https://blue-and-green4418.com/",
+            "https://www.ikikankou.com/souvenir/10512"
+          ]
+        },
+        {
+          "prefectureId": "oita",
+          "areaId": "hohi",
+          "candidate": "ガラス工房 méli-mélo",
+          "status": "experience-or-local-only",
+          "reason": "竹田市の公式観光資料で作り手と完全予約制店舗のガラスアクセサリー実物販売を確認。固定色・品番のオンライン製品注文は見つからず、体験予約を商品注文としない。",
+          "sources": [
+            "https://taketa.guide/files/download/EventFiles/21ece0f0-3e6b-4ae7-b378-b71ab5db2fe4/file/#page=2"
+          ]
+        },
+        {
+          "prefectureId": "kumamoto",
+          "areaId": "aso",
+          "candidate": "Glass Studio Matsu・ZAZA（南阿蘇）",
+          "status": "exact-online-order-not-found",
+          "reason": "南阿蘇のガラス工房を確認したが、ジュエリーカテゴリURLは404で、現行一覧に完成した装身具を確認できなかった。",
+          "sources": [
+            "https://glassstudio-matsu.com/category/item/",
+            "https://glassstudio-matsu.com/category/item/itemgenre/jewelry/"
+          ]
+        },
+        {
+          "prefectureId": "kumamoto",
+          "areaId": "kikuchi",
+          "candidate": "月の雪（菊陽町）",
+          "status": "order-and-current-photo-not-verified",
+          "reason": "アクセサリー作家の工程紹介は見つかったが公式サイトをこの環境から再取得できず、別の作り手公式チャネルでも該当SKUの注文と現行写真まで確認できなかった。",
+          "sources": [
+            "https://www.tukinoyuki.com/flow-glassaccessories-maker/"
+          ]
+        },
+        {
+          "prefectureId": "kagawa",
+          "areaId": "chusan",
+          "candidate": "TATOBI 漆×丸亀うちわ、ヒトツブビーズ店",
+          "status": "exploratory-only",
+          "reason": "中讃の工芸プロジェクトや店を探索したが、公式の完成済み装身具の現行注文、同一色の実物写真、現地取扱いまで確認していない。",
+          "sources": [
+            "https://www.kensanpin.org/tatobi_project/"
+          ]
+        }
+      ],
+      "exploratoryOnly": [
+        {
+          "prefectureId": "miyazaki",
+          "areas": [
+            "hyuga-irigo",
+            "miyazaki-higashimorokata",
+            "nishimoro"
+          ]
+        },
+        {
+          "prefectureId": "shimane",
+          "areas": [
+            "oki"
+          ]
+        },
+        {
+          "prefectureId": "kochi",
+          "areas": [
+            "aki",
+            "susaki"
+          ]
+        },
+        {
+          "prefectureId": "okinawa",
+          "areas": [
+            "daito"
+          ]
+        },
+        {
+          "prefectureId": "kumamoto",
+          "areas": [
+            "uki",
+            "kamimashiki",
+            "yatsushiro",
+            "minamata-ashikita",
+            "kuma"
+          ]
+        },
+        {
+          "prefectureId": "fukuoka",
+          "areas": []
+        },
+        {
+          "prefectureId": "kagoshima",
+          "areas": []
+        }
+      ],
+      "limitation": "Catalog progression for the exploratories above and additional gaps remains open. No order was submitted, no stock was reserved, and no third-party official photo was downloaded or supplied to image generation. The photographed exact variant is the basis for written guidance only.",
+      "priorCatalogScopeCheck": {
+        "prefectureId": "yamaguchi",
+        "maker": "NOICHI Negaitama",
+        "method": "HTTP 200 exact maker product .js description, field 生産国 only; no edits to old items",
+        "results": [
+          {
+            "handle": "ngi-pia-28",
+            "origin": "Japan"
+          },
+          {
+            "handle": "ngi-pia-32",
+            "origin": "Japan"
+          },
+          {
+            "handle": "ngi-pia-01",
+            "origin": "Japan"
+          },
+          {
+            "handle": "ngi-pia-18",
+            "origin": "Japan"
+          },
+          {
+            "handle": "ngi-br-s-01",
+            "origin": "unverified; existing catalogue already notes workshop location is unconfirmed"
+          }
+        ]
+      }
+    }
+  },
+  "additionalHolds": [
+    {
+      "prefectureId": "tokyo",
+      "areaId": "ogasawara",
+      "decision": "今回の調査・追加対象外。"
+    },
+    {
+      "prefectureId": "saga",
+      "areaId": "east",
+      "candidate": "アトリエ石田 ローズピンク＋ゴールドクリア 小窓のペンダント",
+      "source": "https://www.creema.jp/item/10714329/detail",
+      "decision": "作り手の販売中一覧に表示される一方、直接商品ページのOutOfStockを確認。購入できる同工房の別作品を別商品として掲載。"
+    }
+  ]
+}

@@ -35,6 +35,7 @@ const manifests=[
  {path:'docs/image-generation-styling-v66.json',key:'images',required:false},
  {path:'docs/image-generation-styling-v67.json',key:'images',required:false},
  {path:'docs/image-generation-styling-v72.json',key:'images',required:false},
+ {path:'docs/image-generation-styling-v73.json',key:'images',required:false},
 ];
 const publicImage=/^public\/images\/[a-z0-9-]+\.webp$/;
 

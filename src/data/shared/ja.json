@@ -1055,6 +1055,74 @@
     "nagashima-ksmith-silverwork": {
       "name": "長島のK-SMITHの銀細工",
       "description": "長島を拠点とする工房の銀細工。燻しでくぼみを暗くし、磨いた模様との明暗を出します。"
+    },
+    "kiyama-atelier-ishida-fused-glass": {
+      "name": "基山・アトリエ石田のフュージングガラス",
+      "description": "基山のアトリエ石田では、フュージングやステンドグラスの作品を制作します。紹介する耳飾りでは、丸みをつけた色ガラスが主役です。"
+    },
+    "sado-akadama-stone-jewelry": {
+      "name": "佐渡赤玉石の装身具",
+      "description": "佐渡で採れる赤玉石を磨いて装身具に用います。掲載品の作り手は販売店が渡邉銘石と明記しています。"
+    },
+    "ichinoseki-recycled-precious-metalwork": {
+      "name": "一関の再生貴金属ジュエリー",
+      "description": "一関の作り手が、使われなくなった機器から貴金属を回収し、現代の装身具に仕立てています。"
+    },
+    "nanbu-hishizashi-embroidery": {
+      "name": "南部菱刺し",
+      "description": "青森県南部地方に伝わる刺し子。布目を数えて偶数目を拾い、横長の菱形の文様を作ります。"
+    },
+    "mimasaka-atelieranon-cloisonne": {
+      "name": "美作 atelier青音の七宝焼き",
+      "description": "美作のatelier青音では金属の上にガラス質の釉薬を焼きつけ、作品によって銀箔に色を重ねます。"
+    },
+    "fujiyoshida-foret-silver-openwork": {
+      "name": "富士吉田 Foretの銀の透かし細工",
+      "description": "富士吉田の工房Foretが銀を加工・研磨します。透かしでは地金の抜けた余白も模様として生かしています。"
+    },
+    "yosano-kuska-handwoven-tango-silk": {
+      "name": "クスカの丹後手織りシルク",
+      "description": "クスカは与謝野町の工房で染めた絹糸を手織りし、ガルザでは生地を折り重ねて織り目の光沢を見せます。"
+    },
+    "hanno-desert-rose-jewelry": {
+      "name": "飯能 Desert Roseの手作りジュエリー",
+      "description": "飯能のDesert Roseが金属を加工して装身具を仕立てます。象嵌を用いる作品では陶器や木を表面にはめ込んでいます。"
+    },
+    "tsu-comb-de-shio-fired-glass": {
+      "name": "津 comb de shioの彩色ガラス",
+      "description": "津のコムデシオでは透明なガラスに色を重ね、焼成を繰り返して一つずつ異なる模様を生み出します。"
+    },
+    "tottori-ko-ma-yanagiya-leather": {
+      "name": "鳥取 ko-maの郷土玩具をかたどった革細工",
+      "description": "倉吉のCOCOROSTOREの企画を受け、ko-maが鳥取・柳屋の張り子面を革のピンブローチへと仕立てています。"
+    },
+    "miyajima-bubble-glass": {
+      "name": "宮島の気泡ガラス細工",
+      "description": "宮島のFizz Glassによるガラス細工。髪飾りでは、閉じ込めた気泡が光を受けて見え方を変えます。"
+    },
+    "tokushima-awa-indigo-dyed-silk": {
+      "name": "阿波藍で染めた絹の装身具",
+      "description": "本藍染矢野工場で染めた数種類の絹生地を使い、髪に結ぶシュシュに仕立てています。"
+    },
+    "saiki-akoya-pearl-cultivation": {
+      "name": "佐伯のアコヤ真珠装身具",
+      "description": "大分・佐伯の海沿いを拠点とする作り手によるアコヤ真珠の養殖と装身具の加工。"
+    },
+    "kujukushima-akoya-pearl-jewellery": {
+      "name": "九十九島のアコヤ真珠装身具",
+      "description": "長崎県佐世保市・九十九島でアコヤ真珠の生産を手がける作り手による装身具。"
+    },
+    "shimabara-wakaran-orizuru-jewellery": {
+      "name": "島原 wa.ka.ranの銀細工",
+      "description": "島原の宝飾店による現代のジュエリー。二羽の折鶴を銀色の輪郭で表現し、長崎の平和の象徴を身近な装身具にしています。"
+    },
+    "tobe-fm-ehime-cooperative-porcelain": {
+      "name": "とべスピリットの砥部焼",
+      "description": "愛媛の砥部焼の陶芸家が、器で使われる磁器と釉薬を生かして制作する小さな装身具です。"
+    },
+    "iki-kamimura-akoya-pearl-jewellery": {
+      "name": "上村真珠の壱岐アコヤ真珠",
+      "description": "壱岐の上村真珠が養殖したアコヤ真珠を、共同企画元のセント・ピュールが無調色で選んだ装身具です。"
     }
   },
   "materials": {
@@ -1461,6 +1529,12 @@
     },
     "mino-washi": {
       "name": "美濃和紙"
+    },
+    "sado-red-jasper": {
+      "name": "佐渡赤玉石"
+    },
+    "pearl": {
+      "name": "真珠（種類の記載なし）"
     }
   },
   "productTypes": {
@@ -3235,6 +3309,114 @@
     },
     "mutsumi-pearl-official": {
       "name": "ムツミ商会 公式ショップ",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "atelier-ishida-kiyama-creema": {
+      "name": "アトリエ石田 Creema直販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "itoigawa-hisui-akadama-rakuten": {
+      "name": "糸魚川ヒスイの店 楽天市場店",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "sese-official": {
+      "name": "sese 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "nonoc-official": {
+      "name": "nonoc 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "atelieranon-official": {
+      "name": "atelier青音-ANON- 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "foret-creema": {
+      "name": "Foret公式Creemaショップ",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "kuska-fabric-official": {
+      "name": "kuska fabric公式オンラインショップ",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "desert-rose-official": {
+      "name": "Desert Rose公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "comb-de-shio-official": {
+      "name": "comb de shio公式オンラインショップ",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "cocorostore-kurayoshi-official": {
+      "name": "COCOROSTORE公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "fizz-glass-official": {
+      "name": "Fizz Glass 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "kouboutake-official": {
+      "name": "工房たけ徳島 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "onsenken-oita-rakuten": {
+      "name": "おんせん県おおいた online shop 楽天市場店",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "first-kujukushima-minne": {
+      "name": "first 公式minneショップ",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "seashore-uwakai-official": {
+      "name": "宇和海真珠 Seashore 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "wakaran-shimabara-official": {
+      "name": "wa.ka.ran 公式通販",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "fm-marche-ehime": {
+      "name": "FM愛媛公式通販 FMマルシェ",
+      "language": "日本語",
+      "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
+      "returns": "返品は公式販売ページの案内をご確認ください。"
+    },
+    "jewelry-osuka-stores": {
+      "name": "ジュエリーオースカ 公式STORES通販",
       "language": "日本語",
       "shippingSummary": "配送先への対応は公式販売ページでご確認ください。",
       "returns": "返品は公式販売ページの案内をご確認ください。"
