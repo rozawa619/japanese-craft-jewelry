@@ -125,6 +125,18 @@ test('a source-matched product-specific query is distinguishable from a bare hom
  f.sources[0].url='https://maker.example/?pid=another-product';assert.ok(errors(f).length>0);
 });
 
+test('a documented numeric WordPress product permalink must identify a single post',()=>{
+ const f=fixture();
+ const check=(query:string)=>{
+  f.catalog.links[0].officialProductUrl='https://maker.example/?'+query;
+  f.sources[0].url=f.catalog.links[0].officialProductUrl;
+  return errors(f);
+ };
+ assert.deepEqual(check('p=26581'),[]);
+ assert.ok(check('p=about').length>0);
+ assert.ok(check('p=26581&p=7').length>0);
+});
+
 test('a collection breadcrumb does not make a specific Shopify product a category-only page',()=>{
  const f=fixture();f.catalog.links[0].officialProductUrl='https://maker.example/collections/accessories/products/test-jewelry';f.sources[0].url=f.catalog.links[0].officialProductUrl;assert.deepEqual(errors(f),[]);
 });

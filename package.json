@@ -1,6 +1,6 @@
 {
   "name": "japanese-craft-jewelry",
-  "version": "0.44.6",
+  "version": "0.44.7",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.29.0",
@@ -20,6 +20,7 @@
     "check:travel": "node scripts/check-national-travel-discovery.mjs",
     "check:prefecture-maps": "node scripts/check-prefecture-region-maps.mjs",
     "check:prefecture": "node --experimental-strip-types scripts/check-prefecture-data.ts",
+    "check:catalog-coverage": "node scripts/check-catalog-coverage.mjs",
     "check:ads": "node scripts/check-ad-build.mjs",
     "package": "node scripts/package-source.mjs",
     "check:prices": "node scripts/check-market-prices.mjs",

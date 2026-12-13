@@ -20,4 +20,6 @@
 
 県別の変更後は`pnpm check:prefecture yamagata`の県IDを対象に置き換えて実行します。公開前は`pnpm verify`で全体の型・参照・生成ページを確認します。開発・検証時に作られる`catalog.json`、`visits.json`、`translations/ja.json`などの生成JSONはGitの管理対象外です。
 
+`pnpm check:catalog-coverage`で47都道府県の公開商品数、15点までの不足、県内地図の空きエリアを確認できます。別の目標を調べるときは末尾に点数を渡します。
+
 詳しい例は[編集ガイド](../../docs/editing-guide.md)、全体構成は[設計](../../docs/architecture.md)、現在の公開状態は[引継ぎ台帳](../../docs/handoff-status.json)を参照してください。

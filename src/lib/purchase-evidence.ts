@@ -61,7 +61,9 @@ export function collectPurchaseEvidenceErrors(input:unknown,catalog:EvidenceCata
   if(!official)errors.push('Purchase evidence needs this product’s valid official merchant link: '+record.productId);
   if(official&&(record.kind==='online-order'||record.kind==='reservation-inquiry')){
    const page=new URL(official);
-   const queryProduct=['pid','id','item_id','itemcode','product_id','productId'].some(key=>!!page.searchParams.get(key));
+   const postIds=page.searchParams.getAll('p');
+   const specificPost=postIds.length===1&&/^[1-9]\d*$/.test(postIds[0]);
+   const queryProduct=specificPost||['pid','id','item_id','itemcode','product_id','productId'].some(key=>!!page.searchParams.get(key));
    const rootLike=/^\/(?:index\.(?:html?|php))?$/i.test(page.pathname);
    const listing=/^\/(?:about|gallery|company|contact|shop-list|catalog|collections|view\/category)(?:\/|\.|$)/i.test(page.pathname);
    const specificShopify=/\/products\/[^/]+\/?$/i.test(page.pathname);

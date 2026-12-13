@@ -25,6 +25,7 @@ SORAでは仕様駆動開発（SDD）として、依頼の完成条件を決め�
 | 県別の編集と生成 | [062](062-prefecture-maintenance/spec.md) |
 | SORAのスマートフォン検索 | [064](064-sora-mobile-search/spec.md) |
 | 欠品と掲載・購入案内 | [068](068-stable-catalog-availability/spec.md) · [069](069-purchase-availability-followup/spec.md) |
+| 都道府県ごとに15点を目指す追加調査 | [072](072-prefecture-fifteen-catalog/requirements.md) |
 | AIで進める保守と引継ぎ | [070の初回整理](070-frontier-engineering/requirements.md) · [071のChatGPT・Codex対応](071-chatgpt-codex-onboarding/requirements.md) |
 | 動画制作 | [動画専用仕様](../docs/video/spec.md) |
 

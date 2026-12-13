@@ -200,13 +200,21 @@ test('published English and Japanese pages need matching peers and source refere
  assert.ok(collectValidationErrors(data).some(error=>error.includes('published bilingual peer required')));
 });
 
-test('hair accessories stay out of the published jewelry catalog', () => {
+test('general-purpose hair accessories stay out of the published jewelry catalog', () => {
  const data=structuredClone(loadProjectData());
  const hair=data.catalog.products.find(product=>product.productType.includes('hair-accessory'));
  assert.ok(hair);
  assert.equal(hair.publishStatus,'draft');
  hair.publishStatus='published';
  assert.ok(collectValidationErrors(data).some(error=>error.includes('published product must be jewelry')));
+});
+
+test('handcrafted ornamental hair pieces use the separate publishable type', () => {
+ const data=loadProjectData();
+ const ornaments=data.catalog.products.filter(product=>product.publishStatus==='published'&&product.productType.includes('hair-ornament'));
+ assert.ok(ornaments.length>0);
+ const errors=collectValidationErrors(data);
+ assert.ok(ornaments.every(product=>!errors.some(error=>error.startsWith('product '+product.id+':'))));
 });
 
 
