@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T04:13:10.097Z",
+  "updatedAt": "2026-12-13T04:19:18.251Z",
   "entryPoint": "START_HERE.md",
   "developmentWorkflow": {
     "guide": "docs/frontier-engineering.md",
@@ -51,12 +51,12 @@
     "scope": "Japan-wide craft jewelry selection media; no checkout,shipping,blog or Contact"
   },
   "handoff": {
-    "specification": "073-catalog-depth-followup",
+    "specification": "074-catalog-depth-second-wave",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
-    "nextAction": "県内地図の未掲載エリアと掲載数の少ない県を優先して、15点未満の39都道府県に必要な残り118点を調査する。調査の段階と保留理由は docs/research/prefecture-depth-followup-2026-12-13.json に記録。小笠原は今回の対象外。",
+    "nextAction": "県内地図の未掲載エリアと掲載数の少ない県を優先して、15点未満の37都道府県に必要な残り86点を調査する。調査の段階と保留理由は docs/research/prefecture-depth-second-wave-2026-12-13.json に記録。小笠原は今回の対象外。",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/073-catalog-depth-followup/validation.md",
+    "verificationReport": "specs/074-catalog-depth-second-wave/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
     "snsReferralReport": "docs/sns-referral-2026-12-11.md",
     "historicalVerification": {
@@ -121,17 +121,17 @@
     "purchaseAvailabilityNextAction": "For the three priority pieces, obtain a maker or authorized seller response before marking exact on-site stock. Record on-site findings in the research ledger. Keep public purchase routes limited to verified maker or authorized retailer offers."
   },
   "production": {
-    "version": "0.44.8",
-    "applicationCommit": "f11b4425b71641cd03e55d0b977ec42203418e58",
-    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.44.8-sha256.json",
+    "version": "0.44.9",
+    "applicationCommit": "009b218de8e824d58797160c038f0adce7be4eba",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.44.9-sha256.json",
     "actions": {
-      "id": 49059997759,
-      "headSha": "f11b4425b71641cd03e55d0b977ec42203418e58",
+      "id": 49065756151,
+      "headSha": "009b218de8e824d58797160c038f0adce7be4eba",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49059997759",
-      "deploymentCompletedAt": "2026-12-13T03:10:44Z",
-      "observedAt": "2026-12-13T03:12:46.205Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49065756151",
+      "deploymentCompletedAt": "2026-12-13T04:18:15Z",
+      "observedAt": "2026-12-13T04:19:18.251Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -778,19 +778,19 @@
       "gungendo-iwami-tin-annular-eclipse-necklace-25584001Ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/gungendo-iwami-tin-annular-eclipse-necklace-25584001/",
       "gungendo-iwami-tin-annular-eclipse-necklace-25584001En": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/gungendo-iwami-tin-annular-eclipse-necklace-25584001/"
     },
-    "report": "specs/073-catalog-depth-followup/validation.md",
-    "verification": "specs/073-catalog-depth-followup/validation.md",
-    "outputManifest": "docs/delivery-proofs/catalog-v0.44.8-live.json",
+    "report": "specs/074-catalog-depth-second-wave/validation.md",
+    "verification": "specs/074-catalog-depth-second-wave/validation.md",
+    "outputManifest": "docs/delivery-proofs/catalog-v0.44.9-live.json",
     "outputManifestStatus": "full_pages_and_scoped_dual_host_match",
-    "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.44.7-sha256.json",
+    "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.44.8-sha256.json",
     "buildArtifact": {
-      "id": 16652914489,
+      "id": 16656216116,
       "name": "github-pages",
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16652914489/zip",
-      "bytes": 141454302,
-      "digest": "sha256:31e522293c452648dd21a77a3bbc9c9e735fbaf2c8021a64caf5f4d13dd32dcb",
-      "expiresAt": "2026-12-14T03:10:22Z",
-      "headSha": "f11b4425b71641cd03e55d0b977ec42203418e58"
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16656216116/zip",
+      "bytes": 149438735,
+      "digest": "sha256:0bb8b8b135e1bb171999c16bda38798c0d15ab4c64e09635207b6909ba39faad",
+      "expiresAt": "2026-12-14T04:17:48Z",
+      "headSha": "009b218de8e824d58797160c038f0adce7be4eba"
     },
     "ci": {
       "workflowFilesChanged": 0,
@@ -801,18 +801,18 @@
     },
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "f11b4425b71641cd03e55d0b977ec42203418e58",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49059997722",
+      "applicationCommit": "009b218de8e824d58797160c038f0adce7be4eba",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49065756139",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150909698858,
-      "completedAt": "2026-12-13T03:11:00Z",
+      "workersCheckId": 150927930376,
+      "completedAt": "2026-12-13T04:17:44Z",
       "method": "Read-only public HTTPS checks for the new bilingual product pages, image files and regional map pages.",
       "counts": {
-        "product": 62,
-        "image": 62,
-        "area": 40
+        "product": 64,
+        "image": 64,
+        "area": 22
       },
-      "record": "docs/delivery-proofs/catalog-v0.44.8-live.json"
+      "record": "docs/delivery-proofs/catalog-v0.44.9-live.json"
     }
   },
   "snapshot": {
@@ -859,7 +859,7 @@
       {
         "rank": 3,
         "prefectureId": "chiba",
-        "count": 11
+        "count": 13
       },
       {
         "rank": 4,
@@ -894,7 +894,7 @@
       {
         "rank": 10,
         "prefectureId": "aichi",
-        "count": 13
+        "count": 14
       }
     ],
     "singleItemPrefectures": 0,
@@ -920,24 +920,23 @@
     "threeItemPrefectures": 0,
     "fourOrMorePrefectures": 47,
     "expandedPrefectures": [
+      "aichi",
       "akita",
-      "aomori",
-      "ehime",
-      "fukushima",
-      "hiroshima",
-      "iwate",
-      "kyoto",
-      "mie",
-      "nagasaki",
+      "chiba",
+      "gifu",
+      "ibaraki",
+      "ishikawa",
+      "kagoshima",
+      "kumamoto",
+      "miyagi",
+      "miyazaki",
       "niigata",
-      "oita",
-      "okayama",
-      "saga",
-      "saitama",
+      "okinawa",
+      "tochigi",
       "tokushima",
-      "tottori",
+      "toyama",
       "yamagata",
-      "yamanashi"
+      "yamaguchi"
     ],
     "fourItemPrefectures": 0,
     "fiveItemPrefectures": 0,
@@ -1063,12 +1062,12 @@
     "fetchCommand": "node scripts/fetch-handoff-asset.mjs originals-0.43.0",
     "historicalSourceSnapshot": "source-models-023",
     "latestVerifiedOriginals": "docs/handoff-assets.json",
-    "latestVerifiedOriginalsId": "originals-0.44.8-part-1",
+    "latestVerifiedOriginalsId": "originals-0.44.9-part-1",
     "latestVerifiedOriginalsIds": [
-      "originals-0.44.8-part-1",
-      "originals-0.44.8-part-2",
-      "originals-0.44.8-part-3",
-      "originals-0.44.8-part-4"
+      "originals-0.44.9-part-1",
+      "originals-0.44.9-part-2",
+      "originals-0.44.9-part-3",
+      "originals-0.44.9-part-4"
     ]
   },
   "sourceOfTruth": {
@@ -1157,7 +1156,8 @@
     "068-stable-catalog-availability",
     "069-purchase-availability-followup",
     "072-prefecture-fifteen-catalog",
-    "073-catalog-depth-followup"
+    "073-catalog-depth-followup",
+    "074-catalog-depth-second-wave"
   ],
   "historicalOnlyScripts": [
     {
@@ -1754,31 +1754,31 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-13T03:12:46.205Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49059997759",
-    "applicationCommit": "f11b4425b71641cd03e55d0b977ec42203418e58",
-    "artifactId": 16652914489,
-    "outputManifest": "docs/delivery-proofs/catalog-v0.44.8-live.json",
-    "generatedFiles": 3501,
-    "canonicalUrls": 2212,
-    "liveImageResponsesMatched": 124,
+    "recordedAt": "2026-12-13T04:19:18.251Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49065756151",
+    "applicationCommit": "009b218de8e824d58797160c038f0adce7be4eba",
+    "artifactId": 16656216116,
+    "outputManifest": "docs/delivery-proofs/catalog-v0.44.9-live.json",
+    "generatedFiles": 3673,
+    "canonicalUrls": 2320,
+    "liveImageResponsesMatched": 128,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "f11b4425b71641cd03e55d0b977ec42203418e58",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49059997722",
+      "applicationCommit": "009b218de8e824d58797160c038f0adce7be4eba",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49065756139",
       "workersBuildConclusion": "success",
-      "workersCheckId": 150909698858,
-      "completedAt": "2026-12-13T03:11:00Z",
+      "workersCheckId": 150927930376,
+      "completedAt": "2026-12-13T04:17:44Z",
       "method": "Read-only public HTTPS checks for the new bilingual product pages, image files and regional map pages.",
       "counts": {
-        "product": 62,
-        "image": 62,
-        "area": 40
+        "product": 64,
+        "image": 64,
+        "area": 22
       },
-      "record": "docs/delivery-proofs/catalog-v0.44.8-live.json"
+      "record": "docs/delivery-proofs/catalog-v0.44.9-live.json"
     },
-    "responseEvidence": "docs/delivery-proofs/catalog-v0.44.8-live.json",
-    "browserReport": "docs/delivery-proofs/catalog-v0.44.8-live.json"
+    "responseEvidence": "docs/delivery-proofs/catalog-v0.44.9-live.json",
+    "browserReport": "docs/delivery-proofs/catalog-v0.44.9-live.json"
   },
   "areaLocationReview": {
     "reviewedAt": "2026-12-09",
@@ -1874,7 +1874,7 @@
   },
   "prefectureFifteenExpansion": {
     "checkedOnJst": "2026-12-13",
-    "status": "verified_source_pending_deployment",
+    "status": "published_verified",
     "release": "0.44.9",
     "research": "docs/research/prefecture-depth-second-wave-2026-12-13.json",
     "requirements": "specs/074-catalog-depth-second-wave/requirements.md",
@@ -1886,7 +1886,15 @@
     "remainingPrefectureSlots": 86,
     "newlyRepresentedAreas": 10,
     "remainingEmptyAreas": 52,
-    "exemptArea": "tokyo/ogasawara"
+    "exemptArea": "tokyo/ogasawara",
+    "applicationCommit": "009b218de8e824d58797160c038f0adce7be4eba",
+    "publicationProof": "docs/delivery-proofs/catalog-v0.44.9-live.json",
+    "originalsArchives": [
+      "originals-0.44.9-part-1",
+      "originals-0.44.9-part-2",
+      "originals-0.44.9-part-3",
+      "originals-0.44.9-part-4"
+    ]
   },
   "previousPrefectureFifteenExpansion": {
     "checkedOnJst": "2026-12-13",

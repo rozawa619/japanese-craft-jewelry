@@ -1450,7 +1450,12 @@
         "exactVariantAvailable": null,
         "exactVariantPriceJpy": null,
         "priceInResponse": false,
-        "method": "Fresh direct response from exact seller item, cross-checked against primary listing evidence."
+        "method": "The official item response lists the base price and the option surcharge separately. The configured price is their sum.",
+        "configuredPrice": {
+          "baseJpy": 3500,
+          "selectedChainJpy": 500,
+          "totalJpy": 4000
+        }
       }
     },
     {
