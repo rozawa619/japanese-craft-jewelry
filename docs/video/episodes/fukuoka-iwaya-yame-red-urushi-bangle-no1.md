@@ -61,3 +61,47 @@ Use a cute, elegant native adult Japanese female voice, natural pitch accent and
 ## 次の作業
 
 Generate Fukuoka episode 5 from unchanged v53 image; use Flow Frames only if actual 9:16 preview fits head, both eyes, mouth, complete red bangle and both hands with margins; otherwise Ingredients, or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for single bangle, original scale, shape, wrist, hands, face, clothing, background and fixed framing. Audition dialogue, pronunciation, timing, echo, repetition and lip sync. Preserve previous episodes.
+
+## TikTok添付動画の検品（2026-12-14 JST）
+
+2026-12-14 JST TikTok: Opened actual uploaded authenticated_video_a9b867f29a5843394d93b4ce6409b82bcd5ef89a65a3740842c62e3f0f3cb725.mp4. OpenCV and ffprobe confirm 512x910, 300 frames at 30 fps, 10.000 s video and 9.981667 s audio stream. Visually reviewed decoded sample sheet at 0, 0.5, 1, 2.5, 4.5, 7 and 9.95 s. Compared latest main handoff, production ledger, authoritative per-product JSON including editorialImage, SNS registry and exact v53 source blob e5e857b950c0f07c6394a91dac11fa72d4308313. Wavy shoulder-length dark hair, beige top, seated pose at wooden table, overlapped hands and single broad glossy red bangle on screen-right wrist match Fukuoka episode 5 rather than other bracelet episodes or current clear glass necklace. Full head, eyes, mouth, entire visible bangle and both hands including visible fingertips fit sampled frames; elbows/outer forearms partly cropped. Bangle color, broad curved outline, wrist placement and approximate size resemble source; exact C-opening and inner surface geometry, fine lacquer finish, finger anatomy and fine facial fidelity cannot be certified at contact-sheet resolution. Hands remain broadly stable in sampled frames, natural gentle smile, no obvious extra jewelry or isolated added spots. Background differs somewhat (window and chair not prominent). Full continuous visual review and actual words, pronunciation, pace, repetition, echo and lip sync unverified; audio not auditioned. Caption uses planned line rather than transcript. Actual generator/model/mode unverified. Product is a one-off piece per catalog; live stock not verified, no purchase availability promised. JA and EN keywords match target bilingual title/ID using normalized term matching; live site and full-index uniqueness unverified. No matching public post URL verified. Retain generated candidate pending fine design/audio review.
+
+## TikTok紹介文（下書き・2026-12-14 JST）
+
+```text
+もう少しだけ、一緒にいてもいい？❤️
+
+福岡・八女で待ち合わせ。
+
+向かい合って過ごす、穏やかなひととき。
+ナチュラルな装いに、艶やかな赤のアクセントを添えて。
+
+今日のアクセサリーは、漆工房岩弥の「朱漆バングル」。
+
+八女福島仏壇から受け継がれた漆塗りの技術。
+木の温かみと美しい朱漆の輝きが魅力の、一点もののアクセサリーです。
+
+こんな彼女と、もう少し一緒に過ごしたくなりませんか？
+
+商品が気になったら、soracraftjewelry.com で「岩弥 朱漆バングル」を検索してね。
+
+Can I stay with you a little longer? ❤️
+
+A sweet little date in Yame, Fukuoka, Japan.
+
+Today's jewelry is a one-of-a-kind red urushi lacquer bangle by Iwaya.
+
+The warmth of natural wood and the beautiful glossy red finish reflect the timeless elegance of Japanese craftsmanship.
+
+Would you spend a little more time with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Iwaya red urushi bangle”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #漆工芸 #Fukuoka #JapaneseJewelry #Urushi
+```
+
+## 次の作業（TikTok追記）
+
+Retain episode 5 as generated candidate; confirm exact C-shaped opening, lacquer detail, wrist-relative scale and hands/fingers through continuous full-resolution review. Audition actual Japanese dialogue, pronunciation, repetition, reverb, timing and lip sync before acceptance. TikTok draft with site search CTA saved; live stock, search and publication unverified. Preserve current episode and prior statuses.
