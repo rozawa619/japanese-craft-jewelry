@@ -106,3 +106,47 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Retain episode 4 clip as candidate; review exact source-relative bead scale, color, lacquer finish and background fidelity, audition actual dialogue, pronunciation, timing, echo, repetitions and lip sync before acceptance. Instagram draft saved; publication unverified. Preserve other episodes and current pointer.
+
+## TikTok添付動画の検品（2026-12-13 JST）
+
+2026-12-13 JST TikTok: Opened actual attachment authenticated_video_2bc6acd5ca8e531f5010c7743b7d75cedeb474d20bbe676a9eea7a29829ab2ea.mp4. OpenCV/ffprobe confirm 512x910, 300 frames at 30 fps, 10.000 s video, 9.981667 s audio stream. Inspected decoded samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.967 s and full-resolution 1 s frame. Compared latest main handoff, production ledger, authoritative per-product JSON including editorialImage, SNS registry and exact v37 original blob 4dff72f8de2c659ff7e5f64475c8b10aa1ae5e2a. Low bun, dark side-parted hair, white boat-neck top, wooden window and greenery, single glossy opaque red sphere on thin black cord identify Fukuoka episode 4 rather than earlier red pendants or episode 3 brooch. Whole head, both eyes, mouth, visible cord and full bead fit with comfortable margins at sampled times. Bead shape, deep red tone, shine, placement and approximate relative size broadly resemble original; exact lacquer reflection, diameter and source fidelity not certified. Background window layout differs from original; hair and attire broadly similar, natural smile and no obvious isolated added dark spots or extra jewelry in sampled frames. Full continuous visual review, actual dialogue, pronunciation, timing, repetition, echo, lip sync and actual generator/model/mode unverified; audio not auditioned. Caption uses planned line rather than transcript. Product facts from current authoritative record, not individual craft certification. JA and EN search terms match target bilingual product titles and ID/slug using normalized term matching; full index uniqueness and live search unverified. No actual public post URL verified. Three English tags plus Japanese craft and brand. Generated candidate, not final acceptance.
+
+## TikTok紹介文（下書き・2026-12-13 JST）
+
+```text
+君に会う日は、ちょっと特別なの。❤️
+
+福岡・八女で待ち合わせ。
+
+柔らかな陽射しと美しい緑。
+白いブラウスに、艶やかな赤のアクセントを添えて。
+
+今日のアクセサリーは、漆工房岩弥の「漆玉ペンダント」。
+
+八女福島仏壇から受け継がれた漆の技術。
+丁寧に塗りと研ぎを重ねて生まれる、深い赤と美しい艶が魅力です。
+
+こんな彼女と、穏やかな休日を過ごしてみませんか？
+
+商品が気になったら、soracraftjewelry.com で「岩弥 漆玉 レッド」を検索してね。
+
+Every day I get to see you feels a little special. ❤️
+
+A sweet little date in Yame, Fukuoka, Japan.
+
+Today's jewelry is a red urushi lacquer bead pendant by Iwaya.
+
+Its rich red color and beautiful glossy finish reflect the traditional lacquer craftsmanship of Yame.
+
+Would you spend a peaceful day with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Iwaya red urushi”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #漆工芸 #Fukuoka #JapaneseJewelry #Urushi
+```
+
+## 次の作業（TikTok追記）
+
+Retain episode 4 as candidate; confirm exact opaque lacquer bead scale, reflections, cord and full visual continuity; audition actual dialogue, timing, pronunciation, echo, repetition and lip sync before acceptance. TikTok caption drafted with site search CTA; publication and live search unverified. Preserve prior statuses and TOP10-first policy.
