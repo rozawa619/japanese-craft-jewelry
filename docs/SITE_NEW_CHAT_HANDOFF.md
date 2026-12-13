@@ -1,6 +1,6 @@
 # SORA / Japanese Craft Jewelry サイト構築の引継ぎ
 
-**最終更新 2026-12-12（JST）**
+**最終更新 2026-12-13（JST）**
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
 
@@ -29,14 +29,14 @@ SNS集客向けに独自ドメインのSORAページへ全掲載商品の日英�
 
 ## 現在の公開版
 
-| 項目 | 2026-12-12（JST） |
+| 項目 | 2026-12-13（JST） |
 | --- | --- |
 | アプリ | 最新のアプリ版とSHAは[公開記録](deployment-results.json) |
 | 配信 | 独自ドメインと旧Pages。 [両配信のビルドと公開記録](deployment-results.json) |
 | 照合 | 保留197商品の[再照合と検証](../specs/067-official-photo-followup/validation.md)・[再照合台帳](research/official-photo-followup-2026-12-12.tsv)・[初回の照合](../specs/066-official-photo-comparison/validation.md) |
-| 商品・地域 | 0.44.7では登録566点、公開560点、下書き6点。北海道と神奈川が各15点に達しました。 [県別の不足数と未掲載エリア](research/prefecture-fifteen-catalog-2026-12-13.json) |
-| 工芸・購入先 | 公開技法249件、出典2,322件。208店舗、店舗案内付き443商品。通販506点、予約問い合わせ1点、店舗とカタログ9点、公式資料13点、購入案内保留7点。 |
-| 画像 | 0.44.7ではAI画像1,117枚（着用558・商品単体559）。 [今回の画像原本](handoff-assets.md#0447の画像原本) |
+| 商品・地域 | 0.44.8では登録597点、公開591点、下書き6点。15点以上は8都道府県。県内地図では15エリアで初めて掲載しました。 [県別の不足数・未掲載エリア・商品別の根拠](research/prefecture-depth-followup-2026-12-13.md) |
+| 工芸・購入先 | 公開技法280件、出典2,517件。230の店舗・訪問先、訪問先案内付き478商品。通販根拠付き561点、予約問い合わせ1点、店舗とカタログ9点、公式資料13点、購入案内保留7点。 |
+| 画像 | 0.44.8ではAI画像1,179枚（着用589・商品単体590）。 [追加画像の原本と制作記録](handoff-assets.md#0448の画像原本) |
 | 広告 | 公開中の広告設定と申請進捗は[広告運用](affiliate-operations.md)で確認できます。 |
 
 購入可否は掲載継続と独立して更新します。売り切れや販売終了後も同じ作品を紹介します。27商品の再調査では6商品の正しい注文先を再確認し、能登上布の欠品と、現在注文を受け付けていない3件の案内を修正しました。保留理由・候補リンク・出典は商品別の台帳にあります。 [仕様068](../specs/068-stable-catalog-availability/spec.md) · [仕様069](../specs/069-purchase-availability-followup/spec.md) · [購入不可・要確認一覧](research/purchase-unavailable-2026-12-12.md) · [購入リンクの初回点検台帳](research/purchase-link-audit-2026-12-12.tsv)
@@ -47,6 +47,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 
 | 仕様 | 公開した変更 |
 | --- | --- |
+| [073](../specs/073-catalog-depth-followup/validation.md) | 18都道府県に31点を追加。品番・色ごとの通販、作り手と取扱店、着用・単体画像を照合し、県内地図の初掲載15エリアを公開。 |
 | [067](../specs/067-official-photo-followup/spec.md) | 保留した197商品を再照合。優先10件のうち8件で同じ品番・仕様の実物写真を確認 |
 | [062](../specs/062-prefecture-maintenance/spec.md) | 県別編集の正本、依存関係・外部接続の安全性、スマホとアクセシビリティの修正 |
 | [027](../specs/027-regional-craft-picks/spec.md) | 青森・岩手・山形・大分の4県4商品を追加 |

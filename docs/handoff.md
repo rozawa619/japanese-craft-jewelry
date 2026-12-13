@@ -1,6 +1,10 @@
 # 現在の状態と保守の引継ぎ
 
-2026-12-12 JST。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+2026-12-13 JST。新しいチャットでサイト構築を再開する場合は、[サイト専用の引継ぎ書](SITE_NEW_CHAT_HANDOFF.md)と[コピー用の引継ぎ文](SITE_NEW_CHAT_HANDOFF.md#新チャット貼付用のプロンプト)を使います。[START_HERE](../START_HERE.md)と[AGENTS](../AGENTS.md)に作業の入口と制約があり、[handoff-status.json](handoff-status.json)に再開時の状態、[deployment-results.json](deployment-results.json)に公開アプリの実績があります。
+
+## 2026-12-13 掲載数の少ない県と未掲載エリアの拡充
+
+公式通販と所在地、実物写真を確認した31点を18都道府県に追加しました。公開591点、15点以上は8都道府県です。未掲載地域の候補と確認できた範囲は県別の調査台帳で追えます。 [県別・商品別の調査](research/prefecture-depth-followup-2026-12-13.md) · [公開検証](../specs/073-catalog-depth-followup/validation.md) · [画像原本](handoff-assets.md#0448の画像原本)
 
 ## 2026-12-12 既存商品の掲載継続と購入案内の更新
 

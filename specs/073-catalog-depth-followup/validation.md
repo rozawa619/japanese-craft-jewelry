@@ -10,5 +10,16 @@
 - 全31点について、正規通販で同じ品番・色・仕様を注文できることを確認しました。直接取得が403だった4点は、通常のブラウザで同一商品・同一の選択肢に購入ボタンが表示されることを確認しました。
 - 公式写真と着用・単体のAI画像62枚を目視で照合しました。元PNG、確認した写真、生成指示と公開WebPのSHA-256を[原本の案内](../../docs/handoff-assets.md#0448の画像原本)から確認できます。
 - GitHub Pages向けビルドは2,228件のHTML生成と187テストに合格しました。SEO、内部リンク、画像、広告プライバシー、日英のデータ参照も検証しました。
+- 390px幅のChromeで、県内地図で初めて掲載した20商品の詳細へ日英で進む40操作に合格しました。エリアを選んだ後の絞り込み・着用画像・単体画像・公式リンクを確認しました。全47都道府県の地図の回帰検証117件、SORA検索の20画面幅と4経路も合格しました。
 
 [県別集計と商品別確認](../../docs/research/prefecture-depth-followup-2026-12-13.json)
+
+## 公開後
+
+2026年12月13日に独自ドメインと旧GitHub Pagesへ公開しました。GitHub Pagesの配信、独自ドメイン用のCI、Cloudflare Workers Buildsはいずれも成功しました。 [公開した変更](https://github.com/rozawa619/japanese-craft-jewelry/commit/f11b4425b71641cd03e55d0b977ec42203418e58) · [GitHub Pagesの配信記録](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49059997759) · [独自ドメイン用のCI](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49059997722)
+
+- 両ホストで追加31点の日本語・英語ページ（計124件）、着用・単体画像（計124応答）、地図のエリアと商品の対応（計80件）を照合しました。公式の同一商品へのリンク、正規URL、広告スクリプトと同意前の地図埋め込みがないことを確認しました。
+- 旧GitHub Pagesでは、同じアプリの公開設定で生成した全3,501ファイルと実際の応答のSHA-256が一致しました。
+- 独自ドメインでは佐渡・丹後・中南勢・島原の4商品について、公開HTTPSから取得したレスポンスを390px幅のChromeで表示し、日英8経路で地域選択、商品詳細、画像、公式リンクを確認しました。
+
+[両ホストと操作検証の記録](../../docs/delivery-proofs/catalog-v0.44.8-live.json) · [旧GitHub Pages全ファイルのSHA-256](../../docs/delivery-proofs/pages-v0.44.8-sha256.json) · [引継ぎ台帳](../../docs/handoff-status.json)
