@@ -56,3 +56,46 @@ Cute, elegant adult Japanese female voice, native pitch accent and soft affectio
 ## 次の作業
 
 Generate Fukuoka episode 2 from unchanged v37 original via wider Flow Ingredients (Frames only if actual preview fits) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final frames for full pendant, blue-to-pink gradient, opening, brown cord, original scale, face, braid, clothing and background. Audition actual line, timing, echo, repetition and lip sync. Preserve previous statuses and TOP10-first policy.
+
+## TikTok添付動画の検品（2026-12-13 JST）
+
+2026-12-13 JST TikTok: Opened uploaded authenticated_video_83c138bc43171a3d4f638ae109bd4fe657f56d5ced0fd6d121abcf50fc8ed47c.mp4. ffprobe confirmed 10.000 s video, 512x910, 30 fps, audio stream 9.981667 s. Decoded and inspected samples at 0, 0.5, 1, 2.5, 4.5, 7 and 9.9 s and full-size 1 s frame. Compared latest main handoff, production ledger, authoritative per-product record including editorialImage, SNS registry and exact v37 source blob 356cc665e4d13e442e5f6f77df7af0109b6beed2. Side braid, ivory open-collar blouse, ocean-facing window and single blue-pink teardrop on brown cord identify Fukuoka episode 2, not the red urushi pendant or other recent episodes. Head, both eye areas, mouth, visible cord and complete pendant fit with comfortable margins throughout sampled frames. Eyes closed naturally in 1 s sample. One visible necklace, no obvious extra jewelry. Blue-to-pink gradient, teardrop outline, approximate relative scale, cord and placement broadly match source; exact small opening, glass transparency and color fidelity not fully resolved. Wider portrait and braid/blouse broadly similar; exact source face and fine details not certified. Natural gentle smile, no obvious isolated dark spots in inspected frames. Full continuous visual inspection, actual words, pronunciation, pitch, timing, repetition, echo, lip sync, generator/model/mode and publication unverified; audio not auditioned. Caption uses planned line rather than transcript; product facts from current authoritative record. Proposed JA/EN search terms match maker and title in current product JSON; actual site search behavior not independently tested. No matching public post URL verified. Three English tags plus one Japanese region and brand.
+
+## TikTok紹介文（下書き・2026-12-13 JST）
+
+```text
+この海、ずっと二人で眺めていたいな。🩵
+
+福岡・糸島で待ち合わせ。
+
+美しい海を眺めながら、ふたりで過ごす穏やかな時間。
+
+今日のアクセサリーは、タビノキセキの「夕凪 アロマペンダント」。
+
+糸島の海辺の夕暮れをイメージした、淡いブルーとピンクのグラデーション。
+好きな香りも身に着けられる、手作りのガラスアクセサリーです。
+
+こんな彼女と、海辺のデートを楽しんでみませんか？
+
+商品が気になったら、soracraftjewelry.com で「タビノキセキ 夕凪」を検索してね。
+
+I wish we could watch this ocean together forever. 🩵
+
+A romantic seaside date in Itoshima, Fukuoka, Japan.
+
+Today's jewelry is the Yunagi aroma pendant by Tabinokiseki.
+
+Inspired by the colors of the Itoshima coast at dusk, this handcrafted glass pendant blends soft blue and pink and lets you carry your favorite fragrance.
+
+Would you enjoy a seaside date with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Tabinokiseki Yunagi”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #糸島 #Fukuoka #JapaneseJewelry #GlassJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Retain episode 2 as generated candidate; confirm exact glass opening, gradient and scale, full visual continuity and actual Japanese audio/lip sync before acceptance. TikTok draft saved with site search CTA; test live JA/EN search when available. Publication unverified. Preserve current episode and other statuses.
