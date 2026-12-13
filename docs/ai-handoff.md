@@ -13,7 +13,7 @@ ChatGPTの通常のGitHub接続は、許可されたリポジトリの検索と�
 ## ファイル1枚で引き継ぐ
 
 1. ChatGPTの「設定」から「プラグイン」を開き、自分のワークスペースで公式のGitHub連携を利用でき、対象に `rozawa619/japanese-craft-jewelry` が含まれることを確認します。通常のチャットで利用できるかはプランとワークスペース設定によります。「管理者により無効化」と出る場合は、そのワークスペースでの連携確認はそこで止まります。 [GitHub連携の公式手順](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
-2. 新しいチャットに [START_HERE.md](../START_HERE.md) だけを添付します。対象リポジトリ、ブランチ、読む順番はファイルに載っています。アプリの入力画面でテキストが必要な場合は「この添付を入口に、GitHub連携で現状を把握してください」と添えます。 [添付の公式手順](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt)
+2. 新しい通常のChatGPTチャットで「ファイルなどを追加」から **GitHub** を選びます。同じメニューから [START_HERE.md](../START_HERE.md) だけを添付し、本文を入力せず送信します。対象リポジトリ、ブランチ、読む順番はファイルに載っています。入力画面でテキストが必要な場合は「この添付を入口に、GitHub連携で現状を把握してください」と添えます。 [連携アプリの公式手順](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt) · [添付の公式手順](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt)
 3. 回答で、GitHub連携から取得したパス、`main` のコミット、公開アプリの版・コミットが区別されているか確認します。取得経路が公開ウェブの場合は[公開URLでの検証](research/chatgpt-handoff-test-2026-12-12.md)の扱いです。連携の実行状況は[添付版の検証記録](research/chatgpt-github-attachment-2026-12-13.md)を参照します。
 
 ## コピーして使う

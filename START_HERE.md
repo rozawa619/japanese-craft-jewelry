@@ -6,7 +6,7 @@ SORAは日本各地の工芸ジュエリーを日英で紹介するサイトで�
 
 SORAの保守を引き継ぐ場合の入口です。添付だけで送られたときの依頼は「サイト保守の現状把握」です。利用できるGitHub連携で `rozawa619/japanese-craft-jewelry` の `main` を開き、リポジトリ上の `START_HERE.md`、`AGENTS.md`、`docs/handoff-status.json`、`docs/deployment-results.json` を参照します。続いて、下の表から今回の作業に必要な資料を選びます。
 
-回答には、GitHub連携で実際に読めたパス、確認できた `main` のコミット、公開版と両配信先、残件、編集先と検証方法を記します。ファイルを編集・公開する場合はチャットで依頼された範囲に従います。連携が使えない、または最新コミットを取得できない場合はその旨を報告します。公開URLで確認した場合は、取得経路を公開ウェブと記します。 [添付とGitHub連携の手順](docs/ai-handoff.md#ファイル1枚で引き継ぐ)
+回答には、GitHub連携で実際に読めたパス、確認できた `main` のコミット、公開版と両配信先、台帳にある次の作業、編集先と検証方法を記します。提携・広告の状態に触れる場合は[広告運用](docs/affiliate-operations.md)を開き、申請の進捗と広告リンクの配信状態をそれぞれ確認します。ファイルを編集・公開する場合はチャットで依頼された範囲に従います。連携が使えない、または最新コミットを取得できない場合はその旨を報告します。公開URLで確認した場合は、取得経路を公開ウェブと記します。 [添付とGitHub連携の手順](docs/ai-handoff.md#ファイル1枚で引き継ぐ)
 
 添付やコピーで受け取った場合も、[GitHub上の最新の入口](https://github.com/rozawa619/japanese-craft-jewelry/blob/main/START_HERE.md)から関連資料を開けます。GitHubの表示ページを取得できない場合は[プレーンテキスト版](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/START_HERE.md)を試し、文書内の相対パスも同じリポジトリ・参照先から開きます。
 
