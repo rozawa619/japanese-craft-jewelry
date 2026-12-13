@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "fukuoka-iwaya-yame-red-urushi-bangle-no1",
-  "nextAction": "Generate Fukuoka episode 5 from unchanged v53 image; use Flow Frames only if actual 9:16 preview fits head, both eyes, mouth, complete red bangle and both hands with margins; otherwise Ingredients, or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for single bangle, original scale, shape, wrist, hands, face, clothing, background and fixed framing. Audition dialogue, pronunciation, timing, echo, repetition and lip sync. Preserve previous episodes.",
+  "currentEpisodeId": "fukuoka-kurate-mizuhiki-plum-knot-earrings",
+  "nextAction": "Generate Fukuoka episode 6 using unchanged v60 original with wider Flow Ingredients (Frames only if actual preview fits both eyes, mouth and full stud with margins), or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for five-petal black/gold knot, exact crossings, size, placement, one visible stud, face, hair and framing. Audition dialogue, native pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1683,6 +1683,26 @@
       "verification": "2026-12-13 JST: latest main handoff, AGENTS, START_HERE, production ledger, spec v1.17, Flow template v2.8, SNS registry, Kyoto plan, prefecture README and ranking retrieved. Fukuoka rank 5; existing episodes 1–4 retained (1 revision_needed, 2–4 generated_unreviewed). Seven published unused candidates retrieved and all seven original images visually compared against four prior Fukuoka originals. Neko pendant has notably similar facial impression and side braid to episode 2; deferred. Kurate stud close-up risks face/ear crop; other candidates have tight portrait, tiny pendant or hand crop. Selected v53 bangle for distinct shoulder-length hair and seated composition with head, hands and product visible. Exact product ID and image asset/path absent from production ledger and known SNS product matches; exact dialogue absent from ledger, similar stay-together theme exists in prior Hokkaido caption, full historical dialogue and face comparison unverified. Original blob e5e857b950c0f07c6394a91dac11fa72d4308313, 1122×1402. Estimated center 789×1402 crop x≈167–955; crown y≈55, head x≈300–830, fingertips x≈230–630, bangle x≈610–720 y≈1110–1285, lower margin ≈38px for fingertips; elbows crop, so verify actual preview carefully and prefer wider Ingredients if margins fail. No source edit. Official page https://www.urushikoubou-iwaya.jp/item/e050/ retrieved (crawl 6 days prior): JPY33000 incl tax, stock 1, C-shaped wood, outer/inner red, outer 76mm inner 60mm; checkout/live inventory unverified. Public searches for exact e050 on Amazon/Rakuten/BECOS and affiliate/overseas route did not establish exact alternative or program. Fukuoka official tourism inbound shop listing supports physical visit, not overseas delivery/affiliate. Other Iwaya tax donation goods not same SKU. No affiliate registration, no site changes. Live SORA detail page inaccessible to web tool; URL derived from authoritative slug. Actual Flow preview, full historical faces, live SNS grid, video/audio and publication unverified.",
       "nextAction": "Generate Fukuoka episode 5 from unchanged v53 image; use Flow Frames only if actual 9:16 preview fits head, both eyes, mouth, complete red bangle and both hands with margins; otherwise Ingredients, or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for single bangle, original scale, shape, wrist, hands, face, clothing, background and fixed framing. Audition dialogue, pronunciation, timing, echo, repetition and lip sync. Preserve previous episodes.",
       "statusReason": "Prompts ready; generation, review and publication unverified."
+    },
+    {
+      "id": "fukuoka-kurate-mizuhiki-plum-knot-earrings",
+      "place": "Kurate, Fukuoka, Japan",
+      "productIds": [
+        "kurate-mizuhiki-plum-knot-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Fukuoka episode 6 Kurate black and gold-toned plum-knot mizuhiki studs; exact minne listing available, overseas proxy pathway and affiliate leads documented, no approval confirmed.",
+      "femaleImageAssetId": "ai-styling-jp-kurate-mizuhiki-plum-knot-earrings-v60",
+      "femaleImagePath": "public/images/styling-jp-kurate-mizuhiki-plum-knot-earrings-v60.webp",
+      "femaleImageDimensions": "1122x1402",
+      "episodePath": "docs/video/episodes/fukuoka-kurate-mizuhiki-plum-knot-earrings.md",
+      "startFrameStatus": "Central crop cuts right eye; shifted crop leaves insufficient stud/face margins. Original crown cropped. Wider Ingredients unless actual preview fits.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-13 JST: fetched latest main handoff, production ledger (69 before addition), SNS registry, Kyoto plan, spec v1.17, Flow template v2.8, AGENTS, START_HERE, prefecture README, ranking and affiliate operations. Fukuoka rank 5; 13 files, two drafts, six published unused candidates before selection. Re-fetched six candidate product JSONs; selected Kurate because exact seller listing at minne has available stock and documented cross-border purchase-agent pathways, and A8 program lead plus ZenMarket referral program. Prior turn visually compared seven candidate originals and first four Fukuoka originals and episode 5; re-opened selected original this turn (unchanged blob 9d7427cb1c544fe5f1fb3376cff2f3d7baaa9274). Different pose/appearance from five prior Fukuoka episodes; exhaustive historical face comparison not done. Exact product ID, asset/path absent from latest ledger and known SNS matches. Dialogue absent from production ledger and ten latest episode files checked. Original 1122x1402; centered 9:16 crop approx 789x1402, x167–955, would cut screen-right eye/face; shifting right gives too little room beside stud (x300–370) and face reaches source edge. Crown already cropped in source; use Ingredients with wider composition from frame zero, no source modification. Stud about 65px wide vs ~280px between pupil centers; five rounded lobes, black and fine gold-toned cords, single visible screen-left ear. Live Flow preview and full fidelity unverified. Maker listing https://minne.com/items/24939037 crawled today shows JPY1200, 5 remaining, cart available, approx 15mm; tax treatment not stated, checkout not performed. minne official overseas guide https://help.minne.com/hc/ja/articles/4402120813203 confirms proxy purchase, https://help.minne.com/hc/ja/articles/4402120714003 lists ZenMarket for Europe and other services. ZenMarket official program https://zenmarket.jp/en/blog/post/11835/zenmarket-affiliate-program-japan lists JPY150 eligible new registration and JPY50 eligible item purchased by referred customer; this is proxy referral not product-specific commission, exact item eligibility, account approval and tracking unverified. Public third-party https://aspnote.site/ja/programs/minne/ reports A8.net lead, ASP authenticated terms and rate unverified. Searches for exact seller/item on Amazon/Rakuten/BECOS/Creema did not establish alternate matching listing. Creema and BEAMS application pending per docs/affiliate-operations.md; no minne or ZenMarket approval established, no applications made. SORA live detail URL could not be opened via web; slug from authoritative record. No generation, audio, SNS publication or live grid verified. No site changes.",
+      "nextAction": "Generate Fukuoka episode 6 using unchanged v60 original with wider Flow Ingredients (Frames only if actual preview fits both eyes, mouth and full stud with margins), or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for five-petal black/gold knot, exact crossings, size, placement, one visible stud, face, hair and framing. Audition dialogue, native pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.",
+      "statusReason": "Prompts ready; generation, review and publication unverified."
     }
   ],
   "observedLinks": [
@@ -2405,6 +2425,10 @@
     {
       "date": "2026-12-13",
       "summary": "Prepared Fukuoka episode 5 Iwaya red urushi bangle Flow and Gemini prompts from exact v53 original; prior statuses retained. Affiliate and publication unverified."
+    },
+    {
+      "date": "2026-12-13",
+      "summary": "Prepared Fukuoka episode 6 Kurate mizuhiki dual prompts, minne stock and overseas proxy referral leads; prior states preserved."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -2442,5 +2466,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "fukuoka-iwaya-yame-20mm-red-urushi-bead-pendant"
+  "previousWorkCurrentEpisodeId": "fukuoka-iwaya-yame-red-urushi-bangle-no1"
 }
