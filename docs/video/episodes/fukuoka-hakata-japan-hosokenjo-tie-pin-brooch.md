@@ -106,3 +106,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Retain episode 3 clip as candidate; check fine stripe count, woven detail and source-relative scale, audition actual Japanese dialogue, pronunciation, timing, repetition, echo and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve current Iwaya episode.
+
+## TikTok添付動画の検品（2026-12-13 JST）
+
+2026-12-13 JST TikTok: Opened actual uploaded authenticated_video_0b31ea1be45fd5f29ba3d57bd697bce6fd79bab00322845b117c4bdf4c4e0033.mp4. OpenCV and ffprobe confirmed 512x910, 300 frames at 30 fps, video 10.000 s, audio stream 9.981667 s. Visually inspected decoded frames at 0, 0.5, 1, 2.5, 4.5, 7, 9.967 s and full-size 1 s frame. Compared latest main handoff, production ledger, authoritative per-product JSON including editorialImage, SNS registry and exact v67 source blob e5250a50372e54b7924556659566035f8a2cc5b5. Short brown side-parted bob, camel blazer, gray button-up shirt, beige wall and single black necktie-shaped pin with thin diagonal white stripes on screen-right lapel match Fukuoka episode 3, not current episode 4 red pendant or previous Akita brooches. Whole head, eyes, mouth and entire pin fit with comfortable top, side and lower margins in all seven sampled frames. Pin outline, black knot, diagonal white stripe theme, attachment and approximate source-relative size broadly consistent; exact stripe count, fabric weave and fine detail not certified. No obvious additional jewelry. Hair, outfit, background and face broadly resemble source; natural smile, no obvious isolated dark spots in inspected frames. Full continuous visual review, exact facial identity, actual words, pronunciation, pace, repetition, echo, lip sync and actual generator/model/mode unverified; audio not auditioned. Caption uses planned line rather than transcript. Product facts from current authoritative record. Reproduced normalize and term-match logic from latest src/lib/sora-product-search.ts against bilingual product title, original title, ID and slug: both JA and EN queries match target. Full index uniqueness and live site search not tested. No matching public post URL verified. Three English tags plus one Japanese craft and brand.
+
+## TikTok紹介文（下書き・2026-12-13 JST）
+
+```text
+今日はちょっと、おしゃれしてきたんだ。🤎
+
+福岡・博多で待ち合わせ。
+
+キャメル色のジャケットに、小さなネクタイのアクセント。
+
+今日のアクセサリーは、HAKATA JAPANの「博多織 ピンブローチ」。
+
+福岡の伝統工芸「博多織」の絹織物を、遊び心のあるネクタイ型に仕立てた一品。
+上品な白黒の模様が、大人のおしゃれを演出してくれます。
+
+今日のコーディネート、似合ってるかな？
+
+商品が気になったら、soracraftjewelry.com で「博多織 ピンブローチ」を検索してね。
+
+I dressed up a little for you today. 🤎
+
+A sweet little date in Fukuoka, Japan.
+
+Today's accessory is a charming tie-shaped brooch by HAKATA JAPAN, featuring traditional Hakata-ori silk fabric.
+
+A beautiful blend of Japanese craftsmanship, playful design and timeless elegance.
+
+Do you like her outfit today?
+
+Discover the jewelry at soracraftjewelry.com and search for “Hakata tie pin”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #博多織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Retain Fukuoka episode 3 as generated candidate. Check exact diagonal stripe count, woven detail, source-relative scale and continuous fidelity; audition actual Japanese line, timing, pronunciation, repetition, reverb and lip sync before acceptance. TikTok caption drafted with site search CTA; live search and publication unverified. Preserve current episode 4 and prior statuses.
