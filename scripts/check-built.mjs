@@ -1,5 +1,6 @@
 import './lib/site-data-ready.mjs';
-import {cloudflareAnalyticsPolicy} from './lib/web-analytics-policy.mjs';
+import {contact} from '../src/config/contact.ts';
+import {measurementPolicy,measurementFor} from './lib/web-analytics-policy.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, extname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -21,7 +22,8 @@ const base = `/${rawBase.split('/').filter(Boolean).join('/')}${rawBase.split('/
 const siteUrl = process.env.PUBLIC_SITE_URL || '';
 const publicMode = process.env.PUBLIC_PUBLISH_MODE === 'public' && /^https:\/\//.test(siteUrl);
 const origin = siteUrl ? new URL(siteUrl).origin : 'https://ito-build-check.invalid';
-const analytics = cloudflareAnalyticsPolicy();
+const analytics = measurementPolicy();
+const ga4 = measurementFor(process.env);
 const errors = [];
 let checkedLinks = 0;
 let checkedAnchors = 0;
@@ -91,6 +93,7 @@ const expectedRetailerLinksFor=(locale)=>new Set(linksInLocale(catalog.links,loc
 }));
 for (const [file, page] of pages) {
   const { tags, html, tokenSource } = page;
+  if(!ga4 && /data-ga-settings|www\.googletagmanager\.com|\.google-analytics\.com|data-measurement-id/i.test(html)) fail(file,'GA4 markup or permission before review');
   const getMeta = (attribute, value) => tags.find(tag => tag.name === 'meta' && tag.attrs[attribute]?.toLowerCase() === value)?.attrs.content || '';
   const csp = getMeta('http-equiv', 'content-security-policy');
   const directives = new Map(csp.split(';').map(part => part.trim().split(/\s+/)).filter(parts => parts[0]).map(([name,...values]) => [name,values]));
@@ -233,6 +236,23 @@ for (const [file, page] of pages) {
   const robots = getMeta('name', 'robots');
   const is404 = /(?:^|[\\/])404(?:\.html|[\\/]index\.html)$/.test(file);
   const legacyMatch=routePath.slice(base.length).match(/^(en|ja)\/journal\/(.*)$/);
+  // All rendered pages (including the language chooser and 404) must
+  // provide a localized route. Legacy refresh documents carry no footer.
+  const localePaths=localeMatch?[localeMatch[1]]:['en','ja'];
+  if(!redirect){
+    const footer=tokenSource.lastIndexOf('<footer');
+    const end=tokenSource.indexOf('</footer>',footer);
+    for(const lang of localePaths){
+      const path=base+lang+'/contact/';
+      const anchors=tags.filter(tag=>tag.name==='a'&&tag.attrs.href);
+      if(!anchors.some(tag=>tag.index>footer&&tag.index<end&&tag.attrs.href===path))fail(file,'missing '+lang+' Contact footer link');
+      if([base+lang+'/privacy/',base+lang+'/about/'].includes(routePath)&&!anchors.some(tag=>tag.index<footer&&new URL(tag.attrs.href,origin+routePath).href===origin+path))fail(file,'missing inline Contact link');
+      if(routePath===path&&(tags.some(tag=>tag.name==='form')||/github\.com\/[^"]+\/issues\/new/i.test(html)))fail(file,'Contact must not accept submissions or direct readers to a public tracker');
+    }
+  }
+  const mailbox=tags.filter(tag=>/^\s*mailto:/i.test(tag.attrs.href||''));
+  const isContact=localeMatch&&routePath===base+localeMatch[1]+'/contact/';
+  if(mailbox.length!==(isContact&&contact?1:0)||mailbox.some(tag=>tag.name!=='a'||tag.attrs.href!==contact?.href))fail(file,'unexpected or missing dedicated Contact address');
   if(legacyMatch){
     const slug=legacyMatch[2].replace(/\/$/,'');
     const target=Object.hasOwn(legacyTargets,slug)?base+legacyMatch[1]+'/'+legacyTargets[slug]:null;
@@ -275,7 +295,7 @@ for (const [file, page] of pages) {
   for (const tag of tags) {
     if (tag.name === 'a') {
       if(!redirect&&tag.attrs.href){
-        try{const destination=new URL(tag.attrs.href,origin+routePath);if(destination.origin===origin&&['en','ja'].some(locale=>destination.pathname.startsWith(base+locale+'/journal/')))fail(file,'normal content links to a retired reading route');if(destination.origin===origin&&['en','ja'].some(locale=>destination.pathname===base+locale+'/contact/'))fail(file,'normal content links to the unpublished Contact route');}catch{}
+        try{const destination=new URL(tag.attrs.href,origin+routePath);if(destination.origin===origin&&['en','ja'].some(locale=>destination.pathname.startsWith(base+locale+'/journal/')))fail(file,'normal content links to a retired reading route');}catch{}
       }
       const rel = (tag.attrs.rel || '').split(/\s+/);
       const isSponsored = rel.includes('sponsored');
@@ -307,7 +327,7 @@ for (const [file, page] of pages) {
   }
 }
 if (!existsSync(resolve(dist, '404.html')) && !existsSync(resolve(dist, '404/index.html'))) errors.push('Missing generated 404 page.');
-for(const locale of ['en','ja'])if(existsSync(resolve(dist,locale,'contact/index.html')))errors.push(`Unpublished Contact page generated for ${locale}.`);
+for(const locale of ['en','ja'])if(!existsSync(resolve(dist,locale,'contact/index.html')))errors.push(`Missing Contact page for ${locale}.`);
 const sitemapFiles = walk(dist).filter(file => /(?:^|[\\/])sitemap[^\\/]*\.xml$/.test(file));
 if (!sitemapFiles.length) errors.push('Missing sitemap XML.');
 for (const file of sitemapFiles) {
@@ -316,10 +336,10 @@ for (const file of sitemapFiles) {
   if (publicMode) {
     const locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decode(match[1]));
     if (!locations.length) fail(file, 'public sitemap is empty');
+    for(const lang of ['en','ja'])if(!locations.includes(origin+base+lang+'/contact/'))fail(file,'missing '+lang+' Contact in sitemap');
     for (const location of locations) {
       if (!location.startsWith(`${origin}${base}`)) fail(file, `sitemap URL does not match public origin/base: ${location}`);
       if(/\/(?:en|ja)\/journal\//.test(location))fail(file,'retired reading redirect is included in the public sitemap');
-      if(/\/(?:en|ja)\/contact\//.test(location))fail(file,'unpublished Contact route is included in the public sitemap');
       internalTarget(file, location);
     }
   }

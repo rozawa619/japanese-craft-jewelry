@@ -114,7 +114,7 @@ HSTSの`includeSubDomains`やpreloadは、全対象サブドメインのHTTPSと
 | 機能 | JA/EN・320/390/PC、価格と購入先、絞込・地図連動・Sources・全画像とリンク |
 | Maps | 未選択/拒否/期限切れではGoogle0、許可後の表示/次ページ/再訪、全撤回・複数タブ、Google帰属・fullscreenを確認 |
 | 地図以外 | AdSense off・未承認リンク通常URL・不要な解析/広告/位置取得なし |
-| 配信照合 | sitemap正規URL群と全公開画像の200/SHA、意図したdraft/Contact除外、404が正しく404 |
+| 配信照合 | sitemap正規URL群と全公開画像の200/SHA、意図したdraft除外、仕様075の日英Contact導線、404が正しく404 |
 | 転送 | 旧→新の言語/商品対応、query/fragment、ループ、二重canonical。旧ホストで実際のHTTP statusを測る |
 
 PowerShellで応答を確認する場合は、本人が実際に決めたURLを渡します。以下の`$approvedPageUrl`は実URLを設定してから使う変数名です。

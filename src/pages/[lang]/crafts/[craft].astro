@@ -4,10 +4,18 @@ import Base from '../../../layouts/Base.astro';
 import PaginatedProductGrid from '../../../components/PaginatedProductGrid.astro';
 import Sources from '../../../components/Sources.astro';
 import Disclosure from '../../../components/Disclosure.astro';
-import {productsFor} from '../../../lib/catalog';
+import {catalogFor,productsFor,makerFor} from '../../../lib/catalog';
 import {contentFor,contentSlug} from '../../../lib/content';
 import {locales,t} from '../../../lib/i18n';
 export async function getStaticPaths(){const paths=[];for(const locale of locales){for(const note of await contentFor('craftNotes',locale)){if(note.body?.trim()&&productsFor(locale).some(p=>p.craftIds.includes(note.data.craftId)))paths.push({params:{lang:locale,craft:contentSlug(note)},props:{note,locale}})}}return paths}
 const {note,locale}=Astro.props;const {Content}=await render(note);const items=productsFor(locale).filter(p=>p.craftIds.includes(note.data.craftId));
+const makers=catalogFor(locale).makers;
+const similarTitle=makers.some(m=>m.name===note.data.title) ||
+  (await contentFor('craftNotes',locale)).some(other=>other.data.craftId!==note.data.craftId && other.data.title===note.data.title);
+const makerNames=[...new Set(items.map(p=>makerFor(p,locale).name))].join(t(locale,', ','・'));
+const title=similarTitle ? note.data.title+' — '+makerNames+t(locale,' jewelry','の作品') : note.data.title;
+const description=makers.some(m=>m.productionNote===note.data.description)
+  ? note.data.description+t(locale,' Explore jewelry by '+makerNames+'.',' '+makerNames+'の作品を紹介します。')
+  : note.data.description;
 ---
-<Base title={note.data.title} description={note.data.description} locale={locale}><div class="wrap page-bottom"><header class="page-heading"><p class="eyebrow">{t(locale,'JEWELRY BY CRAFT','技法から選ぶ')}</p><h1>{note.data.title}</h1><p>{t(locale,'Explore the selection, compare each piece and continue to its retailer.','気になる商品を選び、詳細を確かめて販売店へ。')}</p></header><Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/><PaginatedProductGrid items={items} locale={locale} id="collection-jewelry-grid" pageKey="page"/><details class="collection-context"><summary>{t(locale,'About the craft and materials','技法と素材について')}</summary><div class="prose"><Content/></div></details><div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div></div></Base>
+<Base title={title} description={description} locale={locale}><div class="wrap page-bottom"><header class="page-heading"><p class="eyebrow">{t(locale,'JEWELRY BY CRAFT','技法から選ぶ')}</p><h1>{note.data.title}</h1><p>{t(locale,'Explore the selection, compare each piece and continue to its retailer.','気になる商品を選び、詳細を確かめて販売店へ。')}</p></header><Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/><PaginatedProductGrid items={items} locale={locale} id="collection-jewelry-grid" pageKey="page"/><details class="collection-context"><summary>{t(locale,'About the craft and materials','技法と素材について')}</summary><div class="prose"><Content/></div></details><div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div></div></Base>

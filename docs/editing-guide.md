@@ -256,7 +256,7 @@ provider/目的/条件を変える場合はmap-preferences.tsの版と日英説�
 
 [日本地図の直接選択](japan-map-direct-v18.md)・[残タスク](remaining-task-audit-v17.md)・[法務再確認](legal-review-v17.md)・[商用ホスト移行準備](commercial-host-migration-v17.md)を参照。対応ホスト向けpublic/_headersは移行準備です。現GitHub PagesのHTTPヘッダーを設定済みとはせず、実契約/本人情報/広告実ID・CMP/ドメイン・DNS/アカウント管理/検索実績を技術PASSで完了化しません。AdSense off・実提携未申請/通常URLを維持します。
 
-運営者はSORAです。Contact・会員登録・販売決済・ブログを追加する前提にはしません。未提供の氏名・連絡先も作りません。
+運営者はSORAです。日英のContactは商品情報の訂正、権利関係、掲載依頼、広告・提携、プライバシーの相談を扱います。宛先は[専用Gmailの共通設定](setup.md#お問い合わせ窓口の設定)で管理し、個別の記事や画像に書き込みません。会員登録・販売決済・ブログは追加しません。
 提携は`programs`と個別`links`の両方が承認済みで、実URL・許可ホスト・確認日が揃うときだけ広告化します。`not_applied`を仮に`approved`へ変えません。
 現状の[広告Privacy設定](../src/data/advertising-privacy.json)は`mode: "off"`です。環境変数だけで配信開始できる実装ではありません。
 AdSenseの実アカウント・認定CMP・ホスト適合・Privacy/CSP・配信確認は別の作業です。合格や法令適合を断定せず、[申請前の残作業](pre-application-checklist.md)と[広告運用](affiliate-operations.md)を確認します。

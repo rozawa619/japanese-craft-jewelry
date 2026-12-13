@@ -51,9 +51,17 @@ README等のMarkdownはサイトへ自動掲載されません。画面の文章
 | PUBLIC_PUBLISH_MODE | 未完成はpreview/noindex。本番同等検査と実公開だけpublic |
 | PUBLIC_OPERATOR_NAME | 公開名SORA |
 | PUBLIC_REPOSITORY_URL | README記載の実repo URL |
-| PUBLIC_CONTACT_EMAIL | 空のまま。Contactは公開しない |
+| PUBLIC_CONTACT_EMAIL | 廃止済み。値を設定しても窓口の宛先には使いません。専用Gmailは下記の手順で管理します |
 
 明示したprocess envは.envの読込みで上書きされません。Astro設定は.envを読み、readinessはproduction系envも確認するため、同じprofileを明示して使うのが確実です。詳細は[config](../astro.config.mjs)と[readiness](../scripts/readiness.ts)。
+
+## お問い合わせ窓口の設定
+
+日英の案内ページは `/ja/contact/` と `/en/contact/` です。運営者が公開を認めた専用Gmailだけを [共通設定](../src/config/contact.ts) の `approvedGmail` に指定します。設定は公開リポジトリと配信先に残ります。ログイン用メール、Gitの署名や個人用メールから推測しません。未確認時は空文字を保ちます。空欄や不正形式では準備中と表示し、メールリンクを生成しません。
+
+1. [収益化チェックリスト](monetization-checklist.md) の OWN-01 で宛先と公開可否を確認し、問い合わせの利用目的と管理方法を日英Privacyと照合します。
+2. 下記の検査を実行し、フッター・About・Privacyから両言語の案内を開きます。設定時は画面のアドレスと `mailto:` の宛先が一致し、追加の宛先や本文がないことを確認します。
+3. 公開後に独自ドメインでも再確認します。実際の受信・返信は運営者が確認します。結果と日付のみを ADS-05 と OWN-01 に記録し、メール本文・送信者情報・認証情報は残しません。
 
 ## 本番同等のローカル検査
 
@@ -67,7 +75,6 @@ $env:PUBLIC_BASE_PATH='/'
 $env:PUBLIC_PUBLISH_MODE='public'
 $env:PUBLIC_OPERATOR_NAME='SORA'
 $env:PUBLIC_REPOSITORY_URL='https://github.com/rozawa619/japanese-craft-jewelry'
-$env:PUBLIC_CONTACT_EMAIL=''
 New-Item -ItemType Directory -Path artifacts/checks -Force | Out-Null
 $env:CHECK_IMAGE_REPORT_PATH='artifacts/checks/image-files.json'
 $env:CHECK_DETAIL_IMAGE_REPORT_PATH='artifacts/checks/detail-image-files.json'

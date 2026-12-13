@@ -76,7 +76,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
 <Base title={search.title} description={search.description} locale={locale} socialImage={image||false} breadcrumbs={searchBreadcrumbs} subjectName={p.title}>
 <div class="wrap product-shopping-page" data-product-page>
  <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
- <section class="purchase-hero" data-product-intro>
+ <section class="purchase-hero" data-product-intro data-object-id={p.id} data-object-prefecture={p.prefectureIds[0]} data-object-craft={p.craftIds[0]}>
   <header class="purchase-intro"><p class="eyebrow">{labels('crafts',p.craftIds,locale)} / {labels('productTypes',p.productType,locale)}</p><p class="purchase-product-name">{p.title}</p><h1>{story.headline}</h1></header>
   <div class="purchase-visual">{image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}{hasDestination&&<a class="official-visual-link" href={primaryUrl} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}</div>
   <div class="purchase-buy"><p class="purchase-standfirst">{story.standfirst}</p>

@@ -1,3 +1,4 @@
+import {assertContact} from './contact-assertions.mjs';
 import assert from 'node:assert/strict';
 
 /** Shared by the full browser suite and a focused follow-up when metadata
@@ -19,8 +20,12 @@ export async function assertPublicationMetadata(browser,{route,base,publishMode,
     assert.match(robots,/noindex/);assert.equal(await page.locator('link[rel="canonical"]').count(),0);
    }
    assert.equal((await page.request.get(route(locale,'objects/hamamatsuya-yosegi-kanzashi/'))).status(),404);
-   assert.equal((await page.request.get(route(locale,'contact/'))).status(),404,'Deferred Contact route must return404.');
-   results.push({locale,robots,canonical:await page.locator('link[rel="canonical"]').count()?await page.locator('link[rel="canonical"]').getAttribute('href'):null,withdrawnHairpin:404,contact:404});
+   const canonical=await page.locator('link[rel="canonical"]').count()?await page.locator('link[rel="canonical"]').getAttribute('href'):null;
+   assert.equal((await page.goto(route(locale,'contact/'))).status(),200);
+   const state=await assertContact(page,locale);
+   if(publishMode==='public')assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),new URL(base+locale+'/contact/',siteUrl).href);
+   else assert.match(await page.locator('meta[name="robots"]').getAttribute('content'),/noindex/);
+   results.push({locale,robots,canonical,withdrawnHairpin:404,contact:200,...state});
   }
   return results;
  }finally{await page.close();}

@@ -41,6 +41,7 @@ active.push('docs/frontier-engineering.md','docs/markdown-guide.md','specs/READM
  'specs/068-stable-catalog-availability/spec.md','specs/068-stable-catalog-availability/validation.md',
  'specs/069-purchase-availability-followup/spec.md','specs/069-purchase-availability-followup/validation.md');
 const specDocumentNames = ['requirements.md', 'design.md', 'tasks.md', 'validation.md'];
+active.push('docs/monetization-checklist.md','docs/monetization-analytics.md','docs/monetization-google.md','docs/monetization-quality.md','docs/monetization-affiliate.md');
 const specFolders = await readdir(resolve(root, 'specs'), { withFileTypes: true });
 for (const folder of specFolders.filter(entry => entry.isDirectory()).sort((a, b) => a.name.localeCompare(b.name))) {
  const specPath = 'specs/' + folder.name;

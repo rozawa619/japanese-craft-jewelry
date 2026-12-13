@@ -1,0 +1,24 @@
+---
+import {measurementFor} from '../../scripts/lib/web-analytics-policy.mjs';
+import clientUrl from '../lib/measurement-client.mjs?url&no-inline';
+import {pagePath} from '../config/site';
+import {t,type Locale} from '../lib/i18n';
+interface Props { locale:Locale; canonical:string }
+const {locale,canonical}=Astro.props;
+const id=measurementFor(import.meta.env);
+---
+{id && <aside hidden data-ga-settings data-measurement-id={id} data-page={canonical} class="wrap" aria-label={t(locale,'Optional analytics','任意のアクセス解析')}>
+  <details>
+    <summary>{t(locale,'Google Analytics cookie settings','Google アナリティクスのCookie設定')}</summary>
+    <p>{t(locale,'May we use Google Analytics cookies to learn which pages, pieces and social posts bring readers here? Your choice is saved for 30 days on this device. You can change it here at any time. Ads and maps have separate settings.','よく読まれる記事や商品、SNSからの訪問を調べるため、Google アナリティクスのCookieを使ってよいですか。選択はこの端末に30日間保存し、ここでいつでも変更できます。広告や地図の設定とは別です。')} <a href={pagePath('privacy/',locale)}>{t(locale,'Privacy','プライバシー')}</a></p>
+    <button type="button" data-choice="yes">{t(locale,'Allow analytics','解析を許可する')}</button>
+    <button type="button" data-choice="no">{t(locale,'Decline or withdraw','拒否・撤回する')}</button>
+    <p role="status" data-ga-status></p>
+  </details>
+  <script is:inline type="module" src={clientUrl}></script>
+</aside>}
+<style>
+  aside {padding-block:1rem}
+  summary {cursor:pointer;text-decoration:underline}
+  button {font:inherit;color:inherit;background:transparent;min-height:44px;border:1px solid currentColor;padding:.5rem 1rem;margin:.25rem .5rem .25rem 0;cursor:pointer}
+</style>

@@ -47,7 +47,7 @@ const progress = () => writeJson(reportPath, results);
 progress();
 const baseEnv = {
   ...Object.fromEntries(Object.entries(process.env).filter(([key]) => !key.startsWith('PUBLIC_') && key !== 'CHECK_DIST_DIR')),
-  ASTRO_TELEMETRY_DISABLED: '1', PUBLIC_PUBLISH_MODE: 'preview', PUBLIC_SITE_URL: '', PUBLIC_BASE_PATH: '/', PUBLIC_CONTACT_EMAIL: '', PUBLIC_OPERATOR_NAME: '', PUBLIC_REPOSITORY_URL: '',
+  ASTRO_TELEMETRY_DISABLED: '1', PUBLIC_PUBLISH_MODE: 'preview', PUBLIC_SITE_URL: '', PUBLIC_BASE_PATH: '/', PUBLIC_CONTACT_EMAIL: 'unreviewed@example.invalid', PUBLIC_OPERATOR_NAME: '', PUBLIC_REPOSITORY_URL: '',
 };
 function fixture(name) {
   const directory = resolve(runRoot, name);
@@ -131,8 +131,10 @@ function analyze(directory, targetIds, ordinaryRoute, publicMetadata = false) {
   }
   const sitemap = readFileSync(resolve(dist, 'sitemap.xml'), 'utf8');
   if (/\/journal\//.test(sitemap)) errors.push('Retired reading routes present in sitemap');
-  if (/\/(?:en|ja)\/contact\//.test(sitemap)) errors.push('Deferred Contact route present in sitemap');
-  for (const locale of ['en','ja']) if (existsSync(resolve(dist,locale,'contact/index.html'))) errors.push('Deferred Contact page generated for '+locale);
+  for(const locale of ['en','ja']){
+    if(!existsSync(resolve(dist,locale,'contact/index.html')))errors.push('Missing Contact page for '+locale);
+    if(sitemap.includes('/'+locale+'/contact/</loc>')!==publicMetadata)errors.push('Contact indexing differs from publish mode for '+locale);
+  }
   if (/test-only-draft/.test(sitemap)) errors.push('Draft route present in sitemap');
   if (!publicMetadata && /<loc(?:\s|>)/.test(sitemap)) errors.push('Preview sitemap unexpectedly has indexed URLs');
   if (publicMetadata) {

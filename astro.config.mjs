@@ -1,10 +1,10 @@
 import { defineConfig } from 'astro/config';
 import { resolve } from 'node:path';
-import { cloudflareAnalyticsPolicy } from './scripts/lib/web-analytics-policy.mjs';
+import { measurementPolicy } from './scripts/lib/web-analytics-policy.mjs';
 import { projectRoot, syncSiteData } from './scripts/lib/site-data.mjs';
 try { process.loadEnvFile('.env'); } catch (error) { if (error.code !== 'ENOENT') throw error; }
 syncSiteData();
-const analytics = cloudflareAnalyticsPolicy();
+const analytics = measurementPolicy();
 const regionalData = ['prefectures', 'shared'].map(dir => resolve(projectRoot, 'src', 'data', dir).replaceAll('\\', '/') + '/');
 export default defineConfig({
   site:process.env.PUBLIC_SITE_URL||undefined,

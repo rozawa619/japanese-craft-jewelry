@@ -1,3 +1,4 @@
+import {assertContact} from './contact-assertions.mjs';
 import './lib/site-data-ready.mjs';
 import { chromium } from '@playwright/test';
 import assert from 'node:assert/strict';
@@ -136,11 +137,9 @@ try {
       await page.locator('button[type="reset"]').click();
       assert.equal(await page.locator('select[name="material"]').inputValue(), '');
     });
-    await check(`Live ${viewport.name}: contact points to the real repository`, async () => {
-      await page.goto(url(paths.contact));
-      assert.equal(await page.locator('.contact-option a').getAttribute('href'), 'https://github.com/rozawa619/ito-craft/issues/new');
-      assert.match(await page.locator('.contact-option').innerText(), /GitHub account is required/);
-      assert.equal(await page.locator('form').count(), 0);
+    await check(`Live ${viewport.name}: dedicated Contact state`, async () => {
+      assert.equal((await page.goto(url(paths.contact))).status(), 200);
+      return assertContact(page, 'en');
     });
     await check(`Live ${viewport.name}: missing page returns a usable HTTP 404`, async () => {
       const response = await page.goto(url('en/this-page-does-not-exist/'));

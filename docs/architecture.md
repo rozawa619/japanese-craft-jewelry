@@ -1,5 +1,7 @@
 # 構成とデータの流れ
 
+[収益化チェックリスト](monetization-checklist.md)の仕様075では、日英Contactを既存ポリシーから生成し、公開承認済み専用Gmailだけを `src/config/contact.ts` から参照します。GA4は `scripts/lib/web-analytics-policy.mjs` の独自ドメイン判定と専用の有効化判定、ブラウザの計測同意に分けます。広告や地図の設定からは有効にできません。
+
 このサイトは、日本各地の工芸ジュエリーを日英で紹介するAstroの静的サイトです。商品や価格をファイルで編集し、検証してHTMLを生成します。公開先にNodeのアプリサーバー、DB、管理画面、注文・決済APIはありません。Nodeは開発・検証・静的生成のために使います。
 
 この文書は編集先と、データが画面に表示されるまでの流れを説明します。起動は[セットアップ](setup.md)、実際の変更は[編集手順](editing-guide.md)、確認の組合せは[検証手順](verification-guide.md)、AIへの引継ぎは[依頼文](ai-handoff.md)を参照してください。公開版と配信確認は[公開記録](deployment-results.json)、作業の状態と残りは[引継ぎ台帳](handoff-status.json)で確認します。

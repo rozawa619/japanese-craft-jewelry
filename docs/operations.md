@@ -3,6 +3,7 @@
 現在の手順は文書改訂017で目的別に分けました。
 
 - 初回/別PC/環境エラー：[setup](setup.md)
+- 日英のお問い合わせ窓口：[専用Gmailの設定](setup.md#お問い合わせ窓口の設定)と[収益化チェックリスト](monetization-checklist.md)の ADS-05・OWN-01 を参照します。2026-12-13以降は日英の案内ページで HTTP 200 を確認し、メール受付の可否と送受信結果を別に記録します。過去の非公開・404の手順は使いません。
 - 商品・文章・価格・画像：[編集ガイド](editing-guide.md)
 - 変更後の確認とreport保存：[検証ガイド](verification-guide.md)
 - 全体構造：[architecture](architecture.md)

@@ -1,3 +1,4 @@
+import {assertContact} from './contact-assertions.mjs';
 import './lib/site-data-ready.mjs';
 import { chromium } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
@@ -166,21 +167,12 @@ try {
     await check(`${viewport.name}: privacy and contact match configured services`, async () => {
       await page.goto(route('en/privacy/'));
       const text = await page.locator('main').innerText();
-      assert.match(text, /do not use analytics scripts/i);
-      assert.match(text, /does not provide user accounts/i);
+      assert.match(text, /Cloudflare Web Analytics/);
+      assert.match(text, /do not offer accounts/i);
+      assert.equal(await page.locator('main a[href$="contact/"]').count(), 1);
       assert.equal(await page.locator('form').count(), 0);
-      await page.goto(route(routes.contact));
-      const contact = page.locator('.contact-option');
-      if (process.env.PUBLIC_CONTACT_EMAIL) {
-        assert.equal(await contact.locator('a[href^="mailto:"]').getAttribute('href'), `mailto:${process.env.PUBLIC_CONTACT_EMAIL}`);
-      } else if (process.env.PUBLIC_REPOSITORY_URL) {
-        assert.equal(await contact.locator('a').getAttribute('href'), `${process.env.PUBLIC_REPOSITORY_URL.replace(/\/$/, '')}/issues/new`);
-        assert.match(await contact.innerText(), /GitHub account is required/i);
-      } else {
-        assert.equal(await contact.locator('a').count(), 0);
-        assert.match(await contact.innerText(), /No editorial contact channel is active/i);
-      }
-      return { emailConfigured: !!process.env.PUBLIC_CONTACT_EMAIL, repositoryConfigured: !!process.env.PUBLIC_REPOSITORY_URL };
+      assert.equal((await page.goto(route(routes.contact))).status(), 200);
+      return assertContact(page, 'en');
     });
 
     await check(`${viewport.name}: missing URL responds with HTTP 404`, async () => {

@@ -1,5 +1,7 @@
 # SORA｜旅先で待ち合わせ — 新チャットへの完全引継ぎ入口
 
+SNSから商品詳細へのリンクは[計測手順とUTM規則](../monetization-analytics.md)に従い、投稿ごとにリンクと商品IDを対応付けます。GA4の稼働状況は[収益化チェックリスト](../monetization-checklist.md)で確認してください。
+
 **最終更新 2026-12-12（JST）｜アクセサリー副業プロジェクト**
 
 新しいチャットや別のAIは、このページを最初に開き、**毎回GitHubの最新 `main` を読む**。進行中の回と次の作業は[制作台帳](production-status.json)の `currentEpisodeId` と `nextAction` で確認する。回ごとの記録は `episodePath`、現行指示文は `currentPromptVersion` を参照する。添付やTikTokを閲覧できない場合は該当項目を未確認として扱う。 [コピペ用の引継ぎ文](#6-新しいチャットや別のaiに渡す引継ぎ文)

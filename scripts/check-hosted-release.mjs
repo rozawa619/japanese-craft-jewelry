@@ -1,3 +1,4 @@
+import {assertContact} from './contact-assertions.mjs';
 import './lib/site-data-ready.mjs';
 import {chromium} from '@playwright/test';
 import {assertVisitGuide} from './visit-assertions.mjs';
@@ -11,7 +12,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const origin=new URL(process.env.CHECK_BASE_URL||'https://rozawa619.github.io').origin;
 const baseParts=(process.env.PUBLIC_BASE_PATH||'/japanese-craft-jewelry/').split('/').filter(Boolean);
 const base='/'+baseParts.join('/')+(baseParts.length?'/':'');
-const report={checkedAt:new Date().toISOString(),origin,base,method:'Read-only verification of the deployed site with fresh Chrome and HTTP requests. Canonical sitemap routes, inline executable CSP hashes, current local-vs-published image hashes, deferred Contact, operator, material links and final factual details. No retailer navigation, form entry, application or registration.',checks:[],failures:[],pages:[],assets:[],consoleErrors:[],pageErrors:[]};
+const report={checkedAt:new Date().toISOString(),origin,base,method:'Read-only verification of the deployed site with fresh Chrome and HTTP requests. Canonical sitemap routes, inline executable CSP hashes, current local-vs-published image hashes, dedicated Contact, operator, material links and final factual details. No retailer navigation, form entry, application or registration.',checks:[],failures:[],pages:[],assets:[],consoleErrors:[],pageErrors:[]};
 const catalog=JSON.parse(await readFile(resolve(root,'src/data/catalog.json'),'utf8'));
 const translations=JSON.parse(await readFile(resolve(root,'src/data/translations/ja.json'),'utf8'));
 const visits=JSON.parse(await readFile(resolve(root,'src/data/visits.json'),'utf8'));
@@ -33,7 +34,7 @@ try{
   const expectedSitemap=await readFile(resolve(root,'dist/sitemap.xml'),'utf8');
   const expectedLocations=[...expectedSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
   assert.deepEqual([...locations].sort(),expectedLocations.sort(),'Deployed sitemap must match the final local public build.');
-  assert.equal(locations.some(location=>/\/(?:en|ja)\/(?:contact|journal)\//.test(location)),false);
+  assert.equal(locations.some(location=>/\/(?:en|ja)\/journal\//.test(location)),false);
   for(let offset=0;offset<locations.length;offset+=6){
    const settled=await Promise.allSettled(locations.slice(offset,offset+6).map(async location=>{
     assert.ok(location.startsWith(origin+base));
@@ -52,7 +53,8 @@ try{
     assert.ok(html.includes('rel="canonical" href="'+location+'"'));
     assert.equal(/"@type"\s*:\s*"Article"/.test(html),false);
     assert.equal(/data-sponsored="true"/.test(html),false);
-    assert.equal(/href="[^"#]*\/(?:en|ja)\/contact\//.test(html),false);
+    const footer=html.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/i)?.[1]||'';
+    assert.ok(footer.includes('href="'+base+relativePath.split('/')[0]+'/contact/"'),'Localized Contact link missing: '+location);
     const links=[...html.matchAll(/<link\b((?:"[^"]*"|'[^']*'|[^'">])*)>/gi)].map(m=>attrs(m[1]));
     const localLinks=[...localHtml.matchAll(/<link\b((?:"[^"]*"|'[^']*'|[^'">])*)>/gi)].map(m=>attrs(m[1]));
     for(const lang of ['en','ja','x-default'])assert.equal(links.find(link=>link.hreflang===lang)?.href,localLinks.find(link=>link.hreflang===lang)?.href,location+' '+lang);
@@ -86,9 +88,12 @@ try{
   return {uniqueImageFiles:report.assets.length,styledProducts:Object.keys(registry).length,productDetails:Object.keys(detailRegistry).length};
  });
  for(const locale of ['en','ja']){
-  await check(locale+' deferred Contact returns 404 and remains outside sitemap/navigation',async()=>{
-   const response=await page.request.get(url(locale,'contact/'));assert.equal(response.status(),404);
-   await page.goto(url(locale));assert.equal(await page.locator('a[href$="/en/contact/"],a[href$="/ja/contact/"]').count(),0);
+  await check(locale+' Privacy and dedicated Contact',async()=>{
+   assert.equal((await page.goto(url(locale,'privacy/'))).status(),200);
+   const link=page.locator('main a[href$="contact/"]');
+   assert.equal(new URL(await link.getAttribute('href'),page.url()).href,url(locale,'contact/'));
+   assert.equal((await page.goto(url(locale,'contact/'))).status(),200);
+   return assertContact(page,locale);
   });
   await check(locale+' SORA, material routes and plain selection policy are published',async()=>{
    await page.goto(url(locale,'about/'));const about=await page.locator('main').innerText();assert.match(about,/SORA/);assert.doesNotMatch(about,/rozawa619/);

@@ -47,9 +47,9 @@ if(selected.some(product=>!product))throw new Error('Two real published selectio
 const selectedIds=selected.map(product=>product.id);
 const featuredByKind={featurePierced:selected[0],featureClip:selected[1],...Object.fromEntries(published.filter(product=>editorialImages[product.id]&&!selectedIds.includes(product.id)).map((product,index)=>['featureAdditional'+index,product]))};
 const unillustrated=Object.fromEntries(published.filter(product=>!editorialImages[product.id]).map((product,index)=>['productAdditional'+index,product]));
-const routes={...Object.fromEntries(Object.entries(unillustrated).map(([kind,product])=>[kind,'objects/'+product.slug+'/'])),home:'',objects:'objects/',product:'objects/'+longest.slug+'/',...Object.fromEntries(Object.entries(featuredByKind).map(([kind,product])=>[kind,'objects/'+product.slug+'/'])),regions:'places/',...Object.fromEntries(Object.entries(regionByKind).map(([kind,id])=>[kind,'places/'+id+'/'])),craft:'crafts/hakone-yosegi/',policy:'editorial-policy/'};
+const routes={...Object.fromEntries(Object.entries(unillustrated).map(([kind,product])=>[kind,'objects/'+product.slug+'/'])),home:'',objects:'objects/',product:'objects/'+longest.slug+'/',...Object.fromEntries(Object.entries(featuredByKind).map(([kind,product])=>[kind,'objects/'+product.slug+'/'])),regions:'places/',...Object.fromEntries(Object.entries(regionByKind).map(([kind,id])=>[kind,'places/'+id+'/'])),craft:'crafts/hakone-yosegi/',policy:'editorial-policy/',about:'about/',contact:'contact/',privacy:'privacy/',disclosure:'affiliate-disclosure/'};
 const legacyTargets={"":"objects/","hakone-yosegi-pierced-earrings":"objects/hamamatsuya-surgical-stainless-pierced-earrings/","hakone-yosegi-non-pierced-earrings":"objects/hamamatsuya-yosegi-non-pierced-earrings/","everyday-craft-earrings":"objects/","pierced-or-clip-on":"objects/","buying-from-overseas":"objects/","understanding-yosegi":"crafts/hakone-yosegi/"};
-const report={checkedAt:new Date().toISOString(),origin,base,sourceInputs:{started:sourceInputs},method:'Fresh headless Chrome with no existing user profile. EN/JA at 1440, 390 and 320px: all published products, every nonempty maker region from the actual catalog, product-specific decision and comparison copy, price/official destination pairing, native details, no-blog/no-Contact navigation, withdrawn Contact 404, all registered styling images and truthful OfficialPreview fallback, filters, language/query/hash and accessibility with every axe rule enabled. Source data hashes are compared at completion. Does not open retailer destinations or submit affiliate applications.',checks:[],pages:[],screenshots:[],pageErrors:[],consoleErrors:[],failures:[]};
+const report={checkedAt:new Date().toISOString(),origin,base,sourceInputs:{started:sourceInputs},method:'Fresh headless Chrome with no existing user profile. EN/JA at 1440, 390 and 320px: all published products, every nonempty maker region from the actual catalog, product-specific decision and comparison copy, price/official destination pairing, native details, no-blog navigation, localized Contact and Privacy routes, all registered styling images and truthful OfficialPreview fallback, filters, language/query/hash and accessibility with every axe rule enabled. Source data hashes are compared at completion. Does not open retailer destinations or submit affiliate applications.',checks:[],pages:[],screenshots:[],pageErrors:[],consoleErrors:[],failures:[]};
 await mkdir(resolve(root,'artifacts'),{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const check=async(name,action)=>{try{const detail=await action();report.checks.push({name,status:'passed',...(detail===undefined?{}:{detail})});console.log('PASS '+name)}catch(error){const message=error instanceof Error?error.message:String(error);report.checks.push({name,status:'failed',message});report.failures.push({name,message});console.error('FAIL '+name+': '+message)}};
@@ -187,7 +187,8 @@ try{
      assert.equal(text.includes('hamamatsuya-yosegi-kanzashi'),false);
      if(locale==='ja')assert.ok((text.match(/[ぁ-んァ-ヶ一-龠]/g)||[]).length>30,'Japanese page needs translated main content.');
      assert.equal(await page.locator('a[href*="/journal/"]').count(),0,'Regular pages must not link to retired reading pages.');
-     assert.equal(await page.locator('a[href$="/en/contact/"], a[href$="/ja/contact/"]').count(),0,'Contact is intentionally unpublished and must not remain in navigation or content links.');
+     assert.equal(await page.locator('footer a[href$="/'+locale+'/contact/"]').count(),1);
+     if(kind==='about'||kind==='privacy')assert.equal(await page.locator('main a[href$="contact/"]').count(),1);
      if(kind==='home'){
       for(const figure of await page.locator('figure[data-editorial-asset]').all())assertStylingDisclosure(await figure.locator('figcaption').innerText(),locale);
      }
@@ -382,7 +383,7 @@ try{
   }
   const sitemap=await (await page.request.get(new URL(base+'sitemap.xml',origin).href)).text();
   assert.equal(/\/(en|ja)\/journal\//.test(sitemap),false);
-  assert.equal(/\/(en|ja)\/contact\//.test(sitemap),false);
+  for(const locale of ['en','ja'])assert.equal(sitemap.includes('/'+locale+'/contact/</loc>'),process.env.PUBLIC_PUBLISH_MODE==='public');
   await page.close();return results;
  });
  await check('No uncaught client exceptions',()=>assert.deepEqual(report.pageErrors,[]));

@@ -3,7 +3,7 @@ title: "プライバシーについて"
 description: "現在の閲覧情報の扱いと、Google広告を導入する場合の情報利用・設定方法について。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
@@ -17,6 +17,8 @@ Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する
 独自ドメイン soracraftjewelry.com はCloudflare Workersの静的配信機能で配信しています。Cloudflareは配信・セキュリティのため、IPアドレス、ブラウザ・リクエスト情報、アクセス先URL等の接続情報を[プライバシーポリシー](https://www.cloudflare.com/privacypolicy/)に従って処理します。移行期間中は旧GitHub Pagesサイトにもアクセスできる場合があります。GitHubは、GitHubへのログインの有無にかかわらず、セキュリティのために閲覧者のIPアドレスを記録・保存します。詳しくは[GitHub Pagesのデータ収集について](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)と[GitHubのプライバシーに関する説明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)をご覧ください。
 
 ## アクセス解析について
+
+**Google アナリティクス（GA4）は現在停止中です。** Googleの解析用Cookieは設定しません。今後導入する場合は、送信項目、送信先、保存期間を明示し、計測への同意を得た後に限り読み込みます。拒否や撤回もできるようにします。地図を許可しても、解析や広告には同意したことになりません。
 
 soracraftjewelry.comでは、サイトの改善にCloudflare Web Analyticsを使っています。ページ閲覧数、参照元、国別のアクセス傾向、ブラウザや端末の種類、ページの表示性能などを集計します。計測対象の閲覧では、Cloudflareがstatic.cloudflareinsights.comのスクリプトを自動で追加し、そのスクリプトが計測情報をsoracraftjewelry.comの /cdn-cgi/rum に送信します。Cloudflareによると、このスクリプトはCookieやlocalStorageを使わず、同社の顧客サイトを横断して個々の閲覧者を追跡しません。 [データ収集について](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) · [集計項目](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/)
 
@@ -63,6 +65,10 @@ Google広告は、必要な説明や同意の仕組みが整うまで配信し�
 ## 作り手やお店の情報について
 
 ジュエリーの紹介に必要な範囲で、公式に公表された仕事・店舗の情報を使います。紹介に関係のない私生活の情報は集めません。
+
+## メールでのお問い合わせ
+
+プライバシーに関するご質問や訂正依頼は、[お問い合わせ](../contact/)をご覧ください。お使いのメールアプリから送信すると、Gmailを通じてSORAに送信元アドレスと本文が届きます。内容の確認と返信に利用します。本人確認書類、注文記録、決済情報は送らないでください。Gmailでの情報の取り扱いは[Googleのプライバシーポリシー](https://policies.google.com/privacy?hl=ja)をご確認ください。
 
 ## この方針の更新
 

@@ -3,7 +3,7 @@ title: "Privacy"
 description: "Our current use of browsing information, and your choices if Google advertising is introduced."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
@@ -17,6 +17,8 @@ This policy explains browsing information and advertising at Japanese Craft Jewe
 The custom domain soracraftjewelry.com is delivered using Cloudflare Workers static assets. Cloudflare processes connection information (such as IP address, browser/request information and requested URL) for delivery and security under its [privacy policy](https://www.cloudflare.com/privacypolicy/). The legacy GitHub Pages site may remain accessible during migration. GitHub logs and stores visitors' IP addresses for security purposes, whether or not they are signed into GitHub. See [GitHub Pages and data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Website analytics
+
+**Google Analytics (GA4) is currently off.** We do not set Google Analytics cookies. Before enabling it, we will explain what is sent, who receives it and how long it is kept. We will load the tag only after you opt in and let you decline or withdraw consent. Allowing maps does not give consent for analytics or advertising.
 
 We use Cloudflare Web Analytics on soracraftjewelry.com to improve the site. It provides aggregate information about page views, referring sites, countries, browsers, device types and page performance. For visits included in measurement, Cloudflare automatically adds a script from static.cloudflareinsights.com. The script sends measurements to /cdn-cgi/rum on soracraftjewelry.com. Cloudflare states that the script does not use cookies or localStorage and that it does not track individual visitors across its customers' sites. [Cloudflare Web Analytics data collection](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) · [Reporting dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/)
 
@@ -63,6 +65,10 @@ There is currently no advertising-consent banner and no advertising consent save
 ## Maker and shop information
 
 We use officially published professional and shop information where it is needed to introduce the jewelry. We do not collect private-life information unrelated to that purpose.
+
+## Email inquiries
+
+See [Contact SORA](../contact/) for privacy questions or corrections. Sending email through your own mail app shares your address and message with SORA via Gmail. We use them to look into your request and respond. Please omit identity documents, order records and payment details. See [Google’s privacy policy](https://policies.google.com/privacy?hl=en) for Gmail’s handling of information.
 
 ## Changes to this policy
 

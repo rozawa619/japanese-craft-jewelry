@@ -10,6 +10,10 @@ on:
       - scripts/lib/web-analytics-policy.mjs
       - scripts/check-built.mjs
       - scripts/check-advertising-privacy.mjs
+      - src/lib/measurement-client.mjs
+      - src/components/AnalyticsChoice.astro
+      - scripts/check-measurement.mjs
+      - tests/measurement.test.ts
       - tests/web-analytics-policy.test.ts
       - tests/dependency-security.test.ts
       - src/pages/index.astro
@@ -43,4 +47,4 @@ jobs:
       - run: npm install -g "$(node -p "require('./package.json').packageManager")"
       - run: pnpm install --frozen-lockfile
       - run: pnpm audit --audit-level=low
-      - run: pnpm readiness && pnpm verify && pnpm check:seo
+      - run: pnpm readiness && pnpm verify && pnpm check:seo && pnpm check:measurement

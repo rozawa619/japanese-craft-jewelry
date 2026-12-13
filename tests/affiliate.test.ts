@@ -159,12 +159,13 @@ test('publication verifies the base path of the custom domain and legacy Pages',
   );
 });
 
-test('technical publication permits deferred Contact without certifying an affiliate application', () => {
+test('technical publication distinguishes dedicated Contact status without certifying an affiliate application', () => {
   const env = { PUBLIC_SITE_URL: 'https://jewelry.test', PUBLIC_PUBLISH_MODE: 'public', PUBLIC_OPERATOR_NAME: 'SORA' };
   assert.deepEqual(checkReadiness(env).blockers, []);
   assert.ok(checkReadiness({ ...env, PUBLIC_PUBLISH_MODE: 'preview' }).blockers.some(message => message.includes('PUBLIC_PUBLISH_MODE')));
   assert.ok(checkReadiness({ ...env, PUBLIC_OPERATOR_NAME: '' }).blockers.some(message => message.includes('PUBLIC_OPERATOR_NAME')));
-  assert.ok(checkReadiness(env).information.some(message => /Contact is intentionally unpublished/.test(message)));
+  assert.ok(checkReadiness({ ...env, PUBLIC_OPERATOR_NAME: 'Unreviewed name' }).blockers.some(message => message.includes('PUBLIC_OPERATOR_NAME')));
+  assert.ok(checkReadiness(env).information.some(message => /Contact: dedicated Gmail/.test(message)));
   assert.ok(checkReadiness(env).information.some(message => /Application preparation is a separate, pending review/.test(message)));
 });
 

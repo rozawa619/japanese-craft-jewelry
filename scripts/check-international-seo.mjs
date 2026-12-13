@@ -132,7 +132,7 @@ if(errors.length){finish();}else{
   report.sitemapUrls=locations.length;
   requireCondition(new Set(locations).size===locations.length,'sitemap','Duplicate URL.');
   requireCondition(locations.length===pages.size&&locations.every(url=>pages.has(url)),'sitemap','Sitemap and indexable canonical page set must match.');
-  for(const url of locations){const parsed=new URL(url);requireCondition(parsed.origin===origin&&parsed.pathname.startsWith(base)&&!parsed.search&&!parsed.hash&&!/\/(?:journal|contact)\//.test(parsed.pathname),'sitemap','Noncanonical, retired or out-of-base URL.');}
+  for(const url of locations){const parsed=new URL(url);requireCondition(parsed.origin===origin&&parsed.pathname.startsWith(base)&&!parsed.search&&!parsed.hash&&!/\/journal\//.test(parsed.pathname),'sitemap','Noncanonical, retired or out-of-base URL.');}
  }
  const robotsFile=resolve(dist,'robots.txt');
  if(!existsSync(robotsFile))fail('robots','Missing robots.txt.');else{const robots=readFileSync(robotsFile,'utf8');requireCondition(/User-agent:\s*\*/i.test(robots)&&/^Allow:\s*\/$/m.test(robots)&&!/^Disallow:\s*\/$/m.test(robots)&&robots.includes('Sitemap: '+new URL(base+'sitemap.xml',origin).href),'robots','Public crawl or sitemap instructions are incorrect.');}
