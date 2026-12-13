@@ -9,7 +9,7 @@
 - 原本：`public/images/styling-jp-iwaya-yame-20mm-red-urushi-bead-pendant-v37.webp`（1536×1024）
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-iwaya-yame-20mm-red-urushi-bead-pendant-v37.webp
 - セリフ：「君に会う日は、ちょっと特別なの。」
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・映像サンプル確認済み、細部・音声・公開未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -60,3 +60,49 @@ Cute, elegant adult Japanese female voice, native pitch accent and warm slightly
 ## 次の作業
 
 Generate Fukuoka episode 4 from unchanged v37 original via wider Flow Ingredients (Frames only if actual preview fits) or fresh Gemini. Review 0, 0.5, 1s, speech, later and final samples for complete red opaque spherical bead, thin black cord, relative scale, position, original face, hair, white neckline and fixed framing. Audition exact line, timing, echo, repetition and lip sync. Preserve prior statuses and TOP10-first policy.
+
+## Instagramリール紹介文
+
+2026-12-13 JST・添付動画の映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。検索語は商品正本に基づくが動作未検証。
+
+```text
+Meet me in Yame, Fukuoka. ❤️
+
+Every day I get to see you feels a little special.
+
+Soft sunlight, a peaceful moment, and a beautiful touch of red.
+
+Today's accessory is a red urushi lacquer pendant by Iwaya, crafted in Yame using traditional Japanese lacquering techniques.
+
+Its rich red color and beautiful glossy finish bring timeless elegance to a simple white outfit.
+
+Sometimes, a little detail makes an ordinary day unforgettable.
+
+Discover this piece via the link in my bio. Search for “Iwaya red urushi”.
+
+福岡・八女で待ち合わせ。
+
+「君に会う日は、ちょっと特別なの。」
+
+今日のアクセサリーは、漆工房岩弥の「漆玉ペンダント20mm レッド」。
+
+八女に受け継がれる漆の技術を生かした、深みのある赤と美しい艶が魅力的。
+
+白い服に、ひと粒の赤を添えて。
+
+あなたと過ごす時間が、今日も素敵な思い出になりますように。❤️
+
+プロフィールのリンクから「岩弥 漆玉 レッド」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #漆アクセサリー #Fukuoka #JapaneseJewelry #UrushiJewelry
+```
+
+## Instagram用添付動画確認（2026-12-13 JST）
+
+2026-12-13 JST: Opened actual uploaded authenticated_video_2bc6acd5ca8e531f5010c7743b7d75cedeb474d20bbe676a9eea7a29829ab2ea(1).mp4. ffprobe confirms 512x910, 30 fps, 300 video frames, 10.000 s video duration, audio stream 9.981667 s. Decoded and visually inspected contact sheet at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s. Compared exact current main original v37 blob 4dff72f8de2c659ff7e5f64475c8b10aa1ae5e2a and authoritative product record src/data/prefectures/fukuoka/products/iwaya-yame-20mm-red-urushi-bead-pendant.json. Single glossy dark red spherical bead, fine dark cord, white boat-neck top, side-parted dark hair in low bun and wooden window with green foliage identify Fukuoka episode 4. Entire head, both eyes, mouth, visible cord and entire bead fit with ample margins throughout sampled frames. One bead visible, no obvious extra jewelry. Spherical silhouette, red color, gloss and central placement broadly resemble source; bead appears slightly smaller relative to face, exact scale, lacquer surface and physical fidelity unverified. Background differs: more extensive wooden-framed window and greenery than original. Outfit and hair broadly resemble reference and remain stable across samples. Natural gentle smile and no obvious newly added isolated dark spots at contact-sheet resolution. Mouth opens during 1–3.5s samples, closes at 5s and later samples; exact speech timing/content cannot be determined visually. Audio not auditioned; pronunciation, pitch, actual utterance, timing, repetitions, reverb, lip sync and ambient audio unverified. Generator/model/mode/prompt version, full frame-by-frame continuity and publication unverified. Caption uses planned dialogue not transcription, product facts from current catalog; three English tags and bilingual profile CTA follow latest Instagram template. Profile registration documented in docs/sns-referral-2026-12-11.md; exact search terms based on current product title, actual search behavior not independently tested. No item-level craft certification or affiliate status claimed.
+
+## Instagram作成後の次の作業
+
+Retain episode 4 clip as candidate; review exact source-relative bead scale, color, lacquer finish and background fidelity, audition actual dialogue, pronunciation, timing, echo, repetitions and lip sync before acceptance. Instagram draft saved; publication unverified. Preserve other episodes and current pointer.
