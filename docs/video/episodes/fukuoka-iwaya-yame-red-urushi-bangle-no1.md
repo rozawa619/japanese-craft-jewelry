@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-iwaya-yame-red-urushi-bangle-no1-v53.webp
 - セリフ：「もう少しだけ、一緒にいてもいい？」
 - 英訳：Can I stay with you a little longer?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・映像サンプル確認済み、細部・音声・公開未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -56,7 +56,7 @@ Use a cute, elegant native adult Japanese female voice, natural pitch accent and
 
 ## 検品・公開
 
-生成、検品、紹介文確定、投稿は未実施。0秒、0.5秒、1秒、発話中、後半、終了付近を原本と照合。両手とバングル、音声を特に確認する。紹介文は実動画に基づき作成する。
+動画生成・映像サンプル確認済み、Instagram下書き作成済み。最終検品と公開は未確認。0秒、0.5秒、1秒、発話中、後半、終了付近を原本と照合。両手とバングル、音声を特に確認する。紹介文は実動画に基づき作成する。
 
 ## 次の作業
 
@@ -105,3 +105,49 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 次の作業（TikTok追記）
 
 Retain episode 5 as generated candidate; confirm exact C-shaped opening, lacquer detail, wrist-relative scale and hands/fingers through continuous full-resolution review. Audition actual Japanese dialogue, pronunciation, repetition, reverb, timing and lip sync before acceptance. TikTok draft with site search CTA saved; live stock, search and publication unverified. Preserve current episode and prior statuses.
+
+## Instagramリール紹介文
+
+2026-12-14 JST・映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。検索語の動作未検証。
+
+```text
+Meet me in Yame, Fukuoka. ❤️
+
+Can I stay with you a little longer?
+
+A quiet moment across the table, sharing smiles and enjoying our time together.
+
+Today's accessory is a one-of-a-kind red urushi lacquer bangle by Iwaya.
+
+The warmth of natural wood and the beautiful glossy red lacquer reflect the traditional craftsmanship of Yame, Japan.
+
+A simple outfit, a beautiful accessory, and a moment I wish would last a little longer.
+
+Discover this piece via the link in my bio. Search for “Iwaya red urushi bangle”.
+
+福岡・八女で待ち合わせ。
+
+「もう少しだけ、一緒にいてもいい？」
+
+今日のアクセサリーは、漆工房岩弥の「朱漆バングル 一点もの1」。
+
+八女に受け継がれる漆塗りの技術を生かした、木の温かみと鮮やかな朱漆の艶が魅力的。
+
+ナチュラルなベージュの服に、上品な赤のアクセントを添えて。
+
+あなたと向かい合って過ごす時間が、もう少しだけ続いたらいいな。❤️
+
+プロフィールのリンクから「岩弥 朱漆バングル」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #漆アクセサリー #Fukuoka #JapaneseJewelry #UrushiJewelry
+```
+
+## Instagram用添付動画確認（2026-12-14 JST）
+
+2026-12-14 JST: Opened actual attachment authenticated_video_a9b867f29a5843394d93b4ce6409b82bcd5ef89a65a3740842c62e3f0f3cb725(1).mp4. OpenCV/ffprobe: 512x910, 30 fps, 300 frames, video 10.000 s, audio stream 9.981667 s. Visually inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s. Compared exact current main original v53 blob e5e857b950c0f07c6394a91dac11fa72d4308313 and product record src/data/prefectures/fukuoka/products/iwaya-yame-red-urushi-bangle-no1.json. Beige linen-like short-sleeved top, dark wavy shoulder-length hair, overlapping hands resting on wooden table and single glossy red bangle on screen-right wrist identify Fukuoka episode 5, not current episode 7. Whole head, both eyes, mouth, visible bangle and both hands including visible fingertips fit in all sampled frames. Fingertips of lower hand have relatively tight but positive bottom clearance; outer forearms extend beyond sides. No obvious additional jewelry, gross hand deformation or new isolated facial dark spots at contact-sheet resolution. Hands and bangle broadly stable, natural gentle smile and slight head movement. Red color, broad curved shape and wrist placement broadly resemble source; apparent bangle size and width are somewhat smaller than reference, and exact C-shaped gap and inner opening cannot be certified from angle/samples. Background is simplified versus original (window/chair less evident). Hair and clothing broadly source-like and consistent across samples. Mouth moves at 1–3.5 s and closed in later samples; audio not auditioned, exact speech, pronunciation, timing, repetition, echo, ambient sound and lip sync unverified. Full frame-by-frame continuity, generator/model/mode/prompt and publication unverified. Caption uses planned dialogue not transcription and catalog product facts, including one-off designation; current stock not independently verified. Bilingual profile CTA follows current template; specific search term behavior not tested. Preserve concurrent revision decisions and current episode 7.
+
+## Instagram作成後の次の作業
+
+Review exact source-relative bangle width/scale and C-shaped opening, retain full head and visible hand/fingertip framing with adequate bottom margin. Audition exact Japanese dialogue, pronunciation, timing, repetition, reverb and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve current episode and other statuses.
