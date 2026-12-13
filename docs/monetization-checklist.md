@@ -120,3 +120,12 @@
 - [GitHub Pages](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49174130219) は反映中にContactが404、07:49:56 JST の成功後に再検査し14画面すべて200。旧ホストで解析スクリプト・計測送信なし。[配信成果物の全3,676ファイル](delivery-proofs/pages-v0.45.0-sha256.json)がローカル生成物とSHA-256一致。
 - [両公開先の検査](delivery-proofs/monetization-v0.45.0-live.json)は各14画面、Edgeの360px幅。GA4、Google広告、未許可のMaps・想定外の外部通信なし。両方とも robots.txt とサイトマップ取得成功、2,322 URLに日英Contactあり。全件HTTP取得や実iPhone検証を意味しない。[配信台帳](deployment-results.json)・[引継ぎ台帳](handoff-status.json)を同期した。
 - 優先作業はREV-02、ADS-02/REV-01、ADS-07の順。本人対応はまずOWN-01の専用メール公表と受信確認、OWN-02のアカウント確認。契約・申請・配信開始は指示待ち。
+
+## 076 画像・独自性・販売先（2026-12-14 JST）
+
+[要件](../specs/076-editorial-rights-and-links/requirements.md)・[検証](../specs/076-editorial-rights-and-links/validation.md)。開始時点 fa38ade。
+
+- ADS-03・REV-02。docs/assets.json の不足24行を補完。tests/photo-permissions.test.ts と AGENTS.md に台帳検査・入力手順を追加。公開623商品の実物写真許諾はすべて未取得、台帳の欠落と重複は0。外部写真は使用しない。[照合対象](research/rights-recheck-2026-12-14.tsv)と実物の視覚比較は別。
+- ADS-02・REV-01。県別商品13件の日英選択理由または比較文、技法4件の日英記事、工房2件の紹介を改稿。crafts・makers の両テンプレートに津軽塗・オザキ工芸の相互案内を追加。日英各623件の選択理由・注意点・導入・購入ガイドの完全一致0組。未検出の類似表現と全件の専門家確認は別。
+- ADS-07。[販売先再確認](research/sales-recheck-2026-12-14.tsv)は通常URL付き626行。200が481、403が9、429が46、同ホスト再試行保留90。HTTPのみでは販売状態を変更しない。制限解除後に対象を絞って確認。
+- REL-01〜03。独自ドメイン向け199テスト、HTML 2,338、SEO正規2,322、変更対象42画面のローカル検証成功。Git・実配信と残作業は公開後の記録で確定する。

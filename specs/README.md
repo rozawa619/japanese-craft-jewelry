@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[076 写真台帳と販売先、日英の選び方](076-editorial-rights-and-links/requirements.md) · [設計](076-editorial-rights-and-links/design.md) · [作業](076-editorial-rights-and-links/tasks.md) · [検証](076-editorial-rights-and-links/validation.md)
+
 [075 収益化・問い合わせ・アクセス分析](075-monetization-readiness/requirements.md) · [設計](075-monetization-readiness/design.md) · [作業](075-monetization-readiness/tasks.md) · [検証](075-monetization-readiness/validation.md)。進捗の正本は[収益化チェックリスト](../docs/monetization-checklist.md)。以後の番号は最新mainの使用状況を確認して決めます。
 
 SORAでは仕様駆動開発（SDD）として、依頼の完成条件を決め、設計・編集・実測をたどれるようにしています。人、ChatGPT、Codexが同じMarkdownを読みます。 [開発手順](../docs/frontier-engineering.md)
