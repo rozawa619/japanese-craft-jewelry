@@ -2,6 +2,10 @@
 
 初版: 2026-12-13 JST。目的: AdSense審査準備、GA4、既存アフィリエイト、日英問い合わせ窓口を段階的に整備する。これは進捗の入口であり、承認・適法性・公開成功の証明ではない。
 
+## 2026-12-14 JST 時点
+
+39件中17件完了（43.6%）、残り22件。初版36件に監査起点の3件を追加。設計・調査・停止保護はそれぞれの成果物を数え、本人操作と実機は別項目。AdSenseは申請保留、広告停止。GA4は未設定で停止。専用メールは準備中。[公開と検証の記録](#リリース記録)を参照。
+
 ## 進め方
 
 - 毎回最新mainの [START_HERE](../START_HERE.md)、[AGENTS](../AGENTS.md)、[引継ぎ台帳](handoff-status.json)、[公開記録](deployment-results.json) を確認。既存の県別商品追加や動画作業の差分を保護する。
@@ -62,8 +66,8 @@
 ## F. 検証・公開・引継ぎ（変更ごと）
 
 - [x] REL-01: 仕様/実装/進捗/検証の対応を記録。docs-onlyは pnpm check:docs、実装は [検証ガイド](verification-guide.md) に従い pnpm verify、広告/Privacy/SEO、日英スマホ、CSP/同意/イベント/回帰など必要検査を実行。
-- [ ] REL-02: 他者の変更を保護してGitへ反映。CI、独自ドメインとGitHub Pagesの影響、公開HTML/ネットワーク/表示を実測し、実際の公開app SHA/バージョンだけを公開記録へ反映。docs-onlyをアプリ公開と呼ばない。
-- [ ] REL-03: 未完了、ブロッカー、次の実行可能ID、本人対応と操作手順を引継ぎへ反映。反復検証の結果は日付付きで追記し、古い成功を流用しない。
+- [x] REL-02: 他者の変更を保護してGitへ反映。CI、独自ドメインとGitHub Pagesの影響、公開HTML/ネットワーク/表示を実測し、実際の公開app SHA/バージョンだけを公開記録へ反映。docs-onlyをアプリ公開と呼ばない。
+- [x] REL-03: 未完了、ブロッカー、次の実行可能ID、本人対応と操作手順を引継ぎへ反映。反復検証の結果は日付付きで追記し、古い成功を流用しない。
 
 ## G. 監査で追加した課題
 
@@ -90,11 +94,11 @@
 | --- | --- | --- |
 | ADS-01・09 | 完了。[Google要件](monetization-google.md)に必須と推奨、判断根拠を整理 | 申請保留。次はADS-02/03/05/06/07/08。PVや記事数での合格保証なし |
 | ADS-02・REV-01 | 対応中。[品質記録](monetization-quality.md)、scripts/audit-monetization-quality.mjs、crafts・makersのAstro | 日英2,322正規ページの本文空・完全重複、タイトルと概要一致が各0。短文・反復、分散した工房や技法の編集確認が残る |
-| ADS-03・REV-02 | 対応中。scripts/readiness.ts、scripts/lib/photo-permissions.ts、tests/photo-permissions.test.ts | 623商品でAI表示確認。実物写真許諾は全件未確認扱い、うち台帳なし24件の見落としを修正。実物写真の許諾と生成画像表示は別 |
+| ADS-03・REV-02 | 対応中。scripts/readiness.ts、scripts/lib/photo-permissions.ts、tests/photo-permissions.test.ts | 623商品でAI表示確認。実物写真許諾は全件未確認扱い、うち台帳なし24件の見落としを修正。[確認順182商品](research/monetization-review-2026-12-14.tsv)に重複を除いて集約。実物写真の許諾と生成画像表示は別 |
 | ADS-04 | 完了。src/content/policies 内の日英About、既存の編集方針・広告開示、運営者名 | SORA固定、販売先との役割分離、日英スマホで確認。次はADS-05 |
 | ADS-05・OWN-01 | 本人待ち。src/config/contact.ts、日英Contact・Privacy、Base、index、policy、関連検査・AGENTS・運用文書 | 5種の受付内容と全フッター、未設定の準備中表示を検査。公開可能な専用Gmailの指定後に実mailtoと送受信を確認 |
 | ADS-06・08 | 確認待ち。日英PrivacyとGoogle要件に地域別確認、独自ドメインの所有確認方法を記録 | 現行広告停止と地図・解析の分離を検査。契約適合、対象法域の専門判断、本人による所有確認が残る |
-| ADS-07 | 対応中。scripts/check-built.mjs、check-international-seo.mjs、品質記録 | 内部リンク・日英・robots・sitemap・スマホ確認。外部2,494種類の全応答・実機速度は未確認。403のみで販売停止にしない |
+| ADS-07 | 対応中。scripts/check-built.mjs、check-international-seo.mjs、品質記録 | 内部リンク・日英・robots・sitemap・スマホ確認。[販売先106件](research/monetization-links-2026-12-14.tsv)中58件は200、48件は制限等で再確認。全外部2,494種類の応答と実機速度は未確認。403のみで販売停止にしない |
 | ANA-01 | 検証待ち。[計測手順](monetization-analytics.md)と既存のCloudflare自動挿入を照合 | 管理画面は再ログインが必要。過去の地域除外報告は維持し設定変更なし。次はOWN-02 |
 | ANA-02・03・04 | 実装・模擬検証完了。scripts/lib/web-analytics-policy.mjs、astro.config.mjs、AnalyticsChoice、measurement-client、商品詳細、tests/measurement.test.ts、scripts/check-measurement.mjs | ID空、未承認、現行GA4通信ゼロ。拒否・許可・撤回・別タブ・重複・検索語除外・商品と販売先イベントを隔離検証。実稼働はOWN-02・ANA-07待ち |
 | ANA-05・06 | 手順・確認完了。計測手順と[動画引継ぎ](video/NEW_CHAT_HANDOFF.md) | SNS4種のUTM、Search Console実画面で12/12読込成功2,020件、12/10〜11検索33表示・2クリック。新しいサイトマップの再取得と実連携は未確認 |
@@ -106,8 +110,13 @@
 | AFF-02 | 調査完了。[提携候補](monetization-affiliate.md) | BECOS国内10、海外9、商品パス重複9。申請なし。選択肢・個別の許諾・支払条件の最終確認はOWN-07 |
 | OWN-03・04・05・06・07 | 本人待ち。Google要件と提携候補に順序を記載 | 本人確認、契約・支払、審査、認定CMP、広告開始指示、ASPの正式承認を個別に確認する。承認扱いにしない |
 | REL-01 | 完了。仕様075、日英・広告・SEO・CSP・同意の検証記録 | ローカルの結果と本番の証拠を分離。公開と引継ぎはREL-02/03 |
-| REL-02・03 | 対応中。START_HERE.md、specs/README.md、handoff-status.json、正本の相互導線 | 次の独立作業はREV-01・02、並行して専用Gmailの公表確認。新規作業時には最新mainを再取得する |
+| REL-02・03 | 完了。START_HERE.md、specs/README.md、handoff-status.json、正本の相互導線 | 次の独立作業はREV-01・02、並行して専用Gmailの公表確認。新規作業時には最新mainを再取得する |
 
 ### リリース記録
 
-2026-12-14 JST。実装の検証を実施。Git反映・公開確認は後続記録で確定する。
+2026-12-14 JST。上表の実装・設計・一次検査は [f237d4b](https://github.com/rozawa619/japanese-craft-jewelry/commit/f237d4b82bc63e44c884b805587b3230d5b41030)（v0.45.0）。追加監査TSV、公開確認、台帳・引継ぎ更新はこの記録を含む文書コミット「Record SORA 075 dual-host verification and review queue [skip ci]」。文書コミットはアプリの公開版に数えない。
+
+- [独自ドメインCI](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49174130127) と Workers Builds 151272145658 は成功。07:44 JST に反映。07:45台に[日本語](https://soracraftjewelry.com/ja/contact/)・[英語](https://soracraftjewelry.com/en/contact/)を含む14画面で各1回の自動挿入を確認。スクリプトは200、計測は204が各14回。検証によるアクセスを流入分析で考慮する。地域除外・管理画面の確認は未完。
+- [GitHub Pages](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49174130219) は反映中にContactが404、07:49:56 JST の成功後に再検査し14画面すべて200。旧ホストで解析スクリプト・計測送信なし。[配信成果物の全3,676ファイル](delivery-proofs/pages-v0.45.0-sha256.json)がローカル生成物とSHA-256一致。
+- [両公開先の検査](delivery-proofs/monetization-v0.45.0-live.json)は各14画面、Edgeの360px幅。GA4、Google広告、未許可のMaps・想定外の外部通信なし。両方とも robots.txt とサイトマップ取得成功、2,322 URLに日英Contactあり。全件HTTP取得や実iPhone検証を意味しない。[配信台帳](deployment-results.json)・[引継ぎ台帳](handoff-status.json)を同期した。
+- 優先作業はREV-02、ADS-02/REV-01、ADS-07の順。本人対応はまずOWN-01の専用メール公表と受信確認、OWN-02のアカウント確認。契約・申請・配信開始は指示待ち。
