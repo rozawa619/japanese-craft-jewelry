@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[082 GA4とiPhone](082-ga4-opt-in/requirements.md) · [設計](082-ga4-opt-in/design.md) · [作業](082-ga4-opt-in/tasks.md) · [検証](082-ga4-opt-in/validation.md)
+
 [081 独自ドメインのHTTPS転送](081-apex-https-redirect/requirements.md) · [設計](081-apex-https-redirect/design.md) · [作業](081-apex-https-redirect/tasks.md) · [検証](081-apex-https-redirect/validation.md)
 
 [080 素材・掲載図・公開確認](080-material-and-transport-review/requirements.md) · [設計](080-material-and-transport-review/design.md) · [作業](080-material-and-transport-review/tasks.md) · [検証](080-material-and-transport-review/validation.md)

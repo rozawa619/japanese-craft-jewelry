@@ -45,7 +45,8 @@ export function initMeasurement(panel) {
   }
   function tag() { window.dataLayer.push(arguments); }
   const product = document.querySelector('[data-product-intro]')?.dataset;
-  const item = product ? {product_id:product.objectId, prefecture:product.objectPrefecture, craft:product.objectCraft} : {};
+  const language = {site_language:ja?'ja':'en'};
+  const item = product ? {...language, product_id:product.objectId, prefecture:product.objectPrefecture, craft:product.objectCraft} : language;
   function start() {
     if (active) return;
     active = true;
@@ -54,13 +55,17 @@ export function initMeasurement(panel) {
     window.gtag = tag;
     tag('consent','default',denied);
     tag('consent','update',{...denied, analytics_storage:'granted'});
-    tag('js', new Date());
-    tag('config',id,{
+    const config = {
       send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false,
       cookie_domain:'none', cookie_expires:lifetime/1000, cookie_update:false,
       page_location:page, page_referrer:'', page_title:document.title,
-      site_language:ja?'ja':'en', ...campaign(location.search)
-    });
+      ...campaign(location.search)
+    };
+    // The remote tag can initialize before the per-stream config is read.
+    // Set privacy, campaign and page-view defaults before the js command.
+    tag('set',config);
+    tag('js', new Date());
+    tag('config',id,config);
     tag('event','page_view',item);
     if (product) tag('event','product_view',item);
     const script = document.createElement('script');
@@ -104,7 +109,7 @@ export function initMeasurement(panel) {
   }
   const maySend = () => active && read()?.choice === 'yes';
   document.addEventListener('change', event => {
-    if (event.target.id === 'sora-search-input' && event.target.value.trim() && maySend()) tag('event','catalog_search',{});
+    if (event.target.id === 'sora-search-input' && event.target.value.trim() && maySend()) tag('event','catalog_search',language);
   });
   document.addEventListener('click', event => {
     const link = event.target.closest('a[data-market-link-id][data-purchase-market]');

@@ -95,6 +95,11 @@ for (const [file, page] of pages) {
   const { tags, html, tokenSource } = page;
   if(!ga4 && /data-ga-settings|www\.googletagmanager\.com|\.google-analytics\.com|data-measurement-id/i.test(html)) fail(file,'GA4 markup or permission before review');
   const getMeta = (attribute, value) => tags.find(tag => tag.name === 'meta' && tag.attrs[attribute]?.toLowerCase() === value)?.attrs.content || '';
+  const panels = tags.filter(tag => Object.hasOwn(tag.attrs,'data-ga-settings'));
+  const canonicalUrl = tags.find(tag=>tag.name==='link' && tag.attrs.rel==='canonical')?.attrs.href;
+  if (panels.length !== (ga4 && canonicalUrl ? 1 : 0) ||
+      panels.some(tag=>tag.attrs['data-measurement-id']!==ga4 || tag.attrs['data-page']!==canonicalUrl))
+    fail(file,'GA4 settings must match the reviewed stream and canonical page only');
   const csp = getMeta('http-equiv', 'content-security-policy');
   const directives = new Map(csp.split(';').map(part => part.trim().split(/\s+/)).filter(parts => parts[0]).map(([name,...values]) => [name,values]));
   for(const name of ['default-src','script-src'])if(!directives.get(name)?.includes("'self'"))fail(file,`CSP ${name} must restrict navigation assets to self`);

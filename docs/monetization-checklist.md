@@ -187,3 +187,8 @@
 - ADS-07・OWN-04の転送部分は公開・検証完了。本人承認後、対象ホストの単一転送だけを1件追加。[運用記録](cloudflare-https-transport-2026-12-12.md)・[公開応答](research/https-081.json)・[仕様と検証](../specs/081-apex-https-redirect/validation.md)に反映。19:58 JSTに両ホスト24経路でパスとクエリを保持する301とHTTPS 200を確認。HSTSは独自ドメインでは未設定。広告、地図同意、解析、DNS、契約、動画は変更なし。
 - [公開台帳](deployment-results.json)と[引継ぎ](handoff-status.json)に設定変更を記録。アプリ v0.45.5（28374cd）を維持。開始174f8be、再開時4abedbb。Git記録は[作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md)の「Record verified apex-only HTTP redirect (081)」。Cloudflareで適用した設定はGitの再配信では再作成されない。
 - [ホストの公開条件](monetization-google.md)を再確認。本人は実契約の適合性と既存AdSenseアカウントを確認し、所有権認識・審査依頼を判断する。申請・配信は未実施。次はADS-02・03の画像152件と素材14件、ADS-07の外部リンク・操作性等の残件。全体は22/39件完了（56.4%）、残り17件。
+
+## 082 GA4連携（2026-12-14 JST）
+
+- ANA-02〜04・07、OWN-02。SORAアカウントでプロパティ、独自ドメイン用ストリーム、5つのカスタム定義を作成。[計測手順とiPhone](monetization-analytics.md)と[検証記録](../specs/082-ga4-opt-in/validation.md)を参照。
+- scripts/lib/web-analytics-policy.mjs、src/lib/measurement-client.mjs、日英Privacy、ビルド・同意検査、tests/measurement.test.tsを更新。両設定で各206テストとSEO検査、実タグの送信遮断検査に合格。公開・受信とiPhone実機は別確認。広告と地図同意は変更なし。

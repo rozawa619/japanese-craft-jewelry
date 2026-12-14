@@ -10,7 +10,7 @@ sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu
 
 Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する方針です。
 
-**現在、このサイトでGoogle AdSenseの広告は配信していません。** 広告追跡タグや当サイトが設定するCookieは使っていません。独自ドメインで使っているCloudflare Web Analyticsについては以下で説明します。会員登録や個人情報を送信するフォームもありません。以下のGoogle広告の説明は、今後導入する場合の扱いです。
+**現在、このサイトでGoogle AdSenseの広告は配信していません。** 広告追跡タグや広告用Cookieは使っていません。アクセス解析用Cookieは独自ドメインで許可した場合だけ使用します。独自ドメインで使っているCloudflare Web Analyticsについては以下で説明します。会員登録や個人情報を送信するフォームもありません。以下のGoogle広告の説明は、今後導入する場合の扱いです。
 
 ## サイトの配信について
 
@@ -18,7 +18,11 @@ Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する
 
 ## アクセス解析について
 
-**Google アナリティクス（GA4）は現在停止中です。** Googleの解析用Cookieは設定しません。今後導入する場合は、送信項目、送信先、保存期間を明示し、計測への同意を得た後に限り読み込みます。拒否や撤回もできるようにします。地図を許可しても、解析や広告には同意したことになりません。
+**Google アナリティクス（GA4）の利用は任意です。** soracraftjewelry.com で「解析を許可する」を選んだ後に限り、Google のタグを読み込みます。ページ下部の「Google アナリティクスのCookie設定」でいつでも拒否・撤回できます。旧GitHub PagesではGA4を使いません。地図・広告の設定やCloudflareの地域除外とは別です。
+
+ページや商品を見つけやすくするため、Google LLC にページの正規URL・タイトル、閲覧言語、商品ID・産地・技法、サイト内検索の利用、販売先リンクのクリック、指定形式のSNS流入情報を送ります。検索語、任意のURLパラメータ、外部リンク先のURLをイベント項目には含めません。クリックは購入成立を示しません。Google は通信時のIPアドレスからおおよその地域を推定し、端末・ブラウザ・言語やCookie識別子を処理します。広告向けのデータ利用は許可しません。
+
+選択はこのブラウザのローカルストレージに30日間保存します。解析用Cookie（`_ga`、`_ga_…`）も有効期間を30日に設定します。撤回すると当サイトの解析用Cookieを削除し、以後の送信を停止します。すでに送信した情報は撤回だけでは消えません。GA4の探索用ユーザー・イベントデータの保持期間は2か月です。標準の集計レポートはこの期限の対象外です。[Googleのデータ利用](https://policies.google.com/technologies/partner-sites?hl=ja)・[データ保持](https://support.google.com/analytics/answer/7667196?hl=ja)
 
 soracraftjewelry.comでは、サイトの改善にCloudflare Web Analyticsを使っています。ページ閲覧数、参照元、国別のアクセス傾向、ブラウザや端末の種類、ページの表示性能などを集計します。計測対象の閲覧では、Cloudflareがstatic.cloudflareinsights.comのスクリプトを自動で追加し、そのスクリプトが計測情報をsoracraftjewelry.comの /cdn-cgi/rum に送信します。Cloudflareによると、このスクリプトはCookieやlocalStorageを使わず、同社の顧客サイトを横断して個々の閲覧者を追跡しません。 [データ収集について](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) · [集計項目](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/)
 

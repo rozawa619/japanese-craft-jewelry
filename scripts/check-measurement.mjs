@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { chromium } from '@playwright/test';
 import { assertContact } from './contact-assertions.mjs';
-import {measurementPolicy,analyticsOrigin as origin} from './lib/web-analytics-policy.mjs';
+import {measurementFor,measurementPolicy,analyticsOrigin as origin} from './lib/web-analytics-policy.mjs';
 
 // Route every request through memory. Test choices never reach an external server.
 const browser = await chromium.launch({channel:process.env.CHECK_BROWSER_CHANNEL || 'chrome'});
@@ -53,6 +53,16 @@ try {
   assert.equal(entries[1][2].ad_storage,'denied');
   assert.equal(entries[1][2].analytics_storage,'granted');
   const config=entries.find(([name])=>name==='config')[2];
+  assert.equal(entries[2][0],'set');
+  assert.equal(entries[3][0],'js');
+  assert.deepEqual(entries[2][1],config);
+  assert.equal(config.cookie_domain,'none');
+  assert.equal(config.cookie_expires,30 * 86400);
+  assert.equal(config.cookie_update,false);
+  assert.equal(config.allow_google_signals,false);
+  assert.equal(config.allow_ad_personalization_signals,false);
+  assert.equal(config.page_referrer,'');
+  assert.ok(entries.filter(([name])=>name==='event').every(entry=>entry[2].site_language==='ja'));
   assert.equal(config.send_page_view,false);
   assert.equal(config.page_location,url);
   assert.equal(config.campaign_source,'tiktok');
@@ -69,6 +79,7 @@ try {
   await ctx.close();
   console.log('PASS isolated consent and event simulation. No external requests forwarded.');
 
+  const productionId = measurementFor(process.env);
   const off = await browser.newContext({viewport:{width:360,height:800},serviceWorkers:'block'});
   const unexpected = [];
   await off.route('**/*',async route=>{
@@ -84,7 +95,15 @@ try {
   for(const lang of ['ja','en']) {
     for(const route of ['','privacy/','about/','contact/','objects/'+slug+'/']) {
       await mobile.goto(origin+'/'+lang+'/'+route);
-      assert.equal(await mobile.locator('[data-ga-settings],script[src*="googletagmanager"],iframe').count(),0);
+      const settings=mobile.locator('[data-ga-settings]');
+      assert.equal(await settings.count(),productionId ? 1 : 0);
+      assert.equal(await mobile.locator('script[src*="googletagmanager"],iframe').count(),0);
+      if(productionId){
+        await settings.waitFor({state:'visible'});
+        assert.equal(await settings.getAttribute('data-measurement-id'),productionId);
+        assert.equal(await settings.getAttribute('data-page'),mobile.url());
+        assert.equal(await settings.locator('[data-choice]').count(),2);
+      }
       assert.ok(await mobile.locator('footer a[href$="/'+lang+'/contact/"]').isVisible());
       assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,lang+route);
       if (route==='contact/') await assertContact(mobile,lang);

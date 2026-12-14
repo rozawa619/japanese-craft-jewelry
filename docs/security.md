@@ -7,7 +7,7 @@ Japanese Craft JewelryはAstroの静的サイトです。価格・紹介文・�
 - 通常の販売店リンクは登録されたmerchantのURLと同じホスト名だけを許可します。広告先はprogramの`affiliateAllowedHosts`に完全一致するホストに限定します。プログラムと商品リンクの承認、対象merchant、日本時間で当日以前の有効な確認日が必要です。条件を満たさなければ有効な通常リンクへ戻し、通常URLも無効な場合はボタンを出しません。
 - 公開URLはHTTPS、認証情報なし、通常の公開ドメインを要求。ローカル名・IPアドレス・非標準ポート・バックスラッシュ・空白や制御文字を拒否します。この検査はサーバー側のURL取得機能ではなく、外部ナビゲーションの設定ミスを防ぐためのものです。
 - JSON-LDは`<`、`>`、`&`などをエスケープしてscript終了タグの混入を防ぎます。Astroの通常テキスト補間を使い、記事等をブラウザで`innerHTML`へ渡しません。Markdownとコードの書込権限は信頼する編集者に限定する前提です。
-- Astro標準CSPで生成したスクリプト・スタイルのhashと同じサイトのリソースを許可します。`unsafe-inline`・`unsafe-eval`、親ページからの外部connect、object、form送信、base差替えを許可しません。iframeの最初の接続先はCSPで`https://www.google.com/maps/embed`に限定し、表示部品でも登録済みShare URLのパスとクエリを検証します。ブラウザはリダイレクト後にCSPのパス部分を照合しないため、登録済みURLの検証も維持します。[W3C CSP仕様](https://www.w3.org/TR/CSP3/#paths-and-redirects)
+- Astro標準CSPで生成したスクリプト・スタイルのhashと同じサイトのリソースを許可します。`unsafe-inline`・`unsafe-eval`、未承認の外部connect、object、form送信、base差替えを許可しません。iframeの最初の接続先はCSPで`https://www.google.com/maps/embed`に限定し、表示部品でも登録済みShare URLのパスとクエリを検証します。ブラウザはリダイレクト後にCSPのパス部分を照合しないため、登録済みURLの検証も維持します。[W3C CSP仕様](https://www.w3.org/TR/CSP3/#paths-and-redirects)
 - Google マップは表示を許可した場合に読み込みます。許可とオフの選択、版、日時を端末に30日間保存します。履歴キャッシュに退避する際はiframeを外し、戻ったときに有効な許可を読み直します。保存領域は同じオリジンのページで共有されるため、公開先と同じオリジンに置く別サイトも同じ信頼境界に入ります。[ブラウザの履歴キャッシュ](https://web.dev/articles/bfcache)
 - 着用イメージはローカルの画像だけを許可。公式写真の無断ホットリンク、外部スクリプト、Webフォント配信、第三者の自動翻訳、Cookie保存は追加していません。referrerは`strict-origin-when-cross-origin`、外部販売店ボタンは`noopener noreferrer`を付けます。
 - `.env*`はGitから除外（設定名のみの`.env.example`を除く）。`PUBLIC_`値は公開情報として扱い、広告APIキー等を入れません。GitHub公開ソースと静的HTMLに秘密を置かない構成です。
@@ -32,7 +32,7 @@ GitHub Pagesでは任意のHTTPレスポンスヘッダーをこのソースか�
 
 仕様075の日英窓口は運営専用Gmailの公開承認後にのみメール作成を開始できます。未設定の場合は準備中です。宛先は[共通設定](../src/config/contact.ts)だけで管理し、件名や本文をURLから取り込みません。GitHub Issuesは公開投稿です。秘密鍵・認証情報・購入者の個人情報・悪用可能な未修正の詳細を公開投稿しません。2026-11-16にGitHub APIでprivate vulnerability reportingとvulnerability alertsの有効化を確認しました。未修正の脆弱性はリポジトリSecurityの非公開報告窓口を使い、一般の訂正Issuesへ詳細を投稿しません。
 
-GA4は[計測手順](monetization-analytics.md)の実ID・事前審査・同意の各条件がそろうまで停止。広告、CMP、地図、Cloudflareの権限を流用しません。
+GA4は[計測手順](monetization-analytics.md)に従い、独自ドメインの本番正規ページだけで許可後に開始。CSPはタグ取得先の www.googletagmanager.com/gtag/js と www.google-analytics.com・region1.google-analytics.com の /g/collect に限定。広告、CMP、地図、Cloudflareの権限を流用しません。
 
 根拠：[Astro CSP設定](https://docs.astro.build/en/reference/configuration-reference/#securitycsp)、[GitHub Actionsの安全な利用](https://docs.github.com/en/actions/reference/security/secure-use)。一次資料を2026-11-16に確認しました。
 

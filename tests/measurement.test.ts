@@ -7,14 +7,17 @@ const env = {PUBLIC_SITE_URL:'https://soracraftjewelry.com', PUBLIC_PUBLISH_MODE
 const fixture = {measurementId:'G-' + '0'.repeat(10), approved:true};
 
 test('GA4 has a separate review gate. No ID, invalid ID, preview and hosted copies stay off', () => {
-  assert.equal(measurementFor({...env, PUBLIC_GA4_ID:fixture.measurementId}), null);
+  assert.equal(measurementFor({...env, PUBLIC_GA4_ID:fixture.measurementId}), 'G-TLG62XKWE5');
+  assert.equal(measurementFor({...env, PUBLIC_GA4_ID:fixture.measurementId},{measurementId:'',approved:false}), null);
   assert.equal(measurementFor(env,{...fixture,approved:false}), null);
   for (const measurementId of ['','unknown','G-123456&x=y']) assert.equal(measurementFor(env,{...fixture,measurementId}),null);
   for (const changes of [{PUBLIC_BASE_PATH:'/not-root/'},{PUBLIC_SITE_URL:'https://rozawa619.github.io'},{PUBLIC_PUBLISH_MODE:'preview'}]) {
+    assert.equal(measurementFor({...env,...changes}),null);
     assert.equal(measurementFor({...env,...changes},fixture),null);
     assert.deepEqual(measurementPolicy({...env,...changes},fixture),cloudflareAnalyticsPolicy({...env,...changes}));
   }
-  assert.deepEqual(measurementPolicy(env),cloudflareAnalyticsPolicy(env));
+  assert.deepEqual(measurementPolicy(env),measurementPolicy(env,fixture));
+  assert.deepEqual(measurementPolicy(env,{...fixture,approved:false}),cloudflareAnalyticsPolicy(env));
   assert.equal(measurementFor(env,fixture),fixture.measurementId);
   assert.deepEqual(measurementPolicy(env,fixture).connectSources,[
     env.PUBLIC_SITE_URL+'/cdn-cgi/rum','https://www.google-analytics.com/g/collect','https://region1.google-analytics.com/g/collect']);

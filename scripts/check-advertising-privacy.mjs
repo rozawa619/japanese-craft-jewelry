@@ -50,7 +50,7 @@ check('AdSense ownership metadata is confined to the selected custom root head a
  if(expectedId&&metadataPages!==1)throw Error('Missing AdSense verification root page');
  return {metadataPages,adsTxtFiles:0};
 });
-check('Generated pages contain no Google advertising, analytics or fake consent integration',()=>{
+check('Generated pages contain no Google advertising, preloaded analytics tags or fake consent integration',()=>{
  const forbidden=/(?:googlesyndication\.com|doubleclick\.net|googleadservices\.com|googletagmanager\.com|google-analytics\.com|fundingchoicesmessages\.google\.com)/i;
  let footerPages=0;
  for(const file of files){const html=readFileSync(file,'utf8');

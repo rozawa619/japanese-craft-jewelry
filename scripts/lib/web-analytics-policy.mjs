@@ -5,7 +5,7 @@ export const analyticsScript = 'https://static.cloudflareinsights.com';
 export const analyticsConnect = [analyticsOrigin + '/cdn-cgi/rum'];
 // Source review only. A hosting variable cannot enable a Google integration.
 /** @type {Readonly<{measurementId: string, approved: boolean}>} */
-const googleReview = Object.freeze({measurementId: '', approved: false});
+const googleReview = Object.freeze({measurementId: 'G-TLG62XKWE5', approved: true});
 export function measurementFor(env, review = googleReview) {
   if (!cloudflareAnalyticsPolicy(env).enabled || review.approved !== true ||
       !/^G-[A-Z0-9]{6,20}$/.test(review.measurementId)) return null;

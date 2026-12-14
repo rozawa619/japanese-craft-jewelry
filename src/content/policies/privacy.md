@@ -10,7 +10,7 @@ sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu
 
 This policy explains browsing information and advertising at Japanese Craft Jewelry, operated by SORA.
 
-**Google AdSense is not currently running on this site.** We do not use Google advertising or advertising tracking tags or set our own cookies. Cloudflare Web Analytics runs on our custom domain as described below. We do not offer accounts or forms for submitting personal information. The Google advertising sections below describe what will apply if advertising is introduced.
+**Google AdSense is not currently running on this site.** We do not use advertising tags or advertising cookies. Analytics cookies require your permission on our custom domain. Cloudflare Web Analytics runs on our custom domain as described below. We do not offer accounts or forms for submitting personal information. The Google advertising sections below describe what will apply if advertising is introduced.
 
 ## Website hosting
 
@@ -18,7 +18,11 @@ The custom domain soracraftjewelry.com is delivered using Cloudflare Workers sta
 
 ## Website analytics
 
-**Google Analytics (GA4) is currently off.** We do not set Google Analytics cookies. Before enabling it, we will explain what is sent, who receives it and how long it is kept. We will load the tag only after you opt in and let you decline or withdraw consent. Allowing maps does not give consent for analytics or advertising.
+**Google Analytics (GA4) is optional.** On soracraftjewelry.com we load the Google tag only after you choose “Allow analytics”. Open “Google Analytics cookie settings” near the bottom of the page to decline or withdraw at any time. GA4 is off on our former GitHub Pages site. Your choice is separate from maps, advertising and Cloudflare’s regional exclusions.
+
+To help readers find pages and pieces, we send Google LLC the canonical page URL and title, site language, product ID, region and craft, use of search, retailer link clicks and selected social campaign labels. We omit search terms, arbitrary URL parameters and external destination URLs from event fields. A click does not confirm a purchase. Google uses your IP address to estimate your region and processes device, browser, language and cookie identifiers. We disable advertising uses.
+
+We store your choice in browser local storage for 30 days and set a 30-day lifetime for analytics cookies (`_ga` and `_ga_…`). Withdrawal clears our analytics cookies and stops future measurement. It does not erase previously sent data. The GA4 retention setting for user and event data in explorations is two months. Standard aggregate reports are outside this limit. [How Google uses data](https://policies.google.com/technologies/partner-sites?hl=en) · [Data retention](https://support.google.com/analytics/answer/7667196?hl=en)
 
 We use Cloudflare Web Analytics on soracraftjewelry.com to improve the site. It provides aggregate information about page views, referring sites, countries, browsers, device types and page performance. For visits included in measurement, Cloudflare automatically adds a script from static.cloudflareinsights.com. The script sends measurements to /cdn-cgi/rum on soracraftjewelry.com. Cloudflare states that the script does not use cookies or localStorage and that it does not track individual visitors across its customers' sites. [Cloudflare Web Analytics data collection](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) · [Reporting dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/)
 

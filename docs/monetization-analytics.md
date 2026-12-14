@@ -2,12 +2,23 @@
 
 [進捗の正本](monetization-checklist.md) · [Google広告と同意](monetization-google.md) · [Cloudflareの運用記録](cloudflare-web-analytics-2026-12-11.md)
 
-## 2026-12-13〜14 JST の確認
+## 082 SORAのウェブストリーム（2026-12-14 JST）
+
+「SORA | Japanese Craft Jewelry」内の「SORA | soracraftjewelry.com」を選ぶ。ウェブストリームは https://soracraftjewelry.com、測定IDは G-TLG62XKWE5。測定IDはブラウザ配信用。Googleタグマネージャーのコンテナは追加しない。任意のデータ共有4項目と拡張計測はオフ。メールとURLの21項目を秘匿化。イベント・ユーザー保持は2か月、再訪による延長なし。Googleシグナルは未有効化。Google広告連携なし。日英の同意を得たときだけGA4を開始し、拒否・撤回時は停止する。
+
+### iPhoneで最初に開くもの
+
+1. [Google Analytics公式アプリ](https://apps.apple.com/jp/app/google-analytics/id881599038)をSORAのGoogleアカウントで開き、上記のプロパティを選択。サイトのアプリ用ストリームを追加する必要はない。
+2. Safariで[商品例](https://soracraftjewelry.com/ja/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/)を開き、動作確認に同意する場合だけページ下部の「Google アナリティクスのCookie設定」で「解析を許可する」を選択。アプリでリアルタイムと閲覧ページを確認する。拒否した訪問はGA4に現れない。テスト後は同じ場所から撤回可能。
+3. 通常の集計は後日、下記ANA-07の手順で確認。Google側のレポートのスナップショットはユーザー行動を選択済み。参照元とメディアはセッション単位で比較する。国やブラウザ言語は標準項目、ページ言語・商品ID・産地・工芸技法・販売先区分はイベント範囲のカスタム定義。アプリに出ない場合はブラウザ版で確認する。
+4. [検証記録](../specs/082-ga4-opt-in/validation.md)でアプリの実機確認とWebでの受信確認を区別する。集計数をCloudflareと合算しない。Cloudflareの地域除外はGA4には適用されない。
+
+## 2026-12-13〜14 JST の確認（登録前の記録）
 
 - Search Console のドメインプロパティ soracraftjewelry.com を選択。12/13閲覧時、/sitemap.xml は12/11送信・12/12読込成功・検出2,020件。検索パフォーマンスの3か月表示で実データは12/10〜11のみ、表示33・クリック2・CTR 6.1%・平均順位12.2。分析情報の28日表示ではクリックなし。画面差があり集計更新後に同期間で比較する。検索クリックはPVや購入を示さない。検出数と登録済みページ数も異なる。
 - 同日 Google Analytics は「測定を開始」の画面。使用するアカウント、プロパティ、IDは未確認。既存プロパティを確認してから新設を判断。Cloudflare はログイン画面のため地域設定・最近の集計値は再確認待ち。過去の運営者による地域除外設定の報告と今回の公開確認を区別する。Cloudflare側の契約・設定は変更していない。
 
-## ANA-01〜04 有効化までの順序
+## ANA-01〜04 有効化時の運用手順
 
 1. Cloudflare Web Analytics → 対象サイト → 設定で自動挿入とEEA・英国・スイスの除外を再確認。計測対象の通常ブラウザーで static.cloudflareinsights.com の読み込みが1回、同じホストの /cdn-cgi/rum で成功応答を確認。離脱時にも送られる。タグを自前で追加しない。直近7日間の訪問・PV・参照元・上位パスを同じ時刻で記録。除外や遮断をゼロ訪問と解釈しない。
 2. 運営者がGA4のウェブストリームのURLと実測定IDを照合。保存期間、Googleとのデータ共有、端末情報、地域ごとの制約を確認。Googleシグナル、広告連携、ユーザー提供データ、ユーザーID、拡張計測を停止して開始する。自動の検索語・外部URL取得や二重PVを防ぐ。URLからのデータ削除も設定。実ID、日英の外部送信説明、Cookie・保存期間、オプトイン、通信先、運営者判断を揃えた変更でのみ [設定](../scripts/lib/web-analytics-policy.mjs) の googleReview を更新。環境変数やIDだけでは起動しない。現状の「停止中」表示を残した状態で有効にしない。
