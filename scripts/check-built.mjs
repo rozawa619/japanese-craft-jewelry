@@ -252,6 +252,7 @@ for (const [file, page] of pages) {
   }
   const mailbox=tags.filter(tag=>/^\s*mailto:/i.test(tag.attrs.href||''));
   const isContact=localeMatch&&routePath===base+localeMatch[1]+'/contact/';
+  if(contact && !isContact && page.html.includes(contact.address))fail(file,'dedicated email outside Contact');
   if(mailbox.length!==(isContact&&contact?1:0)||mailbox.some(tag=>tag.name!=='a'||tag.attrs.href!==contact?.href))fail(file,'unexpected or missing dedicated Contact address');
   if(legacyMatch){
     const slug=legacyMatch[2].replace(/\/$/,'');

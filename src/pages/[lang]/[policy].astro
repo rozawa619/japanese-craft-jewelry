@@ -22,7 +22,7 @@ const {page,locale}=Astro.props;const {Content}=await render(page);const key=con
    {key==='privacy'&&<AdvertisingPrivacyStatus locale={locale}/>}
    {key==='contact'&&
     <section class="contact-option">
-     <h2>{t(locale,'Email SORA','運営者 SORA へのメール')}</h2>
+     <h2>{t(locale,'Email SORA','SORAにメール')}</h2>
      {contact ? <>
        <p>{t(locale,'Open your email app or copy this address. Review your message before sending.','下のアドレスを選ぶとメールアプリが開きます。開かない場合はアドレスをコピーしてください。')}</p>
        <a href={contact.href}>{contact.address}</a>

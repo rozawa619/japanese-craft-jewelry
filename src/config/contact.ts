@@ -1,6 +1,6 @@
 // Only enter the operator's dedicated Gmail address after explicit public-use
 // confirmation. Never derive it from a login, Git identity or environment.
-const approvedGmail: string = '';
+const approvedGmail: string = 'soracraftdiary@gmail.com';
 
 export function dedicatedContact(address: string) {
   // A single plain Gmail mailbox, no aliases, recipients or mail headers.

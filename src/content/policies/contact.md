@@ -3,7 +3,7 @@ title: "Contact SORA"
 description: "How to reach the editors of Japanese Craft Jewelry about a listing, image, partnership or privacy question."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 sourceIds: []
 ---
 

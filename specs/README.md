@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[077 公開メールと作り手の見どころ](077-contact-and-maker-guides/requirements.md) · [設計](077-contact-and-maker-guides/design.md) · [作業](077-contact-and-maker-guides/tasks.md) · [検証](077-contact-and-maker-guides/validation.md)
+
 [076 写真台帳と販売先、日英の選び方](076-editorial-rights-and-links/requirements.md) · [設計](076-editorial-rights-and-links/design.md) · [作業](076-editorial-rights-and-links/tasks.md) · [検証](076-editorial-rights-and-links/validation.md)
 
 [075 収益化・問い合わせ・アクセス分析](075-monetization-readiness/requirements.md) · [設計](075-monetization-readiness/design.md) · [作業](075-monetization-readiness/tasks.md) · [検証](075-monetization-readiness/validation.md)。進捗の正本は[収益化チェックリスト](../docs/monetization-checklist.md)。以後の番号は最新mainの使用状況を確認して決めます。

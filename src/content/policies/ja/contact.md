@@ -3,7 +3,7 @@ title: "お問い合わせ"
 description: "Japanese Craft Jewelry の掲載内容、画像の権利、提携、プライバシーについてのご案内です。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 sourceIds: []
 ---
 
