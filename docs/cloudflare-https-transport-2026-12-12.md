@@ -133,4 +133,6 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 
 12月12日の再現URL `http://soracraftjewelry.com/ja/sora/?transport-check=case069-20261212145222&value=a%2Bb` でも転送を追わず再確認した。前回のRay IDは `a68a7676dc66d760-NRT`、今回も200、Locationなし、Server cloudflare、CF-Cache-Status HIT、Ray ID `a69ae2067c10a83e-NRT`。HITだけでは原因は特定できない。
 
-今回のCloudflare管理画面はログイン待ち。管理者は対象ゾーンの有効状態、転送ルールのデプロイ・対象ホスト式・優先順を確認し、[Cloudflare Trace](https://developers.cloudflare.com/rules/trace-request/) に同じURLとGETを指定して適用ルールを公開応答と比較する。必要に応じて日時とRay IDを照合する。設定・契約は変更していない。実際のHTTPで301と完全なLocationを確認するまでHSTS判断は保留。
+今回のCloudflare管理画面はログイン待ち。管理者は対象ゾーンの有効状態、転送ルールのデプロイ・対象ホスト式・優先順を確認し、[Cloudflare Rules simulator](https://developers.cloudflare.com/rules/simulator/) に同じURLとGETを指定して適用ルールを公開応答と比較する。必要に応じて日時とRay IDを照合する。設定・契約は変更していない。実際のHTTPで301と完全なLocationを確認するまでHSTS判断は保留。
+
+v0.45.5 公開後の15:04 JSTも[同じ結果](delivery-proofs/material-v0.45.5-live.json)。独自ドメインのHTTP 4件はLocationなしの200。旧Pagesでは4件すべて301でLocationが一致した。

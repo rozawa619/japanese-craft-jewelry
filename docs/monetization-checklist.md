@@ -173,3 +173,4 @@
 - OWN-02〜04。Search Consoleのドメイン所有権を確認。AdSense側の検出と審査結果は未確認。運営者が既存アカウントを確認する。実IDは未設定。
 - ADS-02・03、REV-02。素材14件を販売元で照合し、県別3商品、日英本文、共有の素材定義、画像台帳・生成記録、出典と関連テストを更新。旧画像2枚と動画を保護。
 - 画像照合は154件から2件前進し、[152件を継続](research/visual-queue-080.tsv)。[14件の販売元表記・保留理由](research/material-review-080.md)を記録。学名・由来の裏付けは未取得。OWN-01の受信・返信とホスト契約確認は運営者待ち。次は[転送ルールの照合](cloudflare-https-transport-2026-12-12.md)と画像の別角度確認。
+- 公開済みのアプリは v0.45.5 [28374cd](https://github.com/rozawa619/japanese-craft-jewelry/commit/28374cd0fa8f9676f5e5c784ced9e14b8ec73f43)。両設定で各206テスト、公開正規URL4,644件、スマホ幅76画面、新旧画像8件、Pages成果物とローカル3,679ファイルの照合に合格。[公開結果](delivery-proofs/material-v0.45.5-live.json)と[公開版](deployment-results.json)、[引継ぎ台帳](handoff-status.json)を更新。15:04の再検査でも独自ドメインはHTTP 200、Locationなし。承認・申請・配信は未実施。完了IDの追加なし（20/39、残り19件）。
