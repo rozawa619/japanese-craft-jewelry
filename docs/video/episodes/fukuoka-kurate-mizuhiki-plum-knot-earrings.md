@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-kurate-mizuhiki-plum-knot-earrings-v60.webp
 - セリフ：「今日のこと、覚えててね。」
 - 英訳：Remember today, okay?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（動画生成・映像サンプル確認済み、頭上余白・細部・音声・公開未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -56,8 +56,54 @@ Natural, cute and elegant native adult Japanese female voice, correct Japanese p
 
 ## 検品・公開
 
-生成、検品、紹介文確定、投稿は未実施。実動画を確認して紹介文を作成する。
+動画生成・映像サンプル確認済み、Instagram下書き作成済み。最終検品・公開は未確認。
 
 ## 次の作業
 
 Generate Fukuoka episode 6 using unchanged v60 original with wider Flow Ingredients (Frames only if actual preview fits both eyes, mouth and full stud with margins), or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for five-petal black/gold knot, exact crossings, size, placement, one visible stud, face, hair and framing. Audition dialogue, native pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.
+
+## Instagramリール紹介文
+
+2026-12-14 JST・映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。検索語の動作未検証。
+
+```text
+Meet me in Kurate, Fukuoka. 🤍
+
+Promise me you'll remember today.
+
+A little flower, a gentle smile, and another beautiful memory together.
+
+Today's accessories are black and gold-toned plum-knot earrings by Kurate Mizuhiki.
+
+Delicate Japanese paper cords are intertwined to create an elegant little blossom, bringing the beauty of traditional Japanese craftsmanship into everyday fashion.
+
+Just like these beautiful knots, I hope our memories stay connected.
+
+Discover this piece via the link in my bio. Search for “Kurate Mizuhiki”.
+
+福岡・鞍手で待ち合わせ。
+
+「今日のこと、覚えててね。」
+
+今日のアクセサリーは、くらて水引の「黒と金色の梅結びピアス」。
+
+黒い水引を丁寧に結んだ梅の花に、繊細な金色のラインを添えた上品なデザイン。
+
+ナチュラルなベージュの服に、日本の伝統的な結びの美しさをプラス。
+
+あなたとの思い出も、この水引のようにずっとつながっていたらいいな。🤍
+
+プロフィールのリンクから「くらて水引 梅結び」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #水引アクセサリー #Fukuoka #JapaneseJewelry #Mizuhiki
+```
+
+## Instagram用添付動画確認（2026-12-14 JST）
+
+2026-12-14 JST: Opened actual attachment authenticated_video_9b70d7a1082624d2e0b1f4f7082be207e31221f057a46d18801410274f2fe3cd.mp4. OpenCV/ffprobe confirm 512x910, 30 fps, 300 frames, video duration 10.000 s, audio stream 9.981667 s. Visually inspected decoded contact sheet at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s. Compared exact latest main original v60 blob 9d7427cb1c544fe5f1fb3376cff2f3d7baaa9274 and current per-product record src/data/prefectures/fukuoka/products/kurate-mizuhiki-plum-knot-earrings.json. Beige collared blouse, dark tied-back hair with loose strands, soft beige background and single visible black plum-shaped stud with gold-toned lines on screen-left ear identify Fukuoka episode 6, not current episode 7. Both eyes, mouth and whole visible earring fit in all sampled frames, with improved face framing compared to source; crown visible but top margin very tight (roughly 4-6 px in 256px-wide contact sheet tiles). Earring remains visible and broadly similar in black/gold color, rounded floral outline, placement and apparent relative scale; exact five petals, knot crossings, gold strand and physical product fidelity cannot be certified at sample resolution. No obvious extra jewelry or newly added isolated dark spots in inspected samples. Hair and attire broadly stable in samples, but pose becomes more frontal, blouse neckline and background lighting differ from source. Natural gentle smile and gaze drops near final sample. Mouth moves early and closes later; actual utterance and timing cannot be established from frames. Audio stream present but not auditioned; exact dialogue, pronunciation, repetition, echo, timing and lip sync unverified. Full continuous visual review, actual tool/model/mode/prompt and publication unverified. Caption uses planned dialogue as creative scene, not transcription; product facts from catalog, bilingual CTA and three English hashtags from latest template. Exact search terms based on product name, search behavior untested. Preserve concurrent status decisions and current episode 7.
+
+## Instagram作成後の次の作業
+
+Review headroom and exact source-relative knot scale, five-petal geometry and gold strand crossings, retain clear eyes and complete stud. Audition actual Japanese dialogue, pronunciation, timing, repetition, echo and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve current episode and other statuses.
