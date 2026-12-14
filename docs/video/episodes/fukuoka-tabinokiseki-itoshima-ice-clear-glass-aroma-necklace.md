@@ -107,3 +107,50 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Regenerate or review episode 7 using unchanged v56 source and wider fixed portrait: full crown/hair, both eyes, mouth, chain and complete pendant with at least 10% lower margin; preserve angular faceted Ice outline, clear cavity, original connector and scale. Audition actual Japanese dialogue, timing, pronunciation, repetition, echo and lip sync before acceptance. Instagram draft saved; publication unverified. Preserve current episode and other statuses.
+
+## TikTok添付動画の検品（2026-12-14 JST）
+
+2026-12-14 JST TikTok: Opened actual uploaded 250316361_1797167922791525.mp4. ffprobe confirms video 512x910, 300 frames at 30 fps, duration 10.000 s, audio stream 9.981667 s. Visually inspected OpenCV decoded samples at 0, 0.5, 1, 2.5, 4.5, 7, 8.5 and 9.967 s and full-resolution 1 s frame. Compared latest main handoff, production ledger, current per-product JSON including editorialImage, SNS registry and exact v56 source blob bbefbdaa25cdf5d906272ce35316d01ad16b0c68. Dark updo with loose strands, dusty-rose square neckline, neutral wall and single clear faceted glass pendant on fine silver-tone chain identify Fukuoka episode 7, not Yunagi colored pendant or current episode. Both eye areas, mouth, visible chain and complete pendant fit in all inspected samples, with about 80 px clearance below pendant at 1 s, but crown and outer hair are cropped from opening through later samples. Original crown is also cropped; generated framing remains too close and fails full-head/comfortable margins criterion. Glass remains clear, approximate outline and position broadly resemble original; pendant appears somewhat larger relative to face, and precise faceting, cavity, connector and chain details cannot be certified. Hair and clothing broadly similar, natural skin texture and gentle smile, no obvious additional jewelry or isolated added dark spots in reviewed samples. Mouth visibly changes early; later samples show subtle changes but mostly similar pose; full continuous visual review and natural motion after speech remain unverified. Audio not auditioned: actual dialogue, pronunciation, pace, repetition, echo, timing and lip sync unverified. Generator/model/mode unknown. Caption uses planned line rather than transcript; product facts based on current product record, not exact reproduction claims. JA/EN search terms tested against target bilingual title and ID with current normalization/term matching; full index uniqueness and live site behavior unverified. No matching public post URL verified. Three English tags plus region and brand. Mark revision_needed for cropped crown and tight side margins; recommend wider regenerated take before posting.
+
+## TikTok紹介文（下書き・2026-12-14 JST）
+
+```text
+ねえ、どんな香りが好き？🤍
+
+福岡・糸島で待ち合わせ。
+
+落ち着いたローズ色の装いに、透明なガラスの輝きを添えて。
+
+今日のアクセサリーは、タビノキセキの「アイス アロマネックレス」。
+
+氷のかけらを思わせる、繊細で美しいガラス。
+好きな香りを入れて楽しめる、糸島生まれの手作りアクセサリーです。
+
+ふたりの思い出に、素敵な香りを残せたらいいな。
+
+あなたは、どんな香りが好きですか？
+
+商品が気になったら、soracraftjewelry.com で「タビノキセキ アイス」を検索してね。
+
+Hey, what kind of scent do you like? 🤍
+
+A sweet little date in Itoshima, Fukuoka, Japan.
+
+Today's jewelry is the Ice Aroma Necklace by Tabinokiseki.
+
+Handcrafted clear glass inspired by a tiny piece of ice, designed to carry your favorite fragrance.
+
+A beautiful scent to remember our special moments together.
+
+What's your favorite fragrance?
+
+Discover the jewelry at soracraftjewelry.com and search for “Tabinokiseki Ice”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #糸島 #Fukuoka #JapaneseJewelry #GlassJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Regenerate or review Fukuoka episode 7 from unchanged v56 source with a wider fixed composition from frame zero, entire head and clear side margins, complete chain and pendant with at least 10% lower clearance. Restore original tiny faceted clear glass scale, cavity and connector; maintain natural subtle movement through the entire 10 seconds after the short line without freezes or scene changes. Audition actual dialogue, pronunciation, timing, repetition, echo and lip sync before acceptance. TikTok draft saved with site search CTA; live search and publication unverified. Preserve current episode and other statuses.
