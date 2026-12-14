@@ -1,21 +1,21 @@
 {
-  "version": "0.45.8",
-  "specification": "084-overseas-discovery",
+  "version": "0.45.9",
+  "specification": "085-product-search-review",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-14T13:21:08.640Z",
-  "applicationCommit": "a14b1b7dfdeec0a7dc7e3fb5dff1915a2455a376",
+  "recordedAt": "2026-12-14T14:15:19.265Z",
+  "applicationCommit": "684a4369ccc3992547cd877809c18d1b337967b6",
   "actions": {
-    "id": 49295144653,
-    "headSha": "a14b1b7dfdeec0a7dc7e3fb5dff1915a2455a376",
+    "id": 49305192213,
+    "headSha": "684a4369ccc3992547cd877809c18d1b337967b6",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49295144653",
-    "deploymentCompletedAt": "2026-12-14T13:19:12Z",
-    "observedAt": "2026-12-14T13:21:08.640Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192213",
+    "deploymentCompletedAt": "2026-12-14T14:10:34Z",
+    "observedAt": "2026-12-14T14:15:19.265Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/c9f92673437430a5d1476e6ce791ab73c8410270/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/11c11560ac305fd14b4e07fd22dc0f6c4f8d77b9/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -856,31 +856,31 @@
     "prefecturesWithAtLeastFifteen": 10,
     "prefecturalShortfallToFifteen": 86
   },
-  "outputManifest": "docs/delivery-proofs/overseas-v0.45.8-live.json",
-  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.8-sha256.json",
-  "verification": "specs/084-overseas-discovery/validation.md",
+  "outputManifest": "docs/delivery-proofs/product-search-v0.45.9-live.json",
+  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.9-sha256.json",
+  "verification": "specs/085-product-search-review/validation.md",
   "verificationSummary": {
     "generatedFiles": 3683,
     "generatedHtml": 2342,
     "canonicalUrls": 2326,
     "publishedProducts": 623,
-    "liveCanonicalPagesChecked": 20,
-    "publicMobileChecks": 40,
+    "liveCanonicalPagesChecked": 24,
+    "publicMobileChecks": 48,
     "tests": 211,
     "sponsoredAnchors": 0,
     "customCanonicalUrls": 2327,
     "legacyCanonicalUrls": 2326
   },
   "outputManifestStatus": "all_pages_profile_files_match_public_and_scoped_dual_host_mobile_verified",
-  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.7-sha256.json",
+  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.8-sha256.json",
   "buildArtifact": {
-    "id": 16756315384,
+    "id": 16761511195,
     "name": "github-pages",
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16756315384/zip",
-    "bytes": 150331458,
-    "digest": "sha256:f4650db36abdc98ec097e2383d5b1f2ef8a5b3a4a0c0ecf63778becf0f7fcb83",
-    "expiresAt": "2026-12-15T13:18:41Z",
-    "headSha": "a14b1b7dfdeec0a7dc7e3fb5dff1915a2455a376"
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16761511195/zip",
+    "bytes": 150318802,
+    "digest": "sha256:9516a0e143c0f5713cf1ff3fe90ee0d2d6cb36bd046e6935bf300f8ccd6bf344",
+    "expiresAt": "2026-12-15T14:10:01Z",
+    "headSha": "684a4369ccc3992547cd877809c18d1b337967b6"
   },
   "mapCoverage": {
     "prefectures": 47,
@@ -1260,37 +1260,37 @@
   },
   "contentBasis": "The v0.43.0 product selection, evidence and images were retained. See the original area research and the v0.44.0 data parity verification.",
   "liveVerification": {
-    "recordedAt": "2026-12-14T13:21:08.640Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49295144653",
-    "applicationCommit": "a14b1b7dfdeec0a7dc7e3fb5dff1915a2455a376",
-    "artifactId": 16756315384,
-    "outputManifest": "docs/delivery-proofs/overseas-v0.45.8-live.json",
+    "recordedAt": "2026-12-14T14:15:19.265Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192213",
+    "applicationCommit": "684a4369ccc3992547cd877809c18d1b337967b6",
+    "artifactId": 16761511195,
+    "outputManifest": "docs/delivery-proofs/product-search-v0.45.9-live.json",
     "generatedFiles": 3683,
     "canonicalUrls": 2326,
     "canonicalUrlsBothHosts": 4653,
-    "liveCanonicalPagesChecked": 20,
+    "liveCanonicalPagesChecked": 24,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "a14b1b7dfdeec0a7dc7e3fb5dff1915a2455a376",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49295144095",
+      "applicationCommit": "684a4369ccc3992547cd877809c18d1b337967b6",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192364",
       "workersBuildConclusion": "success",
-      "workersCheckId": 151674044174,
-      "completedAt": "2026-12-14T13:19:25Z",
-      "method": "Public HTTPS sitemap comparison, HTML metadata and mobile Edge rendering of deployed pages",
+      "workersCheckId": 151709523814,
+      "completedAt": "2026-12-14T14:11:23Z",
+      "method": "Public HTTPS sitemap and localized product metadata, Edge smartphone viewport replay and pre-deploy and post-deploy guide and image comparison.",
       "counts": {
         "sitemapUrls": 2327,
-        "html": 10,
-        "mobile": 20
+        "html": 12,
+        "mobile": 24
       },
-      "record": "docs/delivery-proofs/overseas-v0.45.8-live.json"
+      "record": "docs/delivery-proofs/product-search-v0.45.9-live.json"
     },
-    "responseEvidence": "docs/delivery-proofs/overseas-v0.45.8-live.json",
-    "browserReport": "docs/delivery-proofs/overseas-v0.45.8-live.json"
+    "responseEvidence": "docs/delivery-proofs/product-search-v0.45.9-live.json",
+    "browserReport": "docs/delivery-proofs/product-search-v0.45.9-live.json"
   },
   "preMergeVerification": {
     "status": "passed",
-    "method": "Local validation for both public host profiles, private scope exclusion and exact sitemap delta.",
-    "record": "specs/084-overseas-discovery/validation.md"
+    "method": "Both public build profiles, unchanged sitemap membership, scoped changes and source rechecks.",
+    "record": "specs/085-product-search-review/validation.md"
   },
   "externalReachability": {
     "id": 48250629737,
@@ -1461,8 +1461,8 @@
   "ci": {
     "workflowFilesChanged": 0,
     "bootstrapPnpm": "11.29.0",
-    "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49295144095",
-    "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49295144653",
+    "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192364",
+    "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192213",
     "conclusion": "success"
   },
   "snsReferral": {
@@ -1568,18 +1568,18 @@
   },
   "customDomain": {
     "origin": "https://soracraftjewelry.com",
-    "applicationCommit": "a14b1b7dfdeec0a7dc7e3fb5dff1915a2455a376",
-    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49295144095",
+    "applicationCommit": "684a4369ccc3992547cd877809c18d1b337967b6",
+    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192364",
     "workersBuildConclusion": "success",
-    "workersCheckId": 151674044174,
-    "completedAt": "2026-12-14T13:19:25Z",
-    "method": "Public HTTPS sitemap comparison, HTML metadata and mobile Edge rendering of deployed pages",
+    "workersCheckId": 151709523814,
+    "completedAt": "2026-12-14T14:11:23Z",
+    "method": "Public HTTPS sitemap and localized product metadata, Edge smartphone viewport replay and pre-deploy and post-deploy guide and image comparison.",
     "counts": {
       "sitemapUrls": 2327,
-      "html": 10,
-      "mobile": 20
+      "html": 12,
+      "mobile": 24
     },
-    "record": "docs/delivery-proofs/overseas-v0.45.8-live.json"
+    "record": "docs/delivery-proofs/product-search-v0.45.9-live.json"
   },
   "maintenance": {
     "record": "specs/064-sora-mobile-search/validation.md",
@@ -1837,10 +1837,40 @@
       "mobileViewsRechecked": 40,
       "day7CheckAfterJst": "2026-12-21T22:19:00+09:00",
       "measurementWindows": [
-        { "startDate": "2026-12-15", "endDate": "2027-01-11" },
-        { "startDate": "2027-01-12", "endDate": "2027-02-08" }
+        {
+          "startDate": "2026-12-15",
+          "endDate": "2027-01-11"
+        },
+        {
+          "startDate": "2027-01-12",
+          "endDate": "2027-02-08"
+        }
       ]
     },
     "nextAction": "Recheck indexing and Google-selected canonicals after day seven. Read the sitemap report again and record both 28-day cohorts once each source has complete data. Use validation.md for measurement and the private workspace for candidate and locale review."
+  },
+  "productSearchReview": {
+    "specification": "specs/085-product-search-review/requirements.md",
+    "verification": "specs/085-product-search-review/validation.md",
+    "sources": "specs/085-product-search-review/sources.md",
+    "sourceRecheck": "specs/085-product-search-review/source-recheck.md",
+    "baseline": "11c1156",
+    "checkedOnJst": "2026-12-14",
+    "state": "deployed_ci_and_live_verified",
+    "productsReviewed": 623,
+    "localizedProductPagesPerHost": 1246,
+    "individuallyEditedProducts": 47,
+    "sourceUrlsRechecked": 34,
+    "exactProductSourcesRecovered": 29,
+    "sourceUrlsStillUnverified": 5,
+    "nextAction": "Revisit unresolved exact product sources when a maker or authorized listing becomes available. Keep existing products, prices, images and stores through routine availability changes.",
+    "version": "0.45.9",
+    "applicationCommit": "684a4369ccc3992547cd877809c18d1b337967b6",
+    "evidence": "docs/delivery-proofs/product-search-v0.45.9-live.json",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.9-sha256.json",
+    "liveMobileViews": 48,
+    "pagesFilesMatched": 3683,
+    "apexSitemapUrls": 2327,
+    "legacySitemapUrls": 2326
   }
 }

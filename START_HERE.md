@@ -28,6 +28,7 @@ SORAの保守を引き継ぐ場合の入口です。添付だけで送られた�
 | Codexで編集・検証を頼む | [Codex用の依頼文](docs/ai-handoff.md#codexで実装検証引継ぎを頼む)と[開発手順](docs/frontier-engineering.md) |
 | 自分で初回起動する | [セットアップ](docs/setup.md#新しいcloneまたはzipから起動) |
 | 県別の商品・工房・店舗を更新する | [県別データ](src/data/README.md)で県IDと商品IDを特定し、[編集ガイドの実例](docs/editing-guide.md#1-商品名と紹介文を変える)へ進む。県に属する商品は `src/data/prefectures/<県ID>/products/<商品ID>.json` にある |
+| 商品の検索タイトルや選び方を見直す | [検索タイトル・比較の設計](specs/085-product-search-review/design.md)・[商品別の出典再確認](specs/085-product-search-review/source-recheck.md)を確認し、商品IDのJSONを編集する。 |
 | 商品画像の参照を変える | 商品JSONの `editorialImage` と `detailImage` が編集元。画像のバイトは `public/images/`、権利と出所は[画像台帳](docs/assets.json)を確認する。 `src/data/editorial-images.json` は生成される一覧 |
 | 検索・地図・UIを修正する | [サイト引継ぎ](docs/SITE_NEW_CHAT_HANDOFF.md)・[構造](docs/architecture.md)・[仕様索引](specs/README.md) |
 | 海外向けの比較・店舗案内を更新する | [仕様084と公開手順](specs/084-overseas-discovery/validation.md)・[比較データ](src/data/features/README.md) |

@@ -21,3 +21,12 @@
 ## 公開承認時の出典再確認
 
 2026-12-14 JST。取得できなかった34 URLを再検査し、29件で同じ商品を確認した。保留は5 URL・6作品。根拠が取れたうち、矢留彫金工房の飾り寸法、HIZENの選択色、Grand Galleriaのチェーン長、川口屋の漆の仕上げ、HAKATA JAPANの織地、WAKANAのピアス変更案内を追記した。商品別の編集は当初の41点と合わせて47点。 [34件の結果と出典](source-recheck.md)
+
+## v0.45.9 の公開
+
+2026-12-14 JST。[実装コミット 684a436](https://github.com/rozawa619/japanese-craft-jewelry/commit/684a4369ccc3992547cd877809c18d1b337967b6) を最新の `main` へ反映した。[GitHub Pagesのビルドと配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192213)・[独自ドメイン用検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49305192364)・[Workers Builds](https://github.com/rozawa619/japanese-craft-jewelry/runs/151709523814)は成功。
+
+- 両ホスト向けの生成物で、623商品の日英1,246ページと店舗案内を照合した。公開後に追加修正6商品の文言を日英・両ホストの計24応答で確認した。
+- 公開サイトマップは独自ドメイン2,327 URL、旧ホスト2,326 URL。公開前からの欠落・追加・重複は0件だった。
+- Edgeで両ホストの代表6商品を日英・モバイル320pxと390pxで計48画面確認した。検索メタデータ、比較リンクのタップ、価格・画像・店舗案内の一致、同意前の広告・GA4・地図の読み込み条件を確認した。 [公開後の検証記録](../../docs/delivery-proofs/product-search-v0.45.9-live.json)
+- GitHub Pagesの生成物3,683ファイルを公開HTTPS応答とSHA-256で照合し、全件一致した。 [全ファイル照合](../../docs/delivery-proofs/pages-v0.45.9-sha256.json)
