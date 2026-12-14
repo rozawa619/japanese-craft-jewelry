@@ -17,3 +17,7 @@
 ## 再現
 
 [セットアップ](../../docs/setup.md)を使い、`pnpm check`、`pnpm test`、両ホストの公開モードのビルド、`pnpm check:seo`、`pnpm check:privacy`、`pnpm check:docs` を実行。生成後に商品IDごとに検索情報、日英の選び方、関連作品、FAQ、既存の表示名と購入・店舗情報を照合する。
+
+## 公開承認時の出典再確認
+
+2026-12-14 JST。取得できなかった34 URLを再検査し、29件で同じ商品を確認した。保留は5 URL・6作品。根拠が取れたうち、矢留彫金工房の飾り寸法、HIZENの選択色、Grand Galleriaのチェーン長、川口屋の漆の仕上げ、HAKATA JAPANの織地、WAKANAのピアス変更案内を追記した。商品別の編集は当初の41点と合わせて47点。 [34件の結果と出典](source-recheck.md)
