@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[078 AdSense審査前点検](078-adsense-review-preflight/requirements.md) · [設計](078-adsense-review-preflight/design.md) · [作業](078-adsense-review-preflight/tasks.md) · [検証](078-adsense-review-preflight/validation.md)
+
 [077 公開メールと作り手の見どころ](077-contact-and-maker-guides/requirements.md) · [設計](077-contact-and-maker-guides/design.md) · [作業](077-contact-and-maker-guides/tasks.md) · [検証](077-contact-and-maker-guides/validation.md)
 
 [076 写真台帳と販売先、日英の選び方](076-editorial-rights-and-links/requirements.md) · [設計](076-editorial-rights-and-links/design.md) · [作業](076-editorial-rights-and-links/tasks.md) · [検証](076-editorial-rights-and-links/validation.md)

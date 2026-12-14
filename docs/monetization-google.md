@@ -19,8 +19,9 @@
 **所有確認の手順（OWN-04、運営者の許可後）。**
 
 1. 同じ運営アカウントで Search Console の対象プロパティの所有権と AdSense 側の検出を確認する。過去のサイトマップ取得や検索掲載は審査結果を示さない。[代替の確認方法](https://support.google.com/adsense/answer/12176698?hl=ja)・[所有権](https://support.google.com/webmasters/answer/9008080?hl=ja)
-2. 未検出なら AdSense の画面にある方法から、広告を実行しない `google-adsense-account` meta を優先。別の仕様変更で、実アカウントから取得した公開用値を検証し、独自ドメインの本番・ルート配置かつ所有確認を許可した時だけホームの head に1件出す。[言語入口](../src/pages/index.astro)は共通レイアウト外。別ホスト、プレビュー、未設定、不正値では出さない。静的HTMLを別ドメインにも配る場合は配信先でも除外できるまで出力しない。代替は正しい ads.txt。公式の広告スクリプトによる確認は今回は採用しない。[公式の3方式](https://support.google.com/adsense/answer/7584263?hl=ja)
-3. 公開HTML・HTTP 200・robots・実際のクローラー到達、広告コード・リクエストがゼロ、自動広告オフを確認。運営者の申請指示後にのみ「審査をリクエスト」。サイト名・確認日・審査中／要対応／準備完了・指摘と再検証結果を個人情報抜きで記録する。準備完了でも配信許可は別（OWN-06）。[サイトのステータス](https://support.google.com/adsense/answer/12170222?hl=ja)
+2. 未検出なら、AdSenseの **サイト → 新しいサイト → 確認方法 → メタタグ** を選ぶ。IDは画面から正確に取得する。運営者の指示後、独自ドメイン本番のビルド環境だけに `PUBLIC_ADSENSE_VERIFICATION=meta` と `PUBLIC_ADSENSE_VERIFICATION_ID` を設定する。後者は `ca-pub-` と16桁からなる公開用の値。両方未設定が既定で、`PUBLIC_ADSENSE_ENABLED` 等の配信設定はオフ。現在のCloudflare設定やGitHub PagesのCIを編集する必要はない。[設定例](../.env.example) · [仕様078](../specs/078-adsense-review-preflight/requirements.md) · [Googleの所有確認方法](https://support.google.com/adsense/answer/12169212?hl=ja)
+3. IDを有効にする前に、同じ成果物が他のホストやWorkersの公開プレビューURLから取得できるかを確認する。設定が必要なら運営者へ相談し、独自ドメインだけへの配信を確認できるまでIDを設定しない。robotsでクロール可能であること、独自ドメインのルートが直接200で head にメタタグが1件、旧Pagesとプレビューやその他のページには0件、広告コード・リクエスト0、自動広告オフを確認する。解除は二つのビルド変数を外して再配信し、ルートと配信先を再検査する。配信中に解除する場合は、先にAdSense側で維持が必要な確認条件を調べる。[Workersの公開ルート](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) · [Version URLs](https://developers.cloudflare.com/workers/versions-and-deployments/version-urls/)
+4. 運営者がAdSense側の「確認」を実行し、対象サイトの準備を確認して「審査をリクエスト」する。サイト名・確認日・審査中／要対応／準備完了・指摘と再検証結果を個人情報抜きで記録。配信開始はOWN-06で別途判断する。ads.txt方式を選び直す場合は認可された販売者行と対象ホストを確認する。[サイトのステータス](https://support.google.com/adsense/answer/12170222?hl=ja) · [ads.txt の手順](https://support.google.com/adsense/answer/12171612?hl=ja)
 
 ## ADS-06　外部送信と地域条件
 

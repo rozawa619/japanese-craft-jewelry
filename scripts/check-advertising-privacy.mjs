@@ -2,10 +2,11 @@ import{readFileSync,readdirSync,writeFileSync,existsSync}from'node:fs';
 import{resolve,join,relative}from'node:path';
 import{fileURLToPath}from'node:url';
 import{advertisingPrivacy,assertAdvertisingPrivacyLock}from'../src/lib/advertising-privacy.ts';
+import{adsenseVerificationId}from'../src/lib/adsense-site-verification.ts';
 const root=fileURLToPath(new URL('../',import.meta.url));
 if(existsSync(resolve(root,'.env')))process.loadEnvFile(resolve(root,'.env'));
 const dist=resolve(root,process.env.CHECK_DIST_DIR||'dist');
-const report={checkedAt:new Date().toISOString(),method:'Inspect the generated HTML and source policy version against the current locked-off Google advertising state. No account, certified CMP, actual consent or law compliance is certified by this check.',checks:[],failures:[],pages:0};
+const report={checkedAt:new Date().toISOString(),method:'Inspect the generated HTML and source policy version against the locked-off Google advertising state. Check optional ownership metadata separately, without reporting the ID. No account, certified CMP, actual consent or law compliance is certified by this check.',checks:[],failures:[],pages:0};
 const check=(name,fn)=>{try{const detail=fn();report.checks.push({name,status:'passed',detail});}catch(error){report.failures.push({name,message:String(error)});report.checks.push({name,status:'failed',message:String(error)});}};
 const attrs=source=>Object.fromEntries([...source.matchAll(/([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g)].map(m=>[m[1].toLowerCase(),m[2]??m[3]??m[4]??'']));
 check('Unconfigured Google advertising cannot be activated by an environment flag',()=>assertAdvertisingPrivacyLock(advertisingPrivacy,[process.env.PUBLIC_ADSENSE_ENABLED,process.env.PUBLIC_GOOGLE_ADS_ENABLED]));
@@ -18,7 +19,37 @@ for(const locale of ['en','ja'])check(locale+' policy matches the locked-off ver
  if(/(^|[^.\w])cloudflareinsights\.com\b/i.test(source))throw Error('Manual Web Analytics endpoint in automatic-injection privacy notice');
  return {version:advertisingPrivacy.policyVersion,mode:'off'};
 });
-const files=[];function walk(dir){for(const name of readdirSync(dir)){const path=join(dir,name);if(name.endsWith('.html'))files.push(path);else if(!name.includes('.')){try{walk(path);}catch(error){if(error.code!=='ENOTDIR')throw error;}}}}walk(dist);
+const files=[];
+const adsTxtFiles=[];
+function walk(dir){
+ for(const entry of readdirSync(dir,{withFileTypes:true})){
+  const file=join(dir,entry.name);
+  if(entry.isDirectory())walk(file);
+  else if(entry.name.endsWith('.html'))files.push(file);
+  else if(entry.name.toLowerCase()==='ads.txt')adsTxtFiles.push(file);
+ }
+}
+walk(dist);
+check('AdSense ownership metadata is confined to the selected custom root head and adds no ads.txt',()=>{
+ if(adsTxtFiles.length)throw Error('Unexpected ads.txt in the locked-off build');
+ const expectedId=adsenseVerificationId(process.env);
+ let metadataPages=0;
+ for(const file of files){
+  const html=readFileSync(file,'utf8');
+  const page=relative(dist,file);
+  const tags=[...html.matchAll(/<meta\b((?:"[^"]*"|'[^']*'|[^'">])*)>/gi)]
+   .filter(tag=>attrs(tag[1]).name?.toLowerCase()==='google-adsense-account');
+  if(expectedId&&page==='index.html'){
+   const head=/<head\b[^>]*>[\s\S]*?<\/head\s*>/i.exec(html);
+   if(tags.length!==1||!head?.[0].includes(tags[0][0])||attrs(tags[0][1]).content!==expectedId){
+    throw Error('Expected one matching ownership tag in the root head');
+   }
+   metadataPages++;
+  }else if(tags.length)throw Error('Unexpected AdSense ownership metadata: '+page);
+ }
+ if(expectedId&&metadataPages!==1)throw Error('Missing AdSense verification root page');
+ return {metadataPages,adsTxtFiles:0};
+});
 check('Generated pages contain no Google advertising, analytics or fake consent integration',()=>{
  const forbidden=/(?:googlesyndication\.com|doubleclick\.net|googleadservices\.com|googletagmanager\.com|google-analytics\.com|fundingchoicesmessages\.google\.com)/i;
  let footerPages=0;

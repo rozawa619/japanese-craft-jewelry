@@ -3,7 +3,7 @@ title: "Privacy"
 description: "Our current use of browsing information, and your choices if Google advertising is introduced."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
@@ -42,9 +42,9 @@ Jewelry, addresses and official store guides remain available with maps off. Cho
 
 ## If Google advertising is introduced
 
-Google and other advertising providers may use cookies or similar identifiers to show ads based on previous visits to this site and other websites. Google advertising cookies can help Google and its partners show ads relevant to a visitor's interests.
+Google and other advertising providers may set or read cookies in your browser and collect information using web beacons (sometimes called tracking pixels) or IP addresses. They may use information about previous visits to this site and other websites to show ads. Google advertising cookies can help Google and its partners show ads relevant to a visitor's interests.
 
-Using Google's advertising services may send information such as the page URL and your IP address to Google. This information may be used to deliver ads, measure their effectiveness, prevent fraud and, depending on your settings and consent, personalize ads. See [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites?hl=en) and [Google's privacy policy](https://policies.google.com/privacy?hl=en) for Google's processing and retention information.
+With Google advertising, participating providers may receive information such as the page URL and your IP address. They may use it to deliver ads, measure their effectiveness, prevent fraud and, depending on your settings and consent, personalize ads. See [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites?hl=en) and [Google's privacy policy](https://policies.google.com/privacy?hl=en) for Google's processing and retention information.
 
 Non-personalized advertising does not necessarily mean no cookies: cookies may still be used for frequency limits and aggregate reporting. We will identify the advertising providers and their information in the privacy settings before introducing their services.
 

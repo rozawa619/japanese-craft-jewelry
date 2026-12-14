@@ -60,3 +60,13 @@ HTML 2,338件から noindex 16件を除いた2,322件が対象。日英各1,161�
 上記075時点での24件の未記録は解消。実物写真の使用許諾が確認できた商品は0件。公開するAI画像は1,243点、利用記録と生成記録の対応を確認した。日英各12件にあった選び方の重複、蔵王と鳥海山で一致した注意文、概要と同じだった工芸3件の本文を改稿した。azurは工房の公式案内を確認。津軽塗とオザキ工芸の別ページを相互に案内した。
 
 次の担当は[目視比較の残り161件](research/visual-followup-076.tsv)と[販売先の再確認表](research/sales-recheck-2026-12-14.tsv)を使う。前者の priorVisualStatus は12/12の比較結果、retailerResponse076 は12/14の通常リンクの応答。200を目視一致や許諾取得に読み替えない。[検査方法・対象・例外](../specs/076-editorial-rights-and-links/validation.md)を参照。
+
+## 仕様077と公開ページの再確認（2026-12-14 JST）
+
+- 工房10件の日英の案内は改稿済み。前回の優先候補だったBANSANとmntも含む。[仕様077の対象とローカル検証](../specs/077-contact-and-maker-guides/validation.md)
+- 取得時に商品名を確認できなかった21件は、再調査ですべて200で商品名の表示を確認した。個別の品番・色・在庫は別に照合する。[077の販売先追補](research/sales-titles-077.tsv)
+- 独自ドメインと旧GitHub Pagesで、日英のお問い合わせ・Privacy・BANSAN・mntの計16ページを確認した。すべてHTTP 200で、各ホストの正規URLと077で追加した本文を確認。お問い合わせ4ページの本文に専用窓口へのメールリンクがあり、16ページのHTMLにGoogle広告・GA4の実行タグはなかった。実際のメール受信・返信は運営者が確認する。[077のGitHub Pages検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49183569746) · [077の独自ドメイン用ビルド検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49183569774)
+
+## 広告を導入する場合に備えたPrivacyの見直し（2026-12-14 JST）
+
+日英のPrivacyに、Googleなどの広告事業者がCookieを保存・読み取りし、ウェブビーコンやIPアドレスを使って情報を収集する可能性と、広告配信・効果測定等の利用目的を明記した。広告導入時は、その時点で実際に使う提供先・設定方法・同意の選択肢を公開文面に反映する。現在の広告配信・計測・地図設定は変更していない。[Googleパブリッシャーポリシーのプライバシー開示](https://support.google.com/publisherpolicies/answer/10502938?hl=ja#privacy)

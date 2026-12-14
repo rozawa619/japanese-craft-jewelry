@@ -3,7 +3,7 @@ title: "プライバシーについて"
 description: "現在の閲覧情報の扱いと、Google広告を導入する場合の情報利用・設定方法について。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
@@ -42,9 +42,9 @@ Cloudflareの地域除外設定を有効にしています。CloudflareはIPア�
 
 ## Google広告を導入する場合
 
-Googleや広告配信に関わる第三者が、Cookie等を使い、当サイトや他サイトへの過去のアクセス情報に基づいて広告を表示する場合があります。Googleの広告Cookieは、Googleとそのパートナーが利用者の関心に応じた広告を表示するために使われることがあります。
+Googleや広告配信に関わる第三者は、ブラウザにCookieを保存したり読み取ったりし、ウェブビーコン（計測用のピクセルなど）やIPアドレスを使って情報を収集する場合があります。当サイトや他サイトへの過去のアクセス情報に基づいて広告を表示することがあり、Googleとそのパートナーは、広告用Cookieを使って関心に応じた広告を表示する場合があります。
 
-Googleの広告サービスを使うと、閲覧ページのURLやIPアドレスなどがGoogleへ送信される場合があります。広告の表示・効果測定・不正利用の防止や、設定・同意に応じた広告のパーソナライズに利用されます。Googleによる情報の扱いや保存については、[Googleがパートナーサイトの情報を利用する仕組み](https://policies.google.com/technologies/partner-sites?hl=ja)と[Googleのプライバシーポリシー](https://policies.google.com/privacy?hl=ja)をご覧ください。
+Googleの広告サービスを使うと、閲覧ページのURLやIPアドレスなどが広告配信に関わる事業者へ送信される場合があります。事業者は、広告の表示・効果測定・不正利用の防止や、設定・同意に応じた広告のパーソナライズに利用することがあります。Googleによる情報の扱いや保存については、[Googleがパートナーサイトの情報を利用する仕組み](https://policies.google.com/technologies/partner-sites?hl=ja)と[Googleのプライバシーポリシー](https://policies.google.com/privacy?hl=ja)をご覧ください。
 
 関心に基づかない広告でも、表示回数の制限や集計にCookieが使われる場合があります。利用する広告配信会社とその情報は、導入前にプライバシー設定画面で確認できるようにします。
 

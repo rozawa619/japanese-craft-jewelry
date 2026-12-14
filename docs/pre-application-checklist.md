@@ -1,21 +1,21 @@
-# アフィリエイト申請直前の確認
+# 広告・アフィリエイト申請前の確認
 
-## 現在の申請前チェック（2026-11-17）
+## 現在の申請前チェック（2026-12-14 JST）
 
-棚卸し開始時の公開基準は0.16.0で、60公開商品・24都道府県、日英の商品紹介と118枚のAI画像です。現在は0.17の産地地図・店舗Maps・法務再点検を公開確認済みです。公開済みと作業中を混同せず、実際の公開版・検証・納品状態は[deployment-results.json](deployment-results.json)と[引継ぎ](handoff.md)を正本にしてください。件数は申請の必須条件や合格基準ではありません。
+AdSenseの審査対象は [soracraftjewelry.com](https://soracraftjewelry.com/) です。審査準備の進捗は[収益化チェックリスト](monetization-checklist.md)、公開版と検証は[公開記録](deployment-results.json)と[引継ぎ](handoff.md)を参照してください。日英の編集内容、画像の出典、導線、ポリシーの確認結果は[品質記録](monetization-quality.md)にあります。
 
-AdSenseはoff、実アカウント/実ID/認定CMPは未接続、実提携program/linkは未申請で通常URLです。問い合わせ窓口には、SORAが公開を認めた運営専用Gmailだけを使います。未提供の氏名・住所・メールを作りません。広告や店舗Mapsの説明・選択方法は、最新の日英Privacyと実際の動作を確認します。旧版の「再読込でoff」「Storageなし」を新しい実装の事実として流用しません。
+AdSenseの審査申請は保留中で、配信は停止中です。実アカウント・サイト所有確認・広告配信用ID・認定CMPの状態は[Google広告の運用設計](monetization-google.md)と、実アカウントの画面で照合します。CreemaとBEAMSは2026-12-12 JSTに申請済み・承認待ちの記録があり、商品紹介には通常URLを使っています。専用Gmailへの日英のお問い合わせ導線は公開済みで、実際の受信・返信の確認は運営者の作業です。
 
 | 申請前に確認すること | 進め方 |
 | --- | --- |
-| ホスト・所有確認 | 実際に使う公開ホストの商用用途条件、登録対象ホストと所有確認を確認する。技術build成功を契約適合としない |
+| ホスト・所有確認 | 独自ドメインのCloudflare契約を運営者が確認する。AdSenseの所有確認は[現在の手順](monetization-google.md)から進める |
 | 参加条件と広告の対象 | 現行募集/規約/実フォームで、居住地・媒体・市場・個別商品・報酬・支払・禁止事項・AI図や写真の扱いを確認する |
 | 真実の申請情報 | 求められた本人・支払・連絡情報だけを実情報で入力し、認証情報等をGitへ置かない。公開名SORAと契約上の本人情報を区別する |
-| Contactの扱い（2026-12-13改訂） | [ADS-05・OWN-01](monetization-checklist.md) で日英の案内ページ、専用Gmailの公開、受信・返信確認を個別に照合する。準備中の窓口は受付可能と申告しない。各制度の連絡先要件は現行規約で確認する |
+| お問い合わせ | 日英の公開ページとメールリンクを確認する。申請前に運営者が別アドレスで送信し、窓口で受信できることと返信が届くことを確認する。[ADS-05・OWN-01](monetization-checklist.md) |
 | 広告を開始するとき | [承認後の設定手順](affiliate-operations.md)で実際の承認対象だけを更新。Google広告は必要な実ID/同意/配信/CSP/Privacyを整え、現在のoff lockとは別に検証する |
 | 最終確認 | [検証ガイド](verification-guide.md)から必要な検査を選び、公開URL・表示・公式/広告リンク・日英スマホを実測する。過去のPASSを今回へ転記しない |
 
-[現在の準備状況](affiliate-readiness.md)と[残タスクの棚卸し](remaining-task-audit-v17.md)も参照してください。今回の制作は申請送信・承認・審査合格を意味しません。以下は各確認日に得た過去の調査で、古い件数や当時のフォーム取得制約を現在の確認結果へ読み替えません。
+運営者が行う項目は[運営者向けチェック](user-checklist.md)を参照してください。以下は過去の調査記録です。
 
 <!-- LEGACY-HISTORY: dated application research retained below; use the current records above. -->
 <details>
