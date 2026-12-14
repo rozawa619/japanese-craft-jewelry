@@ -109,3 +109,51 @@ AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & 
 ## Instagram作成後の次の作業
 
 Review/regenerate episode 8 using unchanged v37 original with wider fixed framing, full crown/hair, eyes, mouth, chain and butterfly with adequate margins. Preserve original four-wing silhouette, woven stripes, gold-tone outline, attachment points and relative scale. Verify audio, timing, repetition, echo, lip sync and continuous motion before acceptance. Instagram draft saved; publication unverified. Keep current Neko episode and other statuses.
+
+## TikTok添付動画の検品（2026-12-15 JST）
+
+2026-12-15 JST TikTok: Opened uploaded authenticated_video_2611a5e370100ace69b2c86b91cdb927c0a0bf9a3d578a0e3be3d1d49492ed3d.mp4. ffprobe/OpenCV confirm 512x910, 300 frames at 30 fps, 10.000 s video, audio stream 9.981667 s. Visually reviewed decoded samples at 0, 0.5, 1, 2.5, 4.5, 7, 8.5 and 9.967 s and full-size 1 s frame. Compared latest main handoff, ledger, per-product JSON including editorialImage, SNS registry and exact v37 source blob 4a69e4fa8ab63d2ff6bd3c11028c132177207b81. Long dark half-up hair, white collared blouse, greenery and single red/cream striped four-wing butterfly on fine gold-tone chain identify Fukuoka episode 8 rather than other necklace episodes or current Neko episode. Both eye areas, mouth, visible chain and complete butterfly fit in all inspected samples; crown and outer hair cropped throughout, insufficient head/side margins. Butterfly four-wing outline, horizontal stripe theme, gold-tone border and two attachment rings broadly match reference; fine weave/stripe layout not certified. Natural smile, no obvious added jewelry or isolated dark spots at inspected resolution. Mouth moves early, subtle expression/head changes remain visible after speech in sampled frames; continuous motion/freeze-free performance not fully verified. Hair/outfit broadly consistent; original window largely absent from cropped view. Audio not auditioned: actual words, pronunciation, timing, repetition, echo and lip sync unverified. Generator/model/mode unknown. Caption uses planned line rather than transcript. Actual textile colors and patterns vary by order; no exact AI pattern or stock promised. JA/EN queries match target bilingual title and ID under normalized term matching; full-index uniqueness and live site search unverified. No actual post URL verified. Mark revision_needed for cropped crown/side hair under strict framing requirements.
+
+## TikTok紹介文（下書き・2026-12-15 JST）
+
+```text
+今日は君と、寄り道したいな。🦋
+
+福岡・北九州で待ち合わせ。
+
+柔らかな陽射しと美しい緑。
+白いブラウスに、小さな蝶のアクセントを添えて。
+
+今日のアクセサリーは、ITOHENの「小倉織のバタフライネックレス」。
+
+北九州の伝統織物「小倉織」のはぎれを、可愛らしい蝶の形に仕立てた一品。
+繊細な縞模様と、布ならではの温かみが魅力です。
+
+ふたりで歩けば、寄り道も素敵な思い出になるね。
+
+あなたなら、どこへ一緒に行きたいですか？
+
+商品が気になったら、soracraftjewelry.com で「ITOHEN バタフライ」を検索してね。
+
+I feel like taking the scenic route with you today. 🦋
+
+A sweet little date in Kitakyushu, Fukuoka, Japan.
+
+Today's jewelry is the Butterfly Necklace by ITOHEN, crafted using traditional handwoven Kokura-ori textile.
+
+Beautiful stripes and delicate butterfly wings bring a charming touch of Japanese craftsmanship to everyday fashion.
+
+Where would you take her on a date?
+
+Discover the jewelry at soracraftjewelry.com and search for “ITOHEN Butterfly”.
+
+Actual fabric colors and patterns may vary.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #小倉織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## 次の作業（TikTok追記）
+
+Review or regenerate episode 8 from unchanged v37 original with wider fixed portrait, full head and comfortable side margins while preserving original butterfly scale, four wings, stripe layout, attachment rings and chain. Maintain subtle natural movement across all ten seconds after speech. Verify fine textile detail, full continuity and actual Japanese dialogue, timing, repetition, echo and lip sync. TikTok draft saved; publication and live search unverified. Preserve current episode and other statuses.
