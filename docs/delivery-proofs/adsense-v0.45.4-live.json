@@ -1,0 +1,813 @@
+{
+  "sourceCommit": "d26641ac15264461a15b317f94800ad0f330fe20",
+  "methods": {
+    "http": "Public read-only requests, no cookies, no JavaScript, no redirect following, six concurrent per host. Bot user agent is simulated, not a Google IP, and this does not prove crawl/indexing, actual consent or AdSense approval. Raw HTML beacon presence varies with edge/browser context. Only sitemap HTML, plus the recorded transport/control probes, are checked.",
+    "browser": "Fresh Playwright Edge context per host emulating iPhone 13 display, touch and user agent. It is not Safari/WebKit or a physical iPhone. Mail only inspected, never sent. Google Map network intentionally intercepted on consent simulation; no images or app files rewritten.",
+    "browserTransport": "Browser renders HTTPS resources fetched by Node; blocks analytics delivery as well as external Google traffic, so no region/RUM measurement claim."
+  },
+  "sameCanonicalPaths": true,
+  "transport": {
+    "checkedAt": "2026-12-14T01:28:28.566Z",
+    "method": "Direct HTTP and HTTPS GET with no redirect following",
+    "results": [
+      {
+        "http": "http://soracraftjewelry.com/",
+        "httpStatus": 200,
+        "target": null,
+        "pathQueryPreserved": false,
+        "rayId": "a6996e956f1748c0-NRT",
+        "https": "https://soracraftjewelry.com/",
+        "httpsStatus": 200,
+        "hsts": null
+      },
+      {
+        "http": "http://soracraftjewelry.com/ja/objects/fukushi-tsugaru-red-pick-necklace/?transport=ja&v=a%2Bb&v=b%26c",
+        "httpStatus": 200,
+        "target": null,
+        "pathQueryPreserved": false,
+        "rayId": "a6996e957c3362b0-NRT",
+        "https": "https://soracraftjewelry.com/ja/objects/fukushi-tsugaru-red-pick-necklace/?transport=ja&v=a%2Bb&v=b%26c",
+        "httpsStatus": 200,
+        "hsts": null
+      },
+      {
+        "http": "http://soracraftjewelry.com/en/privacy/?transport=en&v=%E6%97%A5",
+        "httpStatus": 200,
+        "target": null,
+        "pathQueryPreserved": false,
+        "rayId": "a6996e956c26ef1e-NRT",
+        "https": "https://soracraftjewelry.com/en/privacy/?transport=en&v=%E6%97%A5",
+        "httpsStatus": 200,
+        "hsts": null
+      },
+      {
+        "http": "http://soracraftjewelry.com/ja/sora/?transport=crawler&v=1",
+        "httpStatus": 200,
+        "target": null,
+        "pathQueryPreserved": false,
+        "rayId": "a6996e956fefa59e-NRT",
+        "https": "https://soracraftjewelry.com/ja/sora/?transport=crawler&v=1",
+        "httpsStatus": 200,
+        "hsts": null
+      },
+      {
+        "http": "http://rozawa619.github.io/japanese-craft-jewelry/",
+        "httpStatus": 301,
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "pathQueryPreserved": true,
+        "rayId": null,
+        "https": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "httpsStatus": 200,
+        "hsts": "max-age=31556952"
+      },
+      {
+        "http": "http://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fukushi-tsugaru-red-pick-necklace/?transport=ja&v=a%2Bb&v=b%26c",
+        "httpStatus": 301,
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fukushi-tsugaru-red-pick-necklace/?transport=ja&v=a%2Bb&v=b%26c",
+        "pathQueryPreserved": true,
+        "rayId": null,
+        "https": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fukushi-tsugaru-red-pick-necklace/?transport=ja&v=a%2Bb&v=b%26c",
+        "httpsStatus": 200,
+        "hsts": "max-age=31556952"
+      },
+      {
+        "http": "http://rozawa619.github.io/japanese-craft-jewelry/en/privacy/?transport=en&v=%E6%97%A5",
+        "httpStatus": 301,
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/en/privacy/?transport=en&v=%E6%97%A5",
+        "pathQueryPreserved": true,
+        "rayId": null,
+        "https": "https://rozawa619.github.io/japanese-craft-jewelry/en/privacy/?transport=en&v=%E6%97%A5",
+        "httpsStatus": 200,
+        "hsts": "max-age=31556952"
+      },
+      {
+        "http": "http://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?transport=crawler&v=1",
+        "httpStatus": 301,
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?transport=crawler&v=1",
+        "pathQueryPreserved": true,
+        "rayId": null,
+        "https": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?transport=crawler&v=1",
+        "httpsStatus": 200,
+        "hsts": "max-age=31556952"
+      }
+    ]
+  },
+  "imageProof": {
+    "applicationCommit": "d26641ac15264461a15b317f94800ad0f330fe20",
+    "startedAt": "2026-12-14T01:27:11.961Z",
+    "completedAt": "2026-12-14T01:28:14.060Z",
+    "method": "Direct public HTTPS, no redirects. Verified active JA/EN img src references and SHA-256 of two active WebPs plus the retained video archive styling image against exact Git blobs. Retired detail returns 404.",
+    "results": [
+      {
+        "host": "https://soracraftjewelry.com/",
+        "pages": [
+          {
+            "location": "https://soracraftjewelry.com/ja/objects/fukushi-tsugaru-red-pick-necklace/",
+            "status": 200,
+            "type": "text/html",
+            "rayId": "a6996e359d57e04f-NRT",
+            "lang": "ja",
+            "images": {
+              "styling": true,
+              "detail": true,
+              "archivedStyling": false,
+              "retiredDetail": false
+            },
+            "matches": true
+          },
+          {
+            "location": "https://soracraftjewelry.com/en/objects/fukushi-tsugaru-red-pick-necklace/",
+            "status": 200,
+            "type": "text/html",
+            "rayId": "a6996e359b3c5b35-NRT",
+            "lang": "en",
+            "images": {
+              "styling": true,
+              "detail": true,
+              "archivedStyling": false,
+              "retiredDetail": false
+            },
+            "matches": true
+          }
+        ],
+        "files": [
+          {
+            "location": "https://soracraftjewelry.com/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "status": 200,
+            "type": "image/webp",
+            "rayId": "a6996e380f5be04f-NRT",
+            "role": "styling",
+            "file": "styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "sha256": "c69e5d8482859f010f27eb650d1a34c10d0900cda194248b79d0fe97707e8579",
+            "bytes": 114020,
+            "expectedSha256": "c69e5d8482859f010f27eb650d1a34c10d0900cda194248b79d0fe97707e8579",
+            "matches": true
+          },
+          {
+            "location": "https://soracraftjewelry.com/images/solo-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "status": 200,
+            "type": "image/webp",
+            "rayId": "a6996e380a045b35-NRT",
+            "role": "detail",
+            "file": "solo-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "sha256": "e33450213e79fd25f5b03db406680e2d66a5bfc40d7309c6dbdde1db2092f152",
+            "bytes": 90436,
+            "expectedSha256": "e33450213e79fd25f5b03db406680e2d66a5bfc40d7309c6dbdde1db2092f152",
+            "matches": true
+          },
+          {
+            "location": "https://soracraftjewelry.com/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "status": 200,
+            "type": "image/webp",
+            "rayId": "a6996e383e6de392-NRT",
+            "role": "archivedStyling",
+            "file": "styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "sha256": "3e1e853b573cdabfd688d2048c13b1b911e0d838c2b834de026e533fe2b79400",
+            "bytes": 121644,
+            "expectedSha256": "3e1e853b573cdabfd688d2048c13b1b911e0d838c2b834de026e533fe2b79400",
+            "matches": true
+          },
+          {
+            "location": "https://soracraftjewelry.com/images/solo-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "status": 404,
+            "type": null,
+            "rayId": "a6996e383db53c09-NRT",
+            "role": "retiredDetail",
+            "file": "solo-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "matches": true
+          }
+        ],
+        "matches": true
+      },
+      {
+        "host": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "pages": [
+          {
+            "location": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/fukushi-tsugaru-red-pick-necklace/",
+            "status": 200,
+            "type": "text/html; charset=utf-8",
+            "rayId": null,
+            "lang": "ja",
+            "images": {
+              "styling": true,
+              "detail": true,
+              "archivedStyling": false,
+              "retiredDetail": false
+            },
+            "matches": true
+          },
+          {
+            "location": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/fukushi-tsugaru-red-pick-necklace/",
+            "status": 200,
+            "type": "text/html; charset=utf-8",
+            "rayId": null,
+            "lang": "en",
+            "images": {
+              "styling": true,
+              "detail": true,
+              "archivedStyling": false,
+              "retiredDetail": false
+            },
+            "matches": true
+          }
+        ],
+        "files": [
+          {
+            "location": "https://rozawa619.github.io/japanese-craft-jewelry/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "status": 200,
+            "type": "image/webp",
+            "rayId": null,
+            "role": "styling",
+            "file": "styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "sha256": "c69e5d8482859f010f27eb650d1a34c10d0900cda194248b79d0fe97707e8579",
+            "bytes": 114020,
+            "expectedSha256": "c69e5d8482859f010f27eb650d1a34c10d0900cda194248b79d0fe97707e8579",
+            "matches": true
+          },
+          {
+            "location": "https://rozawa619.github.io/japanese-craft-jewelry/images/solo-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "status": 200,
+            "type": "image/webp",
+            "rayId": null,
+            "role": "detail",
+            "file": "solo-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "sha256": "e33450213e79fd25f5b03db406680e2d66a5bfc40d7309c6dbdde1db2092f152",
+            "bytes": 90436,
+            "expectedSha256": "e33450213e79fd25f5b03db406680e2d66a5bfc40d7309c6dbdde1db2092f152",
+            "matches": true
+          },
+          {
+            "location": "https://rozawa619.github.io/japanese-craft-jewelry/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "status": 200,
+            "type": "image/webp",
+            "rayId": null,
+            "role": "archivedStyling",
+            "file": "styling-jp-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "sha256": "3e1e853b573cdabfd688d2048c13b1b911e0d838c2b834de026e533fe2b79400",
+            "bytes": 121644,
+            "expectedSha256": "3e1e853b573cdabfd688d2048c13b1b911e0d838c2b834de026e533fe2b79400",
+            "matches": true
+          },
+          {
+            "location": "https://rozawa619.github.io/japanese-craft-jewelry/images/solo-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "status": 404,
+            "type": "text/html; charset=utf-8",
+            "rayId": null,
+            "role": "retiredDetail",
+            "file": "solo-fukushi-tsugaru-red-pick-necklace-v39.webp",
+            "sha256": "321c3590599229cedf70597ab7b8d05618ce199f94e6db402e0fb92e7d6abc51",
+            "bytes": 7415,
+            "matches": true
+          }
+        ],
+        "matches": true
+      }
+    ]
+  },
+  "hosts": [
+    {
+      "site": "https://soracraftjewelry.com/",
+      "startedAt": "2026-12-14T01:28:28.562Z",
+      "completedAt": "2026-12-14T01:28:41.046Z",
+      "http": {
+        "sitemapUrls": 2322,
+        "sitemapDuplicates": 0,
+        "successful": 2322,
+        "violations": 0,
+        "missingContactMailto": 0,
+        "makerPhrasesChecked": 20,
+        "makerPhrasesMatched": 20,
+        "privacyCopy078Matched": 2,
+        "adsOrGa4": 0,
+        "mapIframesBeforeConsent": 0,
+        "cloudflareBeaconInRawHTML": 2322,
+        "crawlerUa200": 8,
+        "transportStatus": 200,
+        "transportLocation": null,
+        "transportPreservesPathQuery": false,
+        "transportHttpsHsts": null
+      },
+      "controls": [
+        {
+          "url": "https://soracraftjewelry.com/",
+          "status": 200,
+          "rayId": "a6996ee259f6f2d4-NRT",
+          "location": null,
+          "hsts": null,
+          "hasOwnershipMeta": false,
+          "metaRobots": "noindex, follow",
+          "localizedLinks": [
+            "ja/",
+            "en/"
+          ]
+        },
+        {
+          "url": "https://soracraftjewelry.com/robots.txt",
+          "status": 200,
+          "rayId": "a6996ee27a5cf2d4-NRT",
+          "location": null,
+          "hsts": null,
+          "body": "User-agent: *\nAllow: /\nSitemap: https://soracraftjewelry.com/sitemap.xml\n"
+        },
+        {
+          "url": "https://soracraftjewelry.com/ads.txt",
+          "status": 404,
+          "rayId": "a6996ee29ab3f2d4-NRT",
+          "location": null,
+          "hsts": null
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c",
+          "status": 200,
+          "rayId": "a6996ee2ad7daf93-NRT",
+          "location": null,
+          "hsts": null
+        },
+        {
+          "url": "http://soracraftjewelry.com/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c",
+          "status": 200,
+          "rayId": "a6996ee318365992-NRT",
+          "location": null,
+          "hsts": null
+        },
+        {
+          "url": "https://soracraftjewelry.com/sora-ad-preflight-404-078/",
+          "status": 404,
+          "rayId": "a6996ee38d2bf2d4-NRT",
+          "location": null,
+          "hsts": null
+        }
+      ],
+      "simulatedAdsCrawlers": [
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://soracraftjewelry.com/",
+          "status": 200
+        },
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://soracraftjewelry.com/ja/",
+          "status": 200
+        },
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://soracraftjewelry.com/en/",
+          "status": 200
+        },
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://soracraftjewelry.com/robots.txt",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://soracraftjewelry.com/",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://soracraftjewelry.com/ja/",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://soracraftjewelry.com/en/",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://soracraftjewelry.com/robots.txt",
+          "status": 200
+        }
+      ],
+      "policiesAndGuides": [
+        {
+          "url": "https://soracraftjewelry.com/en/makers/naoko-otsuka/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/bansan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/mnt-washi/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/acococha/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/yamashita-pearl/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/wazan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/caravella-nagoya/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/shippo-kobo-kujyaku-yamagata/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/tom-studio-yoko-miyazaki/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/makers/dull-minoh/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/contact/",
+          "status": 200,
+          "hasMailto": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/en/privacy/",
+          "status": 200,
+          "matchesPrivacyCopy078": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/naoko-otsuka/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/bansan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/mnt-washi/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/acococha/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/yamashita-pearl/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/wazan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/caravella-nagoya/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/shippo-kobo-kujyaku-yamagata/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/tom-studio-yoko-miyazaki/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/makers/dull-minoh/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/contact/",
+          "status": 200,
+          "hasMailto": true
+        },
+        {
+          "url": "https://soracraftjewelry.com/ja/privacy/",
+          "status": 200,
+          "matchesPrivacyCopy078": true
+        }
+      ],
+      "violations": [],
+      "mobile": {
+        "pages": 39,
+        "successful": 39,
+        "viewportWidths": [
+          390
+        ],
+        "adOrGaRequests": 0,
+        "mapRequestsBeforeConsent": 0,
+        "mapFlow": {
+          "before": 0,
+          "afterAllow": 1,
+          "afterLanguageSwitch": 1,
+          "afterRevoke": 0
+        },
+        "errors": [],
+        "decodedImagePages": [
+          {
+            "path": "ja/objects/fukushi-tsugaru-red-pick-necklace/",
+            "files": [
+              "styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+              "solo-fukushi-tsugaru-red-pick-necklace-v78.webp"
+            ]
+          },
+          {
+            "path": "en/objects/fukushi-tsugaru-red-pick-necklace/",
+            "files": [
+              "styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+              "solo-fukushi-tsugaru-red-pick-necklace-v78.webp"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "site": "https://rozawa619.github.io/japanese-craft-jewelry/",
+      "startedAt": "2026-12-14T01:28:28.664Z",
+      "completedAt": "2026-12-14T01:29:41.238Z",
+      "http": {
+        "sitemapUrls": 2322,
+        "sitemapDuplicates": 0,
+        "successful": 2322,
+        "violations": 0,
+        "missingContactMailto": 0,
+        "makerPhrasesChecked": 20,
+        "makerPhrasesMatched": 20,
+        "privacyCopy078Matched": 2,
+        "adsOrGa4": 0,
+        "mapIframesBeforeConsent": 0,
+        "cloudflareBeaconInRawHTML": 0,
+        "crawlerUa200": 8,
+        "transportStatus": 301,
+        "transportLocation": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c",
+        "transportPreservesPathQuery": true,
+        "transportHttpsHsts": "max-age=31556952"
+      },
+      "controls": [
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/",
+          "status": 200,
+          "rayId": null,
+          "location": null,
+          "hsts": "max-age=31556952",
+          "hasOwnershipMeta": false,
+          "metaRobots": "noindex, follow",
+          "localizedLinks": [
+            "ja/",
+            "en/"
+          ]
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/robots.txt",
+          "status": 200,
+          "rayId": null,
+          "location": null,
+          "hsts": "max-age=31556952",
+          "body": "User-agent: *\nAllow: /\nSitemap: https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml\n"
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ads.txt",
+          "status": 404,
+          "rayId": null,
+          "location": null,
+          "hsts": "max-age=31556952"
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c",
+          "status": 200,
+          "rayId": null,
+          "location": null,
+          "hsts": "max-age=31556952"
+        },
+        {
+          "url": "http://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c",
+          "status": 301,
+          "rayId": null,
+          "location": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c",
+          "hsts": null
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/sora-ad-preflight-404-078/",
+          "status": 404,
+          "rayId": null,
+          "location": null,
+          "hsts": "max-age=31556952"
+        }
+      ],
+      "simulatedAdsCrawlers": [
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/",
+          "status": 200
+        },
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
+          "status": 200
+        },
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
+          "status": 200
+        },
+        {
+          "agent": "Mediapartners-Google",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/robots.txt",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
+          "status": 200
+        },
+        {
+          "agent": "Google-Display-Ads-Bot",
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/robots.txt",
+          "status": 200
+        }
+      ],
+      "policiesAndGuides": [
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/naoko-otsuka/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/bansan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/mnt-washi/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/acococha/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/yamashita-pearl/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/wazan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/caravella-nagoya/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/shippo-kobo-kujyaku-yamagata/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/tom-studio-yoko-miyazaki/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/makers/dull-minoh/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/contact/",
+          "status": 200,
+          "hasMailto": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/privacy/",
+          "status": 200,
+          "matchesPrivacyCopy078": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/naoko-otsuka/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/bansan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/mnt-washi/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/acococha/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/yamashita-pearl/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/wazan/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/caravella-nagoya/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/shippo-kobo-kujyaku-yamagata/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/tom-studio-yoko-miyazaki/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/makers/dull-minoh/",
+          "status": 200,
+          "matchesMakerGuide": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/contact/",
+          "status": 200,
+          "hasMailto": true
+        },
+        {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/privacy/",
+          "status": 200,
+          "matchesPrivacyCopy078": true
+        }
+      ],
+      "violations": [],
+      "mobile": {
+        "pages": 39,
+        "successful": 39,
+        "viewportWidths": [
+          390
+        ],
+        "adOrGaRequests": 0,
+        "mapRequestsBeforeConsent": 0,
+        "mapFlow": {
+          "before": 0,
+          "afterAllow": 1,
+          "afterLanguageSwitch": 1,
+          "afterRevoke": 0
+        },
+        "errors": [],
+        "decodedImagePages": [
+          {
+            "path": "ja/objects/fukushi-tsugaru-red-pick-necklace/",
+            "files": [
+              "styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+              "solo-fukushi-tsugaru-red-pick-necklace-v78.webp"
+            ]
+          },
+          {
+            "path": "en/objects/fukushi-tsugaru-red-pick-necklace/",
+            "files": [
+              "styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+              "solo-fukushi-tsugaru-red-pick-necklace-v78.webp"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

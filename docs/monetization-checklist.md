@@ -150,6 +150,8 @@
 
 - **実装完了（ADS-05・08）**。077の日英Contactの公開を両ホストで確認し、Google公式の所有確認用メタタグを独自ドメインの本番ルートに限って実装。既定では空欄で、広告のリクエストなし。実メールの受信・返信と、Googleアカウント・実ID・審査の操作はOWN-01・03・04。 [採用方式と操作手順](monetization-google.md)
 - **現行の検査（ADS-02・03・06・07）**。日英のPrivacyに、将来の広告配信時に外部事業者が使うことのあるCookie、IPアドレス、ウェブビーコンを追記。サイト全体の公開・本文・導線・画像台帳を検査し、公式と明確な違いを見つけた津軽塗ネックレスのAI画像2枚を更新。残る目視対象と適用法域の判断は継続。 [検証](../specs/078-adsense-review-preflight/validation.md) · [品質記録](monetization-quality.md)
+- **動植物由来の素材（ADS-02）**。珊瑚12点・エイ革1点・黒檀1点を素材名と掲載品で特定。学名と入手経路を確認する対象を記録し、営業・配信の適否を素材の通称から判断しない。 [14商品の確認表](research/adsense-material-policy-078.md)
 - **購入先（ADS-07）**。保留145件を再検査し、138件はHTMLの直接応答200。403が続いた7件は公式ページの本文も照合し、HIZEN jewelry 1件は色指定の直接確認を保留。既存URLは維持。 [応答と公式本文](research/retailer-recheck-078.md)
 - **審査依頼前の残件（ADS-07・OWN-04）**。独自ドメインに対する平文HTTPが200で、Cloudflare管理画面にサインインが必要。パス・クエリを保持する301を独自ドメインで実測してから審査を依頼する。HSTSは301確認後の作業で、Googleの当該チェック項目はHTTP転送。 [転送の証跡と運用手順](cloudflare-https-transport-2026-12-12.md) · [Googleの到達性チェック](https://support.google.com/adsense/answer/12176698?hl=ja)
 - **後続の作業**。広告配信へ進む段階でCMPとCSPを実ID・地域・同意選択で検証する。実測GA4、アフィリエイト承認、実機検証はそれぞれの記録で継続する。 [承認後の条件](monetization-google.md)
+- **公開結果**。v0.45.4を両ホストへ配信。旧Pagesの全3,677ファイルをSHA-256照合し、両ホストで正規URL全4,644件と日英78画面のスマホ表示を検証した。 [検証](../specs/078-adsense-review-preflight/validation.md) · [公開記録](deployment-results.json)
