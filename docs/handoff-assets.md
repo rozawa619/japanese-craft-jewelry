@@ -130,3 +130,7 @@ node --experimental-strip-types scripts/check-japanese-model-styling.mjs --origi
 ## 0.44.9の画像原本
 
 追加した元PNG64枚は4分冊です。利用するファイルIDを[原本配布一覧](handoff-assets.json)で確認し、例えば `node scripts/fetch-handoff-asset.mjs originals-0.44.9-part-1` で取得できます。ZIP内には元PNGのSHA-256があります。 [着用画像の生成記録](image-generation-styling-v74.json) · [単体画像の生成記録](image-generation-solo-v74.json)
+
+## 080 米沢サンゴ店
+
+`node scripts/fetch-handoff-asset.mjs originals-080-yonezawa` で単体・着用イメージ2枚のPNGとSHA-256一覧を取得できます。[照合結果](research/material-review-080.md)。

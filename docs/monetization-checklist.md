@@ -2,9 +2,9 @@
 
 初版: 2026-12-13 JST。目的: AdSense審査準備、GA4、既存アフィリエイト、日英問い合わせ窓口を段階的に整備する。これは進捗の入口であり、承認・適法性・公開成功の証明ではない。
 
-## 2026-12-14 JST 時点（仕様079）
+## 2026-12-14 JST 時点（仕様080）
 
-39件中20件完了（51.3%）、19件を継続管理。[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信の実確認は運営者待ち。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
+39件中20件完了（51.3%）、19件を継続管理。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信の実確認は運営者待ち。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
 
 ## 進め方
 
@@ -164,3 +164,12 @@
 - ADS-07。[外部7件](research/retailer-recheck-078.md)はすべてブラウザで該当商品を表示。色指定を確認。scripts/check-public-https.mjs と tests/public-https.test.ts を追加し、[転送](research/https-079.json)は旧Pagesのみ合格。次は管理者が独自ドメインの転送設定後に再検査。AdSenseの申請・配信は保留。
 - ADS-03・REV-02。[10商品を目視](research/visual-followup-079.md)。5件の主要な特徴を確認、[残154件](research/visual-queue-079.tsv)。HC001とリング61を優先。掲載許諾は取得していない。
 - REL-01〜03。docs/handoff-status.json の旧版の参照を修正し scripts/check-handoff-portability.mjs に整合性検査を追加。旧版の証拠と現行版を区別した。204テスト、HTML 2,338、正規URL 2,322、現行3,677ファイルのSHA-256照合が成功。新たな完了IDはなし。
+
+## 080 審査準備と商品照合（2026-12-14 JST）
+
+[要件](../specs/080-material-and-transport-review/requirements.md)・[検証](../specs/080-material-and-transport-review/validation.md)。開始時点 dec9cfe。実装、配信、申請は別管理。
+
+- ADS-07。独自ドメインのHTTPは4経路とも200でLocationなし、旧Pagesは全件301。Cloudflare管理画面はサインイン待ち。転送の実確認前なのでHSTSは未設定。
+- OWN-02〜04。Search Consoleのドメイン所有権を確認。AdSense側の検出と審査結果は未確認。運営者が既存アカウントを確認する。実IDは未設定。
+- ADS-02・03、REV-02。素材14件を販売元で照合し、県別3商品、日英本文、共有の素材定義、画像台帳・生成記録、出典と関連テストを更新。旧画像2枚と動画を保護。
+- 画像照合は154件から2件前進し、[152件を継続](research/visual-queue-080.tsv)。[14件の販売元表記・保留理由](research/material-review-080.md)を記録。学名・由来の裏付けは未取得。OWN-01の受信・返信とホスト契約確認は運営者待ち。次は[転送ルールの照合](cloudflare-https-transport-2026-12-12.md)と画像の別角度確認。

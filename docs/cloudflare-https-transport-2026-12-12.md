@@ -126,3 +126,11 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 ## 2026-12-14 14時34分 JST の再確認
 
 [独立した8経路の検査結果](research/https-079.json) で、独自ドメインのHTTPは4件とも200で転送されず、旧ホストはすべて301でHTTPSへ転送。HTTPSは双方ともすべて200。管理者が設定した後はリポジトリ直下で `node --use-system-ca scripts/check-public-https.mjs` を再実行。終了コード0は8経路すべてで転送と到達を確認できた場合に限る。設定の変更、HSTSの検査、Googleの審査依頼は行わない。[手順と結果](../specs/079-publication-followup/validation.md)
+
+## 080 再現確認（2026-12-14 JST）
+
+14:42の[GET実測](research/https-080.json)では独自ドメイン4件すべてがHTTP 200、Locationなし。旧Pagesは4件とも301でパスとクエリを保持。両ホストのHTTPSはすべて200。
+
+12月12日の再現URL `http://soracraftjewelry.com/ja/sora/?transport-check=case069-20261212145222&value=a%2Bb` でも転送を追わず再確認した。前回のRay IDは `a68a7676dc66d760-NRT`、今回も200、Locationなし、Server cloudflare、CF-Cache-Status HIT、Ray ID `a69ae2067c10a83e-NRT`。HITだけでは原因は特定できない。
+
+今回のCloudflare管理画面はログイン待ち。管理者は対象ゾーンの有効状態、転送ルールのデプロイ・対象ホスト式・優先順を確認し、[Cloudflare Trace](https://developers.cloudflare.com/rules/trace-request/) に同じURLとGETを指定して適用ルールを公開応答と比較する。必要に応じて日時とRay IDを照合する。設定・契約は変更していない。実際のHTTPで301と完全なLocationを確認するまでHSTS判断は保留。

@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[080 素材・掲載図・公開確認](080-material-and-transport-review/requirements.md) · [設計](080-material-and-transport-review/design.md) · [作業](080-material-and-transport-review/tasks.md) · [検証](080-material-and-transport-review/validation.md)
+
 [079 公開後の照合とHTTPS転送検査](079-publication-followup/requirements.md) · [設計](079-publication-followup/design.md) · [作業](079-publication-followup/tasks.md) · [検証](079-publication-followup/validation.md)
 
 [078 AdSense審査前点検](078-adsense-review-preflight/requirements.md) · [設計](078-adsense-review-preflight/design.md) · [作業](078-adsense-review-preflight/tasks.md) · [検証](078-adsense-review-preflight/validation.md)

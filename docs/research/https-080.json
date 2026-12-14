@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-14T05:42:01.402Z",
+  "results": [
+    {
+      "target": "https://soracraftjewelry.com/",
+      "http": 200,
+      "https": 200,
+      "location": "absent",
+      "passed": false
+    },
+    {
+      "target": "https://soracraftjewelry.com/ja/sora/?transport-check=079&value=a%2Bb",
+      "http": 200,
+      "https": 200,
+      "location": "absent",
+      "passed": false
+    },
+    {
+      "target": "https://soracraftjewelry.com/en/privacy/",
+      "http": 200,
+      "https": 200,
+      "location": "absent",
+      "passed": false
+    },
+    {
+      "target": "https://soracraftjewelry.com/ja/objects/bansan-kiryu-embroidered-tassel-earrings/",
+      "http": 200,
+      "https": 200,
+      "location": "absent",
+      "passed": false
+    },
+    {
+      "target": "https://rozawa619.github.io/japanese-craft-jewelry/",
+      "http": 301,
+      "https": 200,
+      "location": "exact",
+      "passed": true
+    },
+    {
+      "target": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?transport-check=079&value=a%2Bb",
+      "http": 301,
+      "https": 200,
+      "location": "exact",
+      "passed": true
+    },
+    {
+      "target": "https://rozawa619.github.io/japanese-craft-jewelry/en/privacy/",
+      "http": 301,
+      "https": 200,
+      "location": "exact",
+      "passed": true
+    },
+    {
+      "target": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/bansan-kiryu-embroidered-tassel-earrings/",
+      "http": 301,
+      "https": 200,
+      "location": "exact",
+      "passed": true
+    }
+  ]
+}
