@@ -12,6 +12,8 @@
 
 ## 制作を再開する手順
 
+2026-12-14更新：全新作・再生成で10秒全編の臨場感を維持。カメラと背景を固定し、発話後も自然な呼吸・瞬き・表情変化を最後まで続ける。背景変化・静止画保持・ループは要修正。[制作仕様 v1.18](spec.md)・[共通テンプレート v2.9](flow-template.md)を優先する。
+
 1. [完全引継ぎ書](NEW_CHAT_HANDOFF.md)と[最新SDD](spec.md)、[Flow共通テンプレート](flow-template.md)を読む。
 2. [制作台帳](production-status.json)で `currentEpisodeId`、`nextAction`、対象回の `currentPromptVersion` を確認する。新作の前に[TikTok公開台帳](tiktok-publication-registry.json)と公開商品・女性画像を照合する。
 3. 元画像で9:16相当の縦画角を確認する。両目・口元・装身具全体が余白付きで収まる候補を優先し、頬・口元・あごの濃い点も確認する。Flowの開始プレビューに収まればFrames、見切れや未確認の場合は同じ原本をIngredientsに使う。 [構図の確認手順](spec.md#冒頭の見切れを防ぐ手順)
