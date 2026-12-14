@@ -1826,6 +1826,21 @@
     "prototypes": "Hair ornament, Traditional Chinese and Korean prototypes are retained in the local workspace and outside public Git and deployable output.",
     "verification": "specs/084-overseas-discovery/validation.md",
     "evidence": "docs/delivery-proofs/overseas-v0.45.8-live.json",
-    "nextAction": "Review Search Console index coverage after seven days and compare market and landing-page results after 28 days."
+    "postLaunch": {
+      "checkedOnJst": "2026-12-14",
+      "httpsApexIndexed": true,
+      "featureIndexRequestsAccepted": 4,
+      "featureUrlsIndexedAtCheck": 0,
+      "searchConsoleSitemapStatus": "success",
+      "searchConsoleSitemapDetectedUrls": 2323,
+      "publicHtmlRechecked": 20,
+      "mobileViewsRechecked": 40,
+      "day7CheckAfterJst": "2026-12-21T22:19:00+09:00",
+      "measurementWindows": [
+        { "startDate": "2026-12-15", "endDate": "2027-01-11" },
+        { "startDate": "2027-01-12", "endDate": "2027-02-08" }
+      ]
+    },
+    "nextAction": "Recheck indexing and Google-selected canonicals after day seven. Read the sitemap report again and record both 28-day cohorts once each source has complete data. Use validation.md for measurement and the private workspace for candidate and locale review."
   }
 }

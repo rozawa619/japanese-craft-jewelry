@@ -16,7 +16,33 @@
 
 ## 公開後の観測
 
-公開日から7日でSearch Consoleの登録可否と正規URLを確認し、28日単位で国・端末・ページ群をそろえて表示とクリックを比較する。GA4では同意済みの入口セッションを基準に、商品詳細到達と販売先への遷移を区別する。訪問者の購入数には換算しない。
+### 公開当日に確認したこと
+
+2026-12-14 JST、独自ドメインの[Search Console](https://search.google.com/search-console?resource_id=sc-domain%3Asoracraftjewelry.com)で新規4ページを個別に検査した。4件とも当日のインデックスは未登録で、登録リクエストは全件受理された。日本語イヤリングは初回の送信エラー後に公開URLテストで登録可能を確認し、再試行で受理された。独自ドメインのトップページは登録済みで、Googleも同じHTTPS URLを正規URLに選んでいた。 [URL検査の読み方](https://support.google.com/webmasters/answer/9012289?hl=ja)
+
+| 新規ページ | Googleの登録リクエスト | 当日の登録 |
+| --- | --- | --- |
+| [イヤリング・日本語](https://soracraftjewelry.com/ja/jewelry/clip-on-earrings/) | 受理 | 未登録 |
+| [イヤリング・英語](https://soracraftjewelry.com/en/jewelry/clip-on-earrings/) | 受理 | 未登録 |
+| [土産・日本語](https://soracraftjewelry.com/ja/gifts/japanese-souvenirs/) | 受理 | 未登録 |
+| [土産・英語](https://soracraftjewelry.com/en/gifts/japanese-souvenirs/) | 受理 | 未登録 |
+
+既存のサイトマップは12月14日に読込成功し、Search Consoleの検出数は2,323件だった。同日に公開XMLから取得した2,327件には新規4ページが含まれていた。Google側の再読込と登録結果は次の観測で確認する。旧ホストの公開XMLは2,326件。両ホストとも欠落・重複は0で、旧ホストの言語選択ページは従来の `noindex, follow` を維持していた。 [サイトマップの状態](https://support.google.com/webmasters/answer/7451001?hl=ja)
+
+両ホストの公開20ページとEdgeのスマホ幅320px・390pxの40画面を再検証した。CSP、canonical、日英の相互参照、HTTPからの301、広告停止、Google MapsとGA4の同意条件を確認した。非公開試作の経路と公開Gitの照合用URLは404。非公開試作の文言と操作性を見直し、追加商品候補9点を販売元で再確認した。候補別の根拠と残りの確認は非公開作業領域に保持する。
+
+### 7日・28日の確認手順
+
+1. **2026-12-21 22:19 JST以降**に、上表4件をURL検査し、登録状態、最終クロール時点、Googleが選んだ正規URLを記録する。サイトマップの状態、最終読込日、検出数と「ページ」レポートの更新日も記録する。エラーがある場合は公開テスト・内部リンク・応答を確認する。同じURLを繰り返し送信する必要はない。 [Googleの再クロール手順](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl?hl=ja)
+2. **第1期は2026-12-15〜2027-01-11、第2期は2027-01-12〜2027-02-08。** 各ソースで最終日の集計が確定してから取得する。Search Consoleの日次集計は米国太平洋時間、GA4はプロパティのタイムゾーンを記録する。公開日の途中実績を除き、2期間は同じ国・端末・ページ群で比較する。 [Search Consoleの日付](https://developers.google.com/webmaster-tools/v1/searchanalytics/query) · [GA4のデータ更新](https://support.google.com/analytics/answer/11198161?hl=ja)
+3. Search Consoleのウェブ検索で下表のページフィルタを使い、日本・米国・台湾・韓国をモバイルとパソコンに分ける。表示回数・クリック・CTR・平均順位を記録する。CTRの合計は合計クリック数÷合計表示回数を使う。母数が少ない場合は全地域・全端末の集計を先に比較する。店舗案内の値は都府県ページ全体に対する値。 [検索パフォーマンスの集計](https://support.google.com/webmasters/answer/7576553?hl=ja)
+4. GA4は独自ドメインのウェブストリームだけを使用する。対象ページを入口とした同意済みセッションを分母、同じセッション内で `product_view` または `retailer_click` が発生したセッションをそれぞれ分子にする。イベント件数、購入数、Search Consoleの検索クリックは別指標として扱う。権限のある作業領域に集計を保存し、データ未確定や母数0の欄は理由を付ける。 [SORAの計測手順](../../docs/monetization-analytics.md) · [GA4のセッションセグメント](https://support.google.com/analytics/answer/9304353?hl=ja)
+
+| ページ群 | Search Consoleのページ用正規表現 |
+| --- | --- |
+| イヤリング | `^https://soracraftjewelry[.]com/(ja\|en)/jewelry/clip-on-earrings/$` |
+| 工芸土産 | `^https://soracraftjewelry[.]com/(ja\|en)/gifts/japanese-souvenirs/$` |
+| 店舗案内 | `^https://soracraftjewelry[.]com/(ja\|en)/places/(kyoto\|tokyo\|osaka)/$` |
 
 ## v0.45.8 公開
 
