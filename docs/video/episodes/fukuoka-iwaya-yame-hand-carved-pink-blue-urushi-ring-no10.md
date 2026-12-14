@@ -61,3 +61,43 @@ Use a cute, elegant native adult Japanese female voice, natural pitch accent and
 ## 次の作業
 
 Generate Fukuoka episode 9 from unchanged v37 original using wider Flow Ingredients (Frames only if actual 9:16 preview fits all required margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for original broad pink ring, tiny visible blue edge, same finger, exact scale, hand anatomy, wrist, fingertips, full framing, face, outfit and background. Audition dialogue, pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.
+
+## 添付動画の検品（2026-12-14）
+
+2026-12-14 JST: User supplied authenticated_video_b9433bdac9d4d2057b5985d57f5c27b2de755070e28d76283f00b3d4a30e3af3.mp4 and reported background changes and unnatural stopping. Decoded 300 frames, 512x910, 30fps, video 10.000s, audio stream 9.981667s. Visually sampled 0,0.5,1,2,3,4,5,6,7,8,9,9.967s and compared latest v37 source blob 044527bc6c4aa71757ceefbd89b2fba9df351d9c. Pink knit, wispy bangs, hand on shoulder and single pink ring identify episode 9. Face and ring broadly resemble original; exact scale, blue interior and continuous anatomy not fully verified. Right edge has insufficient fingertip margins. Background vase/blossoms and lattice become visible around 2–3s while composition changes; these exist in the original but their visibility changes in the clip. Motion diminishes after 5s; mean adjacent-frame grayscale absolute difference on 144x256 samples drops from approx 1.66 in first five seconds to 0.31 in last five, about 0.23 after 7s, indicating near-static motion, not proof of an absolute freeze. No audio audition; dialogue, pronunciation, echo, lip sync and actual generator/mode unverified. Revision v2 emphasizes locked background/crop and subtle continuous breathing, blink and evolving smile, instead of excessive stillness; concise prompts. Actual preview and revised output unverified. Current episode 10 remains unchanged.
+
+## Flow指示文 v2
+
+```text
+Animate the attached original image into one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported.
+
+Set a comfortably wide portrait before frame zero, showing both eyes, mouth, the entire ring-wearing hand and wrist with space around the fingertips. Lock the camera, crop, subject scale, background layout and lighting for the entire shot. The vase, blossoms and wooden lattice must remain in their initial positions and visibility from beginning to end.
+
+Preserve her original face, hair, outfit and the single glossy pink urushi ring with its tiny visible blue edge on the same finger. Keep her hand naturally resting on her shoulder, with stable anatomy and ring size.
+
+She maintains warm eye contact, breathes gently and blinks naturally. In the first five seconds she says exactly once:
+君に似合う色も、探してあげたいな。
+
+Use a soft, cute, elegant native Japanese voice with natural pitch accent, dry close-miked sound and accurate lip sync.
+
+After speaking, let her smile gradually brighten, with subtle breathing, a relaxed natural blink around 7 seconds and tiny continuous facial micro-expressions until the final frame. Keep real-time motion throughout, never a held still image or repeated frame sequence. One scene, one take, voice only; no music, ambient sound, subtitles, logos or echo.
+```
+
+## Gemini指示文 v2
+
+```text
+Create ONE new standalone vertical 9:16 video, 10 seconds if supported, from the attached unchanged original image.
+
+Use a fixed, comfortably wide eye-level boyfriend-POV portrait from frame zero through the end. Both eyes, mouth, whole ring-wearing hand, wrist and fingertips stay visible with margins. Keep the same background geometry, visible objects, lighting and subject scale throughout. The vase, blossoms and wooden lattice never appear, disappear or shift midway.
+
+Preserve her original adult face, hair, outfit and single glossy pink urushi ring with its tiny visible blue edge, on the same finger at the same scale. Keep her hand resting on her shoulder with stable natural anatomy.
+
+She breathes softly, looks affectionately into the camera and says exactly once within five seconds:
+君に似合う色も、探してあげたいな。
+
+Natural, gentle, cute native Japanese voice, accurate lip sync and clean dry close-miked audio. After the line, her smile gently brightens; a natural blink around 7 seconds and subtle breathing and facial micro-expressions continue until the last frame. Continuous real-time motion, not a freeze-frame or loop. Single take, voice only; no cuts, zoom, extension, music, ambient sound, subtitles, logos or echo.
+```
+
+## 修正後の次の作業
+
+Regenerate episode 9 using v2 prompt and unchanged v37 original; Flow Ingredients unless actual Frames preview meets all margins. Verify background layout/visibility constant, natural micro-movements through last frame, fingertip margins and ring fidelity; audition audio. Do not roll back episode 10.
