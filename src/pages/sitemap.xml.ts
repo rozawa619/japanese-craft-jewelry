@@ -1,10 +1,11 @@
-import {isPublic,site,pagePath} from '../config/site';
+import {isPublic,site,pagePath,publicEntry} from '../config/site';
 import {catalog,products} from '../lib/catalog';
 import {contentFor,contentSlug} from '../lib/content';
 import {locales} from '../lib/i18n';
 import {materialCollections} from '../lib/material-collections';
 export async function GET(){
  const urls:string[]=[];
+ if(publicEntry)urls.push(`<url><loc>${publicEntry}</loc></url>`);
  if(isPublic){for(const locale of locales){
   const places=(await contentFor('places',locale)).filter(n=>n.body?.trim()&&products.some(p=>p.prefectureIds.includes(n.data.prefectureId)));
   const crafts=(await contentFor('craftNotes',locale)).filter(n=>n.body?.trim()&&products.some(p=>p.craftIds.includes(n.data.craftId)));

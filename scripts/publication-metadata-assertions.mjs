@@ -13,7 +13,7 @@ export async function assertPublicationMetadata(browser,{route,base,publishMode,
     assert.equal(robots,'index, follow, max-image-preview:large');
     assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),new URL(base+locale+'/',siteUrl).href);
     assert.equal(await page.locator('link[hreflang]').count(),3);
-    assert.equal(await page.locator('link[hreflang="x-default"]').getAttribute('href'),new URL(base+'en/',siteUrl).href);
+    assert.equal(await page.locator('link[hreflang="x-default"]').getAttribute('href'),new URL(siteUrl==='https://soracraftjewelry.com'&&base==='/'?base:base+'en/',siteUrl).href);
     const ogImage=await page.locator('meta[property="og:image"]').getAttribute('content');assert.ok(ogImage?.startsWith(new URL(base,siteUrl).href));
     assert.equal(await page.locator('meta[name="twitter:card"]').getAttribute('content'),'summary_large_image');
    }else{

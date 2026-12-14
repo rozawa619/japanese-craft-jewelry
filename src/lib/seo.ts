@@ -22,6 +22,11 @@ export function canonicalPageUrl(origin:string,pathname:string){
  url.search='';url.hash='';return url.href;
 }
 
+/** Only SORA's public apex has an indexable language selector. */
+export function languageEntryUrl(published:boolean,origin:string,base:string){
+ return published && origin==='https://soracraftjewelry.com' && base==='/' ? origin+'/' : undefined;
+}
+
 export type SearchBreadcrumb={name:string;url:string};
 export type SearchImage={url:string;width:number;height:number;description:string};
 export type PageSearchData={canonical:string;title:string;description:string;locale:Locale;updatedAt?:string;article?:boolean;image?:SearchImage;breadcrumbs?:SearchBreadcrumb[];subjectName?:string};

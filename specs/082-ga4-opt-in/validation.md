@@ -14,3 +14,5 @@ SORAの独自ドメインのウェブストリームで測定IDを確認。Googl
 - 日本語の商品ページはEdgeの375pxで未選択・拒否・撤回後にGAタグとCookie各0。許可時のみホスト限定30日Cookie 2個、page_view と product_view が各1回でHTTP 204。これだけではレポート計上の証明にならない。
 - 別途[英語の商品ページ](https://soracraftjewelry.com/en/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/)で許可し、検証後に撤回。GA4のウェブ版「リアルタイムの概要」で英語の商品名の表示1回、page_view 1件、product_view 1件を確認。検証アクセスを含む。日本語の別行は未確認。購入先へのクリックはローカル試験のみ。
 - [iPhone手順](../../docs/monetization-analytics.md)を整備。本人の端末表示、DebugView、処理後の通常レポートとSNS別の実績、Search Consoleとの連携は未確認。AdSenseの審査依頼・広告配信は未実施。
+
+2026-12-14 JST 追記。運営者からiPhoneでSORAが表示されたとの報告あり。端末でのイベント件数と通常レポートの実績は未照合。上記の公開直後の記録は当時の状態を保存。

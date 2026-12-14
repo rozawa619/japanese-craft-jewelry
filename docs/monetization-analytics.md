@@ -6,6 +6,8 @@
 
 「SORA | Japanese Craft Jewelry」内の「SORA | soracraftjewelry.com」を選ぶ。ウェブストリームは https://soracraftjewelry.com、測定IDは G-TLG62XKWE5。測定IDはブラウザ配信用。Googleタグマネージャーのコンテナは追加しない。任意のデータ共有4項目と拡張計測はオフ。メールとURLの21項目を秘匿化。イベント・ユーザー保持は2か月、再訪による延長なし。Googleシグナルは未有効化。Google広告連携なし。日英の同意を得たときだけGA4を開始し、拒否・撤回時は停止する。
 
+2026-12-14 JST、運営者がiPhoneでSORAの表示を確認。端末での個別イベント数の確認とは区別する。
+
 ### iPhoneで最初に開くもの
 
 1. [Google Analytics公式アプリ](https://apps.apple.com/jp/app/google-analytics/id881599038)をSORAのGoogleアカウントで開き、上記のプロパティを選択。サイトのアプリ用ストリームを追加する必要はない。

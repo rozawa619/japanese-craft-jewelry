@@ -22,6 +22,7 @@ const base = `/${rawBase.split('/').filter(Boolean).join('/')}${rawBase.split('/
 const siteUrl = process.env.PUBLIC_SITE_URL || '';
 const publicMode = process.env.PUBLIC_PUBLISH_MODE === 'public' && /^https:\/\//.test(siteUrl);
 const origin = siteUrl ? new URL(siteUrl).origin : 'https://ito-build-check.invalid';
+const publicEntry=publicMode&&origin==='https://soracraftjewelry.com'&&base==='/';
 const analytics = measurementPolicy();
 const ga4 = measurementFor(process.env);
 const errors = [];
@@ -97,9 +98,10 @@ for (const [file, page] of pages) {
   const getMeta = (attribute, value) => tags.find(tag => tag.name === 'meta' && tag.attrs[attribute]?.toLowerCase() === value)?.attrs.content || '';
   const panels = tags.filter(tag => Object.hasOwn(tag.attrs,'data-ga-settings'));
   const canonicalUrl = tags.find(tag=>tag.name==='link' && tag.attrs.rel==='canonical')?.attrs.href;
-  if (panels.length !== (ga4 && canonicalUrl ? 1 : 0) ||
+  // The bilingual language picker only passes the campaign to the chosen locale.
+  if (panels.length !== (ga4 && canonicalUrl && requestPath(file)!==base ? 1 : 0) ||
       panels.some(tag=>tag.attrs['data-measurement-id']!==ga4 || tag.attrs['data-page']!==canonicalUrl))
-    fail(file,'GA4 settings must match the reviewed stream and canonical page only');
+    fail(file,'GA4 settings must match the reviewed stream and localized canonical page only');
   const csp = getMeta('http-equiv', 'content-security-policy');
   const directives = new Map(csp.split(';').map(part => part.trim().split(/\s+/)).filter(parts => parts[0]).map(([name,...values]) => [name,values]));
   for(const name of ['default-src','script-src'])if(!directives.get(name)?.includes("'self'"))fail(file,`CSP ${name} must restrict navigation assets to self`);
@@ -141,7 +143,12 @@ for (const [file, page] of pages) {
   const isLanguageEntry=routePath===base;
   if(isLanguageEntry){
    if(redirect)fail(file,'language entry must not automatically redirect');
-   if(!getMeta('name','robots').split(/[\s,]+/).includes('noindex'))fail(file,'language selector should remain outside content indexing');
+   if(publicEntry){
+    for(const lang of ['en','ja','x-default']){
+     const link=tags.find(tag=>tag.name==='link'&&tag.attrs.rel==='alternate'&&tag.attrs.hreflang===lang);
+     if(link?.attrs.href!==origin+base+(lang==='x-default'?'':lang+'/'))fail(file,'incorrect entry hreflang '+lang);
+    }
+   }else if(!getMeta('name','robots').split(/[\s,]+/).includes('noindex')||tags.some(tag=>tag.name==='link'&&['canonical','alternate'].includes(tag.attrs.rel)))fail(file,'non-production or legacy language selector must stay noindex without SEO links');
    for(const locale of ['en','ja'])if(!tags.some(tag=>tag.name==='a'&&tag.attrs['data-entry-language']===locale&&tag.attrs.href===base+locale+'/'))fail(file,'language entry lacks a permanent '+locale+' HTML link');
    for(const locale of ['en','ja'])if(!tags.some(tag=>tag.name==='a'&&tag.attrs.href===base+locale+'/sora/#video-jewelry'))fail(file,'language entry lacks a direct '+locale+' SORA referral link');
   }
@@ -167,7 +174,8 @@ for (const [file, page] of pages) {
         if(!alternate||alternate.attrs.href!==origin+expected)fail(file,'missing correct '+alternateLocale+' hreflang alternate');
       }
       const fallback=tags.find(tag=>tag.name==='link'&&tag.attrs.hreflang==='x-default');
-      if(!fallback||fallback.attrs.href!==origin+routePath.replace('/'+locale+'/','/en/'))fail(file,'missing English x-default language fallback');
+      const expectedDefault=publicEntry&&routePath===base+locale+'/'?base:routePath.replace('/'+locale+'/','/en/');
+      if(fallback?.attrs.href!==origin+expectedDefault)fail(file,'incorrect x-default language fallback');
     }
   }
   const objectRoute=routePath.slice(base.length).match(/^(en|ja)\/objects\/([^/]+)\/$/);
@@ -276,7 +284,7 @@ for (const [file, page] of pages) {
     if (!robots.split(/[\s,]+/).includes('noindex')) fail(file, 'preview is missing noindex');
     if (canonical.length) fail(file, 'preview must not emit canonical');
     if (getMeta('property', 'og:url')) fail(file, 'preview must not emit og:url');
-  } else if (!redirect && !is404 && !isLanguageEntry) {
+  } else if (!redirect && !is404 && (!isLanguageEntry || publicEntry)) {
     if (canonical.length !== 1) fail(file, 'public content needs exactly one canonical');
     else if (canonical[0].attrs.href !== `${origin}${requestPath(file)}`) fail(file, 'canonical does not match actual route and configured base');
     if (!getMeta('property', 'og:url')) fail(file, 'public content needs og:url');
@@ -341,6 +349,7 @@ for (const file of sitemapFiles) {
   if (!publicMode && /<loc(?:\s|>)/.test(xml)) fail(file, 'preview sitemap must have no URLs');
   if (publicMode) {
     const locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decode(match[1]));
+    if(locations.includes(origin+base)!==publicEntry)fail(file,'selector sitemap policy mismatch');
     if (!locations.length) fail(file, 'public sitemap is empty');
     for(const lang of ['en','ja'])if(!locations.includes(origin+base+lang+'/contact/'))fail(file,'missing '+lang+' Contact in sitemap');
     for (const location of locations) {

@@ -13,6 +13,7 @@ const rawBase=process.env.PUBLIC_BASE_PATH||'/';
 const parts=rawBase.split('/').filter(Boolean);
 const base='/'+parts.join('/')+(parts.length?'/':'');
 const origin=process.env.PUBLIC_SITE_URL?new URL(process.env.PUBLIC_SITE_URL).origin:'';
+const entryAllowed=origin==='https://soracraftjewelry.com'&&base==='/'&&process.env.PUBLIC_PUBLISH_MODE==='public';
 const reportPath=resolve(root,process.env.SEO_REPORT_PATH||'docs/visual-mobile-stage-seo-results.json');
 const catalog=JSON.parse(readFileSync(resolve(root,'src/data/catalog.json'),'utf8'));
 const ja=JSON.parse(readFileSync(resolve(root,'src/data/translations/ja.json'),'utf8'));
@@ -48,6 +49,8 @@ if(errors.length){finish();}else{
   const links=tags.filter(tag=>tag.name==='link');
   const canonicals=links.filter(tag=>tag.attrs.rel==='canonical');
   requireCondition(robotEntries.length===1,route,'Expected one robots directive.');
+  const entry=route===base;
+  if(entry)requireCondition(/\bnoindex\b/.test(robots)!==entryAllowed,route,'Wrong selector indexing status.');
   if(/\bnoindex\b/.test(robots)){
    report.noindexPages++;
    requireCondition(canonicals.length===0,route,'Noindex utility pages must not become public canonical destinations.');
@@ -56,7 +59,7 @@ if(errors.length){finish();}else{
   const canonical=new URL(route,origin).href;
   requireCondition(canonicals.length===1&&canonicals[0].attrs.href===canonical,route,'Self canonical must preserve origin/base and exclude query/hash.');
   requireCondition(/\bindex\b/.test(robots)&&/\bfollow\b/.test(robots)&&/max-image-preview:large/.test(robots),route,'Public robots must permit indexing, following and large image preview.');
-  const locale=route.slice(base.length).split('/')[0];
+  const locale=entry?'en':route.slice(base.length).split('/')[0];
   requireCondition(['en','ja'].includes(locale),route,'Public canonical must have a supported language path.');
   const htmlTag=tags.find(tag=>tag.name==='html');
   requireCondition(htmlTag?.attrs.lang===locale,route,'HTML language must match URL.');
@@ -68,7 +71,9 @@ if(errors.length){finish();}else{
   requireCondition(alternates.length===3,route,'Expected self/alternate en, ja and x-default hreflang.');
   for(const lang of ['en','ja','x-default']){
    const peer=lang==='x-default'?'en':lang;
-   const expected=new URL(base+route.slice(base.length).replace(/^(?:en|ja)\//,peer+'/'),origin).href;
+   const home=entry||route===base+locale+'/';
+   const target=entryAllowed&&home&&lang==='x-default'?base:entry?base+peer+'/':base+route.slice(base.length).replace(/^(?:en|ja)\//,peer+'/');
+   const expected=new URL(target,origin).href;
    const matches=alternates.filter(tag=>tag.attrs.hreflang===lang);
    requireCondition(matches.length===1&&matches[0].attrs.href===expected,route,'Incorrect '+lang+' hreflang.');
   }
@@ -91,8 +96,9 @@ if(errors.length){finish();}else{
   pages.set(canonical,{route,html,tags,title,description:descriptions[0],page,graph,alternates});
  }
  report.canonicalPages=pages.size;
+ requireCondition(pages.has(origin+base)===entryAllowed,base,'Incorrect canonical language entry membership.');
  requireCondition(pages.size>0,'build','No public canonical pages found.');
- for(const [canonical,page]of pages)for(const alternate of page.alternates){const peer=pages.get(alternate.attrs.href);requireCondition(!!peer,page.route,'Alternate URL is not an indexable built page.');if(peer)requireCondition(peer.alternates.some(link=>link.attrs.hreflang===page.page?.inLanguage&&link.attrs.href===canonical),page.route,'Alternate page does not link back.');}
+ for(const [canonical,page]of pages)for(const alternate of page.alternates){const peer=pages.get(alternate.attrs.href);requireCondition(!!peer,page.route,'Alternate URL is not an indexable built page.');if(peer)requireCondition(peer.alternates.some(link=>link.attrs.hreflang===(page.route===base?'x-default':page.page?.inLanguage)&&link.attrs.href===canonical),page.route,'Alternate page does not link back.');}
  const descriptionsByLocale={en:[],ja:[]};
  for(const product of products)for(const locale of ['en','ja']){
   const route=base+locale+'/objects/'+product.slug+'/';

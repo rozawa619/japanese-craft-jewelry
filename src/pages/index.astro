@@ -1,6 +1,10 @@
 ---
-import {pagePath,path} from '../config/site';
+import {pageSearchData} from '../lib/seo';
+import {serializeJsonLd} from '../lib/structured-data';
+import {pagePath,path,publicEntry} from '../config/site';
 import {adsenseVerificationId} from '../lib/adsense-site-verification';
+const title='SORA | Japanese Craft Jewelry · 日本の工芸ジュエリー';
+const description='Explore selected Japanese craft earrings and necklaces in English or Japanese. 日本各地の工芸から選んだピアス、イヤリング、ネックレスを日英で紹介します。';
 const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env) : undefined;
 ---
 <!doctype html>
@@ -8,11 +12,21 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="robots" content="noindex, follow"/>
-  <meta name="description" content="Explore selected Japanese craft earrings and necklaces in English or Japanese. 日本の工芸ジュエリーを日本語・英語で。"/>
+  <meta name="robots" content={publicEntry?'index, follow, max-image-preview:large':'noindex, follow'}/>
+  <meta name="description" content={description}/>
+  {publicEntry&&<>
+    <link rel="canonical" href={publicEntry}/>
+    <link rel="alternate" hreflang="en" href={publicEntry+'en/'}/>
+    <link rel="alternate" hreflang="ja" href={publicEntry+'ja/'}/>
+    <link rel="alternate" hreflang="x-default" href={publicEntry}/>
+    <meta property="og:url" content={publicEntry}/>
+    <meta property="og:title" content={title}/>
+    <meta property="og:description" content={description}/>
+    <script type="application/ld+json" set:html={serializeJsonLd(pageSearchData({canonical:publicEntry,title,description,locale:'en'}))}/>
+  </>}
   {verificationId && <meta name="google-adsense-account" content={verificationId}/>}
   <link rel="icon" type="image/svg+xml" href={path('favicon.svg')}/>
-  <title>Japanese Craft Jewelry | English / 日本語</title>
+  <title>{title}</title>
 </head>
 <body><main data-language-entry>
  <a class="entry-brand" href={pagePath('', 'en')}>Japanese<br/>Craft Jewelry<span>.</span></a>

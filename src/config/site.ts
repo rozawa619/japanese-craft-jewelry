@@ -1,3 +1,4 @@
+import {languageEntryUrl} from '../lib/seo';
 import type {Locale} from '../lib/i18n';
 export const site = {
  name:'Japanese Craft Jewelry', tagline:'Selected Japanese craft jewelry.',
@@ -19,3 +20,4 @@ export function localizedPath(pathname:string,locale:Locale){
  return pagePath('',locale);
 }
 export const isPublic=site.publishMode==='public'&&/^https:\/\//.test(site.url);
+export const publicEntry=languageEntryUrl(isPublic,site.url,path(''));

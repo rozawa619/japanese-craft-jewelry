@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {canonicalPageUrl,pageSearchData,productSearchMetadata} from '../src/lib/seo.ts';
+import {languageEntryUrl,canonicalPageUrl,pageSearchData,productSearchMetadata} from '../src/lib/seo.ts';
 import {serializeJsonLd} from '../src/lib/structured-data.ts';
 
 test('filter and tracking states share one same-origin canonical without discarding its base path',()=>{
@@ -33,4 +33,13 @@ test('search summaries stay localized, preserve official names and do not break 
  const en=productSearchMetadata(product,'en','Imari-Arita porcelain');assert.equal(en.title,product.title);assert.match(en.description,/^A porcelain half-moon hangs from a tassel\./);assert.match(en.description,/Japanese jewellery/);assert.doesNotMatch(en.description,/free shipping|best|tested|reviewed/i);
  const ja=productSearchMetadata({title:'白磁の耳飾り',editorialSummary:'白磁の形を選ぶ耳飾り。'},'ja','有田焼');assert.match(ja.description,/有田焼/);assert.match(ja.description,/公式/);
  const escaped=serializeJsonLd(pageSearchData({canonical:'https://example.com/en/',locale:'en',title:'</script><script>x</script>',description:'A & B'}));assert.equal(/[<>&]/.test(escaped),false);assert.equal(JSON.parse(escaped)['@graph'][0].headline,'</script><script>x</script>');
+});
+
+test('only the production apex indexes its selector',()=>{
+ const origin='https://soracraftjewelry.com';
+ assert.equal(languageEntryUrl(true,origin,'/'),origin+'/');
+ assert.equal(languageEntryUrl(false,origin,'/'),undefined);
+ assert.equal(languageEntryUrl(true,origin,'/preview/'),undefined);
+ assert.equal(languageEntryUrl(true,'https://rozawa619.github.io','/japanese-craft-jewelry/'),undefined);
+ assert.equal(languageEntryUrl(true,origin+'.example.org','/'),undefined);
 });

@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[083 Search Consoleと検索入口](083-search-console-entry/requirements.md) · [設計](083-search-console-entry/design.md) · [作業](083-search-console-entry/tasks.md) · [検証](083-search-console-entry/validation.md)
+
 [082 GA4とiPhone](082-ga4-opt-in/requirements.md) · [設計](082-ga4-opt-in/design.md) · [作業](082-ga4-opt-in/tasks.md) · [検証](082-ga4-opt-in/validation.md)
 
 [081 独自ドメインのHTTPS転送](081-apex-https-redirect/requirements.md) · [設計](081-apex-https-redirect/design.md) · [作業](081-apex-https-redirect/tasks.md) · [検証](081-apex-https-redirect/validation.md)
