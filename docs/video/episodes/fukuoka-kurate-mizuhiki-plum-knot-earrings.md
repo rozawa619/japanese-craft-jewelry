@@ -107,3 +107,51 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## Instagram作成後の次の作業
 
 Review headroom and exact source-relative knot scale, five-petal geometry and gold strand crossings, retain clear eyes and complete stud. Audition actual Japanese dialogue, pronunciation, timing, repetition, echo and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve current episode and other statuses.
+
+## TikTok添付動画の検品（2026-12-14 JST）
+
+2026-12-14 JST TikTok: Opened actual uploaded authenticated_video_9b70d7a1082624d2e0b1f4f7082be207e31221f057a46d18801410274f2fe3cd(1).mp4. OpenCV/ffprobe confirm 512x910, 300 frames, 30 fps, 10.000 s video, 9.981667 s audio stream. Inspected decoded contact sheet at 0, 0.5, 1, 2.5, 4.5, 7 and end (rounded 9.95 s), plus full-resolution 1 s frame. Compared latest main handoff, production ledger, current per-product JSON including editorialImage, SNS registry and exact v60 original blob 9d7427cb1c544fe5f1fb3376cff2f3d7baaa9274. Single black/gold rounded plum-knot stud at screen-left, beige collared blouse, dark tied hair and neutral background identify episode 6, not current episode 7 or prior Fukuoka earrings. Eyes, mouth and complete visible stud fit in sampled frames; crown has very tight top margin (about 5-10 pixels in full-size 1 s frame). Earring shape, coloring, placement broadly resemble original; exact five-lobe geometry, gold strand crossings and relative size not fully verified. Pose more frontal, neckline more open than original. Natural smile, no obvious added jewelry or isolated dark spots in samples. Gaze drops near end. Audio not auditioned; actual dialogue, pronunciation, pace, repetition, echo and lip sync unverified, as are full continuous review and generator settings. Caption uses planned line, not transcription. Bilingual search queries match target product title and ID under normalized term matching; full index uniqueness and live search unverified. No matching public post URL verified. Preserve prior Instagram review and generated candidate status.
+
+## TikTok紹介文（下書き・2026-12-14 JST）
+
+```text
+今日のこと、覚えててね。🤍
+
+福岡・鞍手で待ち合わせ。
+
+柔らかな陽射しの中、ふたりで過ごす穏やかな時間。
+
+今日のアクセサリーは、くらて水引の「黒と金色の梅結びピアス」。
+
+黒い水引を丁寧に結んだ梅の花に、繊細な金色のラインを添えて。
+
+日本の伝統的な結びの美しさを、さりげないおしゃれに。
+
+ふたりの思い出も、この水引のようにずっとつながっていたらいいな。
+
+あなたは、どんなデートが思い出に残りますか？
+
+商品が気になったら、soracraftjewelry.com で「くらて水引 梅結び」を検索してね。
+
+Remember today, okay? 🤍
+
+A sweet little date in Kurate, Fukuoka, Japan.
+
+Today's jewelry is a pair of black and gold-toned plum-knot earrings by Kurate Mizuhiki.
+
+Delicate Japanese paper cords are intertwined to create an elegant little blossom, celebrating the beauty of traditional Japanese craftsmanship.
+
+Just like these beautiful knots, I hope our memories stay connected.
+
+What would your perfect date look like?
+
+Discover the jewelry at soracraftjewelry.com and search for “Kurate Mizuhiki”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #水引アクセサリー #Fukuoka #JapaneseJewelry #Mizuhiki
+```
+
+## 次の作業（TikTok追記）
+
+Review tight headroom, original-relative knot scale, five-petal geometry, gold strand crossings and clothing fidelity; audition actual dialogue, pronunciation, timing, echo, repetition and lip sync before final acceptance. TikTok and Instagram drafts saved; live search and publication unverified. Preserve current episode and other statuses.
