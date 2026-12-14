@@ -61,3 +61,45 @@ Use a cute, elegant native adult Japanese female voice, natural Japanese pitch a
 ## 次の作業
 
 Generate Fukuoka episode 10 from unchanged v23 source via wider Flow Ingredients (Frames only if actual 9:16 preview fits both eyes, mouth, visible ear, hook and bead with margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for single visible red opaque spherical bead, silver hook and loop, original scale/placement, full framing, face, hair, clothing and background. Audition dialogue, native pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.
+
+## 添付動画の検品（2026-12-14）
+
+2026-12-14 JST: prior chat reviewed attached authenticated_video_b39135d03d84f6dd5cf6bafb815d122cf211d872d8a0ff3ba4a1624ef8475819.mp4 (10s, 512x910, 30fps, 300 frames). Twelve sampled frames: face and red bead broadly resemble source, background broadly stable, earring sits tight against screen-right edge, motion falls sharply after speech. Prior adjacent-frame grayscale mean absolute difference 0–5s 1.3377 vs 5–10s 0.2445, near-static but not proof of literal freeze. User reported stopping after speech. Audio not auditioned, pronunciation and lip sync unverified. The prior response supplied v2 dual prompts but did not persist them; recording those exact prompts now. No regenerated result verified.
+
+## Flow指示文 v2
+
+```text
+Animate the attached unchanged original site image into one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported.
+
+Before frame zero, set a slightly wider fixed eye-level portrait. Keep both eyes, the whole mouth, the visible ear, and the complete hook earring with the red urushi bead comfortably inside the frame for the full 10 seconds. Lock the camera, crop, subject scale, background layout and lighting from start to finish.
+
+Preserve her original adult face, side-parted dark hair in a low bun, pale beige stand-collar blouse, neutral taupe background, and the single visible earring on her left ear (screen right): one slender silver-tone hook, one small connecting loop, and one glossy opaque red spherical wooden urushi bead. Keep the original shape, color, reflections, size and placement. Keep the opposite ear hidden.
+
+She keeps warm affectionate eye contact and gentle natural breathing throughout the full 10 seconds. In the first 4.5 seconds, she says exactly once in natural Japanese:
+ねえ、私のこと見つけてくれた？
+
+Use a cute, elegant native adult Japanese female voice with natural pitch accent, gentle questioning intonation, dry close-miked audio, and accurate lip sync.
+
+After speaking, do not let her freeze. She continues to look at the viewer as if waiting for a response, with subtle continuous breathing, a softening smile, tiny natural facial micro-expressions, and one relaxed natural blink around 6.5 to 7.5 seconds. Maintain real-time motion until the final frame. Never use a held still image, repeated frame sequence, loop, or abrupt motion stop.
+
+One scene, one take, fixed camera, voice only. No zoom, no background shift, no echo, no reverb, no doubled voice, no ambient sound, no music, no subtitles, and no logos.
+```
+
+## Gemini指示文 v2
+
+```text
+Create exactly ONE new standalone vertical 9:16 video, 10 seconds if supported, using only the attached unchanged original image. Do not extend, join, or create multiple scenes.
+
+Use a slightly wider fixed eye-level boyfriend-POV portrait from the first frame to the last. Keep both eyes, the whole mouth, the visible ear, and the full hook earring with the red urushi bead comfortably in frame throughout. Keep the same subject scale, background geometry, and lighting for the entire shot.
+
+Preserve the same adult woman, side-parted dark hair in a low bun, pale beige stand-collar blouse, neutral taupe background, and the single visible earring on her left ear (screen right): one slender silver-tone hook, one small connecting loop, and one glossy opaque red spherical wooden urushi bead. Preserve the exact shape, color, reflections, relative size and placement. Keep the opposite ear hidden.
+
+She maintains warm eye contact and natural gentle breathing for the full duration. Within the first 4.5 seconds, she says exactly once in natural Japanese:
+ねえ、私のこと見つけてくれた？
+
+Use a cute, elegant native adult Japanese female voice with natural Japanese pitch accent, gentle questioning intonation, accurate lip sync, and clean dry close-miked audio.
+
+After the line, she must not become still. She continues to hold eye contact like she is waiting for the viewer’s answer, with subtle continuous breathing, a slightly deepening smile, tiny natural facial micro-expressions, and one soft natural blink around 7 seconds. Keep continuous real-time motion until the final frame. No freeze-frame, no loop, no repeated frame sequence, and no abrupt motion stop.
+
+No cuts, no zoom, no background change, no echo, no reverb, no doubled voice, no ambient sound, no music, no subtitles, and no logos.
+```

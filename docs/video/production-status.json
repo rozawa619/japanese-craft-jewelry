@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "fukuoka-iwaya-urushi-9mm-hook-earrings",
-  "nextAction": "Generate Fukuoka episode 10 from unchanged v23 source via wider Flow Ingredients (Frames only if actual 9:16 preview fits both eyes, mouth, visible ear, hook and bead with margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for single visible red opaque spherical bead, silver hook and loop, original scale/placement, full framing, face, hair, clothing and background. Audition dialogue, native pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.",
+  "currentEpisodeId": "fukuoka-tabinokiseki-itoshima-neko-clear-aroma-necklace",
+  "nextAction": "Generate Fukuoka episode 11 from unchanged v54 using Flow Ingredients unless actual Frames preview fits, or new Gemini chat. Inspect first frame, 0.5s, 1s, speech, post-speech, 7–8s and final frame plus continuous motion: exact cat ears/head/body/curled tail, transparent glass and fine chain, relative scale, face, blouse, braid, background, no freeze/loop. Audition voice/lip sync. Next new selection: Nara, after rechecking latest main and unused published TOP10 coverage; Fukuoka 11/11 started, not all completed.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1794,19 +1794,39 @@
       "productIds": [
         "iwaya-urushi-9mm-hook-earrings"
       ],
-      "status": "prompt_ready",
-      "summary": "Fukuoka episode 10 Iwaya 9mm red urushi hook earrings dual prompts prepared; official listing retrieved, red variant stock and affiliate unverified.",
+      "status": "revision_needed",
+      "summary": "Episode 10 reviewed; post-speech motion declines, earring close to edge. v2 dual prompts prepared.",
       "femaleImageAssetId": "ai-styling-jp-iwaya-urushi-9mm-hook-earrings-v23",
       "femaleImagePath": "public/images/styling-jp-iwaya-urushi-9mm-hook-earrings-v23.webp",
       "femaleImageDimensions": "1536x1024",
       "episodePath": "docs/video/episodes/fukuoka-iwaya-urushi-9mm-hook-earrings.md",
       "startFrameStatus": "Central crop clips bead at right edge; shifted crop tight at ear/hair. Wider Ingredients unless actual preview fits.",
+      "currentPromptVersion": "v2-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-14 JST: fetched latest main handoff, AGENTS, START_HERE, production ledger, SNS registry, Kyoto plan, spec v1.17, Flow template v2.8, prefecture README, region ranking, affiliate operations and Instagram template. Fukuoka rank 5; 13 product files, previously verified 11 published, two unused published before selection. Re-fetched both candidate JSONs and visually inspected both original images. Compared with prior nine Fukuoka original images visible in conversation. Selected hook earrings: distinct three-quarter angle and accessory from episode 4, although low bun and facial impression share some similarities; Neko remains notably similar to episode 2, deferred. Exact product ID, asset/path absent from ledger and known SNS product matches; dialogue absent from ledger and ten recent episode files. Exhaustive historical facial/dialogue review not completed. Original blob 0fc2d59cc8cefe315903670a42c73698db5fafaa, 1536x1024. Estimated central 9:16 crop x480–1056 cuts the bead at right edge (bead approx x1025–1065, hook near x1044); shifted crop x550–1126 can fit eyes and bead but clips outer ear/hair and has tight margins. Original crown cropped. Recommend wider Ingredients, no source modification. Approx bead diameter 38px vs pupil separation ~175px. Official https://www.urushikoubou-iwaya.jp/item/e013/ crawled today: JPY7700 incl tax, stock display 3, red option described, out-of-stock button asset also present; red variant inventory and checkout not verified. 9mm wooden lacquer bead, stainless hook, Japanese mizuki wood, 12 coating/polishing steps. Related Rakuten https://item.rakuten.co.jp/f402109-yame/dg241/ and ANA https://furusato.ana.co.jp/donation/g/g40210-023-008-R/ tax-donation sets include red 9mm earrings, not confirmed same stainless hook SKU; Furusato Choice https://www.furusato-tax.jp/product/detail/40210/6732849/57 specifies titanium parts, not same confirmed fitting. Public searches for exact SKU on Amazon, Rakuten, Creema, minne, BECOS and affiliate routes found no confirmed identical standalone listing/program; authenticated ASP terms and overseas shipping unverified. Fukuoka official inbound guide https://www.crossroadfukuoka.jp/en/inbound-shop/15374 supports physical visit, not international shipping. Creema/BEAMS applications pending per latest affiliate operations. No application, image edit or site change. SORA detail URL inaccessible via web tool, slug from authoritative record. Actual Flow preview, video/audio, live SNS grid and publication unverified. Next unused published product is Neko, whose source resembles episode 2; reassess similarity before producing.\n2026-12-14 JST: prior chat reviewed attached authenticated_video_b39135d03d84f6dd5cf6bafb815d122cf211d872d8a0ff3ba4a1624ef8475819.mp4 (10s, 512x910, 30fps, 300 frames). Twelve sampled frames: face and red bead broadly resemble source, background broadly stable, earring sits tight against screen-right edge, motion falls sharply after speech. Prior adjacent-frame grayscale mean absolute difference 0–5s 1.3377 vs 5–10s 0.2445, near-static but not proof of literal freeze. User reported stopping after speech. Audio not auditioned, pronunciation and lip sync unverified. The prior response supplied v2 dual prompts but did not persist them; recording those exact prompts now. No regenerated result verified.",
+      "nextAction": "Regenerate with v2, check continuous motion and earring margins throughout, audition audio.",
+      "statusReason": "Near-static post-speech motion and insufficient earring margin; audio unverified."
+    },
+    {
+      "id": "fukuoka-tabinokiseki-itoshima-neko-clear-aroma-necklace",
+      "place": "Itoshima, Fukuoka, Japan",
+      "productIds": [
+        "tabinokiseki-itoshima-neko-clear-aroma-necklace"
+      ],
+      "status": "prompt_ready",
+      "summary": "Fukuoka episode 11 Neko clear glass cat necklace; full-duration natural-motion prompts prepared. All 11 published Fukuoka products started, not all complete.",
+      "femaleImageAssetId": "ai-styling-jp-tabinokiseki-itoshima-neko-clear-aroma-necklace-v54",
+      "femaleImagePath": "public/images/styling-jp-tabinokiseki-itoshima-neko-clear-aroma-necklace-v54.webp",
+      "femaleImageDimensions": "1024x1536",
+      "episodePath": "docs/video/episodes/fukuoka-tabinokiseki-itoshima-neko-clear-aroma-necklace.md",
+      "startFrameStatus": "Estimated central 9:16 fits eyes, mouth, chain and pendant; outer hair/crown tight. Ingredients unless actual Frames preview fits.",
       "currentPromptVersion": "v1-ready",
       "artifactUrl": null,
       "postUrl": null,
-      "verification": "2026-12-14 JST: fetched latest main handoff, AGENTS, START_HERE, production ledger, SNS registry, Kyoto plan, spec v1.17, Flow template v2.8, prefecture README, region ranking, affiliate operations and Instagram template. Fukuoka rank 5; 13 product files, previously verified 11 published, two unused published before selection. Re-fetched both candidate JSONs and visually inspected both original images. Compared with prior nine Fukuoka original images visible in conversation. Selected hook earrings: distinct three-quarter angle and accessory from episode 4, although low bun and facial impression share some similarities; Neko remains notably similar to episode 2, deferred. Exact product ID, asset/path absent from ledger and known SNS product matches; dialogue absent from ledger and ten recent episode files. Exhaustive historical facial/dialogue review not completed. Original blob 0fc2d59cc8cefe315903670a42c73698db5fafaa, 1536x1024. Estimated central 9:16 crop x480–1056 cuts the bead at right edge (bead approx x1025–1065, hook near x1044); shifted crop x550–1126 can fit eyes and bead but clips outer ear/hair and has tight margins. Original crown cropped. Recommend wider Ingredients, no source modification. Approx bead diameter 38px vs pupil separation ~175px. Official https://www.urushikoubou-iwaya.jp/item/e013/ crawled today: JPY7700 incl tax, stock display 3, red option described, out-of-stock button asset also present; red variant inventory and checkout not verified. 9mm wooden lacquer bead, stainless hook, Japanese mizuki wood, 12 coating/polishing steps. Related Rakuten https://item.rakuten.co.jp/f402109-yame/dg241/ and ANA https://furusato.ana.co.jp/donation/g/g40210-023-008-R/ tax-donation sets include red 9mm earrings, not confirmed same stainless hook SKU; Furusato Choice https://www.furusato-tax.jp/product/detail/40210/6732849/57 specifies titanium parts, not same confirmed fitting. Public searches for exact SKU on Amazon, Rakuten, Creema, minne, BECOS and affiliate routes found no confirmed identical standalone listing/program; authenticated ASP terms and overseas shipping unverified. Fukuoka official inbound guide https://www.crossroadfukuoka.jp/en/inbound-shop/15374 supports physical visit, not international shipping. Creema/BEAMS applications pending per latest affiliate operations. No application, image edit or site change. SORA detail URL inaccessible via web tool, slug from authoritative record. Actual Flow preview, video/audio, live SNS grid and publication unverified. Next unused published product is Neko, whose source resembles episode 2; reassess similarity before producing.",
-      "nextAction": "Generate Fukuoka episode 10 from unchanged v23 source via wider Flow Ingredients (Frames only if actual 9:16 preview fits both eyes, mouth, visible ear, hook and bead with margins) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for single visible red opaque spherical bead, silver hook and loop, original scale/placement, full framing, face, hair, clothing and background. Audition dialogue, native pronunciation, timing, echo, repetition and lip sync. Preserve prior statuses.",
-      "statusReason": "Prompts ready; generation, review and publication unverified."
+      "verification": "2026-12-14 JST: latest main handoff, AGENTS, START_HERE, production/SNS ledgers, Kyoto plan, spec v1.18, Flow template v2.9, prefecture README, region ranking, affiliate operations and Instagram template fetched. Fukuoka rank 5, 13 product files, 11 published and two CO.COON drafts; Neko is only unused published product. Original v54 blob 1b17143fca1e0c1fbeb3c16152429d8761b75d6c, 1024x1536, re-fetched and compared side by side with episode 2 v37 blob 356cc665e4d13e442e5f6f77df7af0109b6beed2. Both have similar facial impression, side braid and bangs; different source files, blouse color, background and pendant. Similarity disclosed, no source edit or claim that facial identity can be proven; selected remaining published product. Exact product ID, asset and path absent from current ledger and known SNS matches; exact dialogue absent from ledger and twelve recent episode files. Exhaustive face/dialogue review unverified. Estimated centered vertical crop x80–944 on 1024x1536 retains eyes, mouth, full pendant and visible chain; outer hair may be cropped and original crown is clipped. Actual preview unverified; Ingredients recommended unless actual Frames preview has comfortable margins. Cat pendant approx 105px high vs pupil spacing ~230px. Source has a few small skin marks; preserve identity and avoid adding dark marks rather than editing original. Official family page https://tabinokiseki.com/products/アロマネックレス-限定シリーズ-neko crawled two weeks before retrieval today: price range JPY18700–23100, clear color and SV925 rhodium option, cart button, 23mm height/9mm diameter, chain up to 45cm. Exact variant 44401756962867 inaccessible to web; catalog Dec 8 JPY18700/in_stock, current exact variant price/stock unverified. Official shopping guide https://tabinokiseki.com/pages/guide lists international shipping, destination and checkout eligibility unverified. Searches of Creema, minne, Rakuten, Amazon and BECOS found related maker listings but no confirmed same Neko clear SV925 SKU or affiliate eligibility/rate. Creema application pending per repository, no attribution established. SORA live detail unavailable via web tool; URL based on catalog slug. No image edit, site change, application, generation, audio or publication. All new prompts implement 10-second continuous natural reaction and locked background per v1.18/v2.9; actual efficacy unverified.",
+      "nextAction": "Generate Fukuoka episode 11 from unchanged v54 using Flow Ingredients unless actual Frames preview fits, or new Gemini chat. Inspect first frame, 0.5s, 1s, speech, post-speech, 7–8s and final frame plus continuous motion: exact cat ears/head/body/curled tail, transparent glass and fine chain, relative scale, face, blouse, braid, background, no freeze/loop. Audition voice/lip sync. Next new selection: Nara, after rechecking latest main and unused published TOP10 coverage; Fukuoka 11/11 started, not all completed.",
+      "statusReason": "Prompts ready; generation, review, publication and affiliate unverified."
     }
   ],
   "observedLinks": [
@@ -2569,6 +2589,14 @@
     {
       "date": "2026-12-14",
       "summary": "Saved Fukuoka episode 7 Ice aroma necklace Instagram draft and eight-frame review; crown cropped, lower margin insufficient and angular pendant detail pending. Preserved concurrent decisions and current episode."
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Persisted prior episode 10 review and previously supplied v2 dual prompts; marked revision_needed. Actual revised output unverified."
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Prepared Fukuoka episode 11 Neko, completing prompt/production starts for 11 published products, not publication. Applied v1.18/v2.9 continuous-motion rules; next new region Nara."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -2606,5 +2634,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "fukuoka-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10"
+  "previousWorkCurrentEpisodeId": "fukuoka-iwaya-urushi-9mm-hook-earrings"
 }
