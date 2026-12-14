@@ -30,7 +30,7 @@ import {officialProductLinks} from '../../../lib/visits';
 import {contentFor,contentSlug} from '../../../lib/content';
 import {locales,t} from '../../../lib/i18n';
 import {pagePath} from '../../../config/site';
-import {productSearchMetadata} from '../../../lib/seo';
+import {productSearchBrand,productSearchMetadata} from '../../../lib/seo';
 import {site} from '../../../config/site';
 import {featuresForProduct} from '../../../lib/feature-collections';
 import {citiesForProduct} from '../../../lib/city-buying-guides';
@@ -51,7 +51,7 @@ const specs=[[t(locale,'Type','種類'),labels('productTypes',p.productType,loca
 const image=productImageFor(p.id);
 const wearingVideos=wearingVideosFor(p);
 const detailImage=productDetailImageFor(p.id);
-const search=productSearchMetadata(p,locale,labels('crafts',p.craftIds,locale));
+const search=productSearchMetadata(p,locale);
 const searchBreadcrumbs=site.url?[{name:t(locale,'The selection','商品セレクト'),url:new URL(href('objects/'),site.url).href},{name:p.title,url:new URL(href('objects/'+p.slug+'/'),site.url).href}]:undefined;
 const candidates=products.filter(product=>product.id!==p.id);
 const related:typeof candidates=[];
@@ -77,7 +77,7 @@ const showInternational=!editorialOnly&&(!!markets.international||markets.intern
 const visibleMarketLinkIds=[...markets.japanLinks,...(showInternational?markets.internationalLinks:[]),...related.flatMap(product=>marketPricesFor(product.id).japanLinks)].map(link=>link.id);
 const destinationNote=t(locale,'Opens the official website in a new tab.','公式サイトが新しいタブで開きます。');
 ---
-<Base title={search.title} description={search.description} locale={locale} socialImage={image||false} breadcrumbs={searchBreadcrumbs} subjectName={p.title}>
+<Base title={search.title} titleBrand={productSearchBrand} description={search.description} locale={locale} socialImage={image||false} breadcrumbs={searchBreadcrumbs} subjectName={p.title}>
 <div class="wrap product-shopping-page" data-product-page>
  <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
  <section class="purchase-hero" data-product-intro data-object-id={p.id} data-object-prefecture={p.prefectureIds[0]} data-object-craft={p.craftIds[0]}>

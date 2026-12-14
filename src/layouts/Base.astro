@@ -12,10 +12,10 @@ import {selection} from '../config/selection';
 import {materialCollections} from '../lib/material-collections';
 import {advertisingPrivacy,assertAdvertisingPrivacyLock} from '../lib/advertising-privacy';
 assertAdvertisingPrivacyLock(advertisingPrivacy,[import.meta.env.PUBLIC_ADSENSE_ENABLED,import.meta.env.PUBLIC_GOOGLE_ADS_ENABLED]);
-interface Props {title:string;description?:string;article?:boolean;updatedAt?:string;noindex?:boolean;locale?:Locale;socialImage?:EditorialImage|false;breadcrumbs?:SearchBreadcrumb[];subjectName?:string}
-const {title,article=false,updatedAt,noindex=false,locale='en'}=Astro.props;
+interface Props {title:string;titleBrand?:string;description?:string;article?:boolean;updatedAt?:string;noindex?:boolean;locale?:Locale;socialImage?:EditorialImage|false;breadcrumbs?:SearchBreadcrumb[];subjectName?:string}
+const {title,titleBrand=site.name,article=false,updatedAt,noindex=false,locale='en'}=Astro.props;
 const description=Astro.props.description||siteDescription(locale);
-const pageTitle=title.includes(site.name)?title:`${title} | ${site.name}`;
+const pageTitle=title.includes(site.name)?title:`${title} | ${titleBrand}`;
 const canonical=isPublic&&!noindex?canonicalPageUrl(site.url,Astro.url.pathname):undefined;
 const defaultLanguage=publicEntry&&Astro.url.pathname===pagePath('',locale)?publicEntry:localizedPath(Astro.url.pathname,'en');
 const socialImage=Astro.props.socialImage===false?undefined:Astro.props.socialImage||productImageFor(selection.heroProductId);

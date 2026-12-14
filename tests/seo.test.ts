@@ -28,10 +28,11 @@ test('image and breadcrumb metadata cannot point to another origin or invent a m
  assert.throws(()=>pageSearchData({...input,image:{url:'https://example.com/one.webp',width:0,height:1,description:'Unknown'}}));
 });
 
-test('search summaries stay localized, preserve official names and do not break dotted brand names',()=>{
- const product={title:'6.KILN porcelain earrings',editorialSummary:'A porcelain half-moon hangs from a tassel. Consider its long shape.'};
- const en=productSearchMetadata(product,'en','Imari-Arita porcelain');assert.equal(en.title,product.title);assert.match(en.description,/^A porcelain half-moon hangs from a tassel\./);assert.match(en.description,/Japanese jewellery/);assert.doesNotMatch(en.description,/free shipping|best|tested|reviewed/i);
- const ja=productSearchMetadata({title:'白磁の耳飾り',editorialSummary:'白磁の形を選ぶ耳飾り。'},'ja','有田焼');assert.match(ja.description,/有田焼/);assert.match(ja.description,/公式/);
+test('product search summaries keep the localized distinction and full qualification',()=>{
+ const product={title:'6.KILN porcelain earrings',editorialSummary:'These small porcelain drops are made by K. Ito. Current ordering has not been confirmed.',searchTitles:{en:'6.KILN Porcelain Drop Earrings'}};
+ assert.deepEqual(productSearchMetadata(product,'en'),{title:product.searchTitles.en,description:product.editorialSummary});
+ const local={...product,title:'白磁の耳飾り',editorialSummary:'白磁の耳飾り。金具の仕様は未確認です。'};
+ assert.deepEqual(productSearchMetadata(local,'ja'),{title:local.title,description:local.editorialSummary});
  const escaped=serializeJsonLd(pageSearchData({canonical:'https://example.com/en/',locale:'en',title:'</script><script>x</script>',description:'A & B'}));assert.equal(/[<>&]/.test(escaped),false);assert.equal(JSON.parse(escaped)['@graph'][0].headline,'</script><script>x</script>');
 });
 

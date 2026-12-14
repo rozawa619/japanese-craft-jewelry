@@ -3,7 +3,7 @@ import {existsSync,readFileSync,readdirSync,mkdirSync,writeFileSync} from 'node:
 import {dirname,extname,relative,resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {loadEnvFile} from 'node:process';
-import {productSearchMetadata} from '../src/lib/seo.ts';
+import {productSearchBrand,productSearchMetadata} from '../src/lib/seo.ts';
 
 // Inspect generated public HTML, not Search Console or Google indexing.
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
@@ -107,9 +107,8 @@ if(errors.length){finish();}else{
   if(!entry)continue;
   report.productPages++;
   const local=locale==='ja'?{...product,...ja.products[product.id]}:product;
-  const crafts=product.craftIds.map(id=>locale==='ja'?ja.crafts[id]?.name||catalog.crafts.find(craft=>craft.id===id)?.name:catalog.crafts.find(craft=>craft.id===id)?.name).filter(Boolean).join(locale==='ja'?'、':', ');
-  const expected=productSearchMetadata(local,locale,crafts);
-  const expectedTitle=expected.title.includes('Japanese Craft Jewelry')?expected.title:expected.title+' | Japanese Craft Jewelry';
+  const expected=productSearchMetadata(local,locale);
+  const expectedTitle=expected.title.includes('Japanese Craft Jewelry')?expected.title:expected.title+' | '+productSearchBrand;
   requireCondition(entry.title===expectedTitle&&entry.description===expected.description,route,'Product metadata must derive from localized canonical copy.');
   descriptionsByLocale[locale].push(entry.description);
   requireCondition(entry.page?.about?.['@type']==='Thing'&&entry.page.about.name===local.title,route,'Editorial subject must be the localized product name.');

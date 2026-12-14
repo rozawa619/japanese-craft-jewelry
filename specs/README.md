@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[085 商品の検索タイトルと購入前の比較](085-product-search-review/requirements.md) · [設計](085-product-search-review/design.md) · [作業](085-product-search-review/tasks.md) · [検証](085-product-search-review/validation.md)
+
 [084 海外検索から工芸ジュエリーを探す](084-overseas-discovery/requirements.md) · [設計](084-overseas-discovery/design.md) · [作業](084-overseas-discovery/tasks.md) · [検証](084-overseas-discovery/validation.md)
 
 [083 Search Consoleと検索入口](083-search-console-entry/requirements.md) · [設計](083-search-console-entry/design.md) · [作業](083-search-console-entry/tasks.md) · [検証](083-search-console-entry/validation.md)

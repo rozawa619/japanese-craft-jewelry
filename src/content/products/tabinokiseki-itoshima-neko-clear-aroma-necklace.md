@@ -4,6 +4,6 @@ locale: "en"
 publishStatus: "published"
 ---
 
-The ears, round head and small curled tail are all part of the clear glass shape. You can see the outline best where light travels around the edge.
+A small cat silhouette sits within the clear glass of this aroma necklace. The opening at the top is designed for fragrance.
 
-Wear it over a dark knit or a simple grey top so the ears and curled tail stand out against the cloth.
+Against a plain dark knit or grey top, the small silhouette can stand out through the glass.

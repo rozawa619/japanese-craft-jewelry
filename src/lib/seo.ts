@@ -2,15 +2,14 @@ import type {Locale} from './i18n.ts';
 import type {Product} from './schema.ts';
 import {safeHttps} from './affiliate.ts';
 
-/** Search summaries use the same product copy and craft labels as the page.
- * They do not add origin, shipping, wear or performance claims. */
-export function productSearchMetadata(product:Pick<Product,'title'|'editorialSummary'>,locale:Locale,craftName:string){
- const summary=product.editorialSummary.trim();
- const firstSentence=summary.match(/^.*?[.!?。](?:\s|$)/u)?.[0].trim()||summary;
- const context=locale==='ja'
-  ? `${craftName}のセレクト。素材や国内参考価格を比べ、公式の商品情報・店舗案内へ進めます。`
-  : `Explore ${craftName} in our Japanese jewellery selection, with materials, Japan reference prices and official shop information.`;
- return {title:product.title,description:firstSentence+(locale==='ja'?'':' ')+context};
+export const productSearchBrand = 'SORA';
+
+/** Reuse the localized product introduction and preserve qualified statements. */
+export function productSearchMetadata(product:Pick<Product,'title'|'editorialSummary'|'searchTitles'>,locale:Locale){
+ return {
+  title:product.searchTitles?.[locale] ?? product.title,
+  description:product.editorialSummary.trim(),
+ };
 }
 
 /** A query/filter or hash is a reading state of a page, not a new canonical. */

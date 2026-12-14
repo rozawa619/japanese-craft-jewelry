@@ -13,6 +13,7 @@ export const linkSchema = z.object({
 });
 export const productSchema = z.object({
   id, slug: id, locale: z.enum(['en','ja']), title: z.string(), originalTitle: z.string(),
+  searchTitles: z.object({en:z.string().trim().min(1),ja:z.string().trim().min(1)}).partial().optional(),
   publishStatus: z.enum(['published', 'draft']), productType: z.array(id).min(1),
   prefectureIds: z.array(id), craftIds: z.array(id).min(1), materialIds: z.array(id),
   makerId: id, craftClassification: z.object({ label: z.string(), sourceIds: z.array(id) }),
