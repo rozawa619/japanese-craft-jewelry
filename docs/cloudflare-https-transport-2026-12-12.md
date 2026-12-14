@@ -1,5 +1,11 @@
 # 独自ドメインのHTTPS転送とHSTS
 
+## 現行設定（2026-12-14 JST、仕様081）
+
+**301転送を公開・検証済み。** 運営者承認後、Cloudflareで SORA apex HTTP to HTTPS 301 を1件だけ有効化した。[設定と復旧](../specs/081-apex-https-redirect/design.md)・[検証](../specs/081-apex-https-redirect/validation.md)・[公開応答](research/https-081.json)。
+
+19:56 JST、従来200だったcase069再現URLもクエリを保持した301に変化。Ray IDは変更前 `a69b2049ebed248d-NRT`、変更後 `a69caf2cbb1bd76b-NRT`。19:58に旧Pagesを含む24経路で正しい転送先とHTTPS 200を確認。既存ルールの重複追加は不要。ゾーン全体の常時HTTPS、HSTS、DNS、契約は変更していない。以下の過去記録は各時点の観測。
+
 ## 2026-12-12 10:38・10:41 JSTの確認
 
 この記録は設定前の実測です。Cloudflareへ設定を書き込める接続を確立できず、転送とHSTSの適用は保留です。操作の成否は、保存後に各ホストの公開応答で確認します。

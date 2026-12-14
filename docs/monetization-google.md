@@ -16,7 +16,7 @@
 
 **ホストの確認。** 現行の独自ドメインは Cloudflare Workers の静的アセット。プラン・個別契約・割当上限、素材と外部コードの権利、不正ソフト禁止・過負荷・再販制限を照合し、広告と紹介リンクを含む用途の適合を運営者が確認する。公開規約の確認だけで `hostingSuitability` を変更しない。旧 GitHub Pages は商取引促進を主とする利用等に制限があり、審査・広告設定・収益化用ファイルを載せない。[Cloudflare 契約 §2](https://www.cloudflare.com/terms/)・[Workers 個別条件](https://www.cloudflare.com/service-specific-terms-developer-platform/)・[静的配信と費用](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)・[GitHub Pages 制限](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 
-**審査依頼前の転送確認。** GoogleはHTTPSサイトで、有効な証明書とHTTPからHTTPSへの転送を到達性の確認項目に挙げている。独自ドメインはHTTPS 200、平文HTTPも200のため、管理者がCloudflareで転送を修正し、パスとクエリが保持される301を公開GETで確かめてから審査を依頼する。HSTSはHTTPS転送の確認後に別途判断する。[Googleの到達性チェック](https://support.google.com/adsense/answer/12176698?hl=ja) · [Cloudflare運用記録](cloudflare-https-transport-2026-12-12.md#2026-12-14-jst-のadsense審査前再検査)
+**審査依頼前の転送確認。** GoogleはHTTPSサイトで、有効な証明書とHTTPからHTTPSへの転送を到達性の確認項目に挙げている。2026-12-14に独自ドメインのHTTP 301、パス・クエリの保持、HTTPS 200を公開GETで確認した。HSTSは未設定で別途判断する。[Googleの到達性チェック](https://support.google.com/adsense/answer/12176698?hl=ja) · [Cloudflare運用記録](cloudflare-https-transport-2026-12-12.md)
 
 **所有確認の手順（OWN-04、運営者の許可後）。**
 
@@ -77,5 +77,11 @@
 
 1. 専用Gmailの受信・返信は2026-12-14に運営者から問題なしとの報告あり。次は利用中のホスト契約での広告利用条件を確認する。個人情報やメール本文をリポジトリに残さない。
 2. Search Consoleのドメインプロパティ `sc-domain:soracraftjewelry.com` で「確認済みの所有者」を確認した。今回開いたGoogleアカウントのAdSense画面はアカウントなしの表示。他のアカウントの有無は不明。新規登録前に運営者が既存契約と利用するアカウントを確認する。
-3. [Googleの到達性・所有権確認](https://support.google.com/adsense/answer/12176698?hl=ja)に沿い、[HTTPの課題](cloudflare-https-transport-2026-12-12.md)を再確認してから、利用するAdSenseでSearch Consoleの所有権が認識されるか確認する。追加の確認が必要な場合に限り、本人が提供し公開を承認した実IDで本番独自ドメインのトップだけに既存の確認用メタタグを設定する。実IDは未設定。
+3. [Googleの到達性・所有権確認](https://support.google.com/adsense/answer/12176698?hl=ja)に沿い、[HTTP転送確認済み](cloudflare-https-transport-2026-12-12.md)の独自ドメインについて、利用するAdSenseでSearch Consoleの所有権が認識されるか確認する。追加の確認が必要な場合に限り、本人が提供し公開を承認した実IDで本番独自ドメインのトップだけに既存の確認用メタタグを設定する。実IDは未設定。
 4. [サイト追加と審査](https://support.google.com/adsense/answer/12169212?hl=ja)の依頼は本人判断。審査通過、広告配信開始、GA4、CMP、地図同意は個別に管理する。今回、申請・配信・設定変更は行っていない。
+
+## 081 ホストの公開条件再確認（2026-12-14 JST）
+
+[Cloudflare利用規約 §2](https://www.cloudflare.com/terms/)と[Developer Platformの条件](https://www.cloudflare.com/service-specific-terms-developer-platform/)の確認範囲で、無料の静的な紹介サイトへの広告掲載を一律に禁じる記載は見当たらない。無料サービス上でのカード情報の収集・処理や、サービスの再販・過負荷等には制限がある。現状は購入を外部販売元に委ね、決済情報をサイトで受け取らない。[静的アセット料金](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)とWorkerスクリプトの利用料金は別に扱う。
+
+運営者は実際の契約・契約主体と利用サービス、広告・紹介リンクの用途を照合する。個別の商用利用許諾やAdSense承認は確認していない。hostingSuitabilityは据え置き。[旧Pagesの制限](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)を踏まえ、同ホストは収益化対象に含めない。

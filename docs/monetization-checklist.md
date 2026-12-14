@@ -2,9 +2,9 @@
 
 初版: 2026-12-13 JST。目的: AdSense審査準備、GA4、既存アフィリエイト、日英問い合わせ窓口を段階的に整備する。これは進捗の入口であり、承認・適法性・公開成功の証明ではない。
 
-## 2026-12-14 JST 時点（仕様080）
+## 2026-12-14 JST 時点（仕様081）
 
-39件中22件完了（56.4%）、17件を継続管理。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信は運営者から問題なしとの報告あり。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
+39件中22件完了（56.4%）、17件を継続管理。[081でHTTP転送を解消](../specs/081-apex-https-redirect/validation.md)。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信は運営者から問題なしとの報告あり。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
 
 ## 進め方
 
@@ -181,3 +181,9 @@
 - ANA-01 完了。自動セットアップ・EU除外の選択とデータ表示を管理画面で確認。[計測記録](cloudflare-web-analytics-2026-12-11.md)に両ホストの実測を追記。独自ドメイン1本・POST 204、旧Pages 0本。除外地域からの実地試験は未実施。GA4等のOWN-02は継続。
 - ADS-07 継続。[管理画面](cloudflare-https-transport-2026-12-12.md)と[公開応答](research/cloudflare-followup-080.json)を照合。15:15の時点で単一ルール0件、一括リスト0件、常時HTTPSオフ。シミュレータと公開応答はともに200。次は対象ホストだけの301転送と再検証、運営者によるホスト契約・AdSenseアカウント確認。HSTS、申請、配信は保留。
 - 変更は運用記録と引継ぎのみ。公開アプリは v0.45.5（28374cd）を維持。記録コミットは [この作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md) の「Record Cloudflare rule audit and operator mailbox confirmation (080)」。完了22/39、残り17件。
+
+## 081 独自ドメインの301転送（2026-12-14 JST）
+
+- ADS-07・OWN-04の転送部分は公開・検証完了。本人承認後、対象ホストの単一転送だけを1件追加。[運用記録](cloudflare-https-transport-2026-12-12.md)・[公開応答](research/https-081.json)・[仕様と検証](../specs/081-apex-https-redirect/validation.md)に反映。19:58 JSTに両ホスト24経路でパスとクエリを保持する301とHTTPS 200を確認。HSTSは独自ドメインでは未設定。広告、地図同意、解析、DNS、契約、動画は変更なし。
+- [公開台帳](deployment-results.json)と[引継ぎ](handoff-status.json)に設定変更を記録。アプリ v0.45.5（28374cd）を維持。開始174f8be、再開時4abedbb。Git記録は[作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md)の「Record verified apex-only HTTP redirect (081)」。Cloudflareで適用した設定はGitの再配信では再作成されない。
+- [ホストの公開条件](monetization-google.md)を再確認。本人は実契約の適合性と既存AdSenseアカウントを確認し、所有権認識・審査依頼を判断する。申請・配信は未実施。次はADS-02・03の画像152件と素材14件、ADS-07の外部リンク・操作性等の残件。全体は22/39件完了（56.4%）、残り17件。

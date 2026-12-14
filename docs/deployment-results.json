@@ -1749,5 +1749,16 @@
     "newImages": 2,
     "retainedOldImageUrls": 2,
     "customHttpRedirect": "unresolved"
+  },
+  "edgeTransport081": {
+    "specification": "081-apex-https-redirect",
+    "verifiedAt": "2026-12-14T10:58:01.601Z",
+    "applicationCommit": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43",
+    "rule": "SORA apex HTTP to HTTPS 301",
+    "proof": "docs/research/https-081.json",
+    "validation": "specs/081-apex-https-redirect/validation.md",
+    "exact301Then200": 24,
+    "hosts": 2,
+    "customHsts": false
   }
 }
