@@ -42,3 +42,9 @@ User screenshots confirm custom-domain registration, successful Workers build, S
 ## Subsequent dependency maintenance (2026-12-11)
 
 The three css-what findings previously blocking the legacy Pages workflow were fixed, and both the legacy Pages release and the custom-domain Workers build completed successfully. See the [security maintenance / publication record](dependency-security-2026-12-11.md). The analytics and Maps policy remained unchanged; no change was made to the operator's regional exclusion setting.
+
+## 2026-12-14 JST 再確認（ANA-01）
+
+ログインした管理画面で対象サイトの自動セットアップと「有効（EU 内の訪問者データを除外）」が選択済みであることを確認。過去24時間のページ表示とアクセスに集計値があった。集計には動作確認のアクセスが含まれ得る。[Cloudflareの説明](https://developers.cloudflare.com/web-analytics/get-started/rum-beacon/)ではIPで推定するEEA・英国・スイスが対象。除外対象国からの実地試験は未実施。
+
+15:15 JST、公開中の両ホストの日文トップを新規Edge環境で各1回検査。独自ドメインはスクリプト1本、ビーコン取得200、同一オリジンの /cdn-cgi/rum へのPOST 1回、応答204。旧Pagesは挿入・送信とも0。両画面で想定外の外部通信、CSP違反、同意前の地図フレームは検出しなかった。[検査結果](research/cloudflare-followup-080.json)。解析設定は変更せず、GA4は引き続き停止。

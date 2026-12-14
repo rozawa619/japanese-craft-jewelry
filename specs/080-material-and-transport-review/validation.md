@@ -13,3 +13,7 @@ v0.45.5 [28374cd](https://github.com/rozawa619/japanese-craft-jewelry/commit/283
 - [Pages](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879878) と [独自ドメイン検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879890) が成功。Cloudflare Workers Builds 151432020523 が成功。Pagesの成果物16721379335とローカルの[全3,679ファイル](../../docs/delivery-proofs/pages-v0.45.5-sha256.json)のSHA-256が一致。公開HTTPの全バイト比較とは区別する。
 - [公開証跡](../../docs/delivery-proofs/material-v0.45.5-live.json)。両ホストのサイトマップにある4,644 URL（うち商品2,492）を取得し、全件200、正規URL、問い合わせリンク、ホスト別CSP、広告・GA4タグと事前の地図フレームがないことを確認。再試行0。Edgeの360×800で日英各19画面を両ホストで確認し76件成功。16商品では販売先URLを照合した。米沢の新旧各2画像は両ホスト計8件とも元WebPと一致。メールは送信していない。実機、検索登録、審査合格は未検証。
 - 15:04 JSTに再検査。HTTPSはすべて200。独自ドメインのHTTPは4件とも200のまま、旧Pagesは4件とも301でパスとクエリを保持した。[管理者向け記録](../../docs/cloudflare-https-transport-2026-12-12.md)を参照。Search Consoleで確認済み所有者を確認したが、AdSense側の認識は未確認。[運営者向け手順](../../docs/monetization-google.md)を参照。画像152件、素材14件、運営者によるメール受信・返信、ホスト契約とAdSenseアカウント確認を継続する。
+
+### 公開後の再調査（2026-12-14 15:15 JST）
+
+[管理画面と同じURLの検査](../../docs/research/cloudflare-followup-080.json)と[Web分析の運用記録](../../docs/cloudflare-web-analytics-2026-12-11.md)を参照。ログイン待ちを解消し、Cloudflareのシミュレータでも転送が発生しないことを確認。専用Gmailも運営者確認済み。公開アプリには変更なし。

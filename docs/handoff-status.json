@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:05:54.036Z",
+  "updatedAt": "2026-12-14T06:17:18.505Z",
   "entryPoint": "START_HERE.md",
   "monetization": {
     "checklist": "docs/monetization-checklist.md",
@@ -8,15 +8,14 @@
     "mode": "parallel_track",
     "resume": "Review the latest checklist and live evidence before selecting the next unblocked ID. Preserve the catalog and video tracks.",
     "checkedOnJst": "2026-12-14",
-    "completed": 20,
+    "completed": 22,
     "total": 39,
-    "remaining": 19,
+    "remaining": 17,
     "googleAnalytics": "off, real measurement ID and activation review pending",
     "adsense": "Observed Google session showed no AdSense account. Operator must check for an existing account and hosting terms. Publisher ID unset. No review request or ad activation.",
-    "contact": "Published dedicated Gmail; owner must verify actual incoming and reply delivery",
+    "contact": "Operator reported dedicated Gmail working on 2026-12-14 JST. No mailbox access or email sent by the assistant.",
     "next": [
       "ADS-07",
-      "OWN-01",
       "OWN-03",
       "OWN-04",
       "REV-02",
@@ -31,18 +30,24 @@
     "visualComparisonsPending": 152,
     "retailerResponsesPending": 7,
     "ownershipMetadata": "Disabled by default; custom production root only",
-    "customHttpRedirect": "Cloudflare operator access required: direct HTTP 200/no Location; Google reachability concern",
+    "customHttpRedirect": "No active redirect observed. Dashboard shows zero single redirects, zero bulk lists, Always Use HTTPS off. Operator approval needed for an apex-only rule.",
     "sellerReachabilityFollowup": "docs/research/retailer-recheck-078.md",
     "materialPolicyFollowup": "docs/research/material-review-080.md",
     "imageFollowup": "docs/research/material-review-080.md",
     "visualQueue": "docs/research/visual-queue-080.tsv",
     "retailerBrowserChecksPending078": 0,
     "retailerResponseNote": "7 direct checks returned 403 in 078. All 7 exact URLs opened to the correct product in the browser in 079.",
-    "transportEvidence": "docs/delivery-proofs/material-v0.45.5-live.json",
+    "transportEvidence": "docs/research/cloudflare-followup-080.json",
     "contactFollowup": "docs/delivery-proofs/material-v0.45.5-live.json",
     "materialsAwaitingProvenance": 14,
     "searchConsole": "Verified owner on the domain property in the observed Google session. AdSense recognition not verified.",
-    "operatorGuide": "docs/monetization-google.md"
+    "operatorGuide": "docs/monetization-google.md",
+    "cloudflareAnalytics": {
+      "automatic": true,
+      "euExclusionSelected": true,
+      "excludedRegionNetworkTest": false,
+      "record": "docs/research/cloudflare-followup-080.json"
+    }
   },
   "developmentWorkflow": {
     "guide": "docs/frontier-engineering.md",
@@ -1236,7 +1241,7 @@
     },
     {
       "id": "contact-and-analytics",
-      "state": "Bilingual contact pages available, no mailbox until confirmed. GA4 off. Check Cloudflare dashboard exclusions separately.",
+      "state": "Dedicated contact confirmed by operator. Cloudflare automatic setup, EU exclusion selection, dashboard counts and one local browser RUM POST verified. GA4 off.",
       "guide": "docs/monetization-checklist.md"
     }
   ],
@@ -1899,9 +1904,9 @@
     "originals": "docs/empty-area-v430-originals.json"
   },
   "edgeTransport": {
-    "status": "bulk_redirect_reported_public_301_not_observed",
+    "status": "simulator_and_http_200_no_redirect_visible",
     "record": "docs/cloudflare-https-transport-2026-12-12.md",
-    "checkedAt": "2026-12-14T06:04:23.399Z",
+    "checkedAt": "2026-12-14T06:15:03.254Z",
     "custom": {
       "https": "verified",
       "permanentHttpRedirect": "not_observed",
@@ -1917,13 +1922,14 @@
         "checkedAt": "2026-12-12T03:38:10.581Z",
         "cloudflareColo": "NRT",
         "visitScheme": "http",
-        "nextAction": "Correlate the reported Bulk Redirect deployment with the recorded public Cloudflare response and Ray ID. Verify 301 with the exact HTTPS Location and direct HTTPS 200 before applying HSTS.",
+        "nextAction": "Confirm operator approval and recheck current rules before adding one HTTP-only 301 redirect for the apex. Hold HSTS.",
         "postDeployPublicRayId": "a68a7676dc66d760-NRT",
-        "latestPublicRayId": "a69ae2067c10a83e-NRT",
+        "latestPublicRayId": "a69b126b7a9caa3f-NRT",
         "simulatorUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb",
-        "currentProof": "docs/delivery-proofs/material-v0.45.5-live.json",
+        "currentProof": "docs/research/cloudflare-followup-080.json",
         "latestPublicRayCheckedOnJst": "2026-12-14",
-        "latestPublicRayUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=case069-20261212145222&value=a%2Bb"
+        "latestPublicRayUrl": "http://soracraftjewelry.com/ja/sora/?transport-check=case069-20261212145222&value=a%2Bb",
+        "latestPublicRayCheckedAt": "2026-12-14T06:15:04Z"
       }
     },
     "legacy": {

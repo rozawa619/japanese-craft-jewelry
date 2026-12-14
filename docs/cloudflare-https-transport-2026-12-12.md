@@ -136,3 +136,11 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 今回のCloudflare管理画面はログイン待ち。管理者は対象ゾーンの有効状態、転送ルールのデプロイ・対象ホスト式・優先順を確認し、[Cloudflare Rules simulator](https://developers.cloudflare.com/rules/simulator/) に同じURLとGETを指定して適用ルールを公開応答と比較する。必要に応じて日時とRay IDを照合する。設定・契約は変更していない。実際のHTTPで301と完全なLocationを確認するまでHSTS判断は保留。
 
 v0.45.5 公開後の15:04 JSTも[同じ結果](delivery-proofs/material-v0.45.5-live.json)。独自ドメインのHTTP 4件はLocationなしの200。旧Pagesでは4件すべて301でLocationが一致した。
+
+## 080 管理画面と同一URLの再照合（2026-12-14 15:15 JST）
+
+ログイン後、対象ゾーンのシングルリダイレクトは0/10、アカウントの一括リダイレクトリストは0/5で、いずれも一覧は空だった。DNSはルートのWorkerがプロキシ済み、ほかはDNSのみのTXT 2件。「常にHTTPSを使用」はオフ。「HTTPSの自動リライト」はオンだが、ページ内のリンク等の書き換え用。今回の管理画面から、過去の設定経緯や差が生じた理由は判別できない。
+
+[検証記録](research/cloudflare-followup-080.json)のcase069再現URLをCloudflareのルールシミュレータにGETで入力。URL正規化とWorkersを経て200 OK、転送ルールの一致なし。公開GETも200、Locationなし（15:15:04 JST、Ray ID `a69b126b7a9caa3f-NRT`）。独自4経路はHTTP 200、旧Pagesは全件301、両方HTTPS 200。今回の管理画面と公開応答は整合した。設定を推測して重複追加しない。
+
+対象を絞る場合、[単一転送の公式設定](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/settings/)に沿って `http://soracraftjewelry.com/*` を `https://soracraftjewelry.com/${1}` に301転送し、クエリ保持を明示する。変更前に運営者の承認と直前のルール確認が必要。ループやパス欠落があれば追加分のみ無効化する。HSTSは別判断。

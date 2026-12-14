@@ -4,7 +4,7 @@
 
 ## 2026-12-14 JST 時点（仕様080）
 
-39件中20件完了（51.3%）、19件を継続管理。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信の実確認は運営者待ち。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
+39件中22件完了（56.4%）、17件を継続管理。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信は運営者から問題なしとの報告あり。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
 
 ## 進め方
 
@@ -29,7 +29,7 @@
 
 ## B. アクセス分析
 
-- [ ] ANA-01 P0: 既存Cloudflare Web Analyticsの重複導入を避け、[運用記録](cloudflare-web-analytics-2026-12-11.md)に従い実設定・地域除外・RUM・データ表示を確認。管理画面は OWN-02。
+- [x] ANA-01 P0: 既存Cloudflare Web Analyticsの重複導入を避け、[運用記録](cloudflare-web-analytics-2026-12-11.md)に従い実設定・地域除外・RUM・データ表示を確認。管理画面は OWN-02。
 - [x] ANA-02 P0: GA4を独自ドメイン用に設計・実装。実測定IDは OWN-02 に依存。未設定時は通信ゼロ。既存CSPとPrivacy、同意を守る。
 - [x] ANA-03 P0: 計測用同意/拒否/撤回/再設定、必要時Consent Mode。Maps同意・Cloudflare・広告CMPとは区別し、同意前に許可していない計測を行わない。
 - [x] ANA-04 P1: PV/訪問者/国・地域/言語/端末/リピーター、商品ID/県/工芸、検索・外部購入先・承認済広告クリックのイベント設計。個人情報・自由入力の機微値・秘密や不要なURLパラメータを送信しない。二重計測を検査。
@@ -55,7 +55,7 @@
 
 ## E. 運営者・外部依存（他の作業を止めない）
 
-- [ ] OWN-01: 公開済みの専用窓口へ運営者が試験メールを送り、受信と返信の到着を確認する。認証情報や送信者の個人情報は不要。
+- [x] OWN-01: 公開済みの専用窓口へ運営者が試験メールを送り、受信と返信の到着を確認する。認証情報や送信者の個人情報は不要。
 - [ ] OWN-02: Cloudflare Web Analytics設定・GA4プロパティ/実測定IDの確認または作成、Search Console権限/連携、iPhoneアプリでデータ確認。
 - [ ] OWN-03: AdSenseアカウントの登録、本人・支払情報、実publisher ID取得。
 - [ ] OWN-04: 運営者がホストの契約・管理権限と申請内容を確認し、独自ドメインの所有確認・審査依頼・結果確認を行う。審査待ち/要対応/承認を別々に記録。
@@ -174,3 +174,10 @@
 - ADS-02・03、REV-02。素材14件を販売元で照合し、県別3商品、日英本文、共有の素材定義、画像台帳・生成記録、出典と関連テストを更新。旧画像2枚と動画を保護。
 - 画像照合は154件から2件前進し、[152件を継続](research/visual-queue-080.tsv)。[14件の販売元表記・保留理由](research/material-review-080.md)を記録。学名・由来の裏付けは未取得。OWN-01の受信・返信とホスト契約確認は運営者待ち。次は[転送ルールの照合](cloudflare-https-transport-2026-12-12.md)と画像の別角度確認。
 - 公開済みのアプリは v0.45.5 [28374cd](https://github.com/rozawa619/japanese-craft-jewelry/commit/28374cd0fa8f9676f5e5c784ced9e14b8ec73f43)。両設定で各206テスト、公開正規URL4,644件、スマホ幅76画面、新旧画像8件、Pages成果物とローカル3,679ファイルの照合に合格。[公開結果](delivery-proofs/material-v0.45.5-live.json)と[公開版](deployment-results.json)、[引継ぎ台帳](handoff-status.json)を更新。15:04の再検査でも独自ドメインはHTTP 200、Locationなし。承認・申請・配信は未実施。完了IDの追加なし（20/39、残り19件）。
+
+### 080 追加確認（2026-12-14 JST）
+
+- OWN-01 完了。運営者の「Gmailも問題なし」との報告に基づく。受信箱の閲覧や代理送信なし。[確認手順](monetization-google.md)に反映。
+- ANA-01 完了。自動セットアップ・EU除外の選択とデータ表示を管理画面で確認。[計測記録](cloudflare-web-analytics-2026-12-11.md)に両ホストの実測を追記。独自ドメイン1本・POST 204、旧Pages 0本。除外地域からの実地試験は未実施。GA4等のOWN-02は継続。
+- ADS-07 継続。[管理画面](cloudflare-https-transport-2026-12-12.md)と[公開応答](research/cloudflare-followup-080.json)を照合。15:15の時点で単一ルール0件、一括リスト0件、常時HTTPSオフ。シミュレータと公開応答はともに200。次は対象ホストだけの301転送と再検証、運営者によるホスト契約・AdSenseアカウント確認。HSTS、申請、配信は保留。
+- 変更は運用記録と引継ぎのみ。公開アプリは v0.45.5（28374cd）を維持。記録コミットは [この作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md) の「Record Cloudflare rule audit and operator mailbox confirmation (080)」。完了22/39、残り17件。
