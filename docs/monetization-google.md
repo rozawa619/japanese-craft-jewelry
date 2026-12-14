@@ -16,6 +16,8 @@
 
 **ホストの確認。** 現行の独自ドメインは Cloudflare Workers の静的アセット。プラン・個別契約・割当上限、素材と外部コードの権利、不正ソフト禁止・過負荷・再販制限を照合し、広告と紹介リンクを含む用途の適合を運営者が確認する。公開規約の確認だけで `hostingSuitability` を変更しない。旧 GitHub Pages は商取引促進を主とする利用等に制限があり、審査・広告設定・収益化用ファイルを載せない。[Cloudflare 契約 §2](https://www.cloudflare.com/terms/)・[Workers 個別条件](https://www.cloudflare.com/service-specific-terms-developer-platform/)・[静的配信と費用](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)・[GitHub Pages 制限](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 
+**審査依頼前の転送確認。** GoogleはHTTPSサイトで、有効な証明書とHTTPからHTTPSへの転送を到達性の確認項目に挙げている。独自ドメインはHTTPS 200、平文HTTPも200のため、管理者がCloudflareで転送を修正し、パスとクエリが保持される301を公開GETで確かめてから審査を依頼する。HSTSはHTTPS転送の確認後に別途判断する。[Googleの到達性チェック](https://support.google.com/adsense/answer/12176698?hl=ja) · [Cloudflare運用記録](cloudflare-https-transport-2026-12-12.md#2026-12-14-jst-のadsense審査前再検査)
+
 **所有確認の手順（OWN-04、運営者の許可後）。**
 
 1. 同じ運営アカウントで Search Console の対象プロパティの所有権と AdSense 側の検出を確認する。過去のサイトマップ取得や検索掲載は審査結果を示さない。[代替の確認方法](https://support.google.com/adsense/answer/12176698?hl=ja)・[所有権](https://support.google.com/webmasters/answer/9008080?hl=ja)

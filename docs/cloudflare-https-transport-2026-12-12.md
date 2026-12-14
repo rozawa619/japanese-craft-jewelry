@@ -109,6 +109,12 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 
 15:18:16 JSTに `http://soracraftjewelry.com/ja/sora/?transport-check=verify&value=a%2Bb` へ直接GETした結果もHTTP 200、`Location` なし。Ray IDは `a68a9c679df3e377-NRT`。
 
+## 2026-12-14 JST のAdSense審査前再検査
+
+独自ドメインのルートと検索経路を直接HTTP GETすると200で、`Location` なし。検索経路 `/ja/sora/?sora-ad-preflight=transport&value=a%2Bb&value=b%26c` のRay IDは `a69961694bf1e39c-NRT`。HTTPSは200でHSTSなし。旧Pagesはパスと重複キー・エンコードを維持する301、HTTPS 200と既存HSTS。再確認したブラウザーではCloudflare管理画面にサインインが必要だった。
+
+現行Workersは静的配信。静的 `_redirects` の転送元にスキーム・ホストを指定できず、同じパスへの規則はHTTPSも対象になる。管理画面で既存ルールの適用を確認し、独自ドメインの平文HTTPを実測で解消してからAdSenseへ申請する。ゾーン全体の **Always Use HTTPS** は、他の対象ホストもHTTPS化できることを管理者が確認してから検討する。HSTSは301の確認後に扱う。[Googleの到達性チェック](https://support.google.com/adsense/answer/12176698?hl=ja) · [Workersの静的リダイレクト](https://developers.cloudflare.com/workers/static-assets/redirects/#advanced-redirects) · [Cloudflareの対象範囲](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/)
+
 ## 適用順序
 
 1. Cloudflareで `soracraftjewelry.com` のHTTPS転送を有効にする。ゾーン全体をHTTPS化できる場合は「Always Use HTTPS」を使う。独自ドメインだけに絞る場合は、リクエスト `http://soracraftjewelry.com/*` を転送先 `https://soracraftjewelry.com/${1}` へ301転送するSingle Redirectを使い、クエリ保持を有効にする。 [全プラン対応のHTTPS転送](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) · [URLルールの公式例](https://developers.cloudflare.com/rules/url-forwarding/examples/redirect-admin-https/)

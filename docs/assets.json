@@ -4824,8 +4824,13 @@
       "scope": "Editorial image with a visible AI label and a link to the actual product at the official seller.",
       "checkedAt": "2026-11-24",
       "productImage": false,
-      "status": "active",
-      "promptRecord": "docs/image-generation-styling-v39.json"
+      "status": "archived",
+      "promptRecord": "docs/image-generation-styling-v39.json",
+      "replacedBy": "ai-styling-jp-fukushi-tsugaru-red-pick-necklace-v78",
+      "archivedAt": "2026-12-14",
+      "archivedSha256": "3e1e853b573cdabfd688d2048c13b1b911e0d838c2b834de026e533fe2b79400",
+      "archiveReference": "docs/video/episodes/aomori-fukushi-tsugaru-red-pick-necklace.md",
+      "archiveNote": "Original bytes and URL retained for the existing video production record."
     },
     {
       "id": "ai-solo-fukushi-tsugaru-red-pick-necklace-v39",
@@ -4837,8 +4842,37 @@
       "scope": "Editorial image with a visible AI label and a link to the actual product at the official seller.",
       "checkedAt": "2026-11-24",
       "productImage": false,
+      "status": "retired",
+      "promptRecord": "docs/image-generation-solo-v39.json",
+      "retiredAt": "2026-12-14",
+      "localRetiredPath": "public/images/solo-fukushi-tsugaru-red-pick-necklace-v39.webp",
+      "replacedBy": "ai-solo-fukushi-tsugaru-red-pick-necklace-v78"
+    },
+    {
+      "id": "ai-styling-jp-fukushi-tsugaru-red-pick-necklace-v78",
+      "kind": "AI-generated editorial styling image",
+      "source": "public/images/styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+      "rightsHolder": "Project-generated illustration",
+      "permissionBasis": "Built-in AI edit of project-owned artwork using written observations from the official red listing. No third-party photograph was copied, hosted or used as generation input.",
+      "creditRequired": false,
+      "scope": "Editorial styling image visibly labeled as AI. Use the official listing to see the actual piece.",
+      "checkedAt": "2026-12-14",
+      "productImage": false,
       "status": "active",
-      "promptRecord": "docs/image-generation-solo-v39.json"
+      "promptRecord": "docs/image-generation-styling-v78.json"
+    },
+    {
+      "id": "ai-solo-fukushi-tsugaru-red-pick-necklace-v78",
+      "kind": "AI-generated editorial detail illustration",
+      "source": "public/images/solo-fukushi-tsugaru-red-pick-necklace-v78.webp",
+      "rightsHolder": "Project-generated illustration",
+      "permissionBasis": "Built-in AI edit of project-owned artwork using written observations from the official red listing. No third-party photograph was copied, hosted or used as generation input.",
+      "creditRequired": false,
+      "scope": "Editorial item illustration visibly labeled as AI. Use the official listing to see the actual piece.",
+      "checkedAt": "2026-12-14",
+      "productImage": false,
+      "status": "active",
+      "promptRecord": "docs/image-generation-solo-v78.json"
     },
     {
       "id": "ai-styling-jp-iriser-essence-clear-glass-chain-ring-v39",
