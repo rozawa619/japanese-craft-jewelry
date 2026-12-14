@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-itohen-kokura-ori-butterfly-necklace-v37.webp
 - セリフ：「今日は君と、寄り道したいな。」
 - 英訳：I feel like taking the scenic route with you today.
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v1-ready（動画生成・映像サンプル確認済み、頭頂部と左右の髪の見切れ、音声未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -56,8 +56,56 @@ Use a cute, elegant native adult Japanese female voice, natural Japanese pitch a
 
 ## 検品・公開
 
-生成・検品・紹介文確定・投稿は未実施。実動画の確認後に紹介文を作成する。受注制作の柄は一点ずつ異なり、AI画像の配色と完全一致する商品を保証しない。投稿別リンクは docs/monetization-analytics.md ANA-05 に従い、実投稿と商品IDを照合する。
+動画生成・映像サンプル確認済み、Instagram下書き作成済み。最終検品・公開は未確認。受注制作の柄は一点ずつ異なり、AI画像の配色と完全一致する商品を保証しない。投稿別リンクは docs/monetization-analytics.md ANA-05 に従い、実投稿と商品IDを照合する。
 
 ## 次の作業
 
 Generate Fukuoka episode 8 from unchanged v37 source via wider Flow Ingredients (Frames only if actual preview fits) or fresh Gemini. Inspect 0, 0.5, 1s, speech, later and final samples for original four butterfly wings, red/cream stripes and count, gold-tone outline, attachment rings and chain, exact scale and full framing. Check face, clothes, background and audio. Preserve prior statuses.
+
+## Instagramリール紹介文
+
+2026-12-15 JST・映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。生地により色柄が異なり、検索語の動作は未検証。
+
+```text
+Meet me in Kitakyushu, Fukuoka. 🦋
+
+Let's take the scenic route together today.
+
+Soft sunlight, fresh greenery, and a little butterfly close to my heart.
+
+Today's accessory is the Kokura-ori Butterfly Necklace by ITOHEN.
+
+Traditional handwoven Japanese textiles are transformed into a charming butterfly, with beautiful stripes and a delicate gold-toned outline.
+
+Sometimes, the best memories are made when we take a little detour together.
+
+Discover this piece via the link in my bio. Search for “ITOHEN butterfly”.
+
+福岡・北九州で待ち合わせ。
+
+「今日は君と、寄り道したいな。」
+
+今日のアクセサリーは、ITOHENの「小倉織のバタフライネックレス」。
+
+北九州の伝統織物、小倉織を小さな蝶に仕立てた可愛らしいアクセサリー。
+
+赤と白の縞模様が、白いブラウスにさりげなく映える。
+
+生地によって色や柄が異なるのも、この作品ならではの魅力。
+
+今日は目的地を決めずに、あなたとゆっくり歩きたいな。🦋
+
+プロフィールのリンクから「ITOHEN バタフライ」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #小倉織 #Fukuoka #JapaneseJewelry #TextileJewelry
+```
+
+## Instagram用添付動画確認（2026-12-15 JST）
+
+2026-12-15 JST: Opened actual uploaded authenticated_video_2611a5e370100ace69b2c86b91cdb927c0a0bf9a3d578a0e3be3d1d49492ed3d(1).mp4. OpenCV and ffprobe confirm 512x910, 30 fps, 300 frames, 10.000 s video and 9.981667 s AAC audio stream. Visually inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s. Compared exact latest main original v37 blob 4a69e4fa8ab63d2ff6bd3c11028c132177207b81 and authoritative product record src/data/prefectures/fukuoka/products/itohen-kokura-ori-butterfly-necklace.json. Long dark half-up hair, white collared blouse, green foliage and a single red/cream striped butterfly on a fine gold-tone chain identify Fukuoka episode 8, not current Neko episode. Both eyes, mouth and complete visible pendant remain within sampled frames; crown and outer hair clipped throughout. Lower clearance below butterfly approximately 49 pixels in 455-pixel-high contact sheet opening tile (about 11%), sufficient at sampled resolution. Four wings, horizontal red/cream stripes, gold-tone outline, attachment points and central placement broadly resemble source; exact stripe count, weave texture, shape and relative scale not certified. No obvious extra jewelry or isolated new dark facial spots at contact-sheet resolution. Hair, blouse and background broadly stable across samples; gentle smile and subtle movement, no obvious sampled scene change. Mouth opens at 1–3.5s and closes at 5s and later samples; actual speech content, timing, pronunciation, repetition, echo, lip sync and ambient audio unverified because audio not auditioned. Full continuous motion, generator/model/mode/prompt and publication unverified. Strict framing requires revision because crown and side hair cropped. Caption uses planned line as creative wording, not transcription; made-to-order fabrics differ in colors and stripes, AI styling not a guarantee of identical item. Bilingual CTA and three English hashtags follow latest template; exact search behavior not independently tested. Preserve concurrent decisions and current episode pointer.
+
+## Instagram作成後の次の作業
+
+Review/regenerate episode 8 using unchanged v37 original with wider fixed framing, full crown/hair, eyes, mouth, chain and butterfly with adequate margins. Preserve original four-wing silhouette, woven stripes, gold-tone outline, attachment points and relative scale. Verify audio, timing, repetition, echo, lip sync and continuous motion before acceptance. Instagram draft saved; publication unverified. Keep current Neko episode and other statuses.
