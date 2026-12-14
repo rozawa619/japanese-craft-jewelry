@@ -7,12 +7,15 @@ import Disclosure from '../../../components/Disclosure.astro';
 import RegionalChoiceGuide from '../../../components/RegionalChoiceGuide.astro';
 import AreaJewelryLinks from '../../../components/AreaJewelryLinks.astro';
 import PrefectureRegionMap from '../../../components/PrefectureRegionMap.astro';
+import CityBuyingGuide from '../../../components/CityBuyingGuide.astro';
+import FeatureLinks from '../../../components/FeatureLinks.astro';
 import {travelRegions} from '../../../config/travel-areas';
 import {productsFor,catalogFor,byId} from '../../../lib/catalog';
 import {contentFor,contentSlug} from '../../../lib/content';
 import {locales,t} from '../../../lib/i18n';
 import {pagePath} from '../../../config/site';
 import {productsForTravelPlace} from '../../../lib/travel-areas';
+import {featureCollections} from '../../../lib/feature-collections';
 export async function getStaticPaths(){const paths=[];for(const locale of locales){for(const note of await contentFor('places',locale)){if(note.body?.trim()&&productsFor(locale).some(p=>p.prefectureIds.includes(note.data.prefectureId)))paths.push({params:{lang:locale,place:contentSlug(note)},props:{note,locale}})}}return paths}
 const {note,locale}=Astro.props;const {Content}=await render(note);const catalog=catalogFor(locale),products=productsFor(locale);
 const prefecture=byId(catalog.prefectures,note.data.prefectureId);
@@ -36,8 +39,10 @@ const region=travelRegions.find(region=>region.prefectures.includes(prefecture.i
    <p class="eyebrow">{t(locale,'REGIONAL SELECTION','産地別セレクト')}</p>
    <h1>{note.data.title}</h1><p>{note.data.description}</p>
   </header>
+  <FeatureLinks features={featureCollections.filter(feature=>feature.relatedPlaceIds.includes(prefecture.id))} locale={locale}/>
   <PrefectureRegionMap prefectureId={prefecture.id} prefectureName={prefecture.name} products={selection} locale={locale}/>
   <div data-prefecture-wide-results>
+   <CityBuyingGuide city={prefecture.id} locale={locale}/>
    <AreaJewelryLinks prefectureId={prefecture.id} products={selection} locale={locale}/>
    <RegionalChoiceGuide prefectureId={prefecture.id} products={local} locale={locale}/>
    <div class="section-heading" id="prefecture-jewelry" tabindex="-1"><h2>{t(locale,`All jewelry in this prefecture (${productIds.length})`,`県内の掲載商品（全${productIds.length}点）`)}</h2></div>

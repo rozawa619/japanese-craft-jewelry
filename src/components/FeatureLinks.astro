@@ -1,0 +1,18 @@
+---
+import {pagePath} from '../config/site';
+import type {FeatureCollection} from '../lib/feature-collections';
+import {t,type Locale} from '../lib/i18n';
+interface Props { features:FeatureCollection[]; locale:Locale }
+const {features,locale}=Astro.props;
+---
+{features.length>0&&<nav class="feature-links" aria-label={t(locale,'Jewelry comparisons','ジュエリー比較')}>
+  {features.map(feature=><a href={pagePath(feature.route,locale)} data-feature-link>
+    {feature.copy[locale].label} <span aria-hidden="true">↗</span>
+  </a>)}
+</nav>}
+<style>
+.feature-links{display:flex;flex-wrap:wrap;gap:.5rem .75rem;margin-block:1.2rem}
+.feature-links a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.46rem .8rem;border:1px solid var(--line);text-decoration:none;font-size:.9rem;line-height:1.45}
+.feature-links a:hover{background:var(--green)}
+.feature-links a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+</style>

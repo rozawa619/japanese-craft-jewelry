@@ -1,0 +1,37 @@
+---
+import {pagePath} from '../config/site';
+import {cityBuyingGuideFor} from '../lib/city-buying-guides';
+import {t,type Locale} from '../lib/i18n';
+interface Props { city:string; locale:Locale }
+const {city,locale}=Astro.props;
+const guide=cityBuyingGuideFor(city,locale);
+---
+{guide&&guide.picks.length>0&&<section class="city-buying-guide" id="shops-and-pieces" aria-labelledby="city-buying-title">
+  <div class="section-heading"><h2 id="city-buying-title">{guide.copy.heading}</h2></div>
+  <p>{guide.copy.intro}</p>
+  <div class="city-guide-picks">
+    {guide.picks.map(({product,store,reason,checkedOn,sourceUrl})=><article data-city-guide-product={product.id}>
+      <h3><a href={pagePath(`objects/${product.slug}/`,locale)}>{product.title}</a></h3>
+      {locale==='en'&&<p class="city-original" lang="ja">{product.originalTitle}</p>}
+      <p>{reason[locale]}</p>
+      <p><strong>{store.name[locale]}</strong><br/>{store.address[locale]}</p>
+      <a class="text-link" href={store.officialStoreUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official shop information','公式の店舗案内')} <span aria-hidden="true">↗</span></a>
+      <details><summary>{t(locale,'Verification source','出典と確認日')}</summary>
+        <a href={sourceUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official source','公式の出典')}</a> · <time datetime={checkedOn}>{checkedOn}</time>
+      </details>
+    </article>)}
+  </div>
+  <p class="city-visit-note">{guide.copy.stockNote}</p>
+  <p class="city-visit-note">{guide.copy.ask}</p>
+  {locale==='en'&&<p class="city-visit-note" lang="ja">{guide.askJapanese}</p>}
+</section>}
+<style>
+.city-buying-guide{padding:clamp(1rem,3vw,2rem);margin:1.5rem 0 2rem;border:1px solid var(--line);background:#efeee6}
+.city-guide-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-block:1rem}
+.city-guide-picks article{min-width:0;padding:.9rem;border:1px solid var(--line);background:var(--paper,#faf9f3);overflow-wrap:anywhere}
+.city-guide-picks h3{font-size:1.15rem;line-height:1.35;margin:0 0 .3rem}
+.city-guide-picks h3 a{display:inline-block;min-height:44px}
+.city-guide-picks .text-link{display:inline-flex;align-items:center;min-height:44px}
+.city-guide-picks summary{cursor:pointer;font-size:.8rem;min-height:44px}
+.city-original,.city-visit-note{font-size:.9rem}
+</style>

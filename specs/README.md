@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[084 海外検索から工芸ジュエリーを探す](084-overseas-discovery/requirements.md) · [設計](084-overseas-discovery/design.md) · [作業](084-overseas-discovery/tasks.md) · [検証](084-overseas-discovery/validation.md)
+
 [083 Search Consoleと検索入口](083-search-console-entry/requirements.md) · [設計](083-search-console-entry/design.md) · [作業](083-search-console-entry/tasks.md) · [検証](083-search-console-entry/validation.md)
 
 [082 GA4とiPhone](082-ga4-opt-in/requirements.md) · [設計](082-ga4-opt-in/design.md) · [作業](082-ga4-opt-in/tasks.md) · [検証](082-ga4-opt-in/validation.md)
