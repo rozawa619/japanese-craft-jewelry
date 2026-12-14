@@ -9,8 +9,8 @@
 ### iPhoneで最初に開くもの
 
 1. [Google Analytics公式アプリ](https://apps.apple.com/jp/app/google-analytics/id881599038)をSORAのGoogleアカウントで開き、上記のプロパティを選択。サイトのアプリ用ストリームを追加する必要はない。
-2. Safariで[商品例](https://soracraftjewelry.com/ja/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/)を開き、動作確認に同意する場合だけページ下部の「Google アナリティクスのCookie設定」で「解析を許可する」を選択。アプリでリアルタイムと閲覧ページを確認する。拒否した訪問はGA4に現れない。テスト後は同じ場所から撤回可能。
-3. 通常の集計は後日、下記ANA-07の手順で確認。Google側のレポートのスナップショットはユーザー行動を選択済み。参照元とメディアはセッション単位で比較する。国やブラウザ言語は標準項目、ページ言語・商品ID・産地・工芸技法・販売先区分はイベント範囲のカスタム定義。アプリに出ない場合はブラウザ版で確認する。
+2. Safariで[商品例](https://soracraftjewelry.com/ja/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/)を開き、動作確認に同意する場合だけページ下部の「Google アナリティクスのCookie設定」で「解析を許可する」を選択。アプリの左上メニューから「レポート」→「リアルタイム」を開き、過去30分のページタイトルとイベント名（page_view、product_view）を確認する。[Google公式のiPhone手順](https://support.google.com/analytics/answer/9271392?co=GENIE.Platform%3DiOS&hl=ja)。拒否した訪問はGA4に現れない。テスト後は同じ場所から撤回可能。
+3. 通常の集計は[24〜48時間かかる場合がある](https://support.google.com/analytics/answer/9333790?hl=ja)ため、下記ANA-07の手順で確認。Google側のレポートのスナップショットはユーザー行動を選択済み。参照元とメディアはセッション単位で比較する。国やブラウザ言語は標準項目、ページ言語・商品ID・産地・工芸技法・販売先区分はイベント範囲のカスタム定義。アプリに出ない場合はブラウザ版で確認する。
 4. [検証記録](../specs/082-ga4-opt-in/validation.md)でアプリの実機確認とWebでの受信確認を区別する。集計数をCloudflareと合算しない。Cloudflareの地域除外はGA4には適用されない。
 
 ## 2026-12-13〜14 JST の確認（登録前の記録）

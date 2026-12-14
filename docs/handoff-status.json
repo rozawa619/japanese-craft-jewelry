@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:59:59.304Z",
+  "updatedAt": "2026-12-14T11:41:17.381Z",
   "entryPoint": "START_HERE.md",
   "monetization": {
     "checklist": "docs/monetization-checklist.md",
@@ -11,7 +11,7 @@
     "completed": 22,
     "total": 39,
     "remaining": 17,
-    "googleAnalytics": "off, real measurement ID and activation review pending",
+    "googleAnalytics": "Production opt-in only on soracraftjewelry.com. English product title, page_view and product_view each observed once in GA4 Realtime (test traffic). No ads. No GA4 on legacy host.",
     "adsense": "Observed Google session showed no AdSense account. Operator must check for an existing account and hosting terms. Publisher ID unset. No review request or ad activation.",
     "contact": "Operator reported dedicated Gmail working on 2026-12-14 JST. No mailbox access or email sent by the assistant.",
     "next": [
@@ -20,9 +20,10 @@
       "OWN-04",
       "REV-02",
       "ADS-02",
-      "OWN-02"
+      "OWN-02",
+      "ANA-07"
     ],
-    "evidence": "docs/delivery-proofs/material-v0.45.5-live.json",
+    "evidence": "docs/delivery-proofs/analytics-v0.45.6-live.json",
     "latestEditorialReview": "specs/080-material-and-transport-review/validation.md",
     "activeImages": 1243,
     "missingProductPhotoDecisions": 0,
@@ -38,7 +39,7 @@
     "retailerBrowserChecksPending078": 0,
     "retailerResponseNote": "7 direct checks returned 403 in 078. All 7 exact URLs opened to the correct product in the browser in 079.",
     "transportEvidence": "docs/research/https-081.json",
-    "contactFollowup": "docs/delivery-proofs/material-v0.45.5-live.json",
+    "contactFollowup": "docs/delivery-proofs/analytics-v0.45.6-live.json",
     "materialsAwaitingProvenance": 14,
     "searchConsole": "Verified owner on the domain property in the observed Google session. AdSense recognition not verified.",
     "operatorGuide": "docs/monetization-google.md",
@@ -47,7 +48,10 @@
       "euExclusionSelected": true,
       "excludedRegionNetworkTest": false,
       "record": "docs/research/cloudflare-followup-080.json"
-    }
+    },
+    "analyticsGuide": "docs/monetization-analytics.md",
+    "analyticsValidation": "specs/082-ga4-opt-in/validation.md",
+    "analyticsFollowup": "ANA-07 / OWN-02 open. Confirm iPhone app on the SORA property with operator. DebugView and Search Console linking unverified. Check standard reports after processing. Do not combine with Cloudflare totals."
   },
   "developmentWorkflow": {
     "guide": "docs/frontier-engineering.md",
@@ -98,12 +102,12 @@
     "scope": "Bilingual Japanese craft jewelry editorial site with a dedicated SORA contact page. No checkout, shipping or blog."
   },
   "handoff": {
-    "specification": "080-material-and-transport-review",
+    "specification": "082-ga4-opt-in",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
     "nextAction": "県内地図の未掲載エリアと掲載数の少ない県を優先して、15点未満の37都道府県に必要な残り86点を調査する。調査の段階と保留理由は docs/research/prefecture-depth-second-wave-2026-12-13.json に記録。小笠原は今回の対象外。",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/080-material-and-transport-review/validation.md",
+    "verificationReport": "specs/082-ga4-opt-in/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
     "snsReferralReport": "docs/sns-referral-2026-12-11.md",
     "historicalVerification": {
@@ -168,17 +172,17 @@
     "purchaseAvailabilityNextAction": "For the three priority pieces, obtain a maker or authorized seller response before marking exact on-site stock. Record on-site findings in the research ledger. Keep public purchase routes limited to verified maker or authorized retailer offers."
   },
   "production": {
-    "version": "0.45.5",
-    "applicationCommit": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43",
-    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.5-sha256.json",
+    "version": "0.45.6",
+    "applicationCommit": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.6-sha256.json",
     "actions": {
-      "id": 49223879878,
-      "headSha": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43",
+      "id": 49276843357,
+      "headSha": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879878",
-      "deploymentCompletedAt": "2026-12-14T06:04:05Z",
-      "observedAt": "2026-12-14T06:05:54.036Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843357",
+      "deploymentCompletedAt": "2026-12-14T11:36:10Z",
+      "observedAt": "2026-12-14T11:39:13.921Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -827,40 +831,40 @@
       "contactJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/contact/",
       "contactEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/contact/"
     },
-    "report": "specs/080-material-and-transport-review/validation.md",
-    "verification": "specs/080-material-and-transport-review/validation.md",
-    "outputManifest": "docs/delivery-proofs/material-v0.45.5-live.json",
+    "report": "specs/082-ga4-opt-in/validation.md",
+    "verification": "specs/082-ga4-opt-in/validation.md",
+    "outputManifest": "docs/delivery-proofs/analytics-v0.45.6-live.json",
     "outputManifestStatus": "all_pages_profile_files_match_ci_artifact_and_two_host_canonicals_verified",
     "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.1-sha256.json",
     "buildArtifact": {
-      "id": 16721379335,
+      "id": 16746860787,
       "name": "github-pages",
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16721379335/zip",
-      "bytes": 149819911,
-      "digest": "sha256:d2987e27f1a92c117a37107f5fb3a2d2a6622bb0abbde23194ccefc8ef6874ff",
-      "expiresAt": "2026-12-15T06:03:36Z",
-      "headSha": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43"
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16746860787/zip",
+      "bytes": 149842775,
+      "digest": "sha256:c5c84e0e24e60487ffdb4c79427252faf893e1b09c4b6d8548134c18d26c3abf",
+      "expiresAt": "2026-12-15T11:35:42Z",
+      "headSha": "bbe1aa5ea4f6c0dab05c215de856370643455b44"
     },
     "ci": {
       "workflowFilesChanged": 0,
       "bootstrapPnpm": "11.29.0",
-      "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879890",
-      "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879878",
+      "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843087",
+      "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843357",
       "conclusion": "success"
     },
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879890",
+      "applicationCommit": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843087",
       "workersBuildConclusion": "success",
-      "workersCheckId": 151432020523,
-      "completedAt": "2026-12-14T06:03:18Z",
+      "workersCheckId": 151610023526,
+      "completedAt": "2026-12-14T11:35:53Z",
       "method": "Public HTTPS sitemap crawl and mobile Edge emulation",
       "counts": {
         "html": 2322,
         "mobile": 38
       },
-      "record": "docs/delivery-proofs/material-v0.45.5-live.json"
+      "record": "docs/delivery-proofs/analytics-v0.45.6-live.json"
     }
   },
   "snapshot": {
@@ -1212,7 +1216,8 @@
     "078-adsense-review-preflight",
     "079-publication-followup",
     "080-material-and-transport-review",
-    "081-apex-https-redirect"
+    "081-apex-https-redirect",
+    "082-ga4-opt-in"
   ],
   "historicalOnlyScripts": [
     {
@@ -1242,17 +1247,17 @@
     },
     {
       "id": "contact-and-analytics",
-      "state": "Dedicated contact confirmed by operator. Cloudflare automatic setup, EU exclusion selection, dashboard counts and one local browser RUM POST verified. GA4 off.",
+      "state": "Gmail confirmed by operator. Cloudflare automatic setup with EU exclusion. GA4 opt-in on custom production only. AdSense off.",
       "guide": "docs/monetization-checklist.md"
     }
   ],
   "verification": {
-    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879878",
-    "local": "specs/080-material-and-transport-review/validation.md",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843357",
+    "local": "specs/082-ga4-opt-in/validation.md",
     "assets": "docs/assets.json",
-    "documentation": "specs/080-material-and-transport-review/validation.md",
-    "summary": "specs/080-material-and-transport-review/validation.md",
-    "publicResponses": "docs/delivery-proofs/pages-v0.45.5-sha256.json",
+    "documentation": "specs/082-ga4-opt-in/validation.md",
+    "summary": "specs/082-ga4-opt-in/validation.md",
+    "publicResponses": "docs/delivery-proofs/pages-v0.45.6-sha256.json",
     "externalUrlAudit": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
     "maintenance": "docs/research/maintenance-2026-12-04.md",
     "catalogExpansionMobile": "docs/verified-national-v40-mobile.json",
@@ -1261,9 +1266,9 @@
     "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
     "prefectureAreaBrowser": "docs/prefecture-maintenance-v44-browser.json",
-    "customCi": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879890",
+    "customCi": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843087",
     "soraMobile": "docs/sora-mobile-search-2026-12-12-browser.json",
-    "dualHostHttp": "docs/delivery-proofs/material-v0.45.5-live.json",
+    "dualHostHttp": "docs/delivery-proofs/analytics-v0.45.6-live.json",
     "imageSourceAccuracy": {
       "record": "specs/065-image-source-accuracy/validation.md",
       "publicEvidence": "docs/image-source-accuracy-v65-live.json",
@@ -1453,9 +1458,10 @@
     "retailerLinks076": "docs/research/sales-recheck-2026-12-14.tsv",
     "publicationFollowup079": "specs/079-publication-followup/validation.md",
     "materialReview080": "specs/080-material-and-transport-review/validation.md",
-    "apexRedirect081": "specs/081-apex-https-redirect/validation.md"
+    "apexRedirect081": "specs/081-apex-https-redirect/validation.md",
+    "ga4OptIn082": "specs/082-ga4-opt-in/validation.md"
   },
-  "snapshotVersion": "0.45.5",
+  "snapshotVersion": "0.45.6",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
@@ -1819,31 +1825,31 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-14T06:05:54.036Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879878",
-    "applicationCommit": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43",
-    "artifactId": 16721379335,
-    "outputManifest": "docs/delivery-proofs/material-v0.45.5-live.json",
+    "recordedAt": "2026-12-14T11:39:13.921Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843357",
+    "applicationCommit": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
+    "artifactId": 16746860787,
+    "outputManifest": "docs/delivery-proofs/analytics-v0.45.6-live.json",
     "generatedFiles": 3679,
     "canonicalUrls": 2322,
     "canonicalUrlsBothHosts": 4644,
     "liveProductPagesChecked": 2492,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "28374cd0fa8f9676f5e5c784ced9e14b8ec73f43",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49223879890",
+      "applicationCommit": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843087",
       "workersBuildConclusion": "success",
-      "workersCheckId": 151432020523,
-      "completedAt": "2026-12-14T06:03:18Z",
+      "workersCheckId": 151610023526,
+      "completedAt": "2026-12-14T11:35:53Z",
       "method": "Public HTTPS sitemap crawl and mobile Edge emulation",
       "counts": {
         "html": 2322,
         "mobile": 38
       },
-      "record": "docs/delivery-proofs/material-v0.45.5-live.json"
+      "record": "docs/delivery-proofs/analytics-v0.45.6-live.json"
     },
-    "responseEvidence": "docs/delivery-proofs/material-v0.45.5-live.json",
-    "browserReport": "docs/delivery-proofs/material-v0.45.5-live.json"
+    "responseEvidence": "docs/delivery-proofs/analytics-v0.45.6-live.json",
+    "browserReport": "docs/delivery-proofs/analytics-v0.45.6-live.json"
   },
   "areaLocationReview": {
     "reviewedAt": "2026-12-09",
