@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:30:24.497Z",
+  "updatedAt": "2026-12-14T05:36:34.282Z",
   "entryPoint": "START_HERE.md",
   "monetization": {
     "checklist": "docs/monetization-checklist.md",
@@ -24,17 +24,22 @@
       "OWN-02"
     ],
     "evidence": "docs/delivery-proofs/adsense-v0.45.4-live.json",
-    "latestEditorialReview": "specs/078-adsense-review-preflight/validation.md",
+    "latestEditorialReview": "specs/079-publication-followup/validation.md",
     "activeImages": 1243,
     "missingProductPhotoDecisions": 0,
     "thirdPartyPhotographyGranted": 0,
-    "visualComparisonsPending": 159,
+    "visualComparisonsPending": 154,
     "retailerResponsesPending": 7,
     "ownershipMetadata": "Disabled by default; custom production root only",
     "customHttpRedirect": "Cloudflare operator access required: direct HTTP 200/no Location; Google reachability concern",
     "sellerReachabilityFollowup": "docs/research/retailer-recheck-078.md",
     "materialPolicyFollowup": "docs/research/adsense-material-policy-078.md",
-    "imageFollowup": "docs/research/visual-followup-078.md"
+    "imageFollowup": "docs/research/visual-followup-079.md",
+    "visualQueue": "docs/research/visual-queue-079.tsv",
+    "retailerBrowserChecksPending078": 0,
+    "retailerResponseNote": "7 direct checks returned 403 in 078. All 7 exact URLs opened to the correct product in the browser in 079.",
+    "transportEvidence": "docs/research/https-079.json",
+    "contactFollowup": "docs/delivery-proofs/contact-followup-v0.45.4-live.json"
   },
   "developmentWorkflow": {
     "guide": "docs/frontier-engineering.md",
@@ -814,19 +819,19 @@
       "contactJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/contact/",
       "contactEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/contact/"
     },
-    "report": "specs/076-editorial-rights-and-links/validation.md",
-    "verification": "specs/076-editorial-rights-and-links/validation.md",
-    "outputManifest": "docs/delivery-proofs/editorial-v0.45.1-live.json",
-    "outputManifestStatus": "all_pages_artifact_hashes_match_local_and_scoped_dual_host_verified",
-    "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.0-sha256.json",
+    "report": "specs/078-adsense-review-preflight/validation.md",
+    "verification": "specs/078-adsense-review-preflight/validation.md",
+    "outputManifest": "docs/delivery-proofs/adsense-v0.45.4-live.json",
+    "outputManifestStatus": "all_pages_profile_files_match_public_and_two_host_canonical_verified",
+    "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.1-sha256.json",
     "buildArtifact": {
-      "id": 16703008322,
+      "id": 16709215035,
       "name": "github-pages",
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16703008322/zip",
-      "bytes": 149567841,
-      "digest": "sha256:1ce621145464f6f09819e3a60305e248d3a924a0a426bd894c7c285b606324c9",
-      "expiresAt": "2026-12-14T23:36:38Z",
-      "headSha": "3c1dfcae431afd2e867c13367a981c95d1cffe02"
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16709215035/zip",
+      "bytes": 149652768,
+      "digest": "sha256:dac35b34f9fbe57a0faa1e8c88e668dfb21cc2fe89fbf4dfafc1f8fbd5c774d6",
+      "expiresAt": "2026-12-15T01:27:52Z",
+      "headSha": "d26641ac15264461a15b317f94800ad0f330fe20"
     },
     "ci": {
       "workflowFilesChanged": 0,
@@ -1196,7 +1201,8 @@
     "075-monetization-readiness",
     "076-editorial-rights-and-links",
     "077-contact-and-maker-guides",
-    "078-adsense-review-preflight"
+    "078-adsense-review-preflight",
+    "079-publication-followup"
   ],
   "historicalOnlyScripts": [
     {
@@ -1231,12 +1237,12 @@
     }
   ],
   "verification": {
-    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49179645546",
-    "local": "specs/076-editorial-rights-and-links/validation.md",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49191746929",
+    "local": "specs/078-adsense-review-preflight/validation.md",
     "assets": "docs/assets.json",
-    "documentation": "specs/076-editorial-rights-and-links/validation.md",
-    "summary": "specs/076-editorial-rights-and-links/validation.md",
-    "publicResponses": "docs/delivery-proofs/pages-v0.45.1-sha256.json",
+    "documentation": "specs/078-adsense-review-preflight/validation.md",
+    "summary": "specs/078-adsense-review-preflight/validation.md",
+    "publicResponses": "docs/delivery-proofs/pages-v0.45.4-sha256.json",
     "externalUrlAudit": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/47352758300",
     "maintenance": "docs/research/maintenance-2026-12-04.md",
     "catalogExpansionMobile": "docs/verified-national-v40-mobile.json",
@@ -1245,9 +1251,9 @@
     "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
     "prefectureAreaBrowser": "docs/prefecture-maintenance-v44-browser.json",
-    "customCi": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49179645566",
+    "customCi": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49191746912",
     "soraMobile": "docs/sora-mobile-search-2026-12-12-browser.json",
-    "dualHostHttp": "docs/delivery-proofs/editorial-v0.45.1-live.json",
+    "dualHostHttp": "docs/delivery-proofs/adsense-v0.45.4-live.json",
     "imageSourceAccuracy": {
       "record": "specs/065-image-source-accuracy/validation.md",
       "publicEvidence": "docs/image-source-accuracy-v65-live.json",
@@ -1434,7 +1440,8 @@
       }
     },
     "editorialReview076": "docs/research/visual-followup-076.tsv",
-    "retailerLinks076": "docs/research/sales-recheck-2026-12-14.tsv"
+    "retailerLinks076": "docs/research/sales-recheck-2026-12-14.tsv",
+    "publicationFollowup079": "specs/079-publication-followup/validation.md"
   },
   "snapshotVersion": "0.45.4",
   "mapCoverage": {

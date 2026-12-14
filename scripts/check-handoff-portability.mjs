@@ -29,6 +29,21 @@ run('Entry, current state and every required source are Git-contained',()=>{
 });
 run('All three proof copies preserve the exact published bytes',()=>{const copies=assets.assets.filter(a=>a.gitCopy);assert.equal(copies.length,3);for(const a of copies){assert.match(a.gitCopy,/^docs\/delivery-proofs\/[a-z0-9.-]+\.json$/);const p=path.resolve(root,a.gitCopy);assert.equal(fs.statSync(p).size,a.bytes);assert.equal(hash(p),a.sha256)}return{proofs:copies.length,release:assets.release.url}});
 if(preflight)run('Fresh clone has no private environment or dependency/original folders',()=>{const absent=['node_modules','dist','.astro','.env','.env.local','.env.production','.env.production.local','artifacts/runtime','generated-originals'];const presence=Object.fromEntries(absent.map(p=>[p,fs.existsSync(path.resolve(root,p))]));for(const[p,exists]of Object.entries(presence))assert.equal(exists,false,p+' must be absent before installation');const delivery=fs.existsSync(path.resolve(root,'../japanese-craft-jewelry-delivery'));assert.equal(delivery,false,'No sibling delivery may supply hidden inputs');return{presence,siblingDelivery:delivery}});
+run('Handoff points to the current application and deployment evidence',()=>{
+ const current=read('docs/deployment-results.json');
+ const prod=state.production;
+ for(const key of ['version','applicationCommit','githubPagesFileManifest','verification','outputManifest']){
+  assert.equal(prod[key],current[key],'Stale production.'+key);
+ }
+ assert.equal(prod.report,current.verification,'Stale production.report');
+ assert.equal(prod.buildArtifact.id,current.buildArtifact.id,'Stale Pages artifact');
+ assert.equal(prod.buildArtifact.headSha,current.applicationCommit,'Wrong artifact commit');
+ assert.equal(prod.actions.id,current.actions.id,'Stale Pages run');
+ assert.equal(state.verification.ci,current.actions.url,'Stale Pages verification');
+ assert.equal(state.verification.customCi,current.customDomain.verificationRun,'Stale custom verification');
+ assert.equal(state.verification.dualHostHttp,current.outputManifest,'Stale public response evidence');
+ return {applicationCommit:prod.applicationCommit,artifactId:prod.buildArtifact.id};
+});
 if(withDist)run('Every generated file matches the published app baseline',()=>{
  const {applicationCommit,version,actions,githubPagesFileManifest,outputManifest}=state.production;
  const manifestPath=githubPagesFileManifest??outputManifest;

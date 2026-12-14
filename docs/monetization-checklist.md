@@ -2,9 +2,9 @@
 
 初版: 2026-12-13 JST。目的: AdSense審査準備、GA4、既存アフィリエイト、日英問い合わせ窓口を段階的に整備する。これは進捗の入口であり、承認・適法性・公開成功の証明ではない。
 
-## 2026-12-14 JST 時点（仕様078）
+## 2026-12-14 JST 時点（仕様079）
 
-39件中20件完了、19件を継続管理。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信の実確認は運営者待ち。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
+39件中20件完了（51.3%）、19件を継続管理。[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信の実確認は運営者待ち。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
 
 ## 進め方
 
@@ -155,3 +155,12 @@
 - **審査依頼前の残件（ADS-07・OWN-04）**。独自ドメインに対する平文HTTPが200で、Cloudflare管理画面にサインインが必要。パス・クエリを保持する301を独自ドメインで実測してから審査を依頼する。HSTSは301確認後の作業で、Googleの当該チェック項目はHTTP転送。 [転送の証跡と運用手順](cloudflare-https-transport-2026-12-12.md) · [Googleの到達性チェック](https://support.google.com/adsense/answer/12176698?hl=ja)
 - **後続の作業**。広告配信へ進む段階でCMPとCSPを実ID・地域・同意選択で検証する。実測GA4、アフィリエイト承認、実機検証はそれぞれの記録で継続する。 [承認後の条件](monetization-google.md)
 - **公開結果**。v0.45.4を両ホストへ配信。旧Pagesの全3,677ファイルをSHA-256照合し、両ホストで正規URL全4,644件と日英78画面のスマホ表示を検証した。 [検証](../specs/078-adsense-review-preflight/validation.md) · [公開記録](deployment-results.json)
+
+## 079 公開後の再確認（2026-12-14 JST）
+
+対象は公開中の0.45.4（d26641a）。[仕様と検証](../specs/079-publication-followup/validation.md)。起点011c2d0。検査・文書のコミットは「Verify SORA contact, retailer selections, transport and release records (079) [skip ci]」。アプリの再配信なし。
+
+- ADS-05・OWN-01。承認済みGmail、Privacyとフッター、工房と関連商品を含む両ホストの日英[116画面](delivery-proofs/contact-followup-v0.45.4-live.json)を照合。実受信と返信は運営者待ち。
+- ADS-07。[外部7件](research/retailer-recheck-078.md)はすべてブラウザで該当商品を表示。色指定を確認。scripts/check-public-https.mjs と tests/public-https.test.ts を追加し、[転送](research/https-079.json)は旧Pagesのみ合格。次は管理者が独自ドメインの転送設定後に再検査。AdSenseの申請・配信は保留。
+- ADS-03・REV-02。[10商品を目視](research/visual-followup-079.md)。5件の主要な特徴を確認、[残154件](research/visual-queue-079.tsv)。HC001とリング61を優先。掲載許諾は取得していない。
+- REL-01〜03。docs/handoff-status.json の旧版の参照を修正し scripts/check-handoff-portability.mjs に整合性検査を追加。旧版の証拠と現行版を区別した。204テスト、HTML 2,338、正規URL 2,322、現行3,677ファイルのSHA-256照合が成功。新たな完了IDはなし。

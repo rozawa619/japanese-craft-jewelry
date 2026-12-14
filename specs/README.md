@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[079 公開後の照合とHTTPS転送検査](079-publication-followup/requirements.md) · [設計](079-publication-followup/design.md) · [作業](079-publication-followup/tasks.md) · [検証](079-publication-followup/validation.md)
+
 [078 AdSense審査前点検](078-adsense-review-preflight/requirements.md) · [設計](078-adsense-review-preflight/design.md) · [作業](078-adsense-review-preflight/tasks.md) · [検証](078-adsense-review-preflight/validation.md)
 
 [077 公開メールと作り手の見どころ](077-contact-and-maker-guides/requirements.md) · [設計](077-contact-and-maker-guides/design.md) · [作業](077-contact-and-maker-guides/tasks.md) · [検証](077-contact-and-maker-guides/validation.md)

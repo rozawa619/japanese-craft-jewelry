@@ -122,3 +122,7 @@ HTTPリクエストログをすでに取得している場合は、Cloudflareの
 3. 適用後に両ホストで転送、HTTPS応答、HSTS、広告、同意前のMaps、解析許可先を再確認する。HSTSを戻す場合は有効なHTTPSを維持して `max-age=0` を配信し、既に取得されたポリシーの有効期間を考慮する。
 
 公開アプリのビルド証跡は[公開記録](deployment-results.json)を参照する。
+
+## 2026-12-14 14時34分 JST の再確認
+
+[独立した8経路の検査結果](research/https-079.json) で、独自ドメインのHTTPは4件とも200で転送されず、旧ホストはすべて301でHTTPSへ転送。HTTPSは双方ともすべて200。管理者が設定した後はリポジトリ直下で `node --use-system-ca scripts/check-public-https.mjs` を再実行。終了コード0は8経路すべてで転送と到達を確認できた場合に限る。設定の変更、HSTSの検査、Googleの審査依頼は行わない。[手順と結果](../specs/079-publication-followup/validation.md)
