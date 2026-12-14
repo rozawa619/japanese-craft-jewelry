@@ -2,9 +2,9 @@
 
 初版: 2026-12-13 JST。目的: AdSense審査準備、GA4、既存アフィリエイト、日英問い合わせ窓口を段階的に整備する。これは進捗の入口であり、承認・適法性・公開成功の証明ではない。
 
-## 2026-12-14 JST 時点（仕様082）
+## 2026-12-14 JST 時点（仕様083）
 
-39件中22件完了（56.4%）、17件を継続管理。[082でGA4を許可後のみ有効化し、ウェブ版リアルタイムで確認](../specs/082-ga4-opt-in/validation.md)。[081でHTTP転送を解消](../specs/081-apex-https-redirect/validation.md)。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信は運営者から問題なしとの報告あり。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
+39件中22件完了（56.4%）、17件を継続管理。[083で独自ドメイン直下のnoindexを解消、Google検証中](../specs/083-search-console-entry/validation.md)。[082でGA4を許可後のみ有効化し、ウェブ版リアルタイムで確認](../specs/082-ga4-opt-in/validation.md)。[081でHTTP転送を解消](../specs/081-apex-https-redirect/validation.md)。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信は運営者から問題なしとの報告あり。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
 
 ## 進め方
 
@@ -194,3 +194,9 @@
 - scripts/lib/web-analytics-policy.mjs、src/lib/measurement-client.mjs、日英Privacy、ビルド・同意検査、tests/measurement.test.tsを更新。両設定で各206テストとSEO検査、実タグの送信遮断検査に合格。公開・受信とiPhone実機は別確認。広告と地図同意は変更なし。
 - 2026-12-14 JST 公開・検証済み。[v0.45.6 / bbe1aa5](https://github.com/rozawa619/japanese-craft-jewelry/commit/bbe1aa5ea4f6c0dab05c215de856370643455b44)。[公開記録](deployment-results.json)・[引継ぎ](handoff-status.json)・[実測](delivery-proofs/analytics-v0.45.6-live.json)・[Pages全3,679ファイル照合](delivery-proofs/pages-v0.45.6-sha256.json)を更新。両ホストの正規URL計4,644件、スマホ幅76画面、転送・HTTPS計8件合格。独自ドメインの日本語商品で許可時のみ2種のイベント各204、英語商品でウェブ版リアルタイムに商品名1表示と page_view・product_view 各1件。検証による閲覧。旧ホストはGA4なし。
 - ANA-07・OWN-02は継続。次は本人のiPhoneでSORAの表示を確認し、通常集計後に商品・SNS別を点検。DebugViewとSearch Console連携は未確認。AdSenseは未申請・停止のまま。22/39件完了、残り17件。記録コミットは[作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md)の「Record SORA GA4 delivery and verification on both hosts (082)」。
+
+## 083 Search ConsoleとiPhone（2026-12-14 JST）
+
+- ANA-06・07、OWN-02。運営者がiPhoneでSORAの表示を確認。[端末手順](monetization-analytics.md)・[082の検証記録](../specs/082-ga4-opt-in/validation.md)へ追記。端末上のイベント数、DebugView、Search ConsoleとGA4の連携は未確認。全体22/39件完了（56.4%）、残り17件。
+- REL-01〜03。独自ドメイン直下のnoindexを解消。src/pages/index.astro、sitemap.xml.ts、Base.astro、site.ts、seo.ts、生成物とSEO・ブラウザの検査、tests/seo.test.tsを更新。[d97f122](https://github.com/rozawa619/japanese-craft-jewelry/commit/d97f122c5d48db0ce875e3b107afc9ad4ff58b74) を両ホストに公開。207テスト、正規URL計4,645件、スマホ幅80画面合格。[仕様083の検証](../specs/083-search-console-entry/validation.md)・[公開記録](deployment-results.json)・[引継ぎ](handoff-status.json)。記録コミットは[作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md)の「Record Search Console validation and iPhone confirmation (083)」。
+- Googleで登録可能、優先クロール受付、noindex修正検証開始、サイトマップ再送信成功（2,323件）まで確認。次はGoogleの検証結果とHTTPSトップの実登録、更新後の未登録内訳を確認。絞り込み4件の正規化は維持、クロール済み70件の代表4件は個別検査で登録済み。追加の本人操作なし。広告配信・審査申請は未実施。

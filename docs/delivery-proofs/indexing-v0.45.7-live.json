@@ -1,0 +1,572 @@
+{
+  "sourceCommit": "d97f122c5d48db0ce875e3b107afc9ad4ff58b74",
+  "recordedAt": "2026-12-14T11:58:22.901Z",
+  "methods": {
+    "http": "HTTPS GET without JavaScript or redirect following. Each sitemap matched the existing 2322 paths plus the custom language selector only at the apex. Checked x-default, robots and HTTP headers. All 70 crawled examples matched the published canonical set. Verified robots sitemap reference, status, canonical, localized contact link, host-specific CSP, one GA4 panel on localized custom pages only, no pre-consent Google advertising/analytics script or frame. Six concurrent requests per host. Does not prove indexing, consent in a real session or approval.",
+    "mobile": "Edge at 360 x 800, fresh contexts. Four additional language selector checks at 375 x 812 in indexing.entryChecks. Checked JA/EN home, Contact, Privacy and 16 product pages per host. External requests blocked, no email sent. Compared exact retailer links after URL serialization including variant and query. Checked revised images and retained old URLs against the source WebP SHA-256.",
+    "artifact": "All files in extracted github-pages artifact compared with local Pages production build. Not a hash comparison of all live HTTP bodies."
+  },
+  "hosts": [
+    {
+      "base": "https://soracraftjewelry.com/",
+      "started": "2026-12-14T11:55:30.752Z",
+      "canonical": 2323,
+      "productPages": 1246,
+      "failures": [],
+      "retried": 1,
+      "samplePaths": 70,
+      "filters": [
+        "ja/objects/?prefecture=kyoto&type=bracelet",
+        "ja/objects/?prefecture=ishikawa&type=bracelet",
+        "en/objects/?prefecture=tokyo&type=necklace",
+        "ja/objects/?material=porcelain"
+      ],
+      "sitemapUrlsDigest": "57645fd4a95aa7f3d09203f3653a4170bacb0ded03d9cedc749d7371ac1dfb8c",
+      "robots": true,
+      "ended": "2026-12-14T11:55:44.413Z"
+    },
+    {
+      "base": "https://rozawa619.github.io/japanese-craft-jewelry/",
+      "started": "2026-12-14T11:56:37.297Z",
+      "canonical": 2322,
+      "productPages": 1246,
+      "failures": [],
+      "retried": 0,
+      "samplePaths": 70,
+      "sitemapUrlsDigest": "bc6d61ade21d504e3a3712253e715557b18566c0f9f84c0f0b51c20e76c897aa",
+      "robots": true,
+      "ended": "2026-12-14T11:57:50.310Z"
+    }
+  ],
+  "transport": {
+    "checkedAt": "2026-12-14T11:55:28.828Z",
+    "results": [
+      {
+        "target": "https://soracraftjewelry.com/",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://soracraftjewelry.com/ja/sora/?transport-check=079&value=a%2Bb",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://soracraftjewelry.com/en/privacy/",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://soracraftjewelry.com/ja/objects/bansan-kiryu-embroidered-tassel-earrings/",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/ja/sora/?transport-check=079&value=a%2Bb",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/en/privacy/",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      },
+      {
+        "target": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/bansan-kiryu-embroidered-tassel-earrings/",
+        "http": 301,
+        "https": 200,
+        "location": "exact",
+        "passed": true
+      }
+    ]
+  },
+  "mobile": {
+    "checkedAt": "2026-12-14T11:56:43.640Z",
+    "mode": "live",
+    "results": [
+      {
+        "url": "https://soracraftjewelry.com/ja/contact/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/privacy/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kochi-sango-pn05-pink-coral-k18-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kochi-sango-pn18-salmon-coral-teardrop-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kochi-sango-pn30-wind-bell-coral-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kochi-sango-r01-salmon-coral-flower-k18-ring-125/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kochi-sango-r07-round-pink-coral-k18-ring-11/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/sangoya-pink-coral-bamboo-brooch-r2ob37-66y/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/deguchi-goto-red-coral-beaded-pendant-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/tilla-earth-ishigaki-yaima-getto-k10-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/kanoa-okinawa-coral-sea-glass-starfish-bracelet/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/applause-naruto-jam62-indigo-pearl-white-coral-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/dizzy459-takamatsu-polka-dot-lacquer-stingray-silver-ring-19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/desert-rose-hanno-ceramic-ebony-inlay-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/amberance-takayama-shunkei-green-foil-hair-clip-hc001/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/chi-yamagata-colors-verdigris-wide-ring-61-size19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/contact/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/privacy/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kochi-sango-pn05-pink-coral-k18-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kochi-sango-pn18-salmon-coral-teardrop-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kochi-sango-pn30-wind-bell-coral-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kochi-sango-r01-salmon-coral-flower-k18-ring-125/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kochi-sango-r07-round-pink-coral-k18-ring-11/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/sangoya-pink-coral-bamboo-brooch-r2ob37-66y/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/deguchi-goto-red-coral-beaded-pendant-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/tilla-earth-ishigaki-yaima-getto-k10-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/kanoa-okinawa-coral-sea-glass-starfish-bracelet/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/applause-naruto-jam62-indigo-pearl-white-coral-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/dizzy459-takamatsu-polka-dot-lacquer-stingray-silver-ring-19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/desert-rose-hanno-ceramic-ebony-inlay-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/amberance-takayama-shunkei-green-foil-hair-clip-hc001/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/objects/chi-yamagata-colors-verdigris-wide-ring-61-size19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/contact/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/privacy/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochi-sango-pn05-pink-coral-k18-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochi-sango-pn18-salmon-coral-teardrop-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochi-sango-pn30-wind-bell-coral-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochi-sango-r01-salmon-coral-flower-k18-ring-125/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kochi-sango-r07-round-pink-coral-k18-ring-11/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/sangoya-pink-coral-bamboo-brooch-r2ob37-66y/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/deguchi-goto-red-coral-beaded-pendant-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/tilla-earth-ishigaki-yaima-getto-k10-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/kanoa-okinawa-coral-sea-glass-starfish-bracelet/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/applause-naruto-jam62-indigo-pearl-white-coral-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/dizzy459-takamatsu-polka-dot-lacquer-stingray-silver-ring-19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/desert-rose-hanno-ceramic-ebony-inlay-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/amberance-takayama-shunkei-green-foil-hair-clip-hc001/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/objects/chi-yamagata-colors-verdigris-wide-ring-61-size19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/contact/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/privacy/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochi-sango-pn05-pink-coral-k18-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochi-sango-pn18-salmon-coral-teardrop-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochi-sango-pn30-wind-bell-coral-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochi-sango-r01-salmon-coral-flower-k18-ring-125/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kochi-sango-r07-round-pink-coral-k18-ring-11/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/sangoya-pink-coral-bamboo-brooch-r2ob37-66y/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/yonezawa-kochi-pink-coral-semicircle-pendant-top/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/deguchi-goto-red-coral-beaded-pendant-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/tilla-earth-ishigaki-yaima-getto-k10-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/kanoa-okinawa-coral-sea-glass-starfish-bracelet/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/applause-naruto-jam62-indigo-pearl-white-coral-necklace/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/dizzy459-takamatsu-polka-dot-lacquer-stingray-silver-ring-19/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/desert-rose-hanno-ceramic-ebony-inlay-pendant/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/amberance-takayama-shunkei-green-foil-hair-clip-hc001/",
+        "status": 200,
+        "width": 360
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/objects/chi-yamagata-colors-verdigris-wide-ring-61-size19/",
+        "status": 200,
+        "width": 360
+      }
+    ],
+    "failures": [],
+    "images": [
+      {
+        "url": "https://soracraftjewelry.com/images/styling-jp-yonezawa-kochi-pink-coral-semicircle-pendant-top-v56.webp",
+        "sha256": "0fe1d796db725886e45ac04c87bed6a72a83af64dc6c0bc915ec69bee0a0fe68"
+      },
+      {
+        "url": "https://soracraftjewelry.com/images/styling-jp-yonezawa-kochi-pink-coral-semicircle-pendant-top-v80.webp",
+        "sha256": "53afca3fbb142c0fd73a067ba4297a5d9f7276bef4048bc07dde3356fc0e2d35"
+      },
+      {
+        "url": "https://soracraftjewelry.com/images/solo-yonezawa-kochi-pink-coral-semicircle-pendant-top-v56.webp",
+        "sha256": "d491707f284ad58a4ef7a9f5883498f784b88a1dd2b23b9ef7bd4abdffca4b90"
+      },
+      {
+        "url": "https://soracraftjewelry.com/images/solo-yonezawa-kochi-pink-coral-semicircle-pendant-top-v80.webp",
+        "sha256": "937ef32d3e79fce64bbfb6e0fa1d7cedaea483ebc07f9d929866c976753683e4"
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/images/styling-jp-yonezawa-kochi-pink-coral-semicircle-pendant-top-v56.webp",
+        "sha256": "0fe1d796db725886e45ac04c87bed6a72a83af64dc6c0bc915ec69bee0a0fe68"
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/images/styling-jp-yonezawa-kochi-pink-coral-semicircle-pendant-top-v80.webp",
+        "sha256": "53afca3fbb142c0fd73a067ba4297a5d9f7276bef4048bc07dde3356fc0e2d35"
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/images/solo-yonezawa-kochi-pink-coral-semicircle-pendant-top-v56.webp",
+        "sha256": "d491707f284ad58a4ef7a9f5883498f784b88a1dd2b23b9ef7bd4abdffca4b90"
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/images/solo-yonezawa-kochi-pink-coral-semicircle-pendant-top-v80.webp",
+        "sha256": "937ef32d3e79fce64bbfb6e0fa1d7cedaea483ebc07f9d929866c976753683e4"
+      }
+    ]
+  },
+  "indexing": {
+    "dateJst": "2026-12-14",
+    "gscReportDate": "2026-12-11",
+    "indexed": 1507,
+    "notIndexed": 76,
+    "noindex": 2,
+    "alternates": 4,
+    "crawledNotIndexed": 70,
+    "examplesByType": {
+      "product": 25,
+      "maker": 32,
+      "craft": 8,
+      "region": 5
+    },
+    "inspectionSampleIndexed": 4,
+    "liveBefore": "20:46 JST noindex",
+    "liveAfter": "20:56 JST eligible for indexing",
+    "sitemapResubmission": "Successful, 2323 detected",
+    "httpsApexRequest": "Added to priority crawl queue",
+    "noindexValidation": "Started 2026-12-14",
+    "followup": "Check actual HTTPS apex indexing and the noindex validation result in Search Console. The HTTP redirect and four canonicalized search filters are intentional. Recheck the 70 crawled examples after the report refreshes.",
+    "entryChecks": [
+      {
+        "base": "https://soracraftjewelry.com/",
+        "lng": "en",
+        "passed": true
+      },
+      {
+        "base": "https://soracraftjewelry.com/",
+        "lng": "ja",
+        "passed": true
+      },
+      {
+        "base": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "lng": "en",
+        "passed": true
+      },
+      {
+        "base": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "lng": "ja",
+        "passed": true
+      }
+    ]
+  },
+  "artifact": {
+    "id": 16748282689,
+    "manifest": "docs/delivery-proofs/pages-v0.45.7-sha256.json",
+    "filesMatched": 3679
+  }
+}
