@@ -215,3 +215,8 @@ AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理�
 - AFF-02 更新。国内BECOSは既存の紹介リンク、Discovery Japanは商品検索を確認。ZenMarketの通常付与はポイント。支払条件の差異と未確認事項を[管理台帳](affiliate-management.md)と[案件表](research/affiliate-registry.tsv)に記録。affiliate-operations、affiliate-readiness、monetization-affiliate、引継ぎ台帳、仕様086、作業表を更新。
 - OWN-07、REV-03、AFF-03 は継続。次は本人によるA8の新方式確認、公開プロフィール・受取方法・活動開始の判断。個別SKU・市場・素材権利と受取条件を検証してから掲載判断。
 - [検証記録](../specs/086-affiliate-status/validation.md)・[台帳変更 1a3f72e](https://github.com/rozawa619/japanese-craft-jewelry/commit/1a3f72ef36ff44a035ef65b616787df28ba09ca9)。調査中の更新を含むmain c1ed9d7が基準。公開記録は v0.45.10 / 9a60ffe。文書変更のみ。再配信・本番リンク切替・設定変更なし。
+
+## 2026-12-15 JST · 086 媒体プロフィール整備
+
+- AFF-01・AFF-02 の追記。運営者の依頼で国内BECOS、Discovery Japan、リンクシェアの媒体プロフィールを保存し、再表示で照合。[変更内容](affiliate-management.md)・[案件別登録状況](research/affiliate-registry.tsv)・[仕様086の検証](../specs/086-affiliate-status/validation.md)・作業表・引継ぎ台帳を更新。
+- OWN-07、REV-03、AFF-03 は継続。全体23/39件完了、残り16件。次はA8の本人ログイン復旧、Creemaの回答と個別商品の権利・市場条件の確認。受取設定と収益化は本人の別途指示まで保留。契約・申請・個別商品リンクの発行なし。公開記録 v0.45.10（9a60ffe）を維持し、サイトの再配信なし。
