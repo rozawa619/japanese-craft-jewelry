@@ -232,3 +232,4 @@ AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理�
 
 - AFF-02 追記。TikTokの主サイト情報を修正し、本人承認済みの独自ドメインとInstagramを副サイトに登録。3件を再表示して照合。[管理台帳](affiliate-management.md)・[案件表](research/affiliate-registry.tsv)・運用、準備、収益化の各ガイド・引継ぎ台帳・[仕様086](../specs/086-affiliate-status/validation.md)を更新。
 - OWN-07、REV-03、AFF-03 は継続。23/39件、残り16件。次はTikTokの月間区分、公式サイトの計測開始後30日分の実績、媒体別の掲載許可を確認。提携申請・受取設定・発行・広告開始は未実施。収益化は本人判断待ち。公開記録は v0.45.15（99bfa3a）。運用資料のみでサイトの再配信なし。
+- [登録履歴 8317cf1](https://github.com/rozawa619/japanese-craft-jewelry/commit/8317cf133220d988d1376cf35a36dca56e792b1e)。案件表はA8の2行のみ更新。全17件の収益化停止を維持。文書検査エラー0、アフィリエイトテスト36件合格。
