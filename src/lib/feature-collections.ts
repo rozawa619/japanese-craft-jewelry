@@ -18,12 +18,14 @@ const editorialCopy = z.object({
   sections:z.array(z.object({heading:featureText, body:featureText}).strict()).min(2),
 }).strict();
 const pickCopy = z.object({reason:featureText, cells:z.array(featureText).min(1)}).strict();
+const quickChoiceCopy = z.object({label:featureText, detail:featureText}).strict();
 const featurePick = z.object({
   productId:featureId, group:z.enum(['up-to-3000','3001-to-5000']).optional(),
   verifiedPriceJpy:z.number().int().positive().optional(),
   recordedAvailability:z.enum(['in_stock','listed']).optional(),
   checkedOn:featureDate, sourceUrl:featureSource,
   copy:z.object({ja:pickCopy,en:pickCopy}).strict(),
+  quickChoice:z.object({ja:quickChoiceCopy,en:quickChoiceCopy}).strict().optional(),
 }).strict();
 
 const routeByKind = {

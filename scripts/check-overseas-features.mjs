@@ -16,6 +16,8 @@ const urls = new Set(locations(sitemap));
 const featureUrls = featureCollections.flatMap(feature=>locales.map(locale=>origin+base+locale+'/'+feature.route));
 let comparisons = 0;
 let cityGuides = 0;
+let quickChoices = 0;
+let visitNotes = 0;
 
 for (const locale of locales) {
   for (const feature of featureCollections) {
@@ -25,8 +27,14 @@ for (const locale of locales) {
     const picks = featureItems(feature,locale);
     assert.ok(picks.length>=5,'Missing carefully sourced products in '+route);
     assert.ok(html.includes(href('objects/')) && html.includes('class="breadcrumbs"'),route);
+    const expectedChoices = picks.filter(pick => pick.quickChoice).map(({product}) => `piece-${product.id}`);
+    assert.ok(expectedChoices.length>0,route+' missing a quick choice');
+    const renderedChoices = [...html.matchAll(/<a\b[^>]*\bdata-feature-quick-choice\b[^>]*\bhref="#([^"]+)"/g)].map(match => match[1]);
+    assert.deepEqual(renderedChoices,expectedChoices,route+' quick choices must link to eligible items');
+    quickChoices += renderedChoices.length;
     for (const {product} of picks) {
       assert.ok(html.includes('data-feature-product="'+product.id+'"'),route+' missing '+product.id);
+      assert.ok(html.includes('id="piece-'+product.id+'"'),route+' missing comparison anchor');
       assert.ok(html.includes(href('objects/'+product.slug+'/')));
       assert.ok(load(locale+'/objects/'+product.slug+'/').includes(href(feature.route)),product.id+' missing return path');
     }
@@ -53,12 +61,24 @@ for (const locale of locales) {
     const guide = cityBuyingGuideFor(city,locale);
     assert.ok(guide?.picks.length>=2,city+' needs checked products');
     assert.ok(html.includes('id="shops-and-pieces"'),city);
-    for (const {product} of guide.picks) {
+    assert.match(html,/<a\b[^>]*\bdata-city-guide-jump\b[^>]*\bhref="#shops-and-pieces"/);
+    assert.equal([...html.matchAll(/\bdata-city-visit\b/g)].length,guide.picks.length,city+' visit notes');
+    assert.ok(html.includes('data-city-shop-phrase'),city+' missing in-store phrase');
+    for (const {product,visit} of guide.picks) {
       assert.ok(html.includes('data-city-guide-product="'+product.id+'"'),city+' missing '+product.id);
-      assert.ok(load(locale+'/objects/'+product.slug+'/').includes(base+locale+'/places/'+city+'/#shops-and-pieces'));
+      const productRoute = locale+'/objects/'+product.slug+'/';
+      const visitAnchor = 'official-and-visit-'+product.id;
+      const productHtml = load(productRoute);
+      assert.ok(html.includes('href="'+base+productRoute+'#'+visitAnchor+'"'));
+      assert.ok(productHtml.includes('id="'+visitAnchor+'"'));
+      assert.ok(productHtml.includes(base+locale+'/places/'+city+'/#shops-and-pieces'));
+      assert.ok(html.includes('href="'+visit.sourceUrl.replaceAll('&','&amp;')+'"'));
+      assert.ok(html.includes('datetime="'+visit.checkedOn+'"'));
+      visitNotes++;
     }
     cityGuides++;
   }
+  assert.doesNotMatch(load(locale+'/places/hokkaido/'),/data-city-guide-jump|id="shops-and-pieces"/);
 }
 
 assert.ok([...urls].every(url=>!/(?:\/ko\/|\/zh-Hant\/|japanese-hair-ornaments)/u.test(url)));
@@ -72,4 +92,4 @@ if (!preview && process.env.CHECK_BASELINE_SITEMAP) {
   assert.deepEqual([...urls].filter(url=>!baseline.has(url)).sort(),featureUrls.sort(),'Unexpected sitemap additions');
   console.log('Sitemap: '+baseline.size+' retained, '+featureUrls.length+' added, '+urls.size+' total');
 }
-console.log(JSON.stringify({profile:preview?'preview':base,comparisons,cityGuides}));
+console.log(JSON.stringify({profile:preview?'preview':base,comparisons,cityGuides,quickChoices,visitNotes}));

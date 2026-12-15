@@ -19,6 +19,8 @@ export function getStaticPaths() {
 const {feature,locale}=Astro.props;
 const copy=feature.copy[locale];
 const rows=featureItems(feature,locale);
+const quickChoices=rows.flatMap(({product,quickChoice})=>quickChoice?[{id:product.id,...quickChoice[locale]}]:[]);
+const pieceAnchor=(id:string)=>`piece-${id}`;
 const href=(route:string)=>pagePath(route,locale);
 const selection=t(locale,'The selection','商品セレクト');
 const firstImage=rows.length>0?productImageFor(rows[0].product.id):undefined;
@@ -49,6 +51,15 @@ const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':'objects/?type
       <a class="text-link" href="#feature-how">{t(locale,'How to choose','選び方')} <span aria-hidden="true">↓</span></a>
     </div>
   </header>
+  {quickChoices.length>0&&<nav class="feature-quick-choices" aria-labelledby="feature-quick-title">
+    <h2 id="feature-quick-title">{budget?t(locale,'Choose for the person you’re giving to','贈る相手に合わせて選ぶ'):t(locale,'Start with the clasp','留め具から選ぶ')}</h2>
+    <ul>
+      {quickChoices.map(choice=><li><a class="feature-quick-link" data-feature-quick-choice href={`#${pieceAnchor(choice.id)}`}>
+        <span><strong>{choice.label}</strong><span class="feature-quick-detail">{choice.detail}</span></span>
+        <span aria-hidden="true">↓</span>
+      </a></li>)}
+    </ul>
+  </nav>}
   <div id="feature-comparison">
   {budget&&<p class="feature-price-note">{t(locale,'The comparison uses the seller’s Japan online price for the checked option. Confirm any shipping costs, current stock and in-store prices with the seller.','確認した選択肢の日本向け通販価格で比較しています。送料、現在の在庫、店頭価格は販売元でご確認ください。')}</p>}
   {groups.filter(group=>group.rows.length>0).map(group=><section class="feature-group">
@@ -56,7 +67,7 @@ const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':'objects/?type
     <div class="feature-grid">
       {group.rows.map(row=>{
         const image=productImageFor(row.product.id);
-        return <article class="feature-pick" data-feature-product={row.product.id}>
+        return <article class="feature-pick" id={pieceAnchor(row.product.id)} tabindex="-1" data-feature-product={row.product.id}>
           <div class="feature-pick-header">
             {image&&<a class="feature-image-link" href={href(`objects/${row.product.slug}/`)}><EditorialImage image={image} locale={locale} compact/></a>}
             <div>
@@ -96,7 +107,14 @@ const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':'objects/?type
 .feature-reading{margin-block:2rem}
 .feature-jumps{display:flex;flex-wrap:wrap;gap:.4rem 1rem}
 .feature-jumps a{display:inline-flex;align-items:center;min-height:44px}
-.feature-page :is(#feature-comparison,#feature-how){scroll-margin-top:5.5rem}
+.feature-quick-choices{margin-block:0 1.75rem}
+.feature-quick-choices h2{margin:0 0 .65rem;font-size:clamp(1.3rem,2.5vw,1.7rem)}
+.feature-quick-choices ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.65rem;padding:0;margin:0;list-style:none}
+.feature-quick-link{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:44px;height:100%;padding:.65rem .9rem;border:1px solid var(--line);background:#efeee6;text-decoration:none}
+.feature-quick-link:hover strong,.feature-quick-link:focus-visible strong{text-decoration:underline}
+.feature-quick-detail{display:block;margin-top:.18rem;font-size:.9rem}
+.feature-page :is(#feature-comparison,#feature-how,.feature-pick){scroll-margin-top:5.5rem}
+.feature-pick:target{outline:2px solid var(--forest);outline-offset:2px}
 .feature-reading-grid,.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1rem}
 .feature-reading-grid>div,.feature-pick{padding:clamp(.8rem,2vw,1.2rem);border:1px solid var(--line);min-width:0}
 .feature-reading-grid h3,.feature-pick h3{margin:0;font-size:1.15rem;line-height:1.4}

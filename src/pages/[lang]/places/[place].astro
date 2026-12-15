@@ -16,6 +16,7 @@ import {locales,t} from '../../../lib/i18n';
 import {pagePath} from '../../../config/site';
 import {productsForTravelPlace} from '../../../lib/travel-areas';
 import {featureCollections} from '../../../lib/feature-collections';
+import {cityBuyingGuideFor} from '../../../lib/city-buying-guides';
 export async function getStaticPaths(){const paths=[];for(const locale of locales){for(const note of await contentFor('places',locale)){if(note.body?.trim()&&productsFor(locale).some(p=>p.prefectureIds.includes(note.data.prefectureId)))paths.push({params:{lang:locale,place:contentSlug(note)},props:{note,locale}})}}return paths}
 const {note,locale}=Astro.props;const {Content}=await render(note);const catalog=catalogFor(locale),products=productsFor(locale);
 const prefecture=byId(catalog.prefectures,note.data.prefectureId);
@@ -23,9 +24,11 @@ const selection=productsForTravelPlace(products,prefecture.id,note.data.relatedM
 const {local,retailer}=selection;
 const productIds=[...local,...retailer].map(product=>product.id);
 const region=travelRegions.find(region=>region.prefectures.includes(prefecture.id));
+const buyingGuide=cityBuyingGuideFor(prefecture.id,locale);
 ---
 <style>
  .prefecture-page:has(:global([data-prefecture-region-result]:target)) [data-prefecture-wide-results]{display:none}
+ .shop-guide-jump{display:inline-flex;align-items:center;gap:.4rem;min-height:44px}
  @media(max-width:360px){.page-heading h1,.section-heading h2{text-wrap:balance;line-break:strict}}
 </style>
 <Base title={note.data.title} description={note.data.description} locale={locale}>
@@ -38,11 +41,12 @@ const region=travelRegions.find(region=>region.prefectures.includes(prefecture.i
    </div>
    <p class="eyebrow">{t(locale,'REGIONAL SELECTION','産地別セレクト')}</p>
    <h1>{note.data.title}</h1><p>{note.data.description}</p>
+   {buyingGuide&&buyingGuide.picks.length>0&&<a class="text-link shop-guide-jump" data-city-guide-jump href="#shops-and-pieces">{t(locale,'Plan a shop visit','旅先で立ち寄るお店を見る')} <span aria-hidden="true">↓</span></a>}
   </header>
   <FeatureLinks features={featureCollections.filter(feature=>feature.relatedPlaceIds.includes(prefecture.id))} locale={locale}/>
   <PrefectureRegionMap prefectureId={prefecture.id} prefectureName={prefecture.name} products={selection} locale={locale}/>
   <div data-prefecture-wide-results>
-   <CityBuyingGuide city={prefecture.id} locale={locale}/>
+   {buyingGuide&&buyingGuide.picks.length>0&&<CityBuyingGuide guide={buyingGuide} locale={locale}/>}
    <AreaJewelryLinks prefectureId={prefecture.id} products={selection} locale={locale}/>
    <RegionalChoiceGuide prefectureId={prefecture.id} products={local} locale={locale}/>
    <div class="section-heading" id="prefecture-jewelry" tabindex="-1"><h2>{t(locale,`All jewelry in this prefecture (${productIds.length})`,`県内の掲載商品（全${productIds.length}点）`)}</h2></div>

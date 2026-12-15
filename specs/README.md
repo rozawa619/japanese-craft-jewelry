@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[087 旅行者向けの特集と店舗案内](087-traveler-shopping-content/requirements.md) · [設計](087-traveler-shopping-content/design.md) · [作業](087-traveler-shopping-content/tasks.md) · [検証](087-traveler-shopping-content/validation.md)
+
 [086 アフィリエイト登録と収益化準備](086-affiliate-status/requirements.md) · [設計](086-affiliate-status/design.md) · [作業](086-affiliate-status/tasks.md) · [検証](086-affiliate-status/validation.md)
 
 [085 商品の検索タイトルと購入前の比較](085-product-search-review/requirements.md) · [設計](085-product-search-review/design.md) · [作業](085-product-search-review/tasks.md) · [検証](085-product-search-review/validation.md)

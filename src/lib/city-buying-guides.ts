@@ -8,11 +8,16 @@ import type {Locale} from './i18n.ts';
 import {visitGuideForProduct} from './visits.ts';
 
 const copy = z.object({heading:featureText,intro:featureText,ask:featureText,stockNote:featureText}).strict();
+const visitCopy = z.object({area:featureText,access:featureText,tip:featureText}).strict();
 const guideSchema = z.object({
   copy:z.object({ja:copy,en:copy}).strict(),
   picks:z.array(z.object({
     productId:featureId,storeId:featureId,checkedOn:featureDate,sourceUrl:featureSource,
     reason:z.object({ja:featureText,en:featureText}).strict(),
+    visit:z.object({
+      checkedOn:featureDate,sourceUrl:featureSource,
+      copy:z.object({ja:visitCopy,en:visitCopy}).strict(),
+    }).strict(),
   }).strict()).min(1),
 }).strict();
 const guides = new Map(Object.entries({kyoto,tokyo,osaka}).map(([id,data]) => [id, guideSchema.parse(data)]));
