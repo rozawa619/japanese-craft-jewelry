@@ -101,3 +101,48 @@ Natural, gentle, cute native Japanese voice, accurate lip sync and clean dry clo
 ## 修正後の次の作業
 
 Regenerate episode 9 using v2 prompt and unchanged v37 original; Flow Ingredients unless actual Frames preview meets all margins. Verify background layout/visibility constant, natural micro-movements through last frame, fingertip margins and ring fidelity; audition audio. Do not roll back episode 10.
+
+## TikTok添付動画の検品（2026-12-15 JST）
+
+2026-12-15 JST TikTok: Opened actual uploaded authenticated_video_42d0e8343ced6835c3fa093debff0601be7800055737a67d91faa2447bc8d840.mp4. ffprobe confirms 512x910, 300 frames at 30 fps, video duration 10.000 s, audio stream 9.981667 s. Decoded and visually reviewed 0, 0.5, 1, 2.5, 4.5, 7, 8.5 and 9.967 s plus full-size 1 s frame. Compared latest main handoff, production ledger, authoritative product JSON, SNS registry and exact v37 original blob 044527bc6c4aa71757ceefbd89b2fba9df351d9c. Pink knit, dark updo with bangs, shoulder-resting hand and single broad pink/red lacquer ring, blossom vase and lattice identify Fukuoka episode 9, rather than the current Neko necklace or older ring episodes. Crown now visible with headroom; both eye areas, mouth and ring fit throughout sampled frames. Fingertips at screen-right touch or extend beyond edge; adequate hand margin still fails. Ring appears broadly similar in rounded shape, approximate size and position but deep pink appears redder; exact blue inner edge and fine hand anatomy not established. Vase, blossoms and lattice remain visible in sampled frames from opening to end, with no obvious major background change. Natural blink at around 7 s and later smile changes visible. Calculated mean adjacent-frame grayscale absolute difference over all 299 transitions on resized 144x256 frames: first five seconds ~1.79, last five ~1.01, after 7 s ~0.83, last second ~0.80; prior rejected clip ledger values ~1.66, 0.31, 0.23 respectively. Indicates more late motion than prior take, not proof of natural motion or complete freeze-free playback. Exact source fidelity, continuous visual review, actual dialogue, pronunciation, timing, echo, repetition and lip sync not verified; audio not auditioned; actual generator/model/prompt version unverified. Caption uses planned line, not transcription. Blue interior and one-off status from product record, not claimed visible; current stock not rechecked. JA/EN search terms match target bilingual titles and ID using normalized term matching; full-index uniqueness and live search unverified. No matching public post URL verified. Keep revision_needed for fingertip framing; preserve v2-ready and current episode.
+
+## TikTok紹介文（下書き・2026-12-15 JST）
+
+```text
+君に似合う色も、探してあげたいな。💕
+
+福岡・八女で待ち合わせ。
+
+淡いピンクのニットに、艶やかな漆のリングを合わせて。
+
+今日のアクセサリーは、漆工房岩弥の「手けずり漆リング」。
+
+外側は深いピンク、内側はブルー。
+八女福島仏壇から受け継がれた漆の技術を生かした、遊び心のある一点ものです。
+
+木の温かみと、丁寧に仕上げられた漆の美しい輝き。
+
+あなたなら、どんな色のアクセサリーを選びますか？
+
+商品が気になったら、soracraftjewelry.com で「岩弥 手けずりリング」を検索してね。
+
+I'd love to find a color that suits you, too. 💕
+
+A sweet little date in Yame, Fukuoka, Japan.
+
+Today's jewelry is a one-of-a-kind hand-carved urushi lacquer ring by Iwaya.
+
+Deep pink on the outside and a hidden touch of blue on the inside. A beautiful blend of traditional Japanese lacquer craftsmanship and modern elegance.
+
+What color would you choose for yourself?
+
+Discover the jewelry at soracraftjewelry.com and search for “Iwaya pink blue ring”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #漆工芸 #Fukuoka #JapaneseJewelry #Urushi
+```
+
+## 次の作業（TikTok追記）
+
+Retain improved episode 9 take for comparison; if regenerating, use unchanged v37 source and v2 prompt with additional right-side clearance for all fingertips, preserving ring shape, deep pink color and subtle blue edge. Maintain fixed background and natural movement throughout ten seconds. Verify fine ring and hand anatomy, actual Japanese audio and lip sync. TikTok draft saved; live search, stock and publication unverified. Preserve current episode and other statuses.
