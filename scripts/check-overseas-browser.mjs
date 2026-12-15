@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {mkdir,readFile,stat,writeFile} from 'node:fs/promises';
 import {dirname,extname,resolve,sep} from 'node:path';
 import {chromium,expect} from '@playwright/test';
+import {travelRegions} from '../src/config/travel-areas.ts';
 import {cityBuyingGuideFor,cityBuyingGuideIds} from '../src/lib/city-buying-guides.ts';
 
 const root = resolve(process.env.CHECK_DIST_DIR || 'dist');
@@ -146,8 +147,17 @@ async function visitGuideFromRegionHub(page, locale, width) {
   const destinations = await links.evaluateAll(items=>items.map(link=>link.href));
   const expected = cityBuyingGuideIds.map(city=>url(locale+'/places/'+city+'/#shops-and-pieces'));
   assert.deepEqual(destinations.toSorted(),expected.toSorted(),locale+' shop links on the regional hub');
+  const groups = await hub.locator('[data-shop-guide-group]').evaluateAll(sections=>sections.map(section=>({
+    id:section.getAttribute('data-shop-guide-group'),
+    prefectures:[...section.querySelectorAll('[data-region-shop-guide]')].map(link=>link.getAttribute('data-region-shop-guide')),
+  })));
+  const expectedGroups = travelRegions.map(region=>({
+    id:region.id,prefectures:region.prefectures.filter(id=>cityBuyingGuideIds.includes(id)),
+  })).filter(region=>region.prefectures.length);
+  assert.deepEqual(groups,expectedGroups,locale+' shop guides use the same travel groupings as the destination finder');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),locale+' open guide index fits the mobile viewport');
   await tapAnchor(page,width===320?links.first():links.last(),'#shops-and-pieces');
-  return {path,width,guides:destinations.length};
+  return {path,width,guides:destinations.length,groups:groups.length};
 }
 
 async function replayPublic(requested) {
@@ -156,8 +166,8 @@ async function replayPublic(requested) {
 }
 
 try {
-  async function setup(viewport,javaScriptEnabled=true) {
-    const context = await browser.newContext({viewport:{width:viewport,height:850},isMobile:viewport<768,hasTouch:viewport<768,javaScriptEnabled,serviceWorkers:'block'});
+  async function setup(viewport,javaScriptEnabled=true,reducedMotion='reduce') {
+    const context = await browser.newContext({viewport:{width:viewport,height:850},isMobile:viewport<768,hasTouch:viewport<768,javaScriptEnabled,reducedMotion,serviceWorkers:'block'});
     await context.route('**/*',async route => {
       const requested = new URL(route.request().url());
       const method = route.request().method();
@@ -192,63 +202,79 @@ try {
     return {context,page};
   }
 
-  for (const width of live?[320,390]:[320,390,1280]) {
+  const widths = live?[320,390]:[320,390,1280];
+  const theMatrix = widths.flatMap(width=>['ja','en'].map(locale=>({width,locale})));
+  const workers = Number(process.env.CHECK_OVERSEAS_BROWSER_JOBS || 1);
+  assert.ok(Number.isInteger(workers)&&workers>=1&&workers<=theMatrix.length,'Use one to '+theMatrix.length+' browser jobs');
+  let cursor=0;
+  async function checkViewport({width,locale}) {
     const {context,page} = await setup(width);
     try {
-      for (const locale of ['ja','en']) {
-        console.log('Checking '+locale+' at '+width+'px');
-        if (width<768) {
-          regionHubChecks.push(await visitGuideFromRegionHub(page,locale,width));
-        }
-        for (const route of localeRoutes) {
-          const path = locale+'/'+route;
-          assert.equal((await page.goto(url(path))).status(),200);
-          assert.equal(await page.locator('html').getAttribute('lang'),locale);
-          const layout = await page.evaluate(()=>({page:document.documentElement.scrollWidth,viewport:window.innerWidth}));
-          assert.equal(layout.viewport,width,path);
-          assert.ok(layout.page<=layout.viewport,JSON.stringify({path,...layout}));
-          assert.equal(await page.locator(mapFrames).count(),0,path);
-          const links = page.locator('main [data-feature-product-link], main [data-city-guide-product] h3 a');
-          assert.ok(await links.count()>0,path);
-          if (width<768) {
-            if (width===390&&path==='en/gifts/japanese-souvenirs/'&&process.env.CHECK_CAPTURE_OVERSEAS) {
-              for (const image of await page.locator('[data-feature-quick-choice] img').all()) await checkImage(image);
-              await page.evaluate(()=>window.scrollTo(0,0));
-              await page.screenshot({path:process.env.CHECK_CAPTURE_OVERSEAS});
-            }
-            if (route.startsWith('places/')) {
-              const city = route.split('/')[1];
-              const capture = width===390&&path==='en/places/osaka/'?process.env.CHECK_CAPTURE_TRAVEL_GUIDE:undefined;
-              const target = await visitFromCityGuide(page,locale,city,width,capture);
-              rows.push({path,width,...target});
-            } else {
-              await chooseFeaturePiece(page);
-              rows.push({path,width});
-            }
-            assert.ok(await page.locator('[data-product-page]').count(),path);
-            assert.ok(await page.locator('main [data-purchase-market], main [data-catalog-reference]').count(),path+' retailer destination missing');
-            assert.equal(await page.locator(mapFrames).count(),0,path);
-          } else rows.push({path,width});
-        }
+      console.log('Checking '+locale+' at '+width+'px');
+      if (width<768) {
+        regionHubChecks.push(await visitGuideFromRegionHub(page,locale,width));
       }
+      for (const route of localeRoutes) {
+        const path = locale+'/'+route;
+        assert.equal((await page.goto(url(path))).status(),200);
+        assert.equal(await page.locator('html').getAttribute('lang'),locale);
+        const layout = await page.evaluate(()=>({page:document.documentElement.scrollWidth,viewport:window.innerWidth}));
+        assert.equal(layout.viewport,width,path);
+        assert.ok(layout.page<=layout.viewport,JSON.stringify({path,...layout}));
+        assert.equal(await page.locator(mapFrames).count(),0,path);
+        const links = page.locator('main [data-feature-product-link], main [data-city-guide-product] h3 a');
+        assert.ok(await links.count()>0,path);
+        if (width<768) {
+          if (width===390&&path==='en/gifts/japanese-souvenirs/'&&process.env.CHECK_CAPTURE_OVERSEAS) {
+            for (const image of await page.locator('[data-feature-quick-choice] img').all()) await checkImage(image);
+            await page.evaluate(()=>window.scrollTo(0,0));
+            await page.screenshot({path:process.env.CHECK_CAPTURE_OVERSEAS});
+          }
+          if (route.startsWith('places/')) {
+            const city = route.split('/')[1];
+            const capture = width===390&&path==='en/places/osaka/'?process.env.CHECK_CAPTURE_TRAVEL_GUIDE:undefined;
+            const target = await visitFromCityGuide(page,locale,city,width,capture);
+            rows.push({path,width,...target});
+          } else {
+            await chooseFeaturePiece(page);
+            rows.push({path,width});
+          }
+          assert.ok(await page.locator('[data-product-page]').count(),path);
+          assert.ok(await page.locator('main [data-purchase-market], main [data-catalog-reference]').count(),path+' retailer destination missing');
+          assert.equal(await page.locator(mapFrames).count(),0,path);
+        } else rows.push({path,width});
+      }
+      console.log('Passed '+locale+' at '+width+'px');
     } finally { await context.close(); }
   }
+  const viewportResults=await Promise.allSettled(Array.from({length:workers},async()=>{
+    while (cursor<theMatrix.length) await checkViewport(theMatrix[cursor++]);
+  }));
+  for (const result of viewportResults) if (result.status==='rejected') throw result.reason;
 
   const {context,page} = await setup(390,false);
   try {
     await page.goto(url('en/jewelry/clip-on-earrings/'));
     await chooseFeaturePiece(page);
     assert.ok(await page.locator('[data-product-page]').count(),'Feature comparison must work without JavaScript');
-    await page.goto(url('en/places/hokkaido/'));
-    await visitFromCityGuide(page,'en','hokkaido',390);
+    const city=cityBuyingGuideIds.at(-1);
+    await page.goto(url('en/places/'+city+'/'));
+    await visitFromCityGuide(page,'en',city,390);
     assert.ok(await page.locator('[data-product-page]').count(),'City visit links must work without JavaScript');
   } finally { await context.close(); }
+
+  const motion = await setup(390,true,'no-preference');
+  try {
+    await motion.page.goto(url('ja/places/nara/'));
+    await visitFromCityGuide(motion.page,'ja','nara',390);
+  } finally { await motion.context.close(); }
 
   assert.deepEqual(issues,[]);
   const unexpected = blocked.filter(request=>!live||request!==allowedBeacon);
   assert.deepEqual(unexpected,[],'No unapproved third-party requests before consent');
   for (const [requested,response] of responses) assert.equal((await response).status,200,requested);
-  const result = {mode:live?'public responses':'local build',profile:origin+base,screens:rows.length,offOriginRequests:blocked.length,blockedRequests:[...new Set(blocked)],verifiedPublicResponses:responses.size,errors:issues.length,staticLinksWithoutJs:true,regionHubChecks,rows};
+  const reportOrder=(a,b)=>a.width-b.width||a.path.localeCompare(b.path);
+  const result = {mode:live?'public responses':'local build',profile:origin+base,screens:rows.length,offOriginRequests:blocked.length,blockedRequests:[...new Set(blocked)],verifiedPublicResponses:responses.size,errors:issues.length,staticLinksWithoutJs:true,smoothStoreLink:true,regionHubChecks:regionHubChecks.toSorted(reportOrder),rows:rows.toSorted(reportOrder)};
   const reportPath = process.env.CHECK_OVERSEAS_BROWSER_REPORT || 'artifacts/overseas-084/browser.json';
   await mkdir(dirname(reportPath),{recursive:true});
   await writeFile(reportPath,JSON.stringify(result,null,2)+'\n');

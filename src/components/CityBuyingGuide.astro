@@ -78,4 +78,8 @@ const {guide,locale}=Astro.props;
 .city-phrase{padding:.75rem 1rem;border-inline-start:2px solid var(--accent);background:var(--paper,#faf9f3)}
 .city-phrase p{margin:.3rem 0;font-size:.9rem}
 .city-visit-note{font-size:.9rem}
+@media(min-width:900px){
+ .city-guide-picks article:only-child .city-visit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+ .city-guide-picks article:only-child .city-visit div+div{margin-top:0}
+}
 </style>

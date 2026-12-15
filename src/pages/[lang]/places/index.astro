@@ -2,15 +2,20 @@
 import Base from '../../../layouts/Base.astro';
 import RegionSelection from '../../../components/RegionSelection.astro';
 import {pagePath} from '../../../config/site';
+import {travelRegions} from '../../../config/travel-areas';
 import {catalogFor} from '../../../lib/catalog';
 import {cityBuyingGuideFor,cityBuyingGuideIds} from '../../../lib/city-buying-guides';
 import {locales,t} from '../../../lib/i18n';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang},props:{locale:lang}}))}
 const {locale}=Astro.props;
-const prefectures=catalogFor(locale).prefectures;
-const shopRegions=cityBuyingGuideIds.flatMap(id=>{
- const prefecture=prefectures.find(candidate=>candidate.id===id);
- return prefecture&&cityBuyingGuideFor(id,locale)?.picks.length?[prefecture]:[];
+const prefectures=new Map(catalogFor(locale).prefectures.map(prefecture=>[prefecture.id,prefecture]));
+const activeGuides=new Set(cityBuyingGuideIds.filter(id=>cityBuyingGuideFor(id,locale)?.picks.length));
+const shopRegions=travelRegions.flatMap(region=>{
+ const guides=region.prefectures.flatMap(id=>{
+  const prefecture=prefectures.get(id);
+  return prefecture&&activeGuides.has(id)?[prefecture]:[];
+ });
+ return guides.length?[{...region,guides}]:[];
 });
 ---
 <Base title={t(locale,'Japanese jewelry by region','産地から選ぶ、日本の工芸ジュエリー')} description={t(locale,'Explore Japanese craft jewelry by destination. Choose a prefecture, discover its jewelry and find official shops and visiting information.','産地と代表の一品から、日本各地の工芸ジュエリーを選ぶ。都道府県別に商品をまとめ、公式サイトや店舗への行き方も案内します。')} locale={locale}>
@@ -23,8 +28,13 @@ const shopRegions=cityBuyingGuideIds.flatMap(id=>{
   </header>
   {shopRegions.length>0&&<details class="region-shop-guides">
    <summary>{t(locale,'Shop guides with photos','写真付きの店舗案内から選ぶ')}</summary>
-   <ul>{shopRegions.map(region=><li><a data-region-shop-guide={region.id}
-    href={pagePath(`places/${region.id}/#shops-and-pieces`,locale)}>{region.name}<span aria-hidden="true">→</span></a></li>)}</ul>
+   <div class="region-shop-guide-groups">
+    {shopRegions.map(region=><section data-shop-guide-group={region.id} aria-labelledby={`shop-guides-${region.id}`}>
+     <h2 id={`shop-guides-${region.id}`}>{region.name[locale]}</h2>
+     <ul>{region.guides.map(prefecture=><li><a data-region-shop-guide={prefecture.id}
+      href={pagePath(`places/${prefecture.id}/#shops-and-pieces`,locale)}>{prefecture.name}<span aria-hidden="true">→</span></a></li>)}</ul>
+    </section>)}
+   </div>
   </details>}
   <RegionSelection locale={locale}/>
  </div>
@@ -33,7 +43,10 @@ const shopRegions=cityBuyingGuideIds.flatMap(id=>{
  .destination-jump{min-height:44px;margin-top:.5rem}
  .region-shop-guides{margin:0 0 1.2rem;border-block:1px solid var(--line)}
  .region-shop-guides summary{line-height:1.5;padding:.75rem 0;min-height:44px}
- .region-shop-guides ul{list-style:none;margin:0;padding:0 0 .75rem;display:flex;flex-wrap:wrap;gap:.45rem}
+ .region-shop-guide-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.65rem 1rem;padding:0 0 1rem}
+ .region-shop-guide-groups section{min-width:0;padding:.65rem .75rem .75rem;background:#eeeee6}
+ .region-shop-guide-groups h2{font:600 .9rem/1.5 var(--sans);letter-spacing:0;margin:0 0 .45rem}
+ .region-shop-guides ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
  .region-shop-guides a{display:inline-flex;align-items:center;gap:.65rem;min-height:44px;padding:.35rem .6rem;border:1px solid var(--line);text-decoration:none}
- .region-shop-guides a:hover{background:var(--green)}
+ .region-shop-guides a:hover,.region-shop-guides a:focus-visible{background:var(--green)}
 </style>

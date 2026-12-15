@@ -32,7 +32,7 @@ SORAの保守を引き継ぐ場合の入口です。添付だけで送られた�
 | 商品画像の参照を変える | 商品JSONの `editorialImage` と `detailImage` が編集元。画像のバイトは `public/images/`、権利と出所は[画像台帳](docs/assets.json)を確認する。 `src/data/editorial-images.json` は生成される一覧 |
 | 検索・地図・UIを修正する | [サイト引継ぎ](docs/SITE_NEW_CHAT_HANDOFF.md)・[構造](docs/architecture.md)・[仕様索引](specs/README.md) |
 | 全体の写真付きの導線を更新する | [作品・産地・工房・技法・素材の導線](specs/088-sitewide-visual-discovery/design.md)・[検証手順](specs/088-sitewide-visual-discovery/validation.md) |
-| 海外向けの比較・店舗案内を更新する | [仕様084と公開手順](specs/084-overseas-discovery/validation.md)・[店舗案内の追加・検証](specs/089-regional-shop-guides/validation.md)・[比較と店舗案内のデータ](src/data/features/README.md) |
+| 海外向けの比較・店舗案内を更新する | [仕様084と公開手順](specs/084-overseas-discovery/validation.md)・[全国の店舗案内](specs/090-national-shop-guides/requirements.md)・[県別データと更新手順](src/data/features/README.md) |
 | 購入先・広告・公開設定を確認する | [購入先の確認台帳](docs/research/purchase-alternatives-2026-12-12.md)・[広告運用](docs/affiliate-operations.md)・[公開手順](docs/setup.md) |
 
 ## 編集して確認する

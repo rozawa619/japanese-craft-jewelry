@@ -73,7 +73,7 @@ for (const locale of locales) {
     const route = regionIndex+city+'/';
     const html = load(route);
     const guide = cityBuyingGuideFor(city,locale);
-    assert.ok(guide?.picks.length>=2,route+' needs checked products');
+    assert.ok(guide?.picks.length,route+' needs a confirmed visit option');
     assert.equal([...html.matchAll(/\sid="shops-and-pieces"/g)].length,1,route+' needs one guide anchor');
     assert.deepEqual(hrefs(html,'data-city-guide-jump'),['#shops-and-pieces'],route+' city guide jump');
     assert.ok(html.includes('data-city-shop-phrase'),route+' missing in-store phrase');
@@ -113,7 +113,6 @@ for (const locale of locales) {
     }
     cityGuides++;
   }
-  assert.doesNotMatch(load(regionIndex+'yamagata/'),/data-city-guide-jump|id="shops-and-pieces"/);
 }
 
 assert.ok([...urls].every(url=>!/(?:\/ko\/|\/zh-Hant\/|japanese-hair-ornaments)/u.test(url)));
