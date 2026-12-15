@@ -151,3 +151,46 @@ AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & 
 ## Instagram作成後の次の作業
 
 Retain latest episode 10 candidate: improved earring/head margins and late motion in sampled review. Check fine hook/bead detail, source-relative scale and continuous natural movement, audition actual dialogue, timing, pronunciation, echo, repetition and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve v2 prompts, previous rejected take and current Nara episode.
+
+## TikTok添付動画の検品（2026-12-15 JST）
+
+2026-12-15 JST TikTok: Opened actual attachment authenticated_video_361502a909764d6e325f586238b8fd406f4c00712f8107dd7dfae649768eae6f(1).mp4. OpenCV/ffprobe confirm 512x910, 30fps, 300 frames, video 10.000 s, audio stream 9.981667 s. Inspected decoded samples at 0,0.5,1,2.5,4.5,7,8.5,9.9 s and full-resolution 1s. Compared latest main handoff, ledger, authoritative product record, SNS registry and exact v23 original blob 0fc2d59cc8cefe315903670a42c73698db5fafaa. Beige stand-collar blouse, dark side-parted low bun, taupe background and single red spherical hook earring on screen-right identify episode 10 rather than current Nara episode. Full crown, both eye areas, mouth and entire visible earring fit comfortably throughout sampled frames; prior tight earring framing improved. Red bead, silver-tone hook, shape and position broadly resemble source; exact connector, reflections and relative scale not certified. No obvious extra jewelry or isolated added spots. Background broadly stable in samples; natural blink and subtle smile variation at late samples. Mean adjacent-frame grayscale absolute difference on 144x256 resized frames over 299 transitions: first 5s 0.940, last 5s 0.524, after 7s 0.539, last second 0.598; prior ledger first/last five seconds 1.3377/0.2445. Later motion increased about 2.14x, not a measure of naturalness or proof of freeze-free continuity. Full continuous visual review, exact source fidelity, actual dialogue, pronunciation, timing, echo, repetition and lip sync unverified; audio not auditioned. Actual generator/model/prompt unknown. Caption uses planned line, not transcription. JA/EN terms match target bilingual product titles and ID under normalized term matching; live search and full index uniqueness unverified. No actual post URL verified. Treat improved take as generated candidate pending final review; retain v2 prompts and earlier rejected take history.
+
+## TikTok紹介文（下書き・2026-12-15 JST）
+
+```text
+ねえ、私のこと見つけてくれた？❤️
+
+福岡・八女で待ち合わせ。
+
+優しいベージュのブラウスに、艶やかな赤のアクセントを添えて。
+
+今日のアクセサリーは、漆工房岩弥の「漆玉9mm フックピアス」。
+
+木の玉に丁寧に漆を重ねて生まれる、深い赤と美しい艶。
+八女の漆工芸の技を生かした、シンプルで上品なアクセサリーです。
+
+こんな彼女と、ふたりだけの旅を楽しんでみませんか？
+
+商品が気になったら、soracraftjewelry.com で「岩弥 漆玉 ピアス」を検索してね。
+
+Hey, did you find me? ❤️
+
+A sweet little date in Yame, Fukuoka, Japan.
+
+Today's jewelry is a pair of red urushi lacquer bead earrings by Iwaya.
+
+Beautiful glossy red lacquer over wooden beads brings the elegance of Japanese craftsmanship to everyday fashion.
+
+Would you explore Japan with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Iwaya 9mm earrings”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #漆工芸 #Fukuoka #JapaneseJewelry #Urushi
+```
+
+## 次の作業（TikTok追記）
+
+Retain improved episode 10 take as candidate; check exact bead scale, hook/connector and full continuity, and audition actual Japanese dialogue, pronunciation, timing, repetition, echo and lip sync before acceptance. TikTok draft saved with site CTA; live search and publication unverified. Preserve current Nara episode and other statuses.
