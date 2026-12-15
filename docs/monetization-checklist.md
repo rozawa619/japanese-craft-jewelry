@@ -220,3 +220,4 @@ AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理�
 
 - AFF-01・AFF-02 の追記。運営者の依頼で国内BECOS、Discovery Japan、リンクシェアの媒体プロフィールを保存し、再表示で照合。[変更内容](affiliate-management.md)・[案件別登録状況](research/affiliate-registry.tsv)・[仕様086の検証](../specs/086-affiliate-status/validation.md)・作業表・引継ぎ台帳を更新。
 - OWN-07、REV-03、AFF-03 は継続。全体23/39件完了、残り16件。次はA8の本人ログイン復旧、Creemaの回答と個別商品の権利・市場条件の確認。受取設定と収益化は本人の別途指示まで保留。契約・申請・個別商品リンクの発行なし。公開記録 v0.45.10（9a60ffe）を維持し、サイトの再配信なし。
+- [履歴コミット 0ebed79](https://github.com/rozawa619/japanese-craft-jewelry/commit/0ebed79b6712df48f1933708102d37f42a7ea068)。案件表の差分は6行のプロフィール関連欄のみ。既存テスト36件と文書検査に合格。
