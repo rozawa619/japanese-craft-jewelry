@@ -1,6 +1,6 @@
 # 提携申請の準備状況
 
-2026-12-15 JSTの[案件別管理台帳](affiliate-management.md)を優先。国内BECOS、Discovery Japan、A8経由の楽天は承認通知あり。Creemaは結果未確認、BEAMSは12月14日に見送り。実リンク発行可否と報酬受取は未確認。通常リンクを維持。
+2026-12-15 JSTの[案件別管理台帳](affiliate-management.md)を優先。国内BECOSは紹介リンク表示あり。Discovery Japanは商品リンク画面を確認。A8経由の楽天は通知のみ。リンクシェアはCreema承認待ち、BEAMS提携拒否。受取・公開の全条件を満たした案件は未確認。通常リンクを維持。
 
 ## 問い合わせ窓口（2026-12-13）
 
