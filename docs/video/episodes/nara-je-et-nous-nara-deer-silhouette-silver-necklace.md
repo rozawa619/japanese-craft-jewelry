@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-je-et-nous-nara-deer-silhouette-silver-necklace-v66.webp
 - セリフ：「ねえ、奈良の思い出、一緒に作ろう？」
 - 英訳：Hey, shall we make some memories in Nara together?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -61,3 +61,50 @@ After speaking, she listens as if you are replying, makes a tiny appreciative no
 ## 次の作業
 
 Generate Nara episode 1 from unchanged v66 original via Flow Ingredients unless actual Frames preview fits, or new Gemini chat. Verify exact deer head/antler branch geometry, chain attached to both tips, original scale, full framing, face, background and continuous natural motion through post-speech and final frames; audition voice/lip sync. Next new selection: Nara episode 2 from remaining published unused products, considering Creema Nebula 16G and framing.
+
+
+## 2026-12-16 TikTok動画検品
+
+2026-12-16 JST TikTok: Opened actual uploaded authenticated_video_b64a95db024c731524b66c4b63ddd54465cd36174ccb21ba869031198e634e31.mp4. ffprobe: 512x910, approx 9:16, 30 fps, 300 video frames, 10.000 s, audio stream 9.981667 s. Compared latest main v66 original and current per-product JSON with decoded samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.967 s and full-resolution first frame. Short dark hair, brown scoop-neck knit, pale wall and plant/vase, single frontal silver deer motif identify Nara episode 1, not current Nara episode 2. Entire head, eyes, mouth, visible chain and motif fit from frame zero and all inspected samples; first frame crown clearance about 25 px (3% of height), lateral face/hair margins comfortable and lower pendant clearance ample. Headroom modest but no clipping observed. Deer silhouette and branching antlers, silver color, paired chain attachment areas, relative size (motif roughly half pupil spacing) and count broadly consistent with original; exact branch geometry and chain joints not certifiable at this resolution. No obvious additional jewelry, new isolated dark facial marks, scene or lighting changes in samples. Natural-looking smiles, early mouth changes through 4 s, closed-mouth smile later, subtle gaze/expression changes through final frame. Consecutive grayscale frame mean absolute differences 0–5 s 1.397, 5–10 s 1.049, 7–10 s 0.925, 9–10 s 0.656 (0–255 units); 19 transitions below 0.05 in each five-second interval. Later movement remains detectable though reduced; not proof of natural motion; continuous visual playback not reviewed. Audio stream exists but not auditioned; actual words, duration of speech, pronunciation, echo, repetition and lip sync unverified. Caption uses planned line, not verified transcript. Generator/mode unknown. Japanese and English search terms matched target bilingual titles/ID using equivalent current SORA normalization and matching; complete index uniqueness and live search unverified. Product claims based on current catalog; no price, availability or affiliate claims. Publication unverified. Mark generated_unreviewed pending audio and fine product detail/continuous review.
+
+## TikTok紹介文（draft・未公開）
+
+ねえ、奈良の思い出、一緒に作ろう？🦌🤍
+
+奈良県・奈良市で待ち合わせ。
+
+大人っぽいブラウンのニットに、さりげなく輝く銀色の鹿。
+
+今日のアクセサリーは、ジュエヌ（Je et Nous）の「奈良の鹿シルエット SV925ネックレス」。
+
+一つひとつ手作業で仕上げられた、繊細な鹿の角と美しいシルバーの輝き。
+
+奈良で過ごした思い出を、いつまでも胸元に。
+
+こんな彼女と、奈良を旅してみませんか？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「ジュエヌ 鹿シルエット」で検索してね。
+
+Hey, shall we make some memories in Nara together? 🦌🤍
+
+A sweet little date in Nara, Japan.
+
+A warm brown knit top paired with a delicate silver deer necklace.
+
+Today's jewelry is the Nara deer silhouette sterling silver necklace by Je et Nous.
+
+Finished by hand, its delicate antlers and elegant silver silhouette capture the charm of Nara.
+
+A little piece of Japan to keep close to your heart.
+
+Would you explore Nara with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Je et Nous deer silhouette”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #奈良 #Nara #JapaneseJewelry #SilverJewelry
+
+## 最新の次の作業
+
+Audition actual Japanese dialogue, timing, repetition, reverb and lip sync, review full continuous motion and fine deer antler/chain details before final acceptance. Consider slightly more headroom if regenerating. TikTok caption draft saved; live search and publication unverified. Preserve current Nara episode 2.
