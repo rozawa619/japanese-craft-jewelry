@@ -1,6 +1,8 @@
 # 承認後の広告リンク設定
 
-2026-12-12（JST）に、CreemaとBEAMSが申請済み・承認待ちであることを確認しました。公開サイトの商品リンクは通常の販売店リンクです。承認後は設定を更新すると、共通の`RetailerLink`と`Disclosure`が広告リンクと開示を表示します。 [Creemaの運用履歴](affiliate-creema-2026-12-12.md) · [BEAMSの提携状況](research/affiliate-catalog-match-2026-12-12.md#beamsの提携状況)
+2026-12-15 JSTの[案件別管理台帳](affiliate-management.md)を優先。国内BECOS、Discovery Japan、A8経由の楽天は承認通知あり。Creemaは結果未確認、BEAMSは12月14日に見送り。実リンク発行可否と報酬受取は未確認。通常リンクを維持。
+
+2026-12-12（JST）に、CreemaとBEAMSが申請済み・承認待ちであることを確認しました。公開サイトの商品リンクは通常の販売店リンクです。本人判断と全掲載条件の確認後に設定を更新すると、共通の`RetailerLink`と`Disclosure`が広告リンクと開示を表示します。 [Creemaの運用履歴](affiliate-creema-2026-12-12.md) · [BEAMSの提携状況](research/affiliate-catalog-match-2026-12-12.md#beamsの提携状況)
 
 - 提携プログラムは[共通カタログ](../src/data/shared/catalog.json)の`programs`、販売店は同じファイルの`merchants`です。
 - 商品単位のリンクは`src/data/prefectures/<県ID>/products/<商品ID>.json`の`links`にあります。複数県に掲載する商品は`product.prefectureIds`の先頭の県、県IDがない商品は`src/data/shared/products/`を開きます。検証やビルドで生成する`src/data/catalog.json`を直接編集すると、次の生成で変更が消えます。[商品・地域の編集ガイド](editing-guide.md)

@@ -2,6 +2,8 @@
 
 初版: 2026-12-13 JST。目的: AdSense審査準備、GA4、既存アフィリエイト、日英問い合わせ窓口を段階的に整備する。これは進捗の入口であり、承認・適法性・公開成功の証明ではない。
 
+最新の申請・受取判定は[アフィリエイト管理台帳](affiliate-management.md)を参照。12月15日の照合後も22/39件、残り17件。
+
 ## 2026-12-14 JST 時点（仕様083）
 
 39件中22件完了（56.4%）、17件を継続管理。[083で独自ドメイン直下のnoindexを解消、Google検証中](../specs/083-search-console-entry/validation.md)。[082でGA4を許可後のみ有効化し、ウェブ版リアルタイムで確認](../specs/082-ga4-opt-in/validation.md)。[081でHTTP転送を解消](../specs/081-apex-https-redirect/validation.md)。[080の照合](research/material-review-080.md)・[079の公開後点検](../specs/079-publication-followup/validation.md)を参照。全39件にはAdSense審査前、承認後の配信、GA4、アフィリエイトを含む。AdSenseは申請前・配信停止。独自ドメインの所有確認用メタタグは設定可能で、実IDと公開指示待ち。日英問い合わせは公開済みで、受信・返信は運営者から問題なしとの報告あり。審査前の実測・未確認事項は[仕様078の検証](../specs/078-adsense-review-preflight/validation.md)、運営者の操作は[Google要件と手順](monetization-google.md)を参照。
@@ -200,3 +202,9 @@
 - ANA-06・07、OWN-02。運営者がiPhoneでSORAの表示を確認。[端末手順](monetization-analytics.md)・[082の検証記録](../specs/082-ga4-opt-in/validation.md)へ追記。端末上のイベント数、DebugView、Search ConsoleとGA4の連携は未確認。全体22/39件完了（56.4%）、残り17件。
 - REL-01〜03。独自ドメイン直下のnoindexを解消。src/pages/index.astro、sitemap.xml.ts、Base.astro、site.ts、seo.ts、生成物とSEO・ブラウザの検査、tests/seo.test.tsを更新。[d97f122](https://github.com/rozawa619/japanese-craft-jewelry/commit/d97f122c5d48db0ce875e3b107afc9ad4ff58b74) を両ホストに公開。207テスト、正規URL計4,645件、スマホ幅80画面合格。[仕様083の検証](../specs/083-search-console-entry/validation.md)・[公開記録](deployment-results.json)・[引継ぎ](handoff-status.json)。記録コミットは[作業表の履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/monetization-checklist.md)の「Record Search Console validation and iPhone confirmation (083)」。
 - Googleで登録可能、優先クロール受付、noindex修正検証開始、サイトマップ再送信成功（2,323件）まで確認。次はGoogleの検証結果とHTTPSトップの実登録、更新後の未登録内訳を確認。絞り込み4件の正規化は維持、クロール済み70件の代表4件は個別検査で登録済み。追加の本人操作なし。広告配信・審査申請は未実施。
+
+## 2026-12-15 JST · 086 アフィリエイト再確認
+
+AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理台帳](affiliate-management.md)・[案件表](research/affiliate-registry.tsv)・[販売先](research/affiliate-links-2026-12-15.tsv)を追加。START_HERE、仕様索引、引継ぎ台帳、affiliate-operations、affiliate-readiness、monetization-affiliateと本表を更新。国内BECOS・Discovery Japan・A8楽天は承認通知あり。Creemaは現況未確認。BEAMSは見送り。管理画面の再認証待ち。リンク発行・受取設定・掲載開始は未確認または未実施。
+
+[検証](../specs/086-affiliate-status/validation.md)は公開日英16画面、販売先626件中200が483、未判定143。調査時main 0632bfc、公開アプリ v0.45.9 / 684a436 を維持。変更コミットは[086のGit履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/specs/086-affiliate-status/)。文書のみで再配信なし。次は本人ログイン後、国内BECOS・A8・Discovery Japan・リンクシェア・ZenMarketで媒体と受取の状態を照合。本人の許可、個別承認、対象市場・画像許諾の確定後に限りAFF-03へ進む。
