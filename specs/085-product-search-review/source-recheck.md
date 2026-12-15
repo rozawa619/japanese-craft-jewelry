@@ -44,3 +44,18 @@
 | yamazaki-noto-jofu-clear-cloth-white-kikko-square-brooch | 403 | 同一商品・再入荷通知 | 工房の浮布シリーズ「四角 亀甲 白」で約2×2cm、ラミー100％の能登上布端切れと樹脂を確認。カートの代わりに再入荷お知らせを表示。 | [公式商品ページ](https://notojofu.shop/items/66e434a96c5f9e05525665b4) |
 
 汽水域の旧モンベル個別ページも照合した。 [鳥海山 0430002](https://webshop.montbell.jp/goods/disp.php?product_id=0430002) · [蔵王・御釜 0430004](https://webshop.montbell.jp/goods/disp.php?product_id=0430004)
+
+## 保留の5件・6商品を再確認（2026-12-15 JST）
+
+元の掲載先と、作り手・正規取扱店の別ページを確認した。現行ページで同じ品番・色の販売を新たに確認できた商品は0点。過去の公式資料で確認できた仕様は記録として扱う。
+
+| 商品 | 今回確認したこと | 反映・保留理由 |
+| --- | --- | --- |
+| ヱガホ 久留米絣と切子柄ビーズ `147933458` | 元の商品ページは404。公式通販の保存版から同じ商品IDを確認。現行の耳飾り10点、作り手の制作実績とnoteの一覧に同じ商品を確認できなかった。 [元の商品ページ](https://egaho.base.shop/items/147933458) · [公式通販の耳飾り一覧](https://egaho.base.shop/categories/4655317) · [作り手の制作実績](https://egaho0928.com/gallery/) · [作り手のnote](https://note.com/egaho_akan/store) | 当時の金具の選択肢は既存の案内に対応。現行の同一品・色・金具や注文先は未確認。 |
+| 藤村トンボ玉工房 揺れるイヤリング `643cd06ad8e56a0032267d80` | 通常のChromeでは元の掲載に商品が見つからない表示。工房の現行一覧と取扱店を確認。アオイロとんぼで見つかった白花の耳飾りはピアス。近鉄の告知写真で確認できたのは赤い玉のネックレス。 [元の商品ページ](https://fujimuratombo.stores.jp/items/643cd06ad8e56a0032267d80) · [工房の一覧](https://fujimuratombo.stores.jp/items) · [アオイロとんぼ](https://cotodemo.stores.jp/categories/65f82c4122176f18ef2b93d9) · [正規取扱店](https://www.lightup.jp/brand_B480) · [近鉄の催事案内](https://abenoharukas.d-kintetsu.co.jp/pages/202612syokunin/) | 青緑地に黄橙の花、銀色ネジ式クリップの一組は、現在の直販・取扱店で未確認。 |
+| 大塚菜緒子 益子の陶片ネックレスA `000000000313` | 元ページは404で取扱いなしと表示。旧掲載でAの白地と金色の釉薬、チェーン約44cm・陶片約20×15mmを照合。丹波屋の現行商品検索、陶庫、うちるで同型Aを確認できなかった。 [元の商品ページ](https://tanbayatochigimeiten.jp/view/item/000000000313) · [陶庫](https://toko-gallery.mashiko.com/collections/naoko-otsuka) · [うちる](https://uchill.shop-pro.jp/?gid=2941704&mode=grp&sort=n) | 現行の注文先が未確認。掲載済みの選び方は過去のAの寸法と現在の取扱い状況を区別している。 |
+| めのや 出雲型勾玉ネックレス `N-15` / `000000027267` | 公式ネックレス一覧の保存版にN-15から元の商品IDへのリンクを確認。元ページは同じ正規販売元の取扱いなし表示に転送され404。現行の公式検索、直営楽天の品番検索で一致なし。 [元の商品ページ](https://www.anahitastyle.com/view/item/000000027267) · [公式一覧](https://www.anahitastyle.com/view/category/ct405) · [公式検索](https://www.anahitastyle.com/view/search?search_keyword=N-15) · [楽天直営店の品番検索](https://search.rakuten.co.jp/search/mall/N-15/?sid=341904) | 日英の素材補足を、2026年11月の掲載記録と12月15日の取扱いなし表示が区別できる文に訂正。現在の注文先・再入荷は未確認。 |
+| 汽水域 鳥海山の真鍮ネックレス `0430002` | モンベルの旧商品と公式工房紹介は503。保存版の工房紹介と旧商品を突合し、鳥海山の長い稜線と品番を照合。工房のギャラリー、直販案内、Creemaを確認。よはくやに同シリーズの臥牛山を確認。 [旧の商品ページ](https://webshop.montbell.jp/goods/disp.php?product_id=0430002) · [モンベル公式の工房紹介](https://club.montbell.jp/common/system/information/disp.php?c=6&id=751) · [工房の通販案内](https://www.kisui-iki.com/blank-3) · [よはくやの臥牛山](https://yohakuya.stores.jp/items/5ea906b25157624bbdf2525e) | 現行の同一品番の取扱い・在庫は未確認。 |
+| 汽水域 蔵王・御釜の真鍮ネックレス `0430004` | モンベルの旧商品は503。保存版に同品番と御釜の形の説明があり、工房公式ギャラリーの蔵王山の写真・台紙と符合する。工房の現行案内、Creema、Q1で対象品番の販売を確認できなかった。 [旧の商品ページ](https://webshop.montbell.jp/goods/disp.php?product_id=0430004) · [工房ギャラリー](https://www.kisui-iki.com/gallery) · [Creemaの工房一覧](https://www.creema.jp/c/tadenone/item/onsale) · [Q1の工房案内](https://yamagata-q1.com/floor/2i-2j.php) | 作品の来歴を裏付ける資料はあり、現行の同一品番の取扱い・在庫は未確認。 |
+
+新しい出典 `menoya-n15-original-listing-recheck-20261215` をめのやのN-15に紐づけた。ほかの商品はこれまでの記載で確認できた範囲を維持した。
