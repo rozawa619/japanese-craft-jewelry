@@ -34,3 +34,11 @@
 ## 2026-12-15の保留商品の再確認
 
 5件・6商品を調査した。現行の注文先を同じ品番・色で新たに確認できた商品は0点。めのやN-15の元ページは取扱いなしと表示され、公式一覧の保存版から元の商品IDへのリンクを照合できた。日英の素材補足を、過去の掲載と現行の案内が分かる文に訂正した。商品名、価格、店舗データ、画像、販売リンク、購入状態のフィールドは同じ値を保つ。 [商品別の結果](source-recheck.md)
+
+### v0.45.10の公開と照合
+
+2026-12-15 JST。[実装コミット 9a60ffe](https://github.com/rozawa619/japanese-craft-jewelry/commit/9a60ffe4c604c03326de2815eefcc5a6e10c2e21)を公開した。[GitHub Pagesのビルドと配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49476913453)・[独自ドメインの検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49476913583)・[Workers Builds](https://github.com/rozawa619/japanese-craft-jewelry/runs/152311547834)は成功した。
+
+- 自動テスト211件、両ホストのSEO・プライバシー検査が合格。公開モードの生成物を前版とファイル単位で比較し、差分がN-15の日英HTML2件に限られることを確認した。
+- 公開後、両ホストで日英320px・390pxの計8画面をEdgeで確認した。素材補足と出典を開き、表示名、検索タイトル、価格、店舗案内、画像の参照先とSHA-256を公開前と照合した。残り5商品の日英20応答も照合した。 [公開後の検証](../../docs/delivery-proofs/held-source-v0.45.10-live.json)
+- サイトマップのURL集合は独自ドメイン2,327件、GitHub Pages 2,326件で、前版と一致した。GitHub Pagesの生成物3,683ファイルを公開HTTPS応答とSHA-256で照合し、全件一致した。 [全ファイル照合](../../docs/delivery-proofs/pages-v0.45.10-sha256.json)
