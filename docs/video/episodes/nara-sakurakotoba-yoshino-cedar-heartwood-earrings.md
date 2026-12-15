@@ -1,0 +1,69 @@
+# SORA 奈良編 第3話｜サクラコトバ 吉野杉のピアス 赤身と白太
+
+- 作成日：2026-12-16 JST
+- 地域：奈良県吉野郡川上村（工房所在地、映像はAI演出）
+- 商品ID：`sakurakotoba-yoshino-cedar-heartwood-earrings`
+- 商品正本：src/data/prefectures/nara/products/sakurakotoba-yoshino-cedar-heartwood-earrings.json
+- 商品ページ：https://soracraftjewelry.com/ja/objects/sakurakotoba-yoshino-cedar-heartwood-earrings/
+- 女性画像ID：`ai-styling-jp-sakurakotoba-yoshino-cedar-heartwood-earrings-v66`
+- 原本：`public/images/styling-jp-sakurakotoba-yoshino-cedar-heartwood-earrings-v66.webp`（1536×1024）
+- 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-sakurakotoba-yoshino-cedar-heartwood-earrings-v66.webp
+- セリフ：「君といると、時間がゆっくり流れるね。」
+- 英訳：Time seems to slow down when I'm with you.
+- 状態：prompt_ready / v1-ready
+
+## 選定・縦画角・重複・収益化確認
+
+2026-12-16 JST: latest main handoff, production and SNS ledgers, spec v1.18, template v2.9, region and affiliate management reviewed. Compared four unused Nara source portraits (Sugimura raden pendant, Sakurakotoba cedar earrings, Taian Kissho knot earring, Atelier Ozaki cobblestone ring). Selected cedar earrings for larger visible ornament, centered source composition and distinctive shoulder-length hair relative to prior two Nara portraits. Full historical visual comparison not completed. Product ID and exact asset/path absent from 77 production records and known SNS entries; recent ten episode lines differ, repository phrase search returned no matches (not exhaustive). Original 1536x1024 blob bc4a64de7241db6c46d2b5b9ef3887f038919fd3: central 9:16 source crop x480–1056 retains both eyes, mouth and entire visible earring (~x650–680, y520–670), head side margins relatively tight; actual Flow preview unverified. Ingredients unless actual Frames preview fits. No image changes. Preserve wood split, hook and original proportions; real pieces vary. Catalog price JPY2300 pair and in_stock as of Nov 28; Dec 15 affiliate link inventory records in_stock/HTTP200; seller category page search confirms JPY2300 and 100+ year Yoshino cedar, direct live SKU page not accessible via web; exact stock/checkout unverified. BASE official help confirms overseas purchase options conditional on shop configuration, this SKU/country eligibility unverified. Similar Creema listing is another seller and not accepted as same SKU; no verified Amazon/Rakuten/BECOS/Discovery/minne/ZenMarket same-item affiliate route. No individual link, AI use approval or payout confirmed. Monetization remains stopped. No registration or site changes.
+
+## 10秒の演出
+
+0〜1秒：視線をこちらに向け微笑む。1〜5秒：一度だけ話す。5〜7秒：相手の反応を待つ。7〜9秒：自然な瞬きと深まる笑顔。9〜10秒：優しい視線と呼吸を継続。頭の向きは大きく変えない。背景の木枠や照明も維持。
+
+## Flow指示文 v1
+
+Ingredients推奨、実際の9:16開始プレビューに両目・口元・耳飾り全体が余白付きで収まる場合のみFrames。
+
+```text
+Animate the unchanged attached image of a fictional adult Japanese woman created for SORA. Create one continuous vertical 9:16 eye-level date-perspective shot, 10 seconds if supported.
+
+From frame zero, keep both eyes, mouth, the entire visible ear on screen left, and the full wooden earring including its pointed lower tip comfortably inside the frame. Use a head-and-shoulders composition, not a face close-up. Lock the camera, framing, scale, warm beige wall, any visible wooden window frame, and soft lighting.
+
+Preserve her original shoulder-length dark wavy hair, ivory textured top, face and three-quarter head angle. Keep the single visible long tapered wooden earring exactly as shown: pale sapwood on screen left, reddish-brown heartwood on screen right, fine vertical grain, small gold-colored hook and connector, original length and attachment. No enlargement or extra jewelry; keep hair away from the earring.
+
+She gently shifts her eyes toward you and says once in natural Japanese, finishing within five seconds:
+君といると、時間がゆっくり流れるね。
+
+Warm, elegant native adult Japanese female voice, natural pitch accent, synchronized lips and dry close-miked audio.
+
+After speaking, she listens with a soft smile, blinks naturally around seven to nine seconds, and her smile gradually deepens. Gentle breathing and subtle eye and facial movement continue through the final frame. Keep her head angle nearly unchanged and the entire earring visible. One take, no freeze, loop, zoom, cuts, background changes, echo, repeated speech, ambient sound, music, subtitles or logos.
+```
+
+## Gemini指示文 v1
+
+新規チャットに原本1枚のみ。
+
+```text
+Create one standalone vertical 9:16 video, 10 seconds if supported, using only the attached unchanged SORA image of a fictional AI-generated adult woman, not intended to depict any real person.
+
+Use a fixed eye-level head-and-shoulders portrait. From the first to the final frame, both eyes, mouth, the full visible ear on screen left and the entire long wooden earring including its lower tip must stay inside the frame with comfortable margins. Preserve the original face, three-quarter angle, shoulder-length dark wavy hair, ivory textured top, warm beige background and lighting.
+
+Keep the original single visible tapered cedar earring: pale wood on screen left, reddish-brown wood on screen right, fine vertical grain and the small gold-colored hook and connector. Match its original size, position and shape. No added jewelry or hair covering the earring.
+
+She gently meets your gaze and says once in natural Japanese within five seconds:
+君といると、時間がゆっくり流れるね。
+
+Use a warm, elegant native adult Japanese female voice, natural pitch accent, lip sync and clean dry audio. After the line she listens, smiles a little more warmly, blinks naturally and continues breathing and subtly reacting until the last frame. Keep the original head angle and the earring visible. Fixed camera, one continuous take, no extension, stitching, zoom, freeze, loop, background change, echo, repeated speech, ambient sound, music, subtitles or logos.
+```
+
+## 検品・修正履歴
+
+未生成・未検品・公開未確認。
+
+## TikTok紹介文／Instagramリール紹介文
+
+未作成。実動画照合後に作成。検索語候補：サクラコトバ / Sakurakotoba（実検索未確認）。ANA-05に従い実投稿番号・UTMを対応付ける。
+
+## 次の作業
+
+Generate Nara episode 3 from unchanged v66 original; Flow Ingredients unless actual Frames preview fits, or Gemini new chat. Verify full cedar earring from zero to last frame, exact wood color split/shape/hook, original scale, face, fixed background and continuous post-speech response; audition voice and lip sync. Next new selection: remaining published unused Nara products.

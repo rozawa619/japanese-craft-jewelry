@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/nanao-shuka-nebula-16g-earrings-styling-v13.webp
 - セリフ：「ねえ、今夜は一緒に星を見ない？」
 - 英訳：Hey, shall we watch the stars together tonight?
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v3-revision-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -63,7 +63,7 @@ After the line, she briefly lowers only her eyes, gives a shy smile and returns 
 
 ## 検品・修正履歴
 
-未生成・未検品・公開未確認。実際の尺、声、口パク、見切れ、商品忠実性、後半の動きは生成後に確認する。
+2026-12-15〜16 JST: user reports both Flow and Gemini outputs did not show the accessory. Prior chat sampled attached 10-second MP4 at 0, 0.5, 5.5 and 9s; face-centered crop excludes the screen-right visible ear/stud. Face/background broadly stable on samples; voice/lip sync unverified. Revised v2 prompts supplied in prior chat emphasizing wider ear-inclusive framing; user subsequently reported Gemini response declining depiction of some public figures. Cause not verified. v3 clarification supplied that the source is a fictional AI adult, not intended as a real person; no successful output confirmed. Do not retry a refusal repeatedly; user requested next episode. Preserve prior v1 prompts and mark revision_needed; previous v2/v3 full text not saved at time of issuance.
 
 ## TikTok紹介文／Instagramリール紹介文
 
@@ -72,3 +72,7 @@ After the line, she briefly lowers only her eyes, gives a shy smile and returns 
 ## 次の作業
 
 Generate Nara episode 2 using unchanged v13 original via Flow Ingredients unless actual Frames preview fits, or new Gemini chat. Check original visible stud size, color, shape, earlobe, both eyes and mouth, stable background/framing, continuous post-speech motion, audio and lip sync. Next new selection: remaining published unused Nara products; retain all previous episode statuses.
+
+## 2026-12-16 引継ぎ追記
+
+2026-12-15〜16 JST: user reports both Flow and Gemini outputs did not show the accessory. Prior chat sampled attached 10-second MP4 at 0, 0.5, 5.5 and 9s; face-centered crop excludes the screen-right visible ear/stud. Face/background broadly stable on samples; voice/lip sync unverified. Revised v2 prompts supplied in prior chat emphasizing wider ear-inclusive framing; user subsequently reported Gemini response declining depiction of some public figures. Cause not verified. v3 clarification supplied that the source is a fictional AI adult, not intended as a real person; no successful output confirmed. Do not retry a refusal repeatedly; user requested next episode. Preserve prior v1 prompts and mark revision_needed; previous v2/v3 full text not saved at time of issuance.
