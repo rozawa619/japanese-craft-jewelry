@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-iwaya-urushi-9mm-hook-earrings-v23.webp
 - セリフ：「ねえ、私のこと見つけてくれた？」
 - 英訳：Hey, did you find me?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v2-ready（新しい動画の映像サンプル確認済み、画角・後半の動き改善、細部・音声未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -56,7 +56,7 @@ Use a cute, elegant native adult Japanese female voice, natural Japanese pitch a
 
 ## 検品・公開
 
-生成・検品・紹介文確定・投稿は未実施。実動画を確認して紹介文を作成する。商品価格、色別在庫、同一商品提携は区別する。投稿別リンクは docs/monetization-analytics.md ANA-05 に従う。
+新しい動画の映像サンプル確認・Instagram下書き作成済み。最終検品と公開は未確認。商品価格、色別在庫、同一商品提携は区別する。投稿別リンクは docs/monetization-analytics.md ANA-05 に従う。
 
 ## 次の作業
 
@@ -103,3 +103,51 @@ After the line, she must not become still. She continues to hold eye contact lik
 
 No cuts, no zoom, no background change, no echo, no reverb, no doubled voice, no ambient sound, no music, no subtitles, and no logos.
 ```
+
+## Instagramリール紹介文
+
+2026-12-15 JST・映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出で書き起こしではない。検索語の動作と現在庫は未確認。
+
+```text
+Meet me in Yame, Fukuoka. ❤️
+
+Hey, did you find me?
+
+A gentle smile and a little touch of red for our date today.
+
+Today's accessories are the red urushi-bead hook earrings by Iwaya.
+
+Small wooden beads finished with traditional Japanese lacquer bring a beautiful, glossy accent to a simple beige outfit.
+
+The timeless beauty of Japanese craftsmanship, captured in a tiny touch of color.
+
+Did you notice my earrings before my smile?
+
+Discover this piece via the link in my bio. Search for “Iwaya hook earrings”.
+
+福岡・八女で待ち合わせ。
+
+「ねえ、私のこと見つけてくれた？」
+
+今日のアクセサリーは、漆工房岩弥の「漆玉9mm フックピアス レッド」。
+
+木の玉に漆を重ねた、深みのある赤と美しい艶が魅力的。
+
+優しいベージュのブラウスに、小さな赤のアクセントを添えて。
+
+私の笑顔とピアス、どっちに先に気づいた？❤️
+
+プロフィールのリンクから「岩弥 漆玉 フックピアス」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #漆アクセサリー #Fukuoka #JapaneseJewelry #UrushiJewelry
+```
+
+## Instagram用添付動画確認（2026-12-15 JST）
+
+2026-12-15 JST: Opened actual uploaded authenticated_video_361502a909764d6e325f586238b8fd406f4c00712f8107dd7dfae649768eae6f.mp4. OpenCV/ffprobe confirm 512x910, 30 fps, 300 frames, 10.000 s video, 9.981667 s audio stream. Visually inspected decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s against current main original v23 blob 0fc2d59cc8cefe315903670a42c73698db5fafaa and authoritative product JSON src/data/prefectures/fukuoka/products/iwaya-urushi-9mm-hook-earrings.json. Low bun, side-parted dark hair, pale beige stand-collar blouse, neutral taupe background and one visible red spherical drop on screen-right ear identify Fukuoka episode 10. Full crown, both eyes, mouth, visible ear and whole visible earring fit in sampled frames with comfortable margins; earring edge clearance visibly improved relative to prior review. Bead shape, glossy red color, attachment and approximate face-relative scale broadly match original; exact hook/connecting loop geometry, finish and physical size not certified at contact-sheet resolution. No obvious added jewelry or isolated new facial dark spots. Hair and outfit broadly consistent and background stable in sampled frames. Mouth moves in early samples, closed with gentle smile at 5 s; natural blinking visible at 7 and near final sample. All 300 frames decoded; adjacent-frame mean absolute grayscale difference at 144x256 resolution: first five seconds approx 0.937, last five seconds 0.521, after 7 seconds 0.537; no identical adjacent reduced grayscale frames. Prior review recorded last-half 0.2445, suggesting improved late movement if measurement settings comparable; earlier method not independently reproduced. This is not proof of natural motion or full temporal fidelity. Audio not auditioned: actual words, pronunciation, repetition, echo, timing, ambient audio and lip sync unverified. Actual tool/model/mode/prompt version unknown; do not assume v2 was used. Prior visual revision issues appear improved; retain new clip as candidate generated_unreviewed pending audio and fine product detail, preserve v2 prompts and rejected take history. Caption uses planned line not transcript; product facts from authoritative record, CTA terms not independently search-tested, three English hashtags, AI styling disclosure. Current stock and SNS publication unverified. Preserve current Nara episode and concurrent decisions.
+
+## Instagram作成後の次の作業
+
+Retain latest episode 10 candidate: improved earring/head margins and late motion in sampled review. Check fine hook/bead detail, source-relative scale and continuous natural movement, audition actual dialogue, timing, pronunciation, echo, repetition and lip sync before final acceptance. Instagram draft saved; publication unverified. Preserve v2 prompts, previous rejected take and current Nara episode.
