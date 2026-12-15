@@ -1,0 +1,3930 @@
+{
+  "schemaVersion": 1,
+  "applicationCommit": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd",
+  "version": "0.45.12",
+  "verifiedAt": "2026-12-15T08:28:58.150Z",
+  "deployment": {
+    "pages": {
+      "runId": 49496718281,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718281",
+      "jobId": 152377290560,
+      "completedAt": "2026-12-15T08:24:17Z"
+    },
+    "customVerification": {
+      "runId": 49496718357,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718357"
+    },
+    "workers": {
+      "checkId": 152377414969,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/runs/152377414969",
+      "completedAt": "2026-12-15T08:24:13Z"
+    },
+    "pagesArtifact": {
+      "id": 16858585251,
+      "name": "github-pages",
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16858585251/zip",
+      "bytes": 153714933,
+      "digest": "sha256:79affefaf6b8fafc62698ee068ed1617066408e5d35098ab3151dba5318420e8",
+      "expiresAt": "2026-12-16T08:23:51Z",
+      "headSha": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd"
+    }
+  },
+  "method": {
+    "buildCensus": "Every localized product and collection page was inspected in each release-profile build.",
+    "liveHttp": "Anonymous HTTPS GET only. Compare live HTML and registered images byte for byte with both local production profiles. Compare full sitemap membership. No browser script, analytics, map or advertising execution.",
+    "browser": "Microsoft Edge touch viewport at 320px and 390px using current public HTTPS responses. Third-party requests were blocked and consent was not granted. One no-JavaScript flow per host was also checked."
+  },
+  "sites": [
+    {
+      "host": "apex",
+      "origin": "https://soracraftjewelry.com",
+      "base": "/",
+      "sitemapUrls": 2327,
+      "census": {
+        "checkedAt": "2026-12-15T08:24:59.828Z",
+        "origin": "https://soracraftjewelry.com",
+        "base": "/",
+        "sitemapUrls": 2327,
+        "pages": {
+          "ja": {
+            "objects": 623,
+            "places": 47,
+            "makers": 327,
+            "crafts": 153,
+            "materials": 2
+          },
+          "en": {
+            "objects": 623,
+            "places": 47,
+            "makers": 327,
+            "crafts": 153,
+            "materials": 2
+          }
+        },
+        "soloShortcuts": 1244,
+        "soloFallbacks": [
+          {
+            "locale": "ja",
+            "id": "hamamatsuya-18k-pierced"
+          },
+          {
+            "locale": "en",
+            "id": "hamamatsuya-18k-pierced"
+          }
+        ],
+        "relatedCardLinks": 3738,
+        "collectionPhotoIntros": 1058,
+        "prefectureVisitLinks": 94,
+        "hubVisualLinks": 20,
+        "errors": []
+      },
+      "browser": {
+        "mode": "public responses",
+        "profile": "https://soracraftjewelry.com/",
+        "checks": 41,
+        "blockedRequests": [],
+        "pageErrors": [],
+        "rows": [
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "no JavaScript → prefecture visit anchor and native sources"
+          }
+        ]
+      },
+      "http": {
+        "id": "apex",
+        "sitemap": {
+          "urls": 2327,
+          "sha256": "8d25f38a7d349e66e3913e3bc7c76ed05a57b1689394c07de354dcc328a51545",
+          "byteMatch": true
+        },
+        "results": [
+          {
+            "route": "",
+            "kind": "entry",
+            "sha256": "df5e9db40246738e0baa89b9e6b03867cbc2b002ae8fe9a8c82db8956b7ab544",
+            "bytes": 9810
+          },
+          {
+            "route": "ja/",
+            "kind": "sample",
+            "sha256": "fefc0df0d6096d41e37173b66fd406024faa7189fdf786fbeef1e1f7be62f088",
+            "bytes": 482195
+          },
+          {
+            "route": "ja/objects/",
+            "kind": "sample",
+            "sha256": "16ffc4645206c5271a508c186c18da8e678f0eb4b411f43fe445e18fa4bf150d",
+            "bytes": 2516800
+          },
+          {
+            "route": "ja/places/",
+            "kind": "sample",
+            "sha256": "c5010c42e050c75cb57aaf50037a9a8fe9c27fe296f1c81aa601fcd546d5b9fd",
+            "bytes": 278958
+          },
+          {
+            "route": "ja/materials/glass/",
+            "kind": "sample",
+            "sha256": "acdeafa986de62e4477de0c4cd23b5258fb854124f76302332da54eac4f20d32",
+            "bytes": 370114
+          },
+          {
+            "route": "ja/materials/wood/",
+            "kind": "sample",
+            "sha256": "98f84b802bd728064121611564df543ea7e894e23f69368fb5f662503bbf016a",
+            "bytes": 220211
+          },
+          {
+            "route": "ja/sora/",
+            "kind": "sample",
+            "sha256": "96874721ad03a9d3d628fe1ee4df362ba2c34e07044380def940c29fed179ad5",
+            "bytes": 731890
+          },
+          {
+            "route": "ja/jewelry/clip-on-earrings/",
+            "kind": "sample",
+            "sha256": "bc9fea290bdc3d823cb88c3b07c10316deb3c6ff89c2b6d24f2241c2b9e71d85",
+            "bytes": 49998
+          },
+          {
+            "route": "ja/gifts/japanese-souvenirs/",
+            "kind": "sample",
+            "sha256": "428d3c84cc7ecc187886f99eed3343d68a041e980b4b62c0af8cb5c3c7a86b77",
+            "bytes": 45552
+          },
+          {
+            "route": "ja/crafts/kurume-kasuri-accessories/",
+            "kind": "sample",
+            "sha256": "48716e3e1ae9769354537490cfce5b4479a8b42edf00d7059061389dbedbc842",
+            "bytes": 31344
+          },
+          {
+            "route": "ja/crafts/edo-lacquerware/",
+            "kind": "sample",
+            "sha256": "680b1c53fef7fd1ffb7697e22d8f8c61f0e5d6f5b337e21e958ae65b597f6224",
+            "bytes": 32740
+          },
+          {
+            "route": "ja/crafts/izumo-magatama-jewelry/",
+            "kind": "sample",
+            "sha256": "3a5d0000158e1ad9b1f8c03afb4768fd606eeee8ccebaa9433dfde706534b923",
+            "bytes": 31876
+          },
+          {
+            "route": "ja/makers/sur-tsugi/",
+            "kind": "sample",
+            "sha256": "6476153ab2ef76c01208da70dc88ed615ffd5732041e9902623e431d41c78837",
+            "bytes": 45328
+          },
+          {
+            "route": "ja/makers/arcos/",
+            "kind": "sample",
+            "sha256": "1ee0ff49b84b3f2d6ef861f763abac4c3b3e34694273e830222083f8d0266e86",
+            "bytes": 34045
+          },
+          {
+            "route": "ja/makers/simprich/",
+            "kind": "sample",
+            "sha256": "0f64f33be9fdbc84c6c6036589074a1e67d05c28adc96410d4e1d251b043d6b3",
+            "bytes": 46401
+          },
+          {
+            "route": "ja/objects/hamamatsuya-18k-yosegi-earrings/",
+            "kind": "sample",
+            "sha256": "507b6bba059cc9d2ce051ffccd360e229fb47dbbb3f3172e73ad4fa903cca878",
+            "bytes": 64467
+          },
+          {
+            "route": "ja/objects/hamamatsuya-surgical-stainless-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "8aa3cf55183e486e0b68e2c653823b5032f58ccf2a5074f9c73fd06665b9a23e",
+            "bytes": 70449
+          },
+          {
+            "route": "ja/objects/nitta-yonezawa-ori-striped-silk-brooch-a/",
+            "kind": "sample",
+            "sha256": "f10c8c8d2759da7650dd1ce2abb24cb099de7902abd756f5705b103f2e165f38",
+            "bytes": 66628
+          },
+          {
+            "route": "ja/objects/studiowaza-yao-cherry-pink-tombodama-necklace-cp01/",
+            "kind": "sample",
+            "sha256": "442c207017037e281c096afa30d35e4aac34e6bb3e0d28650dd632703f82ce33",
+            "bytes": 66620
+          },
+          {
+            "route": "ja/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "sample",
+            "sha256": "5b95d2c5edbd79a95e75c3ea3fbba493d687b263513fb178d9446841459f498a",
+            "bytes": 69444
+          },
+          {
+            "route": "ja/objects/menoya-izumo-magatama-n15-necklace/",
+            "kind": "sample",
+            "sha256": "42893515c0facfe732fea20ee7954dd37d12019cad631a3900a8fb5f17fd3570",
+            "bytes": 65492
+          },
+          {
+            "route": "en/",
+            "kind": "sample",
+            "sha256": "7bed2727fec036b664e168e910db3d855812c770bcfb9aeae636e9c23c2e7e45",
+            "bytes": 464489
+          },
+          {
+            "route": "en/objects/",
+            "kind": "sample",
+            "sha256": "26b6e68bcf4b2f5f99a860546ffe86f1967b499611d083ad29f01314c641d13f",
+            "bytes": 2499994
+          },
+          {
+            "route": "en/places/",
+            "kind": "sample",
+            "sha256": "f602a464bfd6783646daeb82856614487116b192a0eb85435282cef3561bd637",
+            "bytes": 267113
+          },
+          {
+            "route": "en/materials/glass/",
+            "kind": "sample",
+            "sha256": "8befa3a058b8d8204d4c9bd6d61e792b4897836d35e69ff6f7db052b6de76e1a",
+            "bytes": 367629
+          },
+          {
+            "route": "en/materials/wood/",
+            "kind": "sample",
+            "sha256": "43f9c8e9e61c6aa5b9ed4f8c64b46585f33340b79d2334a45437cc63ddc23355",
+            "bytes": 220016
+          },
+          {
+            "route": "en/sora/",
+            "kind": "sample",
+            "sha256": "469d8d48500e5941287737f6eb4de4b73273bf588a6631d821236ced8eb97d6c",
+            "bytes": 712117
+          },
+          {
+            "route": "en/jewelry/clip-on-earrings/",
+            "kind": "sample",
+            "sha256": "e35fe9dd2178db39a1f407f6742abe6ad95ae8ca74c7166c4bc4bb532f34a983",
+            "bytes": 48656
+          },
+          {
+            "route": "en/gifts/japanese-souvenirs/",
+            "kind": "sample",
+            "sha256": "1bd0ece4090a0d8a544c95b3ab03983589c7675a3cdf60c277d9316d69224f0d",
+            "bytes": 44240
+          },
+          {
+            "route": "en/crafts/kurume-kasuri-accessories/",
+            "kind": "sample",
+            "sha256": "fbc5c588803cfb6a9768bb8c2433cf4eef2e9ffe5edfade6dc1d2d27b561b41a",
+            "bytes": 30613
+          },
+          {
+            "route": "en/crafts/edo-lacquerware/",
+            "kind": "sample",
+            "sha256": "d79835351ccb5431822017a06043f34c16071f3d91e7d8b35fc160878e4cb1fc",
+            "bytes": 32007
+          },
+          {
+            "route": "en/crafts/izumo-magatama-jewelry/",
+            "kind": "sample",
+            "sha256": "adecff73db3c475ebbf64bb2a1a0ebd6805d8d373b52b9ed5e8e58180b788ad1",
+            "bytes": 31095
+          },
+          {
+            "route": "en/makers/sur-tsugi/",
+            "kind": "sample",
+            "sha256": "d7537dce6653b78bf4a13176c74146fb70e794256566adbd2597b60597de64dd",
+            "bytes": 44609
+          },
+          {
+            "route": "en/makers/arcos/",
+            "kind": "sample",
+            "sha256": "1641b76dab257009b8a9a73297c1d6f8994bc21ac3005090f3765987b02ea33f",
+            "bytes": 32948
+          },
+          {
+            "route": "en/makers/simprich/",
+            "kind": "sample",
+            "sha256": "0f9098f253381ec59f8f9a8d514d9705eb19a05d90926e3e881a741a279ecaf1",
+            "bytes": 45235
+          },
+          {
+            "route": "en/objects/hamamatsuya-18k-yosegi-earrings/",
+            "kind": "sample",
+            "sha256": "3cad7f93cd4db1f23d34a29d12ddd7542712f6d2af269a9c2227f78bf13057f5",
+            "bytes": 63138
+          },
+          {
+            "route": "en/objects/hamamatsuya-surgical-stainless-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "4eafb072c9d24562422995372871f36df38f42f6959f74e0b9c4814946a5f305",
+            "bytes": 68678
+          },
+          {
+            "route": "en/objects/nitta-yonezawa-ori-striped-silk-brooch-a/",
+            "kind": "sample",
+            "sha256": "1460cd41b7dbabfbf4a54420ecdde94c1e469c5690e34f0c0b499397a79fb1a0",
+            "bytes": 65539
+          },
+          {
+            "route": "en/objects/studiowaza-yao-cherry-pink-tombodama-necklace-cp01/",
+            "kind": "sample",
+            "sha256": "01112df2a0e5c51da5b576429dda015e08c85d7ab4ed38dfc51f54c5641e8aff",
+            "bytes": 64809
+          },
+          {
+            "route": "en/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "sample",
+            "sha256": "bd4f270608e8a2fc2b2526b5446833041ff0cb7c88cbcebb7697ab0921afccee",
+            "bytes": 67065
+          },
+          {
+            "route": "en/objects/menoya-izumo-magatama-n15-necklace/",
+            "kind": "sample",
+            "sha256": "97df80b257bd3c28bc4a6da1224cc6d53dd628aac6d945c34f2a5bb17a668b2f",
+            "bytes": 63777
+          },
+          {
+            "route": "en/places/aichi/",
+            "kind": "prefecture",
+            "sha256": "fb2176db97031fda3db4e2e3fe49d9daa97a1b2b04defc4414d4ad0468ace142",
+            "bytes": 143133
+          },
+          {
+            "route": "en/objects/kato-suke-drop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "1eb3c1a2a95d7dcbedef4d8fd4b5f4d89917358f029be3cc0f7887f6e167c257",
+            "bytes": 67798
+          },
+          {
+            "route": "images/kato-green-cloisonne-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "902f000ffcd13d7ae837d81caba9c5491f0fc7a2b5e529e245410f0937c86e86",
+            "bytes": 106422
+          },
+          {
+            "route": "en/places/akita/",
+            "kind": "prefecture",
+            "sha256": "ae797d4d59c4df2812fc02f3d8b78652e70042a6f78a794325170b483fd3d35a",
+            "bytes": 150534
+          },
+          {
+            "route": "en/objects/yadome-akita-rice-silver-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "0bfabaa05a470578d1758aec385643b868b0e178a8df9ac34dde93eb0f1e797d",
+            "bytes": 71294
+          },
+          {
+            "route": "images/styling-jp-yadome-akita-rice-silver-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "bd183ed3d8c5092627c294b9ab7e7ce4f1e03365a77ff465c9204b7bbd4292b6",
+            "bytes": 75384
+          },
+          {
+            "route": "en/places/aomori/",
+            "kind": "prefecture",
+            "sha256": "da5a2821d43be1db2af21108e4e13aeb13d2419898128b66e6372b1dbf0e53f3",
+            "bytes": 138598
+          },
+          {
+            "route": "en/objects/fukushi-tsugaru-red-pick-necklace/",
+            "kind": "visit target",
+            "sha256": "bd66b008d5886a989cbc6a0a2634af7f78227eb61fc8f27d370d6f4497eb0102",
+            "bytes": 66569
+          },
+          {
+            "route": "images/styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "kind": "representative image",
+            "sha256": "c69e5d8482859f010f27eb650d1a34c10d0900cda194248b79d0fe97707e8579",
+            "bytes": 114020
+          },
+          {
+            "route": "en/places/chiba/",
+            "kind": "prefecture",
+            "sha256": "55e2706f5e179fffe8ca965b9510ff7408faad3235efd70271496f89c38c8fd5",
+            "bytes": 143003
+          },
+          {
+            "route": "en/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "visit target",
+            "sha256": "1091c3cd0e1dd255c5e974fdb3718e6bd3fbcf9dcc0ca53026dfb85527863e0a",
+            "bytes": 65347
+          },
+          {
+            "route": "images/arcos-cosmic-spiral-pendant-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "e5096f550f3eb32f31c77310a9862d48a08c86077e3581dbc87f477534f948b2",
+            "bytes": 114714
+          },
+          {
+            "route": "en/places/ehime/",
+            "kind": "prefecture",
+            "sha256": "77e3cd3f59fd53e107ba4381823e73dfd204a43ae4eaacf417a6973e255841b4",
+            "bytes": 136990
+          },
+          {
+            "route": "en/objects/yamashita-uwajima-akoya-four-pearl-chain-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "9f075c16237d77fb8585545b826ec5117f73a3a4a4091ab6da6a25c23c7fd5ec",
+            "bytes": 68144
+          },
+          {
+            "route": "images/styling-jp-yamashita-uwajima-akoya-four-pearl-chain-pierced-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "1fd6be681abe48e0fc61aea9e19cc482bf6b153bdc77e7605e7145de812be1f4",
+            "bytes": 69772
+          },
+          {
+            "route": "en/places/fukui/",
+            "kind": "prefecture",
+            "sha256": "09aeae9e9fda3ff8a0e3ac79d8999c7b130a5bbae4aefacab0eaca6853c68f83",
+            "bytes": 132101
+          },
+          {
+            "route": "en/objects/sur-basic1-clear-pearl-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "980c8b28626138f10c1c415aeb6b63e4c81f88141b816588dfa0560374233ee3",
+            "bytes": 70168
+          },
+          {
+            "route": "images/styling-jp-sur-basic1-clear-pearl-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "0c02c330ed1cafe4dc0798d51cd8aacc95ae969cdacbc37b49a189e1be2a5a7d",
+            "bytes": 73726
+          },
+          {
+            "route": "en/places/fukuoka/",
+            "kind": "prefecture",
+            "sha256": "486075915c6d4fd3684f8d11350f53b70611bee579ef6fdaaa9306cc323f1644",
+            "bytes": 129750
+          },
+          {
+            "route": "en/objects/iwaya-urushi-9mm-hook-earrings/",
+            "kind": "visit target",
+            "sha256": "dd32740e0d790c41c75c1b09d68d0f809623d858d65da4226cee128ee7011c10",
+            "bytes": 66476
+          },
+          {
+            "route": "images/styling-jp-iwaya-urushi-9mm-hook-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "5c0d35c5caa8c1f955be05217dad557f442492db8acb30395bfee145cf1eb988",
+            "bytes": 74360
+          },
+          {
+            "route": "en/places/fukushima/",
+            "kind": "prefecture",
+            "sha256": "bb84bc954423fc2e0b7fd8967cc6f6fc1223163fb83eb8fb7d6d6dea86876d26",
+            "bytes": 158084
+          },
+          {
+            "route": "en/objects/sakamoto-tsuya-jewel-tang-crimson-pendant/",
+            "kind": "visit target",
+            "sha256": "15f046dc9ce9ee29a4f3bb248a20fbe6243d5f37e36ccc4dc58ee38e8063f2dc",
+            "bytes": 66206
+          },
+          {
+            "route": "images/styling-jp-sakamoto-tsuya-jewel-tang-crimson-pendant-v35.webp",
+            "kind": "representative image",
+            "sha256": "6f6fe4a43f4dc3b6a1b2c1445ed96efad48f7d1f93ccd5d56bd04a3a18c327c1",
+            "bytes": 73692
+          },
+          {
+            "route": "en/places/gifu/",
+            "kind": "prefecture",
+            "sha256": "4b42aa7b3f9566b8e894bb925ef79a8e2cc3643baeff38b2b1c8afa9256135bc",
+            "bytes": 133493
+          },
+          {
+            "route": "en/objects/nanayosha-punu-gold-vanilla-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "b16b762ec9fb0ff57cc3ec696fa61ad0223e0f0bef62c32fd3673f4339071a1f",
+            "bytes": 71611
+          },
+          {
+            "route": "images/styling-jp-nanayosha-punu-gold-vanilla-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "506f8c47a158857ef00c99510ab46b9555bcf426a017b4e699dbb7ecdfdf50cb",
+            "bytes": 88336
+          },
+          {
+            "route": "en/places/gunma/",
+            "kind": "prefecture",
+            "sha256": "ce9a75658c80ff3490961fe2e9f4970d6058985bf13824bdc668745d442823ff",
+            "bytes": 118974
+          },
+          {
+            "route": "en/objects/triple-o-kiryu-gold-oval-embroidered-pendant/",
+            "kind": "visit target",
+            "sha256": "4a3d3ebd31ea20f5379a299caf0f75c42a511fb559c3c5e3d6364d81f2c94d17",
+            "bytes": 67975
+          },
+          {
+            "route": "images/styling-jp-triple-o-kiryu-gold-oval-embroidered-pendant-v66.webp",
+            "kind": "representative image",
+            "sha256": "3b2688c7e67ccff1130ea734c47ff6b6dd48d1c8afbe0a7626f5eb1324e023ae",
+            "bytes": 73864
+          },
+          {
+            "route": "en/places/hiroshima/",
+            "kind": "prefecture",
+            "sha256": "0112ed42f97679f5cea702238bb44ae2fc5b1211aeed153b317d744090e4afe5",
+            "bytes": 162234
+          },
+          {
+            "route": "en/objects/earth-hiroshima-origami-crane-chain-earrings/",
+            "kind": "visit target",
+            "sha256": "83c55c1eff1297ceac0fb6cc2dc8686b77cec2f3cfb689cfe4bb00e0c001a738",
+            "bytes": 69955
+          },
+          {
+            "route": "images/styling-earth-hiroshima-origami-crane-chain-earrings-v16.webp",
+            "kind": "representative image",
+            "sha256": "bdb09652065e2f8b59038117620cfeb384b798b9b42e18900ad20c9c5dbd8526",
+            "bytes": 60058
+          },
+          {
+            "route": "en/places/hokkaido/",
+            "kind": "prefecture",
+            "sha256": "4e4741cc2e0b70f4eaa7138227988bfce937a38444f6677f2d780499893ddc98",
+            "bytes": 146550
+          },
+          {
+            "route": "en/objects/yukieglass-mint-veil-earrings/",
+            "kind": "visit target",
+            "sha256": "25d7af8c259d0987f214a9b550b6cc15b487126b69b16c0b44692021cee25a7f",
+            "bytes": 67715
+          },
+          {
+            "route": "images/yukie-mint-glass-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "a48b1ffc189f52a29e29624a905d0143780130b6f8a0e524547b90df0742e8f3",
+            "bytes": 89474
+          },
+          {
+            "route": "en/places/hyogo/",
+            "kind": "prefecture",
+            "sha256": "185b65e14b04a268538010d801e7b9866f29bad5b6e7fddcdb679cbcd4019317",
+            "bytes": 153655
+          },
+          {
+            "route": "en/objects/pearl-pearl-kobe-coulee-black-akoya-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "4edb1ee11201c0872198d64b95d1e46fd2edfdd4d266641dc756648b6d8524d8",
+            "bytes": 69760
+          },
+          {
+            "route": "images/styling-jp-pearl-pearl-kobe-coulee-black-akoya-pierced-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "9f02b6c8848993f3ac29a41e4f0317be44f5950b3531338a79becd24dacbf4ba",
+            "bytes": 68898
+          },
+          {
+            "route": "en/places/ibaraki/",
+            "kind": "prefecture",
+            "sha256": "2fbc81bb22145c9aa909b28769db020db6d4fe53f5e0c71e64697fcc2b4a84ef",
+            "bytes": 125969
+          },
+          {
+            "route": "en/objects/hedera-hue-ushiku-mixed-color-sapphire-k10-necklace-nc003/",
+            "kind": "visit target",
+            "sha256": "eae2b106023400d5f5090fe039108a9c03d8b0a18dd36b29f50c9d4932d2b59a",
+            "bytes": 69397
+          },
+          {
+            "route": "images/styling-jp-hedera-hue-ushiku-mixed-color-sapphire-k10-necklace-nc003-v46.webp",
+            "kind": "representative image",
+            "sha256": "41d0d2c2ec33182e125156d069cecf6b725ff7ed71fc8cc5556312b006c1bea4",
+            "bytes": 56998
+          },
+          {
+            "route": "en/places/ishikawa/",
+            "kind": "prefecture",
+            "sha256": "17080b2a9fbb11a201b209682f1211964c3167046b565c6bccfe0f48bb1b63af",
+            "bytes": 124898
+          },
+          {
+            "route": "en/objects/hakuza-kanazawa-gold-leaf-acrylic-bangle-towairo/",
+            "kind": "visit target",
+            "sha256": "e2eba94c7aacdfa4fbbc455a2bda24a474d0cc12d53aa57ca77e88bffeab1a8e",
+            "bytes": 72266
+          },
+          {
+            "route": "images/styling-jp-hakuza-kanazawa-gold-leaf-acrylic-bangle-towairo-v36.webp",
+            "kind": "representative image",
+            "sha256": "26f7993887da3667773b72ab2c2f3a09f619019af7096f72dd72826f39630eb4",
+            "bytes": 170308
+          },
+          {
+            "route": "en/places/iwate/",
+            "kind": "prefecture",
+            "sha256": "0577e1a6e3c614c4bef046bccf269db0b15a9259d4ee72d8b29946007b3fa173",
+            "bytes": 128374
+          },
+          {
+            "route": "en/objects/kuji-amber-dark-teardrop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "e236a461f7c246766fa9ef1b2c72cdc05b10a9a1db947e5c6beec4b220556610",
+            "bytes": 67906
+          },
+          {
+            "route": "images/styling-jp-kuji-amber-dark-teardrop-pierced-earrings-v27.webp",
+            "kind": "representative image",
+            "sha256": "c07212196e8f6c2c644374062e989d84277da711ca4671c5d1a360dadea3e9b7",
+            "bytes": 66460
+          },
+          {
+            "route": "en/places/kagawa/",
+            "kind": "prefecture",
+            "sha256": "7a7d76b029132e097dc34a7886148c7c122a6bc68f5bbf0d2b98048a178c4357",
+            "bytes": 141977
+          },
+          {
+            "route": "en/objects/dizzy459-only-you-red-lacquer-rose-ring/",
+            "kind": "visit target",
+            "sha256": "6da66c136d93afd9291003285449f7ff15143d306c904fba5d15652213beaa66",
+            "bytes": 66582
+          },
+          {
+            "route": "images/styling-jp-dizzy459-only-you-red-lacquer-rose-ring-v35.webp",
+            "kind": "representative image",
+            "sha256": "6df846678b020c34a16b20d49d5a8118f9e07fdec5f3ae827f2fdcdb578aa7cf",
+            "bytes": 86846
+          },
+          {
+            "route": "en/places/kagoshima/",
+            "kind": "prefecture",
+            "sha256": "a3aac43f4fc03cfc29903811666c700b6b55fcb9199699f32f996dcf89a06ec8",
+            "bytes": 148510
+          },
+          {
+            "route": "en/objects/shimadzu-satsuma-kiriko-hikari-l-pendant/",
+            "kind": "visit target",
+            "sha256": "9ff8e3f62bcd07cc4d09b9d9e0716e0304e04e1991bce89c6fd450f390ba58f0",
+            "bytes": 71222
+          },
+          {
+            "route": "images/styling-jp-shimadzu-satsuma-kiriko-hikari-l-pendant-v66.webp",
+            "kind": "representative image",
+            "sha256": "4dcebd77a748025f3bf52b0733450ad06590f441ed97b16dcc2ccdad8286672d",
+            "bytes": 67208
+          },
+          {
+            "route": "en/places/kanagawa/",
+            "kind": "prefecture",
+            "sha256": "76ba739795fee0be93d6b5aece75873d261ffdf89b7ff55a5b1939b81814f1d4",
+            "bytes": 176947
+          },
+          {
+            "route": "images/hakone-yosegi-pierced-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "ad9d3b1505f50b0e32ceac11c274917f78293ae87acfcf44509a0c4427dbf5b3",
+            "bytes": 96330
+          },
+          {
+            "route": "en/places/kochi/",
+            "kind": "prefecture",
+            "sha256": "277959d23939799644ba07c1312bf1144aa29d9bf9dbae23790351ee7a272051",
+            "bytes": 133856
+          },
+          {
+            "route": "en/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+            "kind": "visit target",
+            "sha256": "ef5beee57cad487a6ec517d758b7797065b8cc2c910516f993ce370c5d70815b",
+            "bytes": 69054
+          },
+          {
+            "route": "images/styling-jp-kochi-sango-pn04-deep-sea-coral-magatama-pendant-v38.webp",
+            "kind": "representative image",
+            "sha256": "e6f962d8bc0be951b9ee8a6ff41cd5ba7b7aadd0fd51f22034c90d8d211ba878",
+            "bytes": 146142
+          },
+          {
+            "route": "en/places/kumamoto/",
+            "kind": "prefecture",
+            "sha256": "0f05116044e167f4bdbc5a73ec420c6716d62b9779208f993f4719acccabe537",
+            "bytes": 179861
+          },
+          {
+            "route": "en/objects/mitsusuke-higo-zogan-shizuku-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "460ffe89409048a85c3043a48bf4a80b602d26bba8256f0a55c86322e2a7ea9e",
+            "bytes": 71112
+          },
+          {
+            "route": "images/styling-jp-mitsusuke-higo-zogan-shizuku-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "3b546a03c2a8c795ae24db229774d58012efdb711ad251ec47a007bea2ece584",
+            "bytes": 67318
+          },
+          {
+            "route": "en/places/kyoto/",
+            "kind": "prefecture",
+            "sha256": "05999b13ca0c677995f98746d2f335d09fdb3cea96a158016cc995d6c5993abd",
+            "bytes": 153956
+          },
+          {
+            "route": "en/objects/morphosphere-ultramarine-pansy-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "2e7c3401fbf38a915411060d93f1f318af01f8a4dae158071ce003ed88191aa7",
+            "bytes": 78159
+          },
+          {
+            "route": "images/styling-jp-morphosphere-ultramarine-pansy-pierced-earrings-v66.webp",
+            "kind": "representative image",
+            "sha256": "523a2e5145f06c8244b9600912afeb43f7d506febed3a5610f5a0cd95e399d89",
+            "bytes": 83576
+          },
+          {
+            "route": "en/places/mie/",
+            "kind": "prefecture",
+            "sha256": "6c8628c2a69bd549b2a9377ce44af12b1414d8dafabc0a89a822c16f38a940c6",
+            "bytes": 150507
+          },
+          {
+            "route": "en/objects/hirai-iga-kumihimo-three-mini-odamaki-black-gold-necklace/",
+            "kind": "visit target",
+            "sha256": "b186da1e26138287d7d8ae70c7c440fa7bc512e08b269fe17409356509c2ae0f",
+            "bytes": 68260
+          },
+          {
+            "route": "images/styling-jp-hirai-iga-kumihimo-three-mini-odamaki-black-gold-necklace-v39.webp",
+            "kind": "representative image",
+            "sha256": "f6742db9ad5d7cbf5d8250483f40e72d5534bc8652040932df5fe0878e9efc2b",
+            "bytes": 69780
+          },
+          {
+            "route": "en/places/miyagi/",
+            "kind": "prefecture",
+            "sha256": "b2027a7f590dd600a5f89b93cd0545d2460e5b7c10ae9484842964c86f5d3780",
+            "bytes": 147346
+          },
+          {
+            "route": "en/objects/hikari-crew-reclaimed-ceramic-earrings-247/",
+            "kind": "visit target",
+            "sha256": "490b9c8d57e1126377e36a885f651c413be2eedc1a7843d8a4dae74d14260426",
+            "bytes": 66837
+          },
+          {
+            "route": "images/styling-jp-hikari-crew-reclaimed-ceramic-earrings-247-v35.webp",
+            "kind": "representative image",
+            "sha256": "646ca62dd90e00521d37acab0e97ff2ef63eb31572d884a7ae046f6d3eafa77a",
+            "bytes": 79160
+          },
+          {
+            "route": "en/places/miyazaki/",
+            "kind": "prefecture",
+            "sha256": "34ef613fb25ac7eaeda35e4c5bc9e5f32c9afca97cfdcbe3147a95a5eb2abd65",
+            "bytes": 137299
+          },
+          {
+            "route": "en/objects/nori-jewel-inicio-martelo-hammered-silver-pair-rings/",
+            "kind": "visit target",
+            "sha256": "4250eaa8aaa6236d5f30aa015c4d52f70a40823d6903e9fea3eb3f21520e64f4",
+            "bytes": 69110
+          },
+          {
+            "route": "images/styling-jp-nori-jewel-inicio-martelo-hammered-silver-pair-rings-v39.webp",
+            "kind": "representative image",
+            "sha256": "30829ff3c2e26a6c612f44c18ed691c0e0d2f500746663382110cf3de0f93b7a",
+            "bytes": 59190
+          },
+          {
+            "route": "en/places/nagano/",
+            "kind": "prefecture",
+            "sha256": "c2c7d08a379c12218e7dcae378908a3abc8ce742d5090df722617e6307eee44c",
+            "bytes": 179707
+          },
+          {
+            "route": "en/objects/maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "f7b99929236844edf3609a7e38b1fc2e736b2876695cdd560f01c43615673ba3",
+            "bytes": 69348
+          },
+          {
+            "route": "images/styling-jp-maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "da6b2c969af0452ee57f2202e757fe07d8c3fcb00c55158fd0fdb86870175994",
+            "bytes": 69866
+          },
+          {
+            "route": "en/places/nagasaki/",
+            "kind": "prefecture",
+            "sha256": "861c383cdad7110e3e151f269d2004388a0be533a5822b43ad261ea8128a3956",
+            "bytes": 170903
+          },
+          {
+            "route": "en/objects/nishimura-goto-akoya-pearl-pendant-n501r/",
+            "kind": "visit target",
+            "sha256": "9d7e5b179eb73d3c93dfca01e770eb4d00910f2c906f0ca1ce1611576b45f1aa",
+            "bytes": 67940
+          },
+          {
+            "route": "images/styling-jp-nishimura-goto-akoya-pearl-pendant-n501r-v39.webp",
+            "kind": "representative image",
+            "sha256": "3547ea90b50b5c5951b8c5b1392df6c14f31f8291a1be66ddcabc880485390ec",
+            "bytes": 80810
+          },
+          {
+            "route": "en/places/nara/",
+            "kind": "prefecture",
+            "sha256": "8d18833078d979bf9201b75a16081b977d48a33be63be1c9b9e98edd7deb6294",
+            "bytes": 132820
+          },
+          {
+            "route": "en/objects/sugimura-hosoge-raden-pendant/",
+            "kind": "visit target",
+            "sha256": "fe67acde414d50917b799162c8cd4131fdb35f07e67cd0f0dca6f562e3da6d40",
+            "bytes": 66025
+          },
+          {
+            "route": "images/styling-jp-sugimura-hosoge-raden-pendant-v66.webp",
+            "kind": "representative image",
+            "sha256": "dd2907977f772c480302d3b3a588dceb335c18042ce8c0f028e671bada03f197",
+            "bytes": 66992
+          },
+          {
+            "route": "en/places/niigata/",
+            "kind": "prefecture",
+            "sha256": "9284d0f0809a0febec280439b67aad47224c64582dddd373a07c52099696a247",
+            "bytes": 126538
+          },
+          {
+            "route": "en/objects/kiyo-shop-itoigawa-lavender-jade-pendant-p443/",
+            "kind": "visit target",
+            "sha256": "28f79bd6d3bd34552273112e7383a78a74556f12c42adaf1ff878002a0cc2711",
+            "bytes": 67825
+          },
+          {
+            "route": "images/styling-jp-kiyo-shop-itoigawa-lavender-jade-pendant-p443-v46.webp",
+            "kind": "representative image",
+            "sha256": "87f0cc82e82abe3b29b8c759de8019ec4a6f6f048afdb6bffc1c8ae2231c49e7",
+            "bytes": 56342
+          },
+          {
+            "route": "en/places/oita/",
+            "kind": "prefecture",
+            "sha256": "1a53371f4fc36f32bc4ddc6d0a7cb6c8b90bed33d61c18c908ce89c6095e92b5",
+            "bytes": 144510
+          },
+          {
+            "route": "en/objects/cotake-taoyame-white-bamboo-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "fdfabb48021e5110e44bb9a20871bd4e8f1807e778c5145148ce753f8a013e47",
+            "bytes": 67311
+          },
+          {
+            "route": "images/styling-jp-cotake-taoyame-white-bamboo-clip-on-earrings-v67.webp",
+            "kind": "representative image",
+            "sha256": "35731d0a910dea8965b5d0fe0909c38326086e88c3f9d5587e6d0799d4fce7ea",
+            "bytes": 58140
+          },
+          {
+            "route": "en/places/okayama/",
+            "kind": "prefecture",
+            "sha256": "0d4f347bfafdb6f319ff9238fe1129f35f2f6a29deac0ea8bf55dba79e25304c",
+            "bytes": 129389
+          },
+          {
+            "route": "en/objects/osafune-habaki-mito-pure-silver-necklace/",
+            "kind": "visit target",
+            "sha256": "8cf36a50eb16af51e076093756f5f25968b51be8f0763926616aa1a758bac61a",
+            "bytes": 65065
+          },
+          {
+            "route": "images/styling-jp-osafune-habaki-mito-pure-silver-necklace-v38.webp",
+            "kind": "representative image",
+            "sha256": "85e8e6a4110c23c22d0ee94ba7a4963a626938c9d59bec91e7be3e3c5625624f",
+            "bytes": 79170
+          },
+          {
+            "route": "en/places/okinawa/",
+            "kind": "prefecture",
+            "sha256": "b841f08f628ea3a9910feab0f29ea6ad270f42d1455768ea88a1fad373684265",
+            "bytes": 143951
+          },
+          {
+            "route": "en/objects/tete-ryukyu-glass-hanagasa-heart-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "b3a31fc89cd4da73a482de17f6bfc5caaeb03e19bd6adf86dfef08028e8a45b3",
+            "bytes": 69188
+          },
+          {
+            "route": "images/styling-tete-ryukyu-glass-hanagasa-heart-pierced-earrings-v16.webp",
+            "kind": "representative image",
+            "sha256": "0c0f9de0eee38df8cc7d3c4c5f74582b74ab833d4fb01e23ab245d141f182fea",
+            "bytes": 72682
+          },
+          {
+            "route": "en/places/osaka/",
+            "kind": "prefecture",
+            "sha256": "1fa9322af156398a923ffc08b583e5e48961216a5a579c3e64e20b42cd9fcf5b",
+            "bytes": 154555
+          },
+          {
+            "route": "en/objects/sangetsu-irodori-tombodama-earrings/",
+            "kind": "visit target",
+            "sha256": "2484a8876758f34a11c8cd0b512e3c79fa53d28fb87f66cec8ef636725d6751b",
+            "bytes": 68017
+          },
+          {
+            "route": "images/styling-jp-sangetsu-irodori-tombodama-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "0c8f76286c55b747e49474bbe6c44a9af59b12efec83599f50fc4ccb894b60cf",
+            "bytes": 103924
+          },
+          {
+            "route": "en/places/saga/",
+            "kind": "prefecture",
+            "sha256": "6f330827d9c308d01e8f92de104b0f0ba3aabcf1b1e76923af871b7636ca1513",
+            "bytes": 147991
+          },
+          {
+            "route": "en/objects/six-kiln-half-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "80d2bc94c9b0088ba97c1bf47f9d80cd7c18a891698901768ee486dc66c91271",
+            "bytes": 68370
+          },
+          {
+            "route": "images/arita-halfmoon-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "302bf3fc8e88a77da5fe30feb6ced8c8e1dcdfc3a9d1b64b95e51eaca5819a19",
+            "bytes": 78276
+          },
+          {
+            "route": "en/places/saitama/",
+            "kind": "prefecture",
+            "sha256": "6432a726c69e12112322a294ff43b9f60ddf4e50639d18fd8e44bd8bb660d99f",
+            "bytes": 162447
+          },
+          {
+            "route": "en/objects/cypres-dor-kawaguchi-bicolor-tourmaline-pink-sapphire-ring-13/",
+            "kind": "visit target",
+            "sha256": "6ced1de06819fc26a7ac19a0e9a589bec796354d6f30de4f97c32709a7504e76",
+            "bytes": 70629
+          },
+          {
+            "route": "images/styling-jp-cypres-dor-kawaguchi-bicolor-tourmaline-pink-sapphire-ring-13-v46.webp",
+            "kind": "representative image",
+            "sha256": "023c5e461da52a3acc89055e0aadd71c898868a355c04f2b8952ca6ffecac28f",
+            "bytes": 57578
+          },
+          {
+            "route": "en/places/shiga/",
+            "kind": "prefecture",
+            "sha256": "49673d8e216b591169c12d3e945e84eedabb3c852940afbd16e977a009226bac",
+            "bytes": 131757
+          },
+          {
+            "route": "en/objects/toano-kusatsu-omi-ruri-aobana-blue-drop-necklace/",
+            "kind": "visit target",
+            "sha256": "df6c032a822c81f747517caaaf155f285532cb235a4665dc7bca63d744040ecd",
+            "bytes": 68293
+          },
+          {
+            "route": "images/styling-jp-toano-kusatsu-omi-ruri-aobana-blue-drop-necklace-v41.webp",
+            "kind": "representative image",
+            "sha256": "ea93943861d293e4185e8ce8183b801633f9c0fa5dcddae5ad600d77ef4257af",
+            "bytes": 85736
+          },
+          {
+            "route": "en/places/shimane/",
+            "kind": "prefecture",
+            "sha256": "6e9c0ff7fca46755f25364e5a9bd22c3296d8fc03148b027b375b317b0ef2a4b",
+            "bytes": 121597
+          },
+          {
+            "route": "en/objects/okaya-izumo-kurogaki-faceted-bead-necklace/",
+            "kind": "visit target",
+            "sha256": "68f1cff3d245b189d57e223c43950feeff5aebacd2b672cd32e0b9e4b3697acb",
+            "bytes": 69394
+          },
+          {
+            "route": "images/styling-jp-okaya-izumo-kurogaki-faceted-bead-necklace-v66.webp",
+            "kind": "representative image",
+            "sha256": "fb95640a9bed7a4ef3c2339714bd255fb2724f1b8f2411193be39e8ef753edd5",
+            "bytes": 43300
+          },
+          {
+            "route": "en/places/shizuoka/",
+            "kind": "prefecture",
+            "sha256": "18be30a1ec51d16fd3ad4b4b05711c2d4170792ccce20459552d2bc5f899cf49",
+            "bytes": 141046
+          },
+          {
+            "route": "en/objects/euony-matsuzaki-purple-heart-yellow-flower-glass-pendant-d/",
+            "kind": "visit target",
+            "sha256": "01e92c20479e65144163ca515345d1835a7b4e3df3a6c254b1b36fa2f393cbaa",
+            "bytes": 72256
+          },
+          {
+            "route": "images/styling-jp-euony-matsuzaki-purple-heart-yellow-flower-glass-pendant-d-v39.webp",
+            "kind": "representative image",
+            "sha256": "208cc033b04caa02ff8ccd3a0b01a517faa3214d6b7a22a5e1fbf7b369d9735f",
+            "bytes": 138446
+          },
+          {
+            "route": "en/places/tochigi/",
+            "kind": "prefecture",
+            "sha256": "b9f61dba252a3fbc13287929c522f2dbb2fd5271c1b8282dec4dd23040542d53",
+            "bytes": 139494
+          },
+          {
+            "route": "en/objects/naoko-otsuka-mashiko-crescent-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "b28950d08ddb434067b21d20a34ff46acac82ee0a738ea46a185b5e913cb6a23",
+            "bytes": 65765
+          },
+          {
+            "route": "images/styling-jp-naoko-otsuka-mashiko-crescent-moon-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "c6eb64525f3e255e6ed4ca14ef996fb3ed40231cbc1bb56980db1d3476fbb083",
+            "bytes": 103872
+          },
+          {
+            "route": "en/places/tokushima/",
+            "kind": "prefecture",
+            "sha256": "4d8692656e80f624a9f071f001e982e3fc84a92511d41790ff9d4a6334117792",
+            "bytes": 128394
+          },
+          {
+            "route": "en/objects/applause-awa-indigo-pearl-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "7fcb9477b0d1b86ace112368309047210f4405f293404857c94815cda61b8c51",
+            "bytes": 70858
+          },
+          {
+            "route": "images/styling-applause-awa-indigo-pearl-clip-on-earrings-v16.webp",
+            "kind": "representative image",
+            "sha256": "8fa8a81a9210f2ab6666b21936b520f63311b76e137c5ace8bdb911dcb55ae7d",
+            "bytes": 68602
+          },
+          {
+            "route": "en/places/tokyo/",
+            "kind": "prefecture",
+            "sha256": "98cd950fce16496ba828583b9a4800f909bd9d8e11b11ed4e6549b113418f88f",
+            "bytes": 159693
+          },
+          {
+            "route": "en/objects/rinzen-seika-amber-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "739fb9cad687e34cad5a91b61f65e9ab733ff2f014e1290f59c96cd05ff00b6f",
+            "bytes": 68962
+          },
+          {
+            "route": "images/styling-jp-rinzen-seika-amber-pierced-earrings-v66.webp",
+            "kind": "representative image",
+            "sha256": "4856973a4d61c47e70fa17022b05cd91863c12df0d20e04e1541710c2e609456",
+            "bytes": 69802
+          },
+          {
+            "route": "en/places/tottori/",
+            "kind": "prefecture",
+            "sha256": "0b9700439bd994a616d0e49bbf40a318dd690b7fc9caec62819c8722fd58bcba",
+            "bytes": 123342
+          },
+          {
+            "route": "en/objects/yoboty-inshu-washi-indigo-long-nonhole-earrings/",
+            "kind": "visit target",
+            "sha256": "1fad2918d8e2337ebfa5811f0827df56f67e8fe52a9ba73382c2006ea51a6c2c",
+            "bytes": 71593
+          },
+          {
+            "route": "images/styling-jp-yoboty-inshu-washi-indigo-long-nonhole-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "ffc1cd332d6c4ea744db729a9914853e26c26968aece8a3e2c641371ef1ab571",
+            "bytes": 90986
+          },
+          {
+            "route": "en/places/toyama/",
+            "kind": "prefecture",
+            "sha256": "61676d7c35584fd0a5bf7453ebaa4ac191f4bd3d0c75305f67ac0e4481eead68",
+            "bytes": 133908
+          },
+          {
+            "route": "en/objects/nousaku-dahlia-gerbera-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "8e7a09a09fc08196235deb7be1a42af631bfcce46ef0853f008b6229e1ddc0a0",
+            "bytes": 69790
+          },
+          {
+            "route": "images/styling-jp-nousaku-dahlia-gerbera-clip-on-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "7666f0decf13575f459ac5917d4b63d181220c67a6b1acdc5ff5dddd7bfc9eec",
+            "bytes": 86790
+          },
+          {
+            "route": "en/places/wakayama/",
+            "kind": "prefecture",
+            "sha256": "9801427e28e630e1cac1f419d15cf56c3c7f42eb0e1cbfa79390a8ef3e510aa9",
+            "bytes": 150433
+          },
+          {
+            "route": "en/objects/uminekoya-mihama-honu-3-shell-cord-necklace/",
+            "kind": "visit target",
+            "sha256": "413b97a2c35d29194487e8c8222656a7f6676e9131925cfd068aa830617a6bf4",
+            "bytes": 71207
+          },
+          {
+            "route": "images/styling-jp-uminekoya-mihama-honu-3-shell-cord-necklace-v38.webp",
+            "kind": "representative image",
+            "sha256": "1bc58c351649a88f14d23072e015921ebfcbdb479957ec73000ffce04752e72a",
+            "bytes": 153110
+          },
+          {
+            "route": "en/places/yamagata/",
+            "kind": "prefecture",
+            "sha256": "51e30f91135656f2488490e115d394b640606db0740658b4222bdcef2976f9bb",
+            "bytes": 126714
+          },
+          {
+            "route": "en/objects/oriori-benibana-crimson-silk-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "db8ee91f637f72dabd06e0ecc8a99a3b404fe7f75487a8dd00b5f41304b1129f",
+            "bytes": 65490
+          },
+          {
+            "route": "images/styling-jp-oriori-benibana-crimson-silk-pierced-earrings-v27.webp",
+            "kind": "representative image",
+            "sha256": "baf4023273e9993d53a71fe31694d7ded75bc395cf23a015c7090e79832b64bb",
+            "bytes": 62238
+          },
+          {
+            "route": "en/places/yamaguchi/",
+            "kind": "prefecture",
+            "sha256": "b209f5705c9c97a7a80581c0ab2387372a9efa8584ed419c32426b49db07402b",
+            "bytes": 146165
+          },
+          {
+            "route": "en/objects/nakamura-ouchi-lacquer-red-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "b53847b77ed56d437da93d8ca70459dac087d4aa0ce896aa25fc65b69843f666",
+            "bytes": 67690
+          },
+          {
+            "route": "images/styling-jp-nakamura-ouchi-lacquer-red-pierced-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "7ffa619cad22764f4401572493ab8ad6006fed226a7e4566b0cdc225d546eaee",
+            "bytes": 112898
+          },
+          {
+            "route": "en/places/yamanashi/",
+            "kind": "prefecture",
+            "sha256": "36dc8eb5b8550193757ad4db4e95fd97d274d018caa86d05c04dbd385b838ba0",
+            "bytes": 120271
+          },
+          {
+            "route": "en/objects/simprich-crystal-bubble-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "8fc7256a1401adff6ca9ec52f2d74435b486938cda2e0b422308372af958ca00",
+            "bytes": 69200
+          },
+          {
+            "route": "images/simprich-crystal-bubble-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "f73ddf0249d161b90cfa789e9efdc610d0af8a8a1ab4f3a3f15e64d324e5b72a",
+            "bytes": 123332
+          },
+          {
+            "route": "ja/places/aichi/",
+            "kind": "prefecture",
+            "sha256": "3095e5c3ee9b61e8cc38edd3bc272dd1cb8c22b0e716f0d013223566253fa57e",
+            "bytes": 144660
+          },
+          {
+            "route": "ja/objects/kato-suke-drop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "1edc28bd6f20cefb20dc2f8db355fed62337f3ad72f1d21a27704d0adfc5eb52",
+            "bytes": 69992
+          },
+          {
+            "route": "ja/places/akita/",
+            "kind": "prefecture",
+            "sha256": "8899244f08050c224330d633cb1c1b745d04b824ce0ce885e3302fea3d830023",
+            "bytes": 151619
+          },
+          {
+            "route": "ja/objects/yadome-akita-rice-silver-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "edb37df8cae65fc8d10642675202c6541ee3191e5948ef07b960d9b2295487e5",
+            "bytes": 73240
+          },
+          {
+            "route": "ja/places/aomori/",
+            "kind": "prefecture",
+            "sha256": "60f4867aaab4b6dd54c05c9bef0cc7a91c6ba3f71e320ad03fcb4bef215e7572",
+            "bytes": 139800
+          },
+          {
+            "route": "ja/objects/fukushi-tsugaru-red-pick-necklace/",
+            "kind": "visit target",
+            "sha256": "cd401fb92c2ac8b9297c9944883be63fff6b526a52d18ff8e9d3fd5c2fa59fda",
+            "bytes": 68040
+          },
+          {
+            "route": "ja/places/chiba/",
+            "kind": "prefecture",
+            "sha256": "04aa1d162aa907e427d6c2baf8ad9b75bd0c4ad3496d743bae54ae8723209584",
+            "bytes": 145507
+          },
+          {
+            "route": "ja/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "visit target",
+            "sha256": "41119064d666af3948aec2ca7be7cd8a3e7834aa68854ca810ab0a34370868db",
+            "bytes": 68295
+          },
+          {
+            "route": "ja/places/ehime/",
+            "kind": "prefecture",
+            "sha256": "b793cbd4f5941beca11480f0d60bb4fb9b79448968133c2cb8bbcf16a41248f6",
+            "bytes": 138785
+          },
+          {
+            "route": "ja/objects/yamashita-uwajima-akoya-four-pearl-chain-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "7bab3a317da009cd41fd2eec2793a97e6e9a50f02b7ae44cba9adc76e36e6a8a",
+            "bytes": 70022
+          },
+          {
+            "route": "ja/places/fukui/",
+            "kind": "prefecture",
+            "sha256": "35bd8569f1b985b87c961d20a84ab21e71c0abc9dfc3f3834148661c6be117a9",
+            "bytes": 133330
+          },
+          {
+            "route": "ja/objects/sur-basic1-clear-pearl-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "e33c3ff0d09f76e80aeb52f0c7fdeca983d412cd0fd261b296f4ddc017204ec2",
+            "bytes": 72405
+          },
+          {
+            "route": "ja/places/fukuoka/",
+            "kind": "prefecture",
+            "sha256": "60843aed56bb7d57b90a35551eb9887ec79a644bea1a6c18dfdc42d38ae6057e",
+            "bytes": 131531
+          },
+          {
+            "route": "ja/objects/iwaya-urushi-9mm-hook-earrings/",
+            "kind": "visit target",
+            "sha256": "e5dcf0197ea72c78353400c41a9a6312efa46ae461aa742385e2b5f132475625",
+            "bytes": 68306
+          },
+          {
+            "route": "ja/places/fukushima/",
+            "kind": "prefecture",
+            "sha256": "923199cd910d668654226c20e7bac20c3c7845ac575280aa36acc08b29d58684",
+            "bytes": 159916
+          },
+          {
+            "route": "ja/objects/sakamoto-tsuya-jewel-tang-crimson-pendant/",
+            "kind": "visit target",
+            "sha256": "3b0a1061e7a23b72340a715f559c26b647d76876e3d6e3e71dcf702794ab8a44",
+            "bytes": 68018
+          },
+          {
+            "route": "ja/places/gifu/",
+            "kind": "prefecture",
+            "sha256": "03a79310a5f00a3e3bd3620eef626f5745523842978749b96ee9bf3c9f19efb4",
+            "bytes": 134722
+          },
+          {
+            "route": "ja/objects/nanayosha-punu-gold-vanilla-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "0b6ded2f09b56ec08ee8f1c0bd57c9eb2f2d8b31629278ae379728b453d7e98d",
+            "bytes": 73621
+          },
+          {
+            "route": "ja/places/gunma/",
+            "kind": "prefecture",
+            "sha256": "7ec3863b2bfc541ffa56bdad8d2a4e852445903f1cbed526a51122a86c9d2ad0",
+            "bytes": 120650
+          },
+          {
+            "route": "ja/objects/triple-o-kiryu-gold-oval-embroidered-pendant/",
+            "kind": "visit target",
+            "sha256": "36e304c6048831f3ad3ae11321e5561be44a43415c3c6e8b89074e8239a3916b",
+            "bytes": 70049
+          },
+          {
+            "route": "ja/places/hiroshima/",
+            "kind": "prefecture",
+            "sha256": "c5ab9add690e512a2aab9be527e2ad8b36efa6ec99b1d5cbbce5fe3cbc088541",
+            "bytes": 163598
+          },
+          {
+            "route": "ja/objects/earth-hiroshima-origami-crane-chain-earrings/",
+            "kind": "visit target",
+            "sha256": "fbdb953ccc7003433be02a5932c43ab02e927be6d6d38b81fe2e14c441f5153a",
+            "bytes": 72788
+          },
+          {
+            "route": "ja/places/hokkaido/",
+            "kind": "prefecture",
+            "sha256": "8cdbc2a9b931e44a0258fdad3893f8bb95dc14b21f447031167e0acf4e5d782d",
+            "bytes": 148036
+          },
+          {
+            "route": "ja/objects/yukieglass-mint-veil-earrings/",
+            "kind": "visit target",
+            "sha256": "101b0a562d2cfde919a27f39dbd6c118215d233d7f7b9b75137e314333727ce4",
+            "bytes": 69437
+          },
+          {
+            "route": "ja/places/hyogo/",
+            "kind": "prefecture",
+            "sha256": "b27dc34d9920969d306b45782dbefbde7a7ef93384e75f3bd4649d719158f1f3",
+            "bytes": 155447
+          },
+          {
+            "route": "ja/objects/pearl-pearl-kobe-coulee-black-akoya-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "526cf103f482ed0c793bbeda0c5c81b48ec3ccebb8b8b1d8bd225ada485f57a1",
+            "bytes": 71587
+          },
+          {
+            "route": "ja/places/ibaraki/",
+            "kind": "prefecture",
+            "sha256": "d7fdfbe7aaa3a27711b9285affd6276691c06ab528c4382bec13d2ebbdacaf8d",
+            "bytes": 127390
+          },
+          {
+            "route": "ja/objects/hedera-hue-ushiku-mixed-color-sapphire-k10-necklace-nc003/",
+            "kind": "visit target",
+            "sha256": "ae95493de7fe458b765562b8850cea693b4bc57e5444068c24a0c30497941c10",
+            "bytes": 71226
+          },
+          {
+            "route": "ja/places/ishikawa/",
+            "kind": "prefecture",
+            "sha256": "dea7e5c273560ded6d29cc8c13c5a015b25e71918ad27d1254c2aa64f124e0c5",
+            "bytes": 125958
+          },
+          {
+            "route": "ja/objects/hakuza-kanazawa-gold-leaf-acrylic-bangle-towairo/",
+            "kind": "visit target",
+            "sha256": "55b63e35ff1a2fccc3b2134ea40a2f5aee305763e456c9696996042c6929fab4",
+            "bytes": 74037
+          },
+          {
+            "route": "ja/places/iwate/",
+            "kind": "prefecture",
+            "sha256": "0b5af827b70cee9123b8cba46a40dc175b40fb5ddca6e54b546e8a98cf4e3bb7",
+            "bytes": 130601
+          },
+          {
+            "route": "ja/objects/kuji-amber-dark-teardrop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "04bf2504ad3fb95b66b08d6d00e1463f5f3dd8108a5574dcec515d10c5b696b5",
+            "bytes": 69989
+          },
+          {
+            "route": "ja/places/kagawa/",
+            "kind": "prefecture",
+            "sha256": "42e9ca936bf5630148652715cb2da32c09cd5c032f42a9bfae9ba69b12743905",
+            "bytes": 142869
+          },
+          {
+            "route": "ja/objects/dizzy459-only-you-red-lacquer-rose-ring/",
+            "kind": "visit target",
+            "sha256": "94c4af2c50d8c4709d98c3e619c4e27f5c2d62dacd8f50d6b4a77b2665abac45",
+            "bytes": 68057
+          },
+          {
+            "route": "ja/places/kagoshima/",
+            "kind": "prefecture",
+            "sha256": "e2a74218f43df6fe7b46bc548ba569702f6601783dda2d23d94b45ab1655d56b",
+            "bytes": 150077
+          },
+          {
+            "route": "ja/objects/shimadzu-satsuma-kiriko-hikari-l-pendant/",
+            "kind": "visit target",
+            "sha256": "aa5fc828001267bb1f09312e32349cec78601ae4ace6c1671531353dde967bb4",
+            "bytes": 73624
+          },
+          {
+            "route": "ja/places/kanagawa/",
+            "kind": "prefecture",
+            "sha256": "4549eacad0a09c0467dbb3912eeb71fffdbeb3e49430ce6ebc98917c21acdae8",
+            "bytes": 179701
+          },
+          {
+            "route": "ja/places/kochi/",
+            "kind": "prefecture",
+            "sha256": "79f3da88ccd30602ab14c17bfead32ad1d033d2d377caae4052d1ad1385b145c",
+            "bytes": 135434
+          },
+          {
+            "route": "ja/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+            "kind": "visit target",
+            "sha256": "23ae1efb30138ca5fb40d243219f880907b2eacc526d6c094f9f31cb1a44ad9b",
+            "bytes": 70711
+          },
+          {
+            "route": "ja/places/kumamoto/",
+            "kind": "prefecture",
+            "sha256": "98df56d914c6f3dcb1bcf7965a5cbf424c8c76ab4f7858d4fbb03f0ac21ff838",
+            "bytes": 181033
+          },
+          {
+            "route": "ja/objects/mitsusuke-higo-zogan-shizuku-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "e3efecdcecb50429d995361cd50c99fe7f9dc5af5963d2bd4a65bb8fa7bc1493",
+            "bytes": 73028
+          },
+          {
+            "route": "ja/places/kyoto/",
+            "kind": "prefecture",
+            "sha256": "116066f97f62bb36f777999af66770a93090870c088e9108c2c76bb4b4e56259",
+            "bytes": 155668
+          },
+          {
+            "route": "ja/objects/morphosphere-ultramarine-pansy-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "9fe38b2721b7167028f038e53952145c9da8aef664fb361f89a1c77a530a40e9",
+            "bytes": 80955
+          },
+          {
+            "route": "ja/places/mie/",
+            "kind": "prefecture",
+            "sha256": "af086ec1191e7a13d35ddeb70a634b216054fa11bdd73626786eb611810615d9",
+            "bytes": 153483
+          },
+          {
+            "route": "ja/objects/hirai-iga-kumihimo-three-mini-odamaki-black-gold-necklace/",
+            "kind": "visit target",
+            "sha256": "ad15d9b305ad46994b67a9043ee660e794659756db34f2de5d497a4af55f9c28",
+            "bytes": 69958
+          },
+          {
+            "route": "ja/places/miyagi/",
+            "kind": "prefecture",
+            "sha256": "1edb5f2c39d62689bf1e37a29e1fb82156060cc557c1b8534735fc7ea6f4efc0",
+            "bytes": 148954
+          },
+          {
+            "route": "ja/objects/hikari-crew-reclaimed-ceramic-earrings-247/",
+            "kind": "visit target",
+            "sha256": "b9eca7625d8dd9befa073eba564674e88f385b6da824b33125b2ea49ed9e4802",
+            "bytes": 68508
+          },
+          {
+            "route": "ja/places/miyazaki/",
+            "kind": "prefecture",
+            "sha256": "1b3b582b0e3566f85fe923a8a8acb5db23969329f1377c79eb303ce4dfb28ee7",
+            "bytes": 137860
+          },
+          {
+            "route": "ja/objects/nori-jewel-inicio-martelo-hammered-silver-pair-rings/",
+            "kind": "visit target",
+            "sha256": "980c399eac1fa82b9dfbe55be43587820bc77bfd40e7945b06054de6d25b3eae",
+            "bytes": 70196
+          },
+          {
+            "route": "ja/places/nagano/",
+            "kind": "prefecture",
+            "sha256": "e065e90ac2f04185c5be19e74c6359a7b997075a1945b65e7002e741d6d88fb4",
+            "bytes": 181111
+          },
+          {
+            "route": "ja/objects/maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "2fae3b868c94f5e04bc0056a832c8f84f6a276cd6a6406f75c6da5f68d8a6490",
+            "bytes": 71083
+          },
+          {
+            "route": "ja/places/nagasaki/",
+            "kind": "prefecture",
+            "sha256": "4b192b6c24edee5fa35a5996d75a728ecf3a39f5ff9e384f658601a576b36670",
+            "bytes": 172016
+          },
+          {
+            "route": "ja/objects/nishimura-goto-akoya-pearl-pendant-n501r/",
+            "kind": "visit target",
+            "sha256": "9714190a68631b70b628f6fe526a87e41767a5a6c82749b4d87506a4f4f046d3",
+            "bytes": 69413
+          },
+          {
+            "route": "ja/places/nara/",
+            "kind": "prefecture",
+            "sha256": "d734814aa4389ad67b6860d05c25e9c46ff2284f9dfa48b43cb46c1ed1c08e55",
+            "bytes": 134531
+          },
+          {
+            "route": "ja/objects/sugimura-hosoge-raden-pendant/",
+            "kind": "visit target",
+            "sha256": "9acd2440dd86aa2e79f73122937b2d3fb9f65282fe5fd7f5cbe9cae9c0f50c82",
+            "bytes": 68209
+          },
+          {
+            "route": "ja/places/niigata/",
+            "kind": "prefecture",
+            "sha256": "a023281a86c11ff2150c2f4df646b43cbfe5e00adb99437271f1151c3d9019ed",
+            "bytes": 127820
+          },
+          {
+            "route": "ja/objects/kiyo-shop-itoigawa-lavender-jade-pendant-p443/",
+            "kind": "visit target",
+            "sha256": "35f03ab3e1fbeb31cc1e704e644eb9afc28e3303df801acaa380442ee31c3b57",
+            "bytes": 69776
+          },
+          {
+            "route": "ja/places/oita/",
+            "kind": "prefecture",
+            "sha256": "81747b6a4c3528c060bb7ae1d92a2ad6471c9accf46354fbb7fb766cee9236e9",
+            "bytes": 146053
+          },
+          {
+            "route": "ja/objects/cotake-taoyame-white-bamboo-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "35112306e8dec64af25ec307ac66c9d3da897df219938a86399aa8732783e498",
+            "bytes": 69232
+          },
+          {
+            "route": "ja/places/okayama/",
+            "kind": "prefecture",
+            "sha256": "dd9ace49e6342a1f705c76cf0e731e60494ef7fedc790b13e08aba3338dafeaa",
+            "bytes": 130561
+          },
+          {
+            "route": "ja/objects/osafune-habaki-mito-pure-silver-necklace/",
+            "kind": "visit target",
+            "sha256": "88c438a60da97de0fd27ee737b3d751452720d2178eaa2eeb833cf8285a3b7cb",
+            "bytes": 66231
+          },
+          {
+            "route": "ja/places/okinawa/",
+            "kind": "prefecture",
+            "sha256": "227bbae61ae141e2f4a6488532e7ad6a846db84aa4cb0eb8435e4e247746ffa2",
+            "bytes": 145961
+          },
+          {
+            "route": "ja/objects/tete-ryukyu-glass-hanagasa-heart-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "e19277ab317c8882bf2b113ab1a3a271acd3b8d154cc205c12fffb59f6dda06b",
+            "bytes": 71350
+          },
+          {
+            "route": "ja/places/osaka/",
+            "kind": "prefecture",
+            "sha256": "939c1a75f292600a7b36c11f26128f20969dc42fdea47623c9d5c25076feb071",
+            "bytes": 156455
+          },
+          {
+            "route": "ja/objects/sangetsu-irodori-tombodama-earrings/",
+            "kind": "visit target",
+            "sha256": "deff46857143c5f10cf56370021d72eebda82f3c5430d3b43b48e563619cdad6",
+            "bytes": 70282
+          },
+          {
+            "route": "ja/places/saga/",
+            "kind": "prefecture",
+            "sha256": "7f4446811a836f971109cbcd286f2110b3078cd23075da0178d5e3d012af52cd",
+            "bytes": 149231
+          },
+          {
+            "route": "ja/objects/six-kiln-half-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "bda1d782c596a47ac192ed4542bc41819a078a47edea905b2e65a2e2e6f22275",
+            "bytes": 70849
+          },
+          {
+            "route": "ja/places/saitama/",
+            "kind": "prefecture",
+            "sha256": "8828956e2cd16b2b4dff08b84601d8918cd475f35062abc986b55c7a90ac3c8e",
+            "bytes": 163437
+          },
+          {
+            "route": "ja/objects/cypres-dor-kawaguchi-bicolor-tourmaline-pink-sapphire-ring-13/",
+            "kind": "visit target",
+            "sha256": "e3097443d1bb3dc16ed997b37eb9280c416fb8db9875efc3bcb282581ba65b0c",
+            "bytes": 72729
+          },
+          {
+            "route": "ja/places/shiga/",
+            "kind": "prefecture",
+            "sha256": "ed8d0c7b03ad6abddc04556bdf87fc9b27d6b49066ed5282578a52f30b2e3d03",
+            "bytes": 133407
+          },
+          {
+            "route": "ja/objects/toano-kusatsu-omi-ruri-aobana-blue-drop-necklace/",
+            "kind": "visit target",
+            "sha256": "fd147d778850a57087cbaf8f57c0b7551a21a3dca2df5da46bd8fcf9b8e0d559",
+            "bytes": 70379
+          },
+          {
+            "route": "ja/places/shimane/",
+            "kind": "prefecture",
+            "sha256": "7b131ffbd1d1cf4411d163a8117d8411ae7defa36d951aa6d213cd451b006c3e",
+            "bytes": 122915
+          },
+          {
+            "route": "ja/objects/okaya-izumo-kurogaki-faceted-bead-necklace/",
+            "kind": "visit target",
+            "sha256": "06ba1bde792bb02d2ebb78d991d1f5a03caa341e6306234608e7f443b21f1f85",
+            "bytes": 70706
+          },
+          {
+            "route": "ja/places/shizuoka/",
+            "kind": "prefecture",
+            "sha256": "eff67c2e35435c98ee6b3bd636cb4e92f0dbe28ff1540a554fc2a6a5c97ad35b",
+            "bytes": 142299
+          },
+          {
+            "route": "ja/objects/euony-matsuzaki-purple-heart-yellow-flower-glass-pendant-d/",
+            "kind": "visit target",
+            "sha256": "5a03c9317d1e05729f41da928f230bd94a7f3c2fed54bd8d8db8a278756be7b0",
+            "bytes": 74219
+          },
+          {
+            "route": "ja/places/tochigi/",
+            "kind": "prefecture",
+            "sha256": "fae50af86b08cdb3724b39f18c81ce23555a59728524bf7f4c28b41b70f467f3",
+            "bytes": 140259
+          },
+          {
+            "route": "ja/objects/naoko-otsuka-mashiko-crescent-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "486acd07b1f357a481041088eee6f0164df96722045a5eedacfa2a06399086ba",
+            "bytes": 67297
+          },
+          {
+            "route": "ja/places/tokushima/",
+            "kind": "prefecture",
+            "sha256": "6608b1983eadd97e9dbb82c6dba40b511c284942464a3a41a2e83be22c5ebc50",
+            "bytes": 130344
+          },
+          {
+            "route": "ja/objects/applause-awa-indigo-pearl-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "d65644d4574aee4545c986e8738b15a4c62d7398a6c618a172a36211176ab9f2",
+            "bytes": 73458
+          },
+          {
+            "route": "ja/places/tokyo/",
+            "kind": "prefecture",
+            "sha256": "94a9e8f4a6026f2d5e9167156b5731fab2ff54e89cf13434282622fda207e875",
+            "bytes": 161065
+          },
+          {
+            "route": "ja/objects/rinzen-seika-amber-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "0cff598609c3045a883e063d1c2c58b217de8edd199442c6d099ece4ea14afd2",
+            "bytes": 71422
+          },
+          {
+            "route": "ja/places/tottori/",
+            "kind": "prefecture",
+            "sha256": "07f54f9fe3b8df3681d6bfa9765d7556c8453669871d1a1848a8f16938cb6cde",
+            "bytes": 124621
+          },
+          {
+            "route": "ja/objects/yoboty-inshu-washi-indigo-long-nonhole-earrings/",
+            "kind": "visit target",
+            "sha256": "5ae02689363f3839ca96a79c69dbda98b8a2bf0746fb973b39a7149cd05e0cda",
+            "bytes": 73670
+          },
+          {
+            "route": "ja/places/toyama/",
+            "kind": "prefecture",
+            "sha256": "535e9412b8347ed20748e3e050cba415e3b6f28626ebef6177ca78ce4605b50b",
+            "bytes": 135214
+          },
+          {
+            "route": "ja/objects/nousaku-dahlia-gerbera-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "54f1228d3869a580ea478e1cbe20e3635a82aa6fe2d1dd8071596813a13fae77",
+            "bytes": 72219
+          },
+          {
+            "route": "ja/places/wakayama/",
+            "kind": "prefecture",
+            "sha256": "9827d3be717e16568ff7f45ef469965d7e20d41fc94bedd0c1b2d52aecc5c4a2",
+            "bytes": 151622
+          },
+          {
+            "route": "ja/objects/uminekoya-mihama-honu-3-shell-cord-necklace/",
+            "kind": "visit target",
+            "sha256": "7ba0704159aa1321b3ba7b9e12aa0da767adf5daa7ac4cfdf55b7a0f4cc07da9",
+            "bytes": 72680
+          },
+          {
+            "route": "ja/places/yamagata/",
+            "kind": "prefecture",
+            "sha256": "073d04349e387d05bca09ef277f045dec31d7e9c6c0059f562011adf5ef7ab45",
+            "bytes": 128278
+          },
+          {
+            "route": "ja/objects/oriori-benibana-crimson-silk-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "f4b136b5ef819cb34f2f7be7a0732a8ce18d10ad97c3770305f3f9b924465cb3",
+            "bytes": 66867
+          },
+          {
+            "route": "ja/places/yamaguchi/",
+            "kind": "prefecture",
+            "sha256": "e8de8c2c49cdd2f9650d21a94ffc0be7ba87c9174802e796d4b87c22f33c5178",
+            "bytes": 147073
+          },
+          {
+            "route": "ja/objects/nakamura-ouchi-lacquer-red-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "1f17dda920f608890b12ea0bfa2a22c085973dbe9ce20bac37977227693a1a69",
+            "bytes": 68549
+          },
+          {
+            "route": "ja/places/yamanashi/",
+            "kind": "prefecture",
+            "sha256": "44a1169d0d3055959f0b15fbf8e4c073dd338320fbb1ec1455b439c7f3ce07a8",
+            "bytes": 122462
+          },
+          {
+            "route": "ja/objects/simprich-crystal-bubble-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "6bea11708c606d81af4e2d798d9e1993a332596b014b6758f70e4c88e3792489",
+            "bytes": 71902
+          }
+        ]
+      },
+      "httpSummary": {
+        "id": "apex",
+        "sitemap": {
+          "urls": 2327,
+          "sha256": "8d25f38a7d349e66e3913e3bc7c76ed05a57b1689394c07de354dcc328a51545",
+          "byteMatch": true
+        },
+        "checked": 274,
+        "counts": {
+          "entry": 1,
+          "sample": 38,
+          "visit target": 94,
+          "prefecture": 94,
+          "representative image": 47
+        },
+        "errors": []
+      }
+    },
+    {
+      "host": "pages",
+      "origin": "https://rozawa619.github.io",
+      "base": "/japanese-craft-jewelry/",
+      "sitemapUrls": 2326,
+      "census": {
+        "checkedAt": "2026-12-15T08:26:06.616Z",
+        "origin": "https://rozawa619.github.io",
+        "base": "/japanese-craft-jewelry/",
+        "sitemapUrls": 2326,
+        "pages": {
+          "ja": {
+            "objects": 623,
+            "places": 47,
+            "makers": 327,
+            "crafts": 153,
+            "materials": 2
+          },
+          "en": {
+            "objects": 623,
+            "places": 47,
+            "makers": 327,
+            "crafts": 153,
+            "materials": 2
+          }
+        },
+        "soloShortcuts": 1244,
+        "soloFallbacks": [
+          {
+            "locale": "ja",
+            "id": "hamamatsuya-18k-pierced"
+          },
+          {
+            "locale": "en",
+            "id": "hamamatsuya-18k-pierced"
+          }
+        ],
+        "relatedCardLinks": 3738,
+        "collectionPhotoIntros": 1058,
+        "prefectureVisitLinks": 94,
+        "hubVisualLinks": 20,
+        "errors": []
+      },
+      "browser": {
+        "mode": "public responses",
+        "profile": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "checks": 41,
+        "blockedRequests": [],
+        "pageErrors": [],
+        "rows": [
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "ja",
+            "width": 320,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 320,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "ja",
+            "width": 390,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "home material photo → filtered catalog"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "catalog type photo → filtered cards → product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "trip finder → Kanagawa → Hakone listings"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "kanagawa photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "kyoto photo header → regional map and verified visit"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "makers/hamamatsuya/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "crafts/hakone-yosegi/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "materials/glass/ representative photo → exact product"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "product shortcuts → confirmed store and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "product shortcuts → honest visit fallback and dated sources"
+          },
+          {
+            "locale": "en",
+            "width": 390,
+            "flow": "no JavaScript → prefecture visit anchor and native sources"
+          }
+        ]
+      },
+      "http": {
+        "id": "pages",
+        "sitemap": {
+          "urls": 2326,
+          "sha256": "cd29d6febdae5501ba69292ccbdb5765f2e4ec1e620b910a911550ad9dab495f",
+          "byteMatch": true
+        },
+        "results": [
+          {
+            "route": "",
+            "kind": "entry",
+            "sha256": "6149070c66295e7916827ed495160e803e5f0000971282e3915eaa3605b0343a",
+            "bytes": 8513
+          },
+          {
+            "route": "ja/",
+            "kind": "sample",
+            "sha256": "f0c3f7c1e6b9cc3156e6d383ed006ec887493f1ceb52e928adbfd3765fafc68a",
+            "bytes": 508125
+          },
+          {
+            "route": "ja/objects/",
+            "kind": "sample",
+            "sha256": "18a07cd33b44402f9d811091c9e9762b2dafa6aef5b9312f06aab106b197ef61",
+            "bytes": 2567861
+          },
+          {
+            "route": "ja/places/",
+            "kind": "sample",
+            "sha256": "0a63eddb5b08442b8746adc7c53024457edf9f51fad4d3ec6e82bed9b069f383",
+            "bytes": 297659
+          },
+          {
+            "route": "ja/materials/glass/",
+            "kind": "sample",
+            "sha256": "7916e4b274ef099a8a991b708a209e870269fed74e7ed0c8c9fa45d3027d2321",
+            "bytes": 374907
+          },
+          {
+            "route": "ja/materials/wood/",
+            "kind": "sample",
+            "sha256": "9cb26c90438c528964529d4079fdda2725e8e2cbe268a65e9b6124bf03d5b7ff",
+            "bytes": 222981
+          },
+          {
+            "route": "ja/sora/",
+            "kind": "sample",
+            "sha256": "b729a66f4130fa7820f55c11a20151540ab45d528005f54360b17bc6ce63277d",
+            "bytes": 746772
+          },
+          {
+            "route": "ja/jewelry/clip-on-earrings/",
+            "kind": "sample",
+            "sha256": "cf9b8007fcd0cb87257412b1e785b5d622dd70875f6f11ba9460412373326d7a",
+            "bytes": 50734
+          },
+          {
+            "route": "ja/gifts/japanese-souvenirs/",
+            "kind": "sample",
+            "sha256": "e1b48179e9f5678f0551c9ccaae0ea4b007f0fa5974b39625e3c0e2620e69587",
+            "bytes": 46196
+          },
+          {
+            "route": "ja/crafts/kurume-kasuri-accessories/",
+            "kind": "sample",
+            "sha256": "6f62cf79a6017c1cc95515d96092eae3cbddeeb5a97b2c2c0576d7a183f714df",
+            "bytes": 31090
+          },
+          {
+            "route": "ja/crafts/edo-lacquerware/",
+            "kind": "sample",
+            "sha256": "62869eb034267754a3dedb0d26ecc7ed6fefcb78644a39185c714390debe0326",
+            "bytes": 32496
+          },
+          {
+            "route": "ja/crafts/izumo-magatama-jewelry/",
+            "kind": "sample",
+            "sha256": "c2269c1cc52b4a9c36ab1ea665490a4204338f0c2368368f57d75d756aaa6470",
+            "bytes": 31625
+          },
+          {
+            "route": "ja/makers/sur-tsugi/",
+            "kind": "sample",
+            "sha256": "537288f88a2a2974c7b19747372a5881c660a00cb930c3c71c7a54920255ab48",
+            "bytes": 45274
+          },
+          {
+            "route": "ja/makers/arcos/",
+            "kind": "sample",
+            "sha256": "cd48930acf957f4a243525ebf55c3eabfa86700ba671547a4f7fb56559cf6166",
+            "bytes": 33857
+          },
+          {
+            "route": "ja/makers/simprich/",
+            "kind": "sample",
+            "sha256": "46195225ad6fc63942eeb1971a971f5fc33f0011c4f229854e77db02891fd457",
+            "bytes": 46394
+          },
+          {
+            "route": "ja/objects/hamamatsuya-18k-yosegi-earrings/",
+            "kind": "sample",
+            "sha256": "95051bba47e747f2bbad84fb83ce34a57f9c8fa46d3cdf541a1212237e0f1652",
+            "bytes": 64590
+          },
+          {
+            "route": "ja/objects/hamamatsuya-surgical-stainless-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "332e4f546ecb6d45151b35c06df72d6a52d5352f0e1923d045a9804ce26d5a03",
+            "bytes": 70602
+          },
+          {
+            "route": "ja/objects/nitta-yonezawa-ori-striped-silk-brooch-a/",
+            "kind": "sample",
+            "sha256": "46a03e2c980498a6db92fe7984d4cc3cbd6467f50439a4a114c437cb08b721de",
+            "bytes": 66788
+          },
+          {
+            "route": "ja/objects/studiowaza-yao-cherry-pink-tombodama-necklace-cp01/",
+            "kind": "sample",
+            "sha256": "1f4a39bffa7f695995ba93a54d8774b803f9d21ea65a72ce6d09760dba38e847",
+            "bytes": 66747
+          },
+          {
+            "route": "ja/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "sample",
+            "sha256": "b23dda5df2010ae738c18a3e7a16f90df4cc0891ec55ab30c7cf54026996d629",
+            "bytes": 69625
+          },
+          {
+            "route": "ja/objects/menoya-izumo-magatama-n15-necklace/",
+            "kind": "sample",
+            "sha256": "e58734972216c63e5cc2f096ca4a0ba0055853fc174d4764c6c856008284205f",
+            "bytes": 65658
+          },
+          {
+            "route": "en/",
+            "kind": "sample",
+            "sha256": "f2c677a71639086e193d9e63b90aaa0ccdaa9e69a5d0e745912ebe7392b6abae",
+            "bytes": 490505
+          },
+          {
+            "route": "en/objects/",
+            "kind": "sample",
+            "sha256": "df6d6f9eaa1aab6a0c8c847fa03f06746207e46d8fd520484d4ebaa507d70c56",
+            "bytes": 2551141
+          },
+          {
+            "route": "en/places/",
+            "kind": "sample",
+            "sha256": "1a4957246b3b093565cad1ae7021f81b214220ce4ef5fbbf22e2fe68a3ec45ff",
+            "bytes": 285900
+          },
+          {
+            "route": "en/materials/glass/",
+            "kind": "sample",
+            "sha256": "3769d44cc4c381c1327716142177526e97368c3fc80d2bd23f40ed13b156ae4d",
+            "bytes": 372508
+          },
+          {
+            "route": "en/materials/wood/",
+            "kind": "sample",
+            "sha256": "d95a27bf22316f2e250beef82bf783f4c1436f90ad7d638903cc487dd54a415f",
+            "bytes": 222872
+          },
+          {
+            "route": "en/sora/",
+            "kind": "sample",
+            "sha256": "0f6fa9c8c80ea69a59d01d45c023e01366a6852d831ee06406504e7c923d96e3",
+            "bytes": 727085
+          },
+          {
+            "route": "en/jewelry/clip-on-earrings/",
+            "kind": "sample",
+            "sha256": "659536cd40095a00359a817de8e68a8dcad120ff6e73514acf3f7e64030365e1",
+            "bytes": 49478
+          },
+          {
+            "route": "en/gifts/japanese-souvenirs/",
+            "kind": "sample",
+            "sha256": "8aca20f20cc6afc040cb08e0e880df86828f48ac201abe9103ea865f08711fc2",
+            "bytes": 44970
+          },
+          {
+            "route": "en/crafts/kurume-kasuri-accessories/",
+            "kind": "sample",
+            "sha256": "e28ba314e084c699972253b12996b62528496ddf2700234345733da89970a3fa",
+            "bytes": 30445
+          },
+          {
+            "route": "en/crafts/edo-lacquerware/",
+            "kind": "sample",
+            "sha256": "dbcc65ad5da1ae3575e07716fd6f6f4b03fc793690242bb9e7638fd19ed4ebfe",
+            "bytes": 31849
+          },
+          {
+            "route": "en/crafts/izumo-magatama-jewelry/",
+            "kind": "sample",
+            "sha256": "6ef586b4f97d9b00c202df11013123066c7c27dacefd02839f65edb0e26cc6f1",
+            "bytes": 30930
+          },
+          {
+            "route": "en/makers/sur-tsugi/",
+            "kind": "sample",
+            "sha256": "4c3634936cdd2c00b75d5bcda6cb4d7ba4b000fc8b61e5bb11640ebae186fae9",
+            "bytes": 44641
+          },
+          {
+            "route": "en/makers/arcos/",
+            "kind": "sample",
+            "sha256": "109de4de5ac3ec90ce88d9fe887071ade80120e56e338ee85b15dda0d481ef87",
+            "bytes": 32846
+          },
+          {
+            "route": "en/makers/simprich/",
+            "kind": "sample",
+            "sha256": "82eead60f88f685ebd97365dd13bbfa6a7ee5d98fd1d241d67c343a213235aa5",
+            "bytes": 45314
+          },
+          {
+            "route": "en/objects/hamamatsuya-18k-yosegi-earrings/",
+            "kind": "sample",
+            "sha256": "9a95814554912bac7f01b94c2934d84ac20d7ee6f0ffce87dd023e4c422b485b",
+            "bytes": 63347
+          },
+          {
+            "route": "en/objects/hamamatsuya-surgical-stainless-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "ccf1c792e9744cdf7f67713f2d85af3242e307235351f3a570d60f0e98783610",
+            "bytes": 68917
+          },
+          {
+            "route": "en/objects/nitta-yonezawa-ori-striped-silk-brooch-a/",
+            "kind": "sample",
+            "sha256": "1c3c0d69d822382d3f17bedb19297d5195484fea307c9adb324d9c58be0ce8d7",
+            "bytes": 65785
+          },
+          {
+            "route": "en/objects/studiowaza-yao-cherry-pink-tombodama-necklace-cp01/",
+            "kind": "sample",
+            "sha256": "ece228ee488e5423a64e896e16fd2c7db16c9c852985bfec7f8afd7a86996f14",
+            "bytes": 65022
+          },
+          {
+            "route": "en/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "sample",
+            "sha256": "919e5b142ac0d4a2fbfb9ab684c0b0d65ed789ff92273fb9bf63ccc0ab42c630",
+            "bytes": 67332
+          },
+          {
+            "route": "en/objects/menoya-izumo-magatama-n15-necklace/",
+            "kind": "sample",
+            "sha256": "6e7e3ebeae3234bfc8d77928c853feb4100c2f53418a95b3bb411c4714d98e29",
+            "bytes": 64029
+          },
+          {
+            "route": "en/places/aichi/",
+            "kind": "prefecture",
+            "sha256": "bda0e781a49a6f054c1dcbc571a16048b3eae6d1fe7af2cfa8a5942bfe934c31",
+            "bytes": 144641
+          },
+          {
+            "route": "en/objects/kato-suke-drop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "4ff31f93d7ec179ebe093f68d93161d9f5c4e7d68f28430aa9e86be61d89fa11",
+            "bytes": 68053
+          },
+          {
+            "route": "images/kato-green-cloisonne-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "902f000ffcd13d7ae837d81caba9c5491f0fc7a2b5e529e245410f0937c86e86",
+            "bytes": 106422
+          },
+          {
+            "route": "en/places/akita/",
+            "kind": "prefecture",
+            "sha256": "bb1f65c75fe51b35ec9b50eb64ec39d3295a9e7b969b5958594ed5dd0f9af9ca",
+            "bytes": 152180
+          },
+          {
+            "route": "en/objects/yadome-akita-rice-silver-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "6246a5192453fcd93a6cbb8edb2cb89916eafd3880ec8f3caebc4bfba98babd4",
+            "bytes": 71539
+          },
+          {
+            "route": "images/styling-jp-yadome-akita-rice-silver-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "bd183ed3d8c5092627c294b9ab7e7ce4f1e03365a77ff465c9204b7bbd4292b6",
+            "bytes": 75384
+          },
+          {
+            "route": "en/places/aomori/",
+            "kind": "prefecture",
+            "sha256": "359edd0492972408035b22991fc118baef972f72d60277d0a99c7bd9358884b4",
+            "bytes": 140220
+          },
+          {
+            "route": "en/objects/fukushi-tsugaru-red-pick-necklace/",
+            "kind": "visit target",
+            "sha256": "04e38fdb2b693107684ec3dcabfe35a8af8610ecb7af6a386c45fa8bd881c62c",
+            "bytes": 66822
+          },
+          {
+            "route": "images/styling-jp-fukushi-tsugaru-red-pick-necklace-v78.webp",
+            "kind": "representative image",
+            "sha256": "c69e5d8482859f010f27eb650d1a34c10d0900cda194248b79d0fe97707e8579",
+            "bytes": 114020
+          },
+          {
+            "route": "en/places/chiba/",
+            "kind": "prefecture",
+            "sha256": "65aa3c618d65d3b9fbfa42902119edb06c374849ef29d954f40353fd057ebbf9",
+            "bytes": 144649
+          },
+          {
+            "route": "en/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "visit target",
+            "sha256": "c8fe82d8959f76eaa691886c7fd38443a6a101b6955adcc87e08ac97a429fa80",
+            "bytes": 65606
+          },
+          {
+            "route": "images/arcos-cosmic-spiral-pendant-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "e5096f550f3eb32f31c77310a9862d48a08c86077e3581dbc87f477534f948b2",
+            "bytes": 114714
+          },
+          {
+            "route": "en/places/ehime/",
+            "kind": "prefecture",
+            "sha256": "2b772870a767592b572c9e673adfad3de8782af7bc1694ea69942d30ec89f319",
+            "bytes": 138682
+          },
+          {
+            "route": "en/objects/yamashita-uwajima-akoya-four-pearl-chain-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "c9aee44434fafe64103e28d2f532277faada051a95e12bc9260e5353d711c2a5",
+            "bytes": 68350
+          },
+          {
+            "route": "images/styling-jp-yamashita-uwajima-akoya-four-pearl-chain-pierced-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "1fd6be681abe48e0fc61aea9e19cc482bf6b153bdc77e7605e7145de812be1f4",
+            "bytes": 69772
+          },
+          {
+            "route": "en/places/fukui/",
+            "kind": "prefecture",
+            "sha256": "9d33f11a29ab924223686f6c413009aeb218da1c0a1bc00b8dee1a8d1a254de1",
+            "bytes": 133885
+          },
+          {
+            "route": "en/objects/sur-basic1-clear-pearl-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "79ff0cf8c3032785d60d326dd4dd93be49d5b2884f89b844414d49c555c00af4",
+            "bytes": 70415
+          },
+          {
+            "route": "images/styling-jp-sur-basic1-clear-pearl-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "0c02c330ed1cafe4dc0798d51cd8aacc95ae969cdacbc37b49a189e1be2a5a7d",
+            "bytes": 73726
+          },
+          {
+            "route": "en/places/fukuoka/",
+            "kind": "prefecture",
+            "sha256": "234bc938a980f1b0e3ad2e36e06878db4fc0a31717c7ff9547baf72e6315fba9",
+            "bytes": 131348
+          },
+          {
+            "route": "en/objects/iwaya-urushi-9mm-hook-earrings/",
+            "kind": "visit target",
+            "sha256": "ef9604194a5c10eed617f88ceddc0ffd17a4d55cbfb9f61309d18e2fcfc66800",
+            "bytes": 66732
+          },
+          {
+            "route": "images/styling-jp-iwaya-urushi-9mm-hook-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "5c0d35c5caa8c1f955be05217dad557f442492db8acb30395bfee145cf1eb988",
+            "bytes": 74360
+          },
+          {
+            "route": "en/places/fukushima/",
+            "kind": "prefecture",
+            "sha256": "e7bbce2ddb6836d2d439be2d13c9a59b4f349c9a1ddd82906b5d139f5d5e9350",
+            "bytes": 159956
+          },
+          {
+            "route": "en/objects/sakamoto-tsuya-jewel-tang-crimson-pendant/",
+            "kind": "visit target",
+            "sha256": "99f2b1e003b1a3092a7e50a32b9a5164e3128ec6f1c7899d5f6bcf62f6cb7897",
+            "bytes": 66428
+          },
+          {
+            "route": "images/styling-jp-sakamoto-tsuya-jewel-tang-crimson-pendant-v35.webp",
+            "kind": "representative image",
+            "sha256": "6f6fe4a43f4dc3b6a1b2c1445ed96efad48f7d1f93ccd5d56bd04a3a18c327c1",
+            "bytes": 73692
+          },
+          {
+            "route": "en/places/gifu/",
+            "kind": "prefecture",
+            "sha256": "b59eec0a33142a7217771f8aa86cdbf7ddfd97188576ab35dcc0fc2748fbabb1",
+            "bytes": 135140
+          },
+          {
+            "route": "en/objects/nanayosha-punu-gold-vanilla-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "0c5d3545349a58ff8f51b4e84d643702f098fe7a53b938e334edcb5b21ea157d",
+            "bytes": 71853
+          },
+          {
+            "route": "images/styling-jp-nanayosha-punu-gold-vanilla-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "506f8c47a158857ef00c99510ab46b9555bcf426a017b4e699dbb7ecdfdf50cb",
+            "bytes": 88336
+          },
+          {
+            "route": "en/places/gunma/",
+            "kind": "prefecture",
+            "sha256": "0c24cfd113bdcd1f9961e25bbcd7e8e652dec3eccb47732e4381cea0b72cad5b",
+            "bytes": 120344
+          },
+          {
+            "route": "en/objects/triple-o-kiryu-gold-oval-embroidered-pendant/",
+            "kind": "visit target",
+            "sha256": "4691b3f500ee8f28fac7ee8ae13438b25ce1302773c7ce09c0f40c58fd80f8e2",
+            "bytes": 68194
+          },
+          {
+            "route": "images/styling-jp-triple-o-kiryu-gold-oval-embroidered-pendant-v66.webp",
+            "kind": "representative image",
+            "sha256": "3b2688c7e67ccff1130ea734c47ff6b6dd48d1c8afbe0a7626f5eb1324e023ae",
+            "bytes": 73864
+          },
+          {
+            "route": "en/places/hiroshima/",
+            "kind": "prefecture",
+            "sha256": "eaa96a73d9371ed6e748951f2261390fd1723b8435a4598452bb2dc9a38517d7",
+            "bytes": 164014
+          },
+          {
+            "route": "en/objects/earth-hiroshima-origami-crane-chain-earrings/",
+            "kind": "visit target",
+            "sha256": "4ca85d05076d22789f3eae4cc833fa668654ac7a5cfdee30e4b3a36591ea33f4",
+            "bytes": 70197
+          },
+          {
+            "route": "images/styling-earth-hiroshima-origami-crane-chain-earrings-v16.webp",
+            "kind": "representative image",
+            "sha256": "bdb09652065e2f8b59038117620cfeb384b798b9b42e18900ad20c9c5dbd8526",
+            "bytes": 60058
+          },
+          {
+            "route": "en/places/hokkaido/",
+            "kind": "prefecture",
+            "sha256": "6cebb34a2ae50974bd811da4bc471062c38454e77f5633a3336f9f15b844de49",
+            "bytes": 148331
+          },
+          {
+            "route": "en/objects/yukieglass-mint-veil-earrings/",
+            "kind": "visit target",
+            "sha256": "5c59e649e275d54a59729b19d7ea6604ea6c7f923e12d1f97fd345a58c7166f4",
+            "bytes": 67972
+          },
+          {
+            "route": "images/yukie-mint-glass-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "a48b1ffc189f52a29e29624a905d0143780130b6f8a0e524547b90df0742e8f3",
+            "bytes": 89474
+          },
+          {
+            "route": "en/places/hyogo/",
+            "kind": "prefecture",
+            "sha256": "e0626228410f3b0c5e7999420cb85ddd8620eba4013f7070d6af428404093a40",
+            "bytes": 155278
+          },
+          {
+            "route": "en/objects/pearl-pearl-kobe-coulee-black-akoya-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "82a90aa8105ef70d4c8632c6f5b8711cbb902d009a30940c58006b3a4aafed69",
+            "bytes": 69971
+          },
+          {
+            "route": "images/styling-jp-pearl-pearl-kobe-coulee-black-akoya-pierced-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "9f02b6c8848993f3ac29a41e4f0317be44f5950b3531338a79becd24dacbf4ba",
+            "bytes": 68898
+          },
+          {
+            "route": "en/places/ibaraki/",
+            "kind": "prefecture",
+            "sha256": "6be0477ab5a550b0bfd7ed14cd333110d447e83396ebc008abafed75a2d7de02",
+            "bytes": 127429
+          },
+          {
+            "route": "en/objects/hedera-hue-ushiku-mixed-color-sapphire-k10-necklace-nc003/",
+            "kind": "visit target",
+            "sha256": "243236957290b7a0e10d54efb96e48513bdeddd468677f1d6ce1885630fed06b",
+            "bytes": 69603
+          },
+          {
+            "route": "images/styling-jp-hedera-hue-ushiku-mixed-color-sapphire-k10-necklace-nc003-v46.webp",
+            "kind": "representative image",
+            "sha256": "41d0d2c2ec33182e125156d069cecf6b725ff7ed71fc8cc5556312b006c1bea4",
+            "bytes": 56998
+          },
+          {
+            "route": "en/places/ishikawa/",
+            "kind": "prefecture",
+            "sha256": "2017462034f6ecaa8a9c41285469e1c6fcf8a250c475da7e0b5fb8e871a4ff75",
+            "bytes": 126541
+          },
+          {
+            "route": "en/objects/hakuza-kanazawa-gold-leaf-acrylic-bangle-towairo/",
+            "kind": "visit target",
+            "sha256": "212a1d63c040f28ade37dd6459fdfa60aec7f9300c7b8c76ea91456de94708f3",
+            "bytes": 72504
+          },
+          {
+            "route": "images/styling-jp-hakuza-kanazawa-gold-leaf-acrylic-bangle-towairo-v36.webp",
+            "kind": "representative image",
+            "sha256": "26f7993887da3667773b72ab2c2f3a09f619019af7096f72dd72826f39630eb4",
+            "bytes": 170308
+          },
+          {
+            "route": "en/places/iwate/",
+            "kind": "prefecture",
+            "sha256": "ac3ea900fd2897671828ab8d31960a36661d5b34d6946dba01b1f9c8f6fa452c",
+            "bytes": 129974
+          },
+          {
+            "route": "en/objects/kuji-amber-dark-teardrop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "828905f06c05e4001c6ccca00b7fdb943be22b7c57c61d763b10e1e0e15363f5",
+            "bytes": 68128
+          },
+          {
+            "route": "images/styling-jp-kuji-amber-dark-teardrop-pierced-earrings-v27.webp",
+            "kind": "representative image",
+            "sha256": "c07212196e8f6c2c644374062e989d84277da711ca4671c5d1a360dadea3e9b7",
+            "bytes": 66460
+          },
+          {
+            "route": "en/places/kagawa/",
+            "kind": "prefecture",
+            "sha256": "94ddd2d58475b92c0e3caed565987530be6b80e646249496c5849766c0c11649",
+            "bytes": 143438
+          },
+          {
+            "route": "en/objects/dizzy459-only-you-red-lacquer-rose-ring/",
+            "kind": "visit target",
+            "sha256": "2baeb261292c018a20b1b622b228d63373e9bf3e998270ecf2d1e6a71451e463",
+            "bytes": 66806
+          },
+          {
+            "route": "images/styling-jp-dizzy459-only-you-red-lacquer-rose-ring-v35.webp",
+            "kind": "representative image",
+            "sha256": "6df846678b020c34a16b20d49d5a8118f9e07fdec5f3ae827f2fdcdb578aa7cf",
+            "bytes": 86846
+          },
+          {
+            "route": "en/places/kagoshima/",
+            "kind": "prefecture",
+            "sha256": "40d79d155bbd59bfcc73abf49130c42b0855f11ca5b554c9ad8843e9e6e614b1",
+            "bytes": 150152
+          },
+          {
+            "route": "en/objects/shimadzu-satsuma-kiriko-hikari-l-pendant/",
+            "kind": "visit target",
+            "sha256": "6b729ac52b636a86f9489b8b570e283cfec667782479639387d2e5289c4b585d",
+            "bytes": 71468
+          },
+          {
+            "route": "images/styling-jp-shimadzu-satsuma-kiriko-hikari-l-pendant-v66.webp",
+            "kind": "representative image",
+            "sha256": "4dcebd77a748025f3bf52b0733450ad06590f441ed97b16dcc2ccdad8286672d",
+            "bytes": 67208
+          },
+          {
+            "route": "en/places/kanagawa/",
+            "kind": "prefecture",
+            "sha256": "f79d2703839af53483180a1dd4ca7cdf472167b93d0f082336f36cf0423f96d3",
+            "bytes": 179556
+          },
+          {
+            "route": "images/hakone-yosegi-pierced-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "ad9d3b1505f50b0e32ceac11c274917f78293ae87acfcf44509a0c4427dbf5b3",
+            "bytes": 96330
+          },
+          {
+            "route": "en/places/kochi/",
+            "kind": "prefecture",
+            "sha256": "7e4653379c2fa6cc1c631f72ee0e34716e46b70f104d8e8d0dd9aedfcd327303",
+            "bytes": 135364
+          },
+          {
+            "route": "en/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+            "kind": "visit target",
+            "sha256": "da0fb7830cb980bb6d40b09d63e00009ed6b2501ada37479e82ee99fedf10554",
+            "bytes": 69269
+          },
+          {
+            "route": "images/styling-jp-kochi-sango-pn04-deep-sea-coral-magatama-pendant-v38.webp",
+            "kind": "representative image",
+            "sha256": "e6f962d8bc0be951b9ee8a6ff41cd5ba7b7aadd0fd51f22034c90d8d211ba878",
+            "bytes": 146142
+          },
+          {
+            "route": "en/places/kumamoto/",
+            "kind": "prefecture",
+            "sha256": "2bc8ba17899b860b29fc1ebabe8604928b7e2f0b2996762eaf7c90e33681930a",
+            "bytes": 181780
+          },
+          {
+            "route": "en/objects/mitsusuke-higo-zogan-shizuku-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "eb0c78d8976710d74596dd2e724f24acadd8e2908b16fb408a6268ca197317b9",
+            "bytes": 71353
+          },
+          {
+            "route": "images/styling-jp-mitsusuke-higo-zogan-shizuku-pierced-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "3b546a03c2a8c795ae24db229774d58012efdb711ad251ec47a007bea2ece584",
+            "bytes": 67318
+          },
+          {
+            "route": "en/places/kyoto/",
+            "kind": "prefecture",
+            "sha256": "c31452619e8688c3b5bc160b6b7498ca4145760eb919ccdd1492f83e65bf00a8",
+            "bytes": 156062
+          },
+          {
+            "route": "en/objects/morphosphere-ultramarine-pansy-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "d522a98c29478d418d2f02aa27316e2cf50ea6f4aebf8203d2003d6ceee762bf",
+            "bytes": 78421
+          },
+          {
+            "route": "images/styling-jp-morphosphere-ultramarine-pansy-pierced-earrings-v66.webp",
+            "kind": "representative image",
+            "sha256": "523a2e5145f06c8244b9600912afeb43f7d506febed3a5610f5a0cd95e399d89",
+            "bytes": 83576
+          },
+          {
+            "route": "en/places/mie/",
+            "kind": "prefecture",
+            "sha256": "6198d025cc22261c827715c44594c314438f42d73046b8d3983119d1a0155a97",
+            "bytes": 152569
+          },
+          {
+            "route": "en/objects/hirai-iga-kumihimo-three-mini-odamaki-black-gold-necklace/",
+            "kind": "visit target",
+            "sha256": "911df05f9b60bee5e7c2fa4f8807888cf356f7f2b9da6a23fe8aff4ea9a20a49",
+            "bytes": 68466
+          },
+          {
+            "route": "images/styling-jp-hirai-iga-kumihimo-three-mini-odamaki-black-gold-necklace-v39.webp",
+            "kind": "representative image",
+            "sha256": "f6742db9ad5d7cbf5d8250483f40e72d5534bc8652040932df5fe0878e9efc2b",
+            "bytes": 69780
+          },
+          {
+            "route": "en/places/miyagi/",
+            "kind": "prefecture",
+            "sha256": "36840b3ddac8a3e7d28939f0c30c1507c54620befdaf2f4376cdf9580969e420",
+            "bytes": 149037
+          },
+          {
+            "route": "en/objects/hikari-crew-reclaimed-ceramic-earrings-247/",
+            "kind": "visit target",
+            "sha256": "3da9ef73d8be9e3e20026775ebcd4a68f2549d62dd4e0424dbe6d65ad1cb06d3",
+            "bytes": 67058
+          },
+          {
+            "route": "images/styling-jp-hikari-crew-reclaimed-ceramic-earrings-247-v35.webp",
+            "kind": "representative image",
+            "sha256": "646ca62dd90e00521d37acab0e97ff2ef63eb31572d884a7ae046f6d3eafa77a",
+            "bytes": 79160
+          },
+          {
+            "route": "en/places/miyazaki/",
+            "kind": "prefecture",
+            "sha256": "3de435bf5fa6f632e7e4a6c36ca38afd26424087979aa067a08572b8c7382765",
+            "bytes": 138896
+          },
+          {
+            "route": "en/objects/nori-jewel-inicio-martelo-hammered-silver-pair-rings/",
+            "kind": "visit target",
+            "sha256": "07d8486fd2e10c0e91d31a90755f3b614bdf761a5904e478010530a1933e7235",
+            "bytes": 69321
+          },
+          {
+            "route": "images/styling-jp-nori-jewel-inicio-martelo-hammered-silver-pair-rings-v39.webp",
+            "kind": "representative image",
+            "sha256": "30829ff3c2e26a6c612f44c18ed691c0e0d2f500746663382110cf3de0f93b7a",
+            "bytes": 59190
+          },
+          {
+            "route": "en/places/nagano/",
+            "kind": "prefecture",
+            "sha256": "750c72e4da47596ec6acbe2196f43c5bd32203447124ad08683115fe4e903f8c",
+            "bytes": 182042
+          },
+          {
+            "route": "en/objects/maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "b4fcadcd5fc5ef3f9acb81b717c2ed9eafde7dd5dace5258aa93f6b78b90b798",
+            "bytes": 69557
+          },
+          {
+            "route": "images/styling-jp-maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "da6b2c969af0452ee57f2202e757fe07d8c3fcb00c55158fd0fdb86870175994",
+            "bytes": 69866
+          },
+          {
+            "route": "en/places/nagasaki/",
+            "kind": "prefecture",
+            "sha256": "ede428a6f14541f3d0d77d27036f057c685384e6731ccab2509ffa754c1c4424",
+            "bytes": 172362
+          },
+          {
+            "route": "en/objects/nishimura-goto-akoya-pearl-pendant-n501r/",
+            "kind": "visit target",
+            "sha256": "eec3c25b0c1f8c0e058db5a70b0d3742580317fe53a41ac86fe25be5f7ea3db5",
+            "bytes": 68163
+          },
+          {
+            "route": "images/styling-jp-nishimura-goto-akoya-pearl-pendant-n501r-v39.webp",
+            "kind": "representative image",
+            "sha256": "3547ea90b50b5c5951b8c5b1392df6c14f31f8291a1be66ddcabc880485390ec",
+            "bytes": 80810
+          },
+          {
+            "route": "en/places/nara/",
+            "kind": "prefecture",
+            "sha256": "d10474d1ec2e9ac6f00808dc6d97ec0811a3aa32f47f316ba5f6a25beda210da",
+            "bytes": 134329
+          },
+          {
+            "route": "en/objects/sugimura-hosoge-raden-pendant/",
+            "kind": "visit target",
+            "sha256": "6364a5477e244fb4a21e23019332afbd6aecf1d368dea7f6d27591cc99edfd2b",
+            "bytes": 66282
+          },
+          {
+            "route": "images/styling-jp-sugimura-hosoge-raden-pendant-v66.webp",
+            "kind": "representative image",
+            "sha256": "dd2907977f772c480302d3b3a588dceb335c18042ce8c0f028e671bada03f197",
+            "bytes": 66992
+          },
+          {
+            "route": "en/places/niigata/",
+            "kind": "prefecture",
+            "sha256": "999849abdccb83edc0ffeb0a1a7963018e4cef6ea3aebcfedeee07dd027ebf41",
+            "bytes": 128044
+          },
+          {
+            "route": "en/objects/kiyo-shop-itoigawa-lavender-jade-pendant-p443/",
+            "kind": "visit target",
+            "sha256": "a0a9813cc28314c592b24c8747f6cbc3efbd5cfa302d6346f8a167a74114c462",
+            "bytes": 68043
+          },
+          {
+            "route": "images/styling-jp-kiyo-shop-itoigawa-lavender-jade-pendant-p443-v46.webp",
+            "kind": "representative image",
+            "sha256": "87f0cc82e82abe3b29b8c759de8019ec4a6f6f048afdb6bffc1c8ae2231c49e7",
+            "bytes": 56342
+          },
+          {
+            "route": "en/places/oita/",
+            "kind": "prefecture",
+            "sha256": "5482d1d93f91cd56a41e661cf6fef8549b643079403f02bb0c48548066156595",
+            "bytes": 146065
+          },
+          {
+            "route": "en/objects/cotake-taoyame-white-bamboo-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "a7167e08c8c6716dee276433ddf2c5e1c7d09e48fefeb91b77874c8ad540e49f",
+            "bytes": 67530
+          },
+          {
+            "route": "images/styling-jp-cotake-taoyame-white-bamboo-clip-on-earrings-v67.webp",
+            "kind": "representative image",
+            "sha256": "35731d0a910dea8965b5d0fe0909c38326086e88c3f9d5587e6d0799d4fce7ea",
+            "bytes": 58140
+          },
+          {
+            "route": "en/places/okayama/",
+            "kind": "prefecture",
+            "sha256": "2cc9e28883ef5af50e19672d9dcea4e804c78de245623d9b702ae6ac428e6da3",
+            "bytes": 130849
+          },
+          {
+            "route": "en/objects/osafune-habaki-mito-pure-silver-necklace/",
+            "kind": "visit target",
+            "sha256": "71c56fcf3521327ad39ba398bb91f3298fde01fc41bfb181f37bc96dc19a07ce",
+            "bytes": 65288
+          },
+          {
+            "route": "images/styling-jp-osafune-habaki-mito-pure-silver-necklace-v38.webp",
+            "kind": "representative image",
+            "sha256": "85e8e6a4110c23c22d0ee94ba7a4963a626938c9d59bec91e7be3e3c5625624f",
+            "bytes": 79170
+          },
+          {
+            "route": "en/places/okinawa/",
+            "kind": "prefecture",
+            "sha256": "13e0d2a62b05c7b2bb0634a3aaf3d7bab3db828f9e596fbd6b6ad8634bef8afb",
+            "bytes": 145641
+          },
+          {
+            "route": "en/objects/tete-ryukyu-glass-hanagasa-heart-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "03274135d4907fe8d07daffa7cccb7b4080ec18ebce61ebb3bb84e5604589c47",
+            "bytes": 69425
+          },
+          {
+            "route": "images/styling-tete-ryukyu-glass-hanagasa-heart-pierced-earrings-v16.webp",
+            "kind": "representative image",
+            "sha256": "0c0f9de0eee38df8cc7d3c4c5f74582b74ab833d4fb01e23ab245d141f182fea",
+            "bytes": 72682
+          },
+          {
+            "route": "en/places/osaka/",
+            "kind": "prefecture",
+            "sha256": "79a2e5a51c3fcf32fefb2c2e9e31a4dc1ceeefb0050a687a5f44331765a1cbc7",
+            "bytes": 156270
+          },
+          {
+            "route": "en/objects/sangetsu-irodori-tombodama-earrings/",
+            "kind": "visit target",
+            "sha256": "f1a1a6703dbadf7981e4cba1c662c59ecc3737fa676757f31db8484374dea5e5",
+            "bytes": 68268
+          },
+          {
+            "route": "images/styling-jp-sangetsu-irodori-tombodama-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "0c8f76286c55b747e49474bbe6c44a9af59b12efec83599f50fc4ccb894b60cf",
+            "bytes": 103924
+          },
+          {
+            "route": "en/places/saga/",
+            "kind": "prefecture",
+            "sha256": "39186a35b1edd9a1217474ee5321d09efe94fdb2b52b84b305205880e1c89cca",
+            "bytes": 150052
+          },
+          {
+            "route": "en/objects/six-kiln-half-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "24d9498b9fb29b4a4e34ecf461f3b76bf3bc88789a1d844a5f4392b3b1a71c10",
+            "bytes": 68629
+          },
+          {
+            "route": "images/arita-halfmoon-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "302bf3fc8e88a77da5fe30feb6ced8c8e1dcdfc3a9d1b64b95e51eaca5819a19",
+            "bytes": 78276
+          },
+          {
+            "route": "en/places/saitama/",
+            "kind": "prefecture",
+            "sha256": "ca6d068c702c0514eb2235698857a8366074b463fa2eab5ddd0896c963aca297",
+            "bytes": 164137
+          },
+          {
+            "route": "en/objects/cypres-dor-kawaguchi-bicolor-tourmaline-pink-sapphire-ring-13/",
+            "kind": "visit target",
+            "sha256": "524e2101f42c0ee01865814d5241e14bc494291dc0a11a7df32024529072b5b9",
+            "bytes": 70831
+          },
+          {
+            "route": "images/styling-jp-cypres-dor-kawaguchi-bicolor-tourmaline-pink-sapphire-ring-13-v46.webp",
+            "kind": "representative image",
+            "sha256": "023c5e461da52a3acc89055e0aadd71c898868a355c04f2b8952ca6ffecac28f",
+            "bytes": 57578
+          },
+          {
+            "route": "en/places/shiga/",
+            "kind": "prefecture",
+            "sha256": "e0fbefd1fa12b99082d8e79520831ee0046096807c932a3d5a6d821bee28f4bb",
+            "bytes": 133311
+          },
+          {
+            "route": "en/objects/toano-kusatsu-omi-ruri-aobana-blue-drop-necklace/",
+            "kind": "visit target",
+            "sha256": "e0d43039e5fb335d3f18768097a4f481bbfe25cce9bf2b3a0b89dc048f194f89",
+            "bytes": 68508
+          },
+          {
+            "route": "images/styling-jp-toano-kusatsu-omi-ruri-aobana-blue-drop-necklace-v41.webp",
+            "kind": "representative image",
+            "sha256": "ea93943861d293e4185e8ce8183b801633f9c0fa5dcddae5ad600d77ef4257af",
+            "bytes": 85736
+          },
+          {
+            "route": "en/places/shimane/",
+            "kind": "prefecture",
+            "sha256": "99c40ba1ab9fa0e8f7b6676a5e3ccccda759f31d90f6095d70c15a619f0e594c",
+            "bytes": 123287
+          },
+          {
+            "route": "en/objects/okaya-izumo-kurogaki-faceted-bead-necklace/",
+            "kind": "visit target",
+            "sha256": "dad04c2bf8526c585ab84148414e4935b5e54f66c7136ea019795de7971dbb7b",
+            "bytes": 69615
+          },
+          {
+            "route": "images/styling-jp-okaya-izumo-kurogaki-faceted-bead-necklace-v66.webp",
+            "kind": "representative image",
+            "sha256": "fb95640a9bed7a4ef3c2339714bd255fb2724f1b8f2411193be39e8ef753edd5",
+            "bytes": 43300
+          },
+          {
+            "route": "en/places/shizuoka/",
+            "kind": "prefecture",
+            "sha256": "e2107ed4b92f6dbd00efd1f0cd15dcb36c41177035a98623c2444d1222cb3d28",
+            "bytes": 142666
+          },
+          {
+            "route": "en/objects/euony-matsuzaki-purple-heart-yellow-flower-glass-pendant-d/",
+            "kind": "visit target",
+            "sha256": "04bde8aa95cede924222d72d8380834ec49580612d002197deed131fa16a7dea",
+            "bytes": 72461
+          },
+          {
+            "route": "images/styling-jp-euony-matsuzaki-purple-heart-yellow-flower-glass-pendant-d-v39.webp",
+            "kind": "representative image",
+            "sha256": "208cc033b04caa02ff8ccd3a0b01a517faa3214d6b7a22a5e1fbf7b369d9735f",
+            "bytes": 138446
+          },
+          {
+            "route": "en/places/tochigi/",
+            "kind": "prefecture",
+            "sha256": "b4cb3a5a51925ecb6fd9e0f2742deff25ee5709162ef4f839fb7a3ff16a21a57",
+            "bytes": 141276
+          },
+          {
+            "route": "en/objects/naoko-otsuka-mashiko-crescent-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "5a08cbbcb629f273eb29f02e02f25ecfe42a52ac1d2063e61739a9aa0cdf46a8",
+            "bytes": 65985
+          },
+          {
+            "route": "images/styling-jp-naoko-otsuka-mashiko-crescent-moon-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "c6eb64525f3e255e6ed4ca14ef996fb3ed40231cbc1bb56980db1d3476fbb083",
+            "bytes": 103872
+          },
+          {
+            "route": "en/places/tokushima/",
+            "kind": "prefecture",
+            "sha256": "bd52cd080d496ea6e9b4231b7b573c5d371e79def25c9c86cbe4376b2bcce7e3",
+            "bytes": 129944
+          },
+          {
+            "route": "en/objects/applause-awa-indigo-pearl-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "e6c4c927d451fd1121f538342300e192a61243be7bdbb6e16ae5a72154944a7b",
+            "bytes": 71102
+          },
+          {
+            "route": "images/styling-applause-awa-indigo-pearl-clip-on-earrings-v16.webp",
+            "kind": "representative image",
+            "sha256": "8fa8a81a9210f2ab6666b21936b520f63311b76e137c5ace8bdb911dcb55ae7d",
+            "bytes": 68602
+          },
+          {
+            "route": "en/places/tokyo/",
+            "kind": "prefecture",
+            "sha256": "3b1cd9e343637b4a78b3dc36fef05dd14e38ed6f05e578d139ce96fc4d0c4f7c",
+            "bytes": 161638
+          },
+          {
+            "route": "en/objects/rinzen-seika-amber-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "47abf92ed587dd142896b8ce743764acb0000256ffa7641015d2f4b9b46f71b6",
+            "bytes": 69213
+          },
+          {
+            "route": "images/styling-jp-rinzen-seika-amber-pierced-earrings-v66.webp",
+            "kind": "representative image",
+            "sha256": "4856973a4d61c47e70fa17022b05cd91863c12df0d20e04e1541710c2e609456",
+            "bytes": 69802
+          },
+          {
+            "route": "en/places/tottori/",
+            "kind": "prefecture",
+            "sha256": "9563efd7c7688362b40082c89e794aa6a8e0b0e5737d91e6520a85c702a9f152",
+            "bytes": 125009
+          },
+          {
+            "route": "en/objects/yoboty-inshu-washi-indigo-long-nonhole-earrings/",
+            "kind": "visit target",
+            "sha256": "e415bf65edf190df469b7d64aba7ba65ca4b7e6c8dec3d779ad970a528a7392c",
+            "bytes": 71855
+          },
+          {
+            "route": "images/styling-jp-yoboty-inshu-washi-indigo-long-nonhole-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "ffc1cd332d6c4ea744db729a9914853e26c26968aece8a3e2c641371ef1ab571",
+            "bytes": 90986
+          },
+          {
+            "route": "en/places/toyama/",
+            "kind": "prefecture",
+            "sha256": "2540e7b3879da8a88fb1f234d51f92f4a1348240acca4410e377817a12b719f4",
+            "bytes": 135691
+          },
+          {
+            "route": "en/objects/nousaku-dahlia-gerbera-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "3d11dcf445b7dc957e7f36211aa892ad48a84935d59234daee6238e95d836c46",
+            "bytes": 70037
+          },
+          {
+            "route": "images/styling-jp-nousaku-dahlia-gerbera-clip-on-earrings-v23.webp",
+            "kind": "representative image",
+            "sha256": "7666f0decf13575f459ac5917d4b63d181220c67a6b1acdc5ff5dddd7bfc9eec",
+            "bytes": 86790
+          },
+          {
+            "route": "en/places/wakayama/",
+            "kind": "prefecture",
+            "sha256": "81cb4db4ee5fef6959c73904459d216fd014603a7725a58a5dbd2f1c255e9569",
+            "bytes": 152122
+          },
+          {
+            "route": "en/objects/uminekoya-mihama-honu-3-shell-cord-necklace/",
+            "kind": "visit target",
+            "sha256": "70f3c00afb383b38147972cb24e7aa6979d9d20342505296c95d47b9e0ec7c21",
+            "bytes": 71427
+          },
+          {
+            "route": "images/styling-jp-uminekoya-mihama-honu-3-shell-cord-necklace-v38.webp",
+            "kind": "representative image",
+            "sha256": "1bc58c351649a88f14d23072e015921ebfcbdb479957ec73000ffce04752e72a",
+            "bytes": 153110
+          },
+          {
+            "route": "en/places/yamagata/",
+            "kind": "prefecture",
+            "sha256": "a344fef3a4decb669c4c010ece8ffa2c99e3f46de860b61cec592e9b033db3ea",
+            "bytes": 128518
+          },
+          {
+            "route": "en/objects/oriori-benibana-crimson-silk-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "b2c6a1110c1bd1e25d9b13e3498922d3f7de54321c7fd3e05850db82dd907f65",
+            "bytes": 65708
+          },
+          {
+            "route": "images/styling-jp-oriori-benibana-crimson-silk-pierced-earrings-v27.webp",
+            "kind": "representative image",
+            "sha256": "baf4023273e9993d53a71fe31694d7ded75bc395cf23a015c7090e79832b64bb",
+            "bytes": 62238
+          },
+          {
+            "route": "en/places/yamaguchi/",
+            "kind": "prefecture",
+            "sha256": "ef751d54aa6ed66ef8379a52d5c4a7e373b91235e32967563fce05ba6c3e4135",
+            "bytes": 147784
+          },
+          {
+            "route": "en/objects/nakamura-ouchi-lacquer-red-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "7db1fcef0619106345ca550477e07ba8af58ecae46b18e9e29999629156e724d",
+            "bytes": 67910
+          },
+          {
+            "route": "images/styling-jp-nakamura-ouchi-lacquer-red-pierced-earrings-v35.webp",
+            "kind": "representative image",
+            "sha256": "7ffa619cad22764f4401572493ab8ad6006fed226a7e4566b0cdc225d546eaee",
+            "bytes": 112898
+          },
+          {
+            "route": "en/places/yamanashi/",
+            "kind": "prefecture",
+            "sha256": "3aca7db4c187a3d8d3f5a49e8017c1289a92895f83e77a3ba952f3e10ad540d0",
+            "bytes": 121683
+          },
+          {
+            "route": "en/objects/simprich-crystal-bubble-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "9ed39d3b382672501c299c7c72e4706534811e5d98a0a4eaf42b3193107b3674",
+            "bytes": 69446
+          },
+          {
+            "route": "images/simprich-crystal-bubble-styling-v9.webp",
+            "kind": "representative image",
+            "sha256": "f73ddf0249d161b90cfa789e9efdc610d0af8a8a1ab4f3a3f15e64d324e5b72a",
+            "bytes": 123332
+          },
+          {
+            "route": "ja/places/aichi/",
+            "kind": "prefecture",
+            "sha256": "f09a74c50bb64abe992e6a08f657c028f322d2aba3a1ff9a3551251dc9f0f8b8",
+            "bytes": 146082
+          },
+          {
+            "route": "ja/objects/kato-suke-drop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "59b48a48d630dde2aa45b5ac81ccffa4ee4370b13951e83515657c512728f1dc",
+            "bytes": 70161
+          },
+          {
+            "route": "ja/places/akita/",
+            "kind": "prefecture",
+            "sha256": "4ca1bbac8dcc45bbfb579169cae8b9680cb765515ea56596b88e0d0d0b5f2c3e",
+            "bytes": 153179
+          },
+          {
+            "route": "ja/objects/yadome-akita-rice-silver-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "c01b923efda75dce14ce098de8488dabdd5389109926f2339f3f916e670b2fbd",
+            "bytes": 73399
+          },
+          {
+            "route": "ja/places/aomori/",
+            "kind": "prefecture",
+            "sha256": "e6784f8d3a2fa949cf58de20ad7acbd516f7f17030cdf09db61573624a17fc98",
+            "bytes": 141336
+          },
+          {
+            "route": "ja/objects/fukushi-tsugaru-red-pick-necklace/",
+            "kind": "visit target",
+            "sha256": "5bcb968a8f8b1fa04aa853139ff23f86868b0b47ca60bfdba8b315624d0b24b7",
+            "bytes": 68207
+          },
+          {
+            "route": "ja/places/chiba/",
+            "kind": "prefecture",
+            "sha256": "d7e5452a54e24e3238656a2f4169a9c10e7d35a06da36e2b26bc4a45bf063fb3",
+            "bytes": 147067
+          },
+          {
+            "route": "ja/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "visit target",
+            "sha256": "02b590d68e382ffa4bfa186a68c1483f61986dee427a3b93924c03461d46a015",
+            "bytes": 68468
+          },
+          {
+            "route": "ja/places/ehime/",
+            "kind": "prefecture",
+            "sha256": "a03a8e5bc00737276f3287b2b5732383ea5ae296fba6de894e27c5099d88e9cc",
+            "bytes": 140391
+          },
+          {
+            "route": "ja/objects/yamashita-uwajima-akoya-four-pearl-chain-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "7da80cff9c219e80f3b793d73828cc8956bf4a4d604ad40bc1ea3af0439e81c8",
+            "bytes": 70142
+          },
+          {
+            "route": "ja/places/fukui/",
+            "kind": "prefecture",
+            "sha256": "17e7a5d32d11d5d2dea53d5af82411c3a92e1960c8798ee82334f5c605d4f96c",
+            "bytes": 135028
+          },
+          {
+            "route": "ja/objects/sur-basic1-clear-pearl-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "d0793f4387eae8f4786ae64dfac7a2d7de6f2551ccdf853776ee2a78fd7f5523",
+            "bytes": 72566
+          },
+          {
+            "route": "ja/places/fukuoka/",
+            "kind": "prefecture",
+            "sha256": "2170990629d5ef1b8048803e5dc9aba7a6753fc5e6474b3b4b04a4d97bad01b3",
+            "bytes": 133043
+          },
+          {
+            "route": "ja/objects/iwaya-urushi-9mm-hook-earrings/",
+            "kind": "visit target",
+            "sha256": "5be85887a48533070b2eab923a8324ab323b074f71bac0913b8e516a78dfbca1",
+            "bytes": 68476
+          },
+          {
+            "route": "ja/places/fukushima/",
+            "kind": "prefecture",
+            "sha256": "99573c22643a6a56fb5b29a0a53dc3f8f7920cd4007a2c5e2a151222e2ff7083",
+            "bytes": 161702
+          },
+          {
+            "route": "ja/objects/sakamoto-tsuya-jewel-tang-crimson-pendant/",
+            "kind": "visit target",
+            "sha256": "b0389971a0461ca461df76d24abae3f7e3b245580198911527dd460ae44aa25b",
+            "bytes": 68154
+          },
+          {
+            "route": "ja/places/gifu/",
+            "kind": "prefecture",
+            "sha256": "2cf8c6bb0afefad02f753b4931b0dceac21732a8175da610ef34b33363dbcb7e",
+            "bytes": 136283
+          },
+          {
+            "route": "ja/objects/nanayosha-punu-gold-vanilla-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "867a79078b2832cb56186b9d8dfadeabf45bd8933d4960b6876d8408b6abac00",
+            "bytes": 73777
+          },
+          {
+            "route": "ja/places/gunma/",
+            "kind": "prefecture",
+            "sha256": "5ff07df8390e362f5c227da4713772635769027e6629d547ec3acb5b96882530",
+            "bytes": 121934
+          },
+          {
+            "route": "ja/objects/triple-o-kiryu-gold-oval-embroidered-pendant/",
+            "kind": "visit target",
+            "sha256": "2e3b42f95d82edd9407998e018de89dc9c0e2c1479123995bdef277d637d4929",
+            "bytes": 70182
+          },
+          {
+            "route": "ja/places/hiroshima/",
+            "kind": "prefecture",
+            "sha256": "ff7152f50412d1df5ac830c9ca2b347225e98b498d458655293ab4ae07189823",
+            "bytes": 165292
+          },
+          {
+            "route": "ja/objects/earth-hiroshima-origami-crane-chain-earrings/",
+            "kind": "visit target",
+            "sha256": "9aab42a16c868b86ea36517954ffed8bc1c64e6de3e56f49b96d0a19de78aa04",
+            "bytes": 72944
+          },
+          {
+            "route": "ja/places/hokkaido/",
+            "kind": "prefecture",
+            "sha256": "f76c5f6281b5ccdb08518d230938495bde01468c546c86f8fdaf7cd650879fd4",
+            "bytes": 149731
+          },
+          {
+            "route": "ja/objects/yukieglass-mint-veil-earrings/",
+            "kind": "visit target",
+            "sha256": "f7b8443e5f16718b84ef4528bc04ca88ccf9cf869338c88f49ff15cbb56d2b4e",
+            "bytes": 69608
+          },
+          {
+            "route": "ja/places/hyogo/",
+            "kind": "prefecture",
+            "sha256": "e0614e632ea256504a79479a2b636c7fe87973e88a3ae782fd5801481858184b",
+            "bytes": 156984
+          },
+          {
+            "route": "ja/objects/pearl-pearl-kobe-coulee-black-akoya-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "795af7f8832102ecf25dbb15498805d92a7b6f7da2c719ab01978ea706cac77b",
+            "bytes": 71712
+          },
+          {
+            "route": "ja/places/ibaraki/",
+            "kind": "prefecture",
+            "sha256": "236efe3bf32d6e88333be73768cfb8786b32da9b46c7211246524e199fc9f00d",
+            "bytes": 128764
+          },
+          {
+            "route": "ja/objects/hedera-hue-ushiku-mixed-color-sapphire-k10-necklace-nc003/",
+            "kind": "visit target",
+            "sha256": "85541757c9e8962177f8f4e04d70691398990bc9ac7936e5012e1f3a73de9baa",
+            "bytes": 71346
+          },
+          {
+            "route": "ja/places/ishikawa/",
+            "kind": "prefecture",
+            "sha256": "4513e4c47714d5ebcd11f714976cf5556c9c0c86201b8b1375c8969be548f85e",
+            "bytes": 127515
+          },
+          {
+            "route": "ja/objects/hakuza-kanazawa-gold-leaf-acrylic-bangle-towairo/",
+            "kind": "visit target",
+            "sha256": "8fa83fbd28fdf779d2ad6f4932e44da9c3fe7252e8a62d7568fb6227f3a83862",
+            "bytes": 74189
+          },
+          {
+            "route": "ja/places/iwate/",
+            "kind": "prefecture",
+            "sha256": "6f9bc4c234eb4792fe7903c953fae490754d50949509bf6e0bc990153756d3a3",
+            "bytes": 132115
+          },
+          {
+            "route": "ja/objects/kuji-amber-dark-teardrop-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "b7d80bcd4da64078088dd2799490ce2121c8e72f2366a15fe3c7a1c680c61431",
+            "bytes": 70125
+          },
+          {
+            "route": "ja/places/kagawa/",
+            "kind": "prefecture",
+            "sha256": "a9f5b7a5961b2e6cc01d4479970784565431a29da4a0f81f518a6a27e5d47565",
+            "bytes": 144244
+          },
+          {
+            "route": "ja/objects/dizzy459-only-you-red-lacquer-rose-ring/",
+            "kind": "visit target",
+            "sha256": "f8b066e4d629806e1f071a236a705d116a8e64d1697004ac8418e15951560ee4",
+            "bytes": 68195
+          },
+          {
+            "route": "ja/places/kagoshima/",
+            "kind": "prefecture",
+            "sha256": "1d9ea4c8c04e6344171d65b448f725e3590f8805c6cb1c9757ddbfc80ea049f8",
+            "bytes": 151633
+          },
+          {
+            "route": "ja/objects/shimadzu-satsuma-kiriko-hikari-l-pendant/",
+            "kind": "visit target",
+            "sha256": "d89917a03472dcbe69f91d5eea4b43fd8c40d54d1791b00b608106f1f7eff219",
+            "bytes": 73784
+          },
+          {
+            "route": "ja/places/kanagawa/",
+            "kind": "prefecture",
+            "sha256": "2b718e80e46ed7b0edc920bf44a72271b64a2fba66a849beae9eadab2e96dc6c",
+            "bytes": 182224
+          },
+          {
+            "route": "ja/places/kochi/",
+            "kind": "prefecture",
+            "sha256": "50a8f589f77b9b4ded1ea386bdddebff03ba9d22cdd281b7ef17dd16a90195d5",
+            "bytes": 136856
+          },
+          {
+            "route": "ja/objects/kochi-sango-pn04-deep-sea-coral-magatama-pendant/",
+            "kind": "visit target",
+            "sha256": "9c4f78c80923dd7cb8d371bf811b9211d71eb348fede3fc0edab9cb75a36891a",
+            "bytes": 70840
+          },
+          {
+            "route": "ja/places/kumamoto/",
+            "kind": "prefecture",
+            "sha256": "3d03df2b7122eefc43b3f58b8f0d3c61baa634bc8a68fa5e43da419b53d538f8",
+            "bytes": 182866
+          },
+          {
+            "route": "ja/objects/mitsusuke-higo-zogan-shizuku-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "1213d1e5ade26e336c9dc2132c1209590ef88003ec8ac58a448ea035618f6371",
+            "bytes": 73183
+          },
+          {
+            "route": "ja/places/kyoto/",
+            "kind": "prefecture",
+            "sha256": "0a8ef06cb95c5b707aa7ea4a1b8c3907475c369bcccedcfd3d55d5bcec308195",
+            "bytes": 157688
+          },
+          {
+            "route": "ja/objects/morphosphere-ultramarine-pansy-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "d8820213a98a9d64975af323c4b89419e0bb05ca8419a06e42f70a6f1197cfe5",
+            "bytes": 81131
+          },
+          {
+            "route": "ja/places/mie/",
+            "kind": "prefecture",
+            "sha256": "9de317220243041d963141e5a62fb971df4a96fff366d18df0850a032644829e",
+            "bytes": 155459
+          },
+          {
+            "route": "ja/objects/hirai-iga-kumihimo-three-mini-odamaki-black-gold-necklace/",
+            "kind": "visit target",
+            "sha256": "12fb2b1d239660c1767760c35c6ec1a898f6af5b4982d7fb7b666685f1da9ea3",
+            "bytes": 70078
+          },
+          {
+            "route": "ja/places/miyagi/",
+            "kind": "prefecture",
+            "sha256": "c28d4e6a1c4894c25e48396071592b0516eec003b6cfdb7528608faba7395be8",
+            "bytes": 150559
+          },
+          {
+            "route": "ja/objects/hikari-crew-reclaimed-ceramic-earrings-247/",
+            "kind": "visit target",
+            "sha256": "77af12f9d21e67c35df96785f88485b40353511ba867966c5d3baa93eb760da7",
+            "bytes": 68643
+          },
+          {
+            "route": "ja/places/miyazaki/",
+            "kind": "prefecture",
+            "sha256": "8fc7b9d740e28db9b9fbe42f79c2aae6386555248f4ca15ffe4cff8224116af6",
+            "bytes": 139371
+          },
+          {
+            "route": "ja/objects/nori-jewel-inicio-martelo-hammered-silver-pair-rings/",
+            "kind": "visit target",
+            "sha256": "00ad39cb33c85b449245e92cd96804d41132c6c580d26a21551392f64feecd61",
+            "bytes": 70321
+          },
+          {
+            "route": "ja/places/nagano/",
+            "kind": "prefecture",
+            "sha256": "5dfdcbbed98589ccd0576677cb269f26a186190215790ae73f089617527d2440",
+            "bytes": 183360
+          },
+          {
+            "route": "ja/objects/maruyoshi-kosaka-tsubusa-clear-urushi-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "31f09f167ebf34d466641e9521f9e4c2e2433664aa0a903d23e7457b527b657d",
+            "bytes": 71206
+          },
+          {
+            "route": "ja/places/nagasaki/",
+            "kind": "prefecture",
+            "sha256": "5d68a52b46f81931e93536ff6f8d45cfdf97b82a479454c61a272162bb1e86b6",
+            "bytes": 173389
+          },
+          {
+            "route": "ja/objects/nishimura-goto-akoya-pearl-pendant-n501r/",
+            "kind": "visit target",
+            "sha256": "9a2d0626eb87321313babd64a0185019abdba6884731bd14804245f283a27818",
+            "bytes": 69550
+          },
+          {
+            "route": "ja/places/nara/",
+            "kind": "prefecture",
+            "sha256": "078cceb9ede00b9a4dc8768f96f44acd4ecef8e994d07c3d0008b31e70c897ec",
+            "bytes": 135954
+          },
+          {
+            "route": "ja/objects/sugimura-hosoge-raden-pendant/",
+            "kind": "visit target",
+            "sha256": "a93b7b7024592fcf934ab9dc27f0c38f6f70116206421a35d8197e197deaad9b",
+            "bytes": 68380
+          },
+          {
+            "route": "ja/places/niigata/",
+            "kind": "prefecture",
+            "sha256": "3d8054f79aa0b16a58e1ad78b173974ecc097e4438686468d307af07d80a2a9f",
+            "bytes": 129240
+          },
+          {
+            "route": "ja/objects/kiyo-shop-itoigawa-lavender-jade-pendant-p443/",
+            "kind": "visit target",
+            "sha256": "abd176e22213ca69890d54caeb228790d88c39b43df9e6e12f9be6cd3d300fc1",
+            "bytes": 69908
+          },
+          {
+            "route": "ja/places/oita/",
+            "kind": "prefecture",
+            "sha256": "e98e19e8477bc1ee84db6b20eb3e0a5f1539fa4264ab673efd5be0482b094a91",
+            "bytes": 147522
+          },
+          {
+            "route": "ja/objects/cotake-taoyame-white-bamboo-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "cacce1c47dc2ddcb0577adb636601f7f2ecfacf09c31048723d6b72d08b48e4f",
+            "bytes": 69365
+          },
+          {
+            "route": "ja/places/okayama/",
+            "kind": "prefecture",
+            "sha256": "383604eb7a4e32748934859ead8ddb61719b681da01e0bbdda794fd7236bff89",
+            "bytes": 131935
+          },
+          {
+            "route": "ja/objects/osafune-habaki-mito-pure-silver-necklace/",
+            "kind": "visit target",
+            "sha256": "483408be0fd2951a64a57b461062540747f23d5313f7f4810e63128702a5c420",
+            "bytes": 66368
+          },
+          {
+            "route": "ja/places/okinawa/",
+            "kind": "prefecture",
+            "sha256": "b660e511d6eba81dea1e3ba70edfbf3618615465fedf1023fe6e67d9ce12848d",
+            "bytes": 147565
+          },
+          {
+            "route": "ja/objects/tete-ryukyu-glass-hanagasa-heart-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "13dcd8e56adf4313b61fffbfe7efefed2738f9eb99621dca8ee357c35bd189e4",
+            "bytes": 71501
+          },
+          {
+            "route": "ja/places/osaka/",
+            "kind": "prefecture",
+            "sha256": "2800419312993833504b7a0a42ff5c172cd58e5d76d3af15071b68817c8ffb10",
+            "bytes": 158084
+          },
+          {
+            "route": "ja/objects/sangetsu-irodori-tombodama-earrings/",
+            "kind": "visit target",
+            "sha256": "943e1309f3e00515be431b0bfd7d2b0994eec39b0311e3a4ac26a2169fc2a000",
+            "bytes": 70447
+          },
+          {
+            "route": "ja/places/saga/",
+            "kind": "prefecture",
+            "sha256": "d080138730e838068cd6448548755dd3f2cefa1dcc008fae31c755c8c6b076fd",
+            "bytes": 151206
+          },
+          {
+            "route": "ja/objects/six-kiln-half-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "b0299af1d459a51b19df2f8bda86d60f6ed15ce2985992a4136e88f9867097a6",
+            "bytes": 71022
+          },
+          {
+            "route": "ja/places/saitama/",
+            "kind": "prefecture",
+            "sha256": "1a6c07fa78587979bc82b14e5a9372e7636add893c938c4f7bed4fa64bc7cc47",
+            "bytes": 165041
+          },
+          {
+            "route": "ja/objects/cypres-dor-kawaguchi-bicolor-tourmaline-pink-sapphire-ring-13/",
+            "kind": "visit target",
+            "sha256": "874f7078aa544f5449029f67cab1a98a93859ba081dac0e49b48a86f475a22e5",
+            "bytes": 72845
+          },
+          {
+            "route": "ja/places/shiga/",
+            "kind": "prefecture",
+            "sha256": "bd3db2df48029b8959e92dc2c1820cbeb8be8df6409e7b27a850f43a97701865",
+            "bytes": 134875
+          },
+          {
+            "route": "ja/objects/toano-kusatsu-omi-ruri-aobana-blue-drop-necklace/",
+            "kind": "visit target",
+            "sha256": "b433556ae5a835b8199008ebce54019f2004509db1980f730e5d70607789dcfa",
+            "bytes": 70508
+          },
+          {
+            "route": "ja/places/shimane/",
+            "kind": "prefecture",
+            "sha256": "b391004d2dda9df5bdb7c2519dd640d3ea016647fdf612f1b3eefca8f2a766e9",
+            "bytes": 124519
+          },
+          {
+            "route": "ja/objects/okaya-izumo-kurogaki-faceted-bead-necklace/",
+            "kind": "visit target",
+            "sha256": "e8854aa48998b5ed19c674dda0b4d95797db6001727d4e1316bd66258836cdd5",
+            "bytes": 70841
+          },
+          {
+            "route": "ja/places/shizuoka/",
+            "kind": "prefecture",
+            "sha256": "46e6ae0993b3f894f049d95b1a1a8f5063ad0dcccfaf2c550595a792eeadaf18",
+            "bytes": 143833
+          },
+          {
+            "route": "ja/objects/euony-matsuzaki-purple-heart-yellow-flower-glass-pendant-d/",
+            "kind": "visit target",
+            "sha256": "e06d6c43f7e9e2573f0c5bbcf01cc211eca248c7f704de19b50951ce9dce4a8a",
+            "bytes": 74338
+          },
+          {
+            "route": "ja/places/tochigi/",
+            "kind": "prefecture",
+            "sha256": "0a84672a305f7a166812da40a15cd4c625fc47153af06f5d2e8edc26486a86be",
+            "bytes": 141955
+          },
+          {
+            "route": "ja/objects/naoko-otsuka-mashiko-crescent-moon-earrings/",
+            "kind": "visit target",
+            "sha256": "41960e318156e9f437a9329cb5d0e509b1909fde7d4881417820730ae0990c0d",
+            "bytes": 67431
+          },
+          {
+            "route": "ja/places/tokushima/",
+            "kind": "prefecture",
+            "sha256": "0e0ce2fb4a8ecd2d6405d70f6a8e6197d62cb6014936eaed3e0a06b92d05c1db",
+            "bytes": 131808
+          },
+          {
+            "route": "ja/objects/applause-awa-indigo-pearl-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "bd6864a6b15321da4ccf3549a483867e1efa93b0db615608021f8980bf2d2ef6",
+            "bytes": 73616
+          },
+          {
+            "route": "ja/places/tokyo/",
+            "kind": "prefecture",
+            "sha256": "978dec8ef0ee8e3dca98428b417ec6b5d1ef3957faedd5e2d16a449ff5e18542",
+            "bytes": 162924
+          },
+          {
+            "route": "ja/objects/rinzen-seika-amber-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "cc8204d8b28f3ddc392a811dfa124b56cfd34f1e8fe12ee649359bdf03222687",
+            "bytes": 71587
+          },
+          {
+            "route": "ja/places/tottori/",
+            "kind": "prefecture",
+            "sha256": "ac0bc56ec33c114ef931a24e4b853e20ad4264fe8713c87dd9a75bf135b57552",
+            "bytes": 126202
+          },
+          {
+            "route": "ja/objects/yoboty-inshu-washi-indigo-long-nonhole-earrings/",
+            "kind": "visit target",
+            "sha256": "159133ce2069dd2b59f238e87535ee509a16147ce3e3f6ca0b4b4552258fbc90",
+            "bytes": 73846
+          },
+          {
+            "route": "ja/places/toyama/",
+            "kind": "prefecture",
+            "sha256": "464f57bff2c12eaac8434e9a4cb97f35afff0958e87c50127822cea2c441edb3",
+            "bytes": 136911
+          },
+          {
+            "route": "ja/objects/nousaku-dahlia-gerbera-clip-on-earrings/",
+            "kind": "visit target",
+            "sha256": "36eff8350b33bdd4d929cbb8bc13c6f959f392a74d91f30d210cd43c53cfacaa",
+            "bytes": 72380
+          },
+          {
+            "route": "ja/places/wakayama/",
+            "kind": "prefecture",
+            "sha256": "fc3f8184f74a6e83071c7e59053522f296fca8cc39b88df0346daaeeb3673543",
+            "bytes": 153225
+          },
+          {
+            "route": "ja/objects/uminekoya-mihama-honu-3-shell-cord-necklace/",
+            "kind": "visit target",
+            "sha256": "844864a28597b41a6c7f865a790bfad04e45be353a053f30bbcfebe84325f499",
+            "bytes": 72814
+          },
+          {
+            "route": "ja/places/yamagata/",
+            "kind": "prefecture",
+            "sha256": "efe1f671d661ccb32794635406b0e50fc92aa20d08646fd76a7ead3994ce413f",
+            "bytes": 129996
+          },
+          {
+            "route": "ja/objects/oriori-benibana-crimson-silk-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "76556513d41c6744d78e3ae8985e3ba0dd517d4ff18a41cb643788cf04c76e84",
+            "bytes": 66999
+          },
+          {
+            "route": "ja/places/yamaguchi/",
+            "kind": "prefecture",
+            "sha256": "684f44ee77408ed7ea87c43010d6a09fa3960053c51d1d193b88cf0fecbe5f46",
+            "bytes": 148606
+          },
+          {
+            "route": "ja/objects/nakamura-ouchi-lacquer-red-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "61b142f50e14f3e81a16e32f4a73745b94fc37fd73eaf9e191da5304450229c3",
+            "bytes": 68683
+          },
+          {
+            "route": "ja/places/yamanashi/",
+            "kind": "prefecture",
+            "sha256": "c2eb485b44a13ef5b8db5add34142faed44c56c06f0dcb4d3e86d4cffcdd627a",
+            "bytes": 123788
+          },
+          {
+            "route": "ja/objects/simprich-crystal-bubble-pierced-earrings/",
+            "kind": "visit target",
+            "sha256": "4d96677aa69e4bc4ba2869568797c7a396d79944d08864879f23264ee3fd3f50",
+            "bytes": 72062
+          }
+        ]
+      },
+      "httpSummary": {
+        "id": "pages",
+        "sitemap": {
+          "urls": 2326,
+          "sha256": "cd29d6febdae5501ba69292ccbdb5765f2e4ec1e620b910a911550ad9dab495f",
+          "byteMatch": true
+        },
+        "checked": 274,
+        "counts": {
+          "entry": 1,
+          "sample": 38,
+          "visit target": 94,
+          "prefecture": 94,
+          "representative image": 47
+        },
+        "errors": []
+      }
+    }
+  ],
+  "imageParity": {
+    "checkedAt": "2026-12-15T08:27:11.683Z",
+    "method": "SHA-256 files of the previously published Pages manifest compared with both final 088 release-profile WebP sets.",
+    "baseline": "docs/delivery-proofs/pages-v0.45.11-sha256.json",
+    "profiles": [
+      {
+        "profile": "apex",
+        "images": 1324,
+        "missing": 0,
+        "added": 0,
+        "shaDiffered": 0
+      },
+      {
+        "profile": "pages",
+        "images": 1324,
+        "missing": 0,
+        "added": 0,
+        "shaDiffered": 0
+      }
+    ]
+  },
+  "pagesAllFiles": {
+    "method": "SHA-256 of every generated file and the corresponding public GitHub Pages HTTPS response, including index.html files.",
+    "checkedAt": "2026-12-15T08:27:11.566Z",
+    "counts": {
+      "files": 3684,
+      "html": 2342,
+      "webp": 1324,
+      "matchedPublicResponses": 3684,
+      "failures": 0
+    },
+    "manifest": "docs/delivery-proofs/pages-v0.45.12-sha256.json"
+  }
+}
