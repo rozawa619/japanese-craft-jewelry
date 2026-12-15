@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "applicationCommit": "21c9b187ed91bd990f22d1b16199989b97ba2496",
+  "version": "0.45.11",
+  "verifiedAt": "2026-12-15T08:15:34.417Z",
+  "deployment": {
+    "pages": {
+      "runId": 49494934757,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49494934757",
+      "jobId": 152371316148,
+      "completedAt": "2026-12-15T08:13:26Z"
+    },
+    "customVerification": {
+      "runId": 49494934639,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49494934639"
+    },
+    "workers": {
+      "checkId": 152371485964,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/runs/152371485964",
+      "completedAt": "2026-12-15T08:13:27Z"
+    },
+    "pagesArtifact": {
+      "id": 16857741211,
+      "name": "github-pages",
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16857741211/zip",
+      "bytes": 150210800,
+      "digest": "sha256:2cadb83dcaabb61ca0f8afd5fa2d7ec0bf48071eaa4f3ec9c368015139f17cf2",
+      "expiresAt": "2026-12-16T08:12:58Z",
+      "headSha": "21c9b187ed91bd990f22d1b16199989b97ba2496"
+    }
+  },
+  "publicHttp": {
+    "applicationCommit": "21c9b187ed91bd990f22d1b16199989b97ba2496",
+    "version": "0.45.11",
+    "checkedAt": "2026-12-15T08:14:59.881Z",
+    "method": "Direct HTTPS retrieval, exact public HTML SHA-256 comparison with the tested localized preview, and sitemap membership comparison.",
+    "profiles": [
+      {
+        "key": "apex",
+        "root": "https://soracraftjewelry.com/",
+        "sitemap": {
+          "url": "https://soracraftjewelry.com/sitemap.xml",
+          "status": 200,
+          "count": 2327,
+          "duplicates": 0,
+          "identicalToBuildUrls": true,
+          "sha256": "8d25f38a7d349e66e3913e3bc7c76ed05a57b1689394c07de354dcc328a51545"
+        },
+        "pages": [
+          {
+            "url": "https://soracraftjewelry.com/ja/jewelry/clip-on-earrings/",
+            "status": 200,
+            "sha256": "6031ef919075cf8cffbc04f1b452765dd8048adbe01935637fb7cd8698fba537",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/en/jewelry/clip-on-earrings/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/ja/gifts/japanese-souvenirs/",
+            "status": 200,
+            "sha256": "b773349f9b90ca64ba5ae5b2b1077f8d2b6b724d99acbe91dbe59ac6fb4b09eb",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/en/gifts/japanese-souvenirs/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/ja/places/kyoto/",
+            "status": 200,
+            "sha256": "b3caaa7fdbd4ed3a4bb59bfc1948fe034afd46598da25f9b10d188fc8ad61d25",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/en/places/kyoto/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/ja/places/tokyo/",
+            "status": 200,
+            "sha256": "a1d8a02e659eb06284674ec03d366b7b5d4fab4469c528b1f4e78d20a57e14e2",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/en/places/tokyo/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/ja/places/osaka/",
+            "status": 200,
+            "sha256": "30515f98640b3b8c95e22634f93c8f4e33db22558be8543c2784681009afc0f8",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/en/places/osaka/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/jewelry/clip-on-earrings/",
+            "status": 200,
+            "sha256": "ad12dc9995e969a0979fc2f09af4129f461686fd990bb27632b994d820bcdc75",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/ja/jewelry/clip-on-earrings/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/gifts/japanese-souvenirs/",
+            "status": 200,
+            "sha256": "3cb8ca42f0cfcb25f29ba47061b9fda59a3689552d993b4589e2cb05b1528756",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/ja/gifts/japanese-souvenirs/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/places/kyoto/",
+            "status": 200,
+            "sha256": "a1408ad841f1e025affeeb41b23ec9df3e2a6df194f97d22b51181d8bc8e4f5a",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/ja/places/kyoto/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/places/tokyo/",
+            "status": 200,
+            "sha256": "7a2c7920c5895767357fa6998c14d65c1f2fe19aa3fdda4bb32ac7a9d5323f8e",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/ja/places/tokyo/"
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/places/osaka/",
+            "status": 200,
+            "sha256": "4315bba0d5f5938a7ccd0aebc687f5b03320558b739dbbd7117c2fd9500ce107",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://soracraftjewelry.com/ja/places/osaka/"
+          }
+        ]
+      },
+      {
+        "key": "pages",
+        "root": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "sitemap": {
+          "url": "https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml",
+          "status": 200,
+          "count": 2326,
+          "duplicates": 0,
+          "identicalToBuildUrls": true,
+          "sha256": "cd29d6febdae5501ba69292ccbdb5765f2e4ec1e620b910a911550ad9dab495f"
+        },
+        "pages": [
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/jewelry/clip-on-earrings/",
+            "status": 200,
+            "sha256": "768dc6b287428c8488653c8ec6346a2e985c6e001c7b68b7ef4c388a9d5b3f37",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/en/jewelry/clip-on-earrings/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/gifts/japanese-souvenirs/",
+            "status": 200,
+            "sha256": "2341072887ffcd977f8c0d3350d674174902ad6dbf1964c183e355b19fdca555",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/en/gifts/japanese-souvenirs/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/kyoto/",
+            "status": 200,
+            "sha256": "2d38518c31e843bcc2b64dc6101e4803a85a8640f8510d7b415ecfd1092fe189",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/en/places/kyoto/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/tokyo/",
+            "status": 200,
+            "sha256": "9399c2bf331da6d28336355cb5676d52a8843f5626b4232501968dbfc7612ebb",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/en/places/tokyo/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/osaka/",
+            "status": 200,
+            "sha256": "83f21ba2a929e2df0dd13f308872c1bccb4a0fdac69519371ffb739ea3e9bd79",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/en/places/osaka/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/jewelry/clip-on-earrings/",
+            "status": 200,
+            "sha256": "1a40522fbf7f48eece94e01ca6686a070a6177a48f516c4d0775510b0d4dba97",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/ja/jewelry/clip-on-earrings/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/gifts/japanese-souvenirs/",
+            "status": 200,
+            "sha256": "8eea061c3fe49e4ad8c6800d5d68e33a9f426c9cffbcf30482be80939cf2ae52",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/ja/gifts/japanese-souvenirs/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/places/kyoto/",
+            "status": 200,
+            "sha256": "2cd16c9402fba60f2373d395cf20dfd343d76b924e3492cdf2257d1b02847416",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/kyoto/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/places/tokyo/",
+            "status": 200,
+            "sha256": "ae03825311ce61ebe435b4a989b8da93b5509b0c539f756409b38906fd88ab18",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/tokyo/"
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/places/osaka/",
+            "status": 200,
+            "sha256": "1b0456aeebe93e0df2d42c0212f6f85dba209513601d5e4c1f75bf6ee54f6a22",
+            "indexable": true,
+            "exactBuildMatch": true,
+            "alternate": "https://rozawa619.github.io/japanese-craft-jewelry/ja/places/osaka/"
+          }
+        ]
+      }
+    ]
+  },
+  "mobile": {
+    "method": "Microsoft Edge touch viewport emulation using current public HTTPS response bytes. Third-party hosts and non-GET traffic were blocked. Ads, analytics and map consent was never granted.",
+    "test": "320px and 390px layout checks. At 390px the new comparisons, thumbnail loads, source toggles, in-page jumps and product/store routes were verified. One representative feature and city guide per host were tested without JavaScript.",
+    "profiles": {
+      "apex": {
+        "profile": "https://soracraftjewelry.com/",
+        "screens": 20,
+        "offOriginRequests": 0,
+        "errors": 0,
+        "staticLinksWithoutJs": true,
+        "blockedOrigins": [],
+        "verifiedPublicResponses": 79,
+        "rows": [
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 320
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 320
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 320
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 320
+          },
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 390
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 390
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 390
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 390
+          }
+        ]
+      },
+      "pages": {
+        "profile": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "screens": 20,
+        "offOriginRequests": 0,
+        "errors": 0,
+        "staticLinksWithoutJs": true,
+        "blockedOrigins": [],
+        "verifiedPublicResponses": 78,
+        "rows": [
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 320
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 320
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 320
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 320
+          },
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 390
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 390
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 390
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 390
+          }
+        ]
+      }
+    }
+  },
+  "pagesAllFiles": {
+    "method": "SHA-256 of every generated file and the corresponding public GitHub Pages HTTPS response, including index.html files.",
+    "checkedAt": "2026-12-15T08:14:48.582Z",
+    "counts": {
+      "files": 3684,
+      "html": 2342,
+      "webp": 1324,
+      "matchedPublicResponses": 3684,
+      "failures": 0
+    },
+    "manifest": "docs/delivery-proofs/pages-v0.45.11-sha256.json"
+  }
+}

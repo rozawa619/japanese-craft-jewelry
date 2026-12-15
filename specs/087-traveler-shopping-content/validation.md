@@ -8,7 +8,7 @@
 | [R2](requirements.md#r2) | 日英6ページを表示し、冒頭のリンク、店舗8件のアクセス、公式の参照元、確認日を照合する。 | リンク先の店舗案内があり、アクセスと確認事項に公式の根拠がある。対象外の産地に店舗案内のリンクが現れない。 | 各ホストで日英6ページ、訪問案内16掲載を確認。京都は県内地図でエリアを選んだ状態から案内に切り替えられた。 |
 | [R1](requirements.md#r1)・[R2](requirements.md#r2) | 写真と文字の優先順位、画像の表示を確認する。 | 特集は写真と短い見出し、店舗は作品サムネイルに続いてアクセスが見える。AI表記と代替テキストを確認できる。 | 幅390pxで日本語の京都と英語の土産を目視した。特集の比較欄と写真URLが一致し、画像ファイルを追加していない。 |
 | [R3](requirements.md#r3) | 両ホストのビルドとサイトマップのURL集合を照合する。スマートフォン幅320px・390pxと広い画面を検査し、JavaScript無効時にもリンクをたどる。 | 既存URL、相互参照、同意条件が維持される。比較・移動・出典表示が使え、横方向にはみ出さない。 | 両ビルドの掲載URLは現行公開XMLと一致（独自2,327／旧2,326）。Edgeで60画面、横はみ出し、エラー、第三者通信はいずれも0。JavaScript無効時も動作。 |
-| [R1](requirements.md#r1)〜[R3](requirements.md#r3) | `pnpm check:docs`、差分と公開状態の点検。 | 文書とリンクが読め、変更範囲と状態を引継ぎ台帳から把握できる。 | 文書点検と差分検査に合格。ローカルプレビューに反映し、本番はv0.45.10を配信中。 |
+| [R1](requirements.md#r1)〜[R3](requirements.md#r3) | `pnpm check:docs`、差分と公開状態の点検。 | 文書とリンクが読め、変更範囲と状態を引継ぎ台帳から把握できる。 | 文書と差分の点検に合格。承認後にv0.45.11を公開し、実配信を確認した。 |
 
 `pnpm check` は型と623商品の参照整合性を確認。`pnpm test` は211件合格。両ビルドで `node scripts/check-overseas-features.mjs`、`node scripts/check-overseas-browser.mjs`、`pnpm check:seo`、`pnpm check:privacy` が合格した。製品データ、保留6商品、商品本文、画像、配信定義、広告・GA4・地図の設定にソース差分がないことを確認した。
 
@@ -36,6 +36,12 @@
 
 2026-12-15 JSTに、冒頭の選び方に使う6点を既存比較の販売元で確認した。追加した選び方と比較表は同じ品番・選択肢を指す。 [Cuoreの留め具](https://meltomo.theshop.jp/items/108131129) · [えびすやの樹脂イヤリング選択](https://minne.com/items/14805874) · [野一色の鳳凰玉と金具](https://noichi.shop/products/ngi-pia-32?variant=41490408931479) · [米沢織ブローチA](https://michinoeki-yonezawa.jp/products/2910540000126?variant=51450953269544) · [水引髪ゴムの桔梗色](https://shop.hokkaidomizuhiki.com/products/om05-umm?variant=41978592297078) · [STUDIO WAZAのcp01](https://store.shopping.yahoo.co.jp/studiowaza/cp01.html)
 
-公開時は対象コミット、両配信先での応答、スマートフォン検査とサイトマップの結果を追記する。
+## v0.45.11 公開
+
+2026-12-15 JST、[実装コミット 21c9b18](https://github.com/rozawa619/japanese-craft-jewelry/commit/21c9b187ed91bd990f22d1b16199989b97ba2496)を両ホストに公開した。[独自ドメイン検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49494934639)、[Workers Builds](https://github.com/rozawa619/japanese-craft-jewelry/runs/152371485964)、[GitHub Pagesの配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49494934757)はすべて成功した。
+
+- 対象の日英10ページを両ホストで取得し、計20応答すべてがHTTP 200でローカルビルドとバイト単位で一致した。各ページの正規URL・言語別URLとあわせ、公開サイトマップは独自ドメイン2,327件、旧GitHub Pages 2,326件でURLの増減・重複が0件だった。
+- 公開応答をEdgeのスマートフォン表示で幅320pxと390pxに設定し、計40条件で検査した。横方向のはみ出し、JavaScriptエラー、第三者への通信は0件。390pxでは1点を選んで比較・商品詳細へ進み、地域ページから店舗情報へ移動できた。各ホストの代表的な特集・店舗案内はJavaScript無効時も操作できた。
+- 旧GitHub Pagesは生成物の全3,684ファイル（HTML 2,342件、WebP 1,324件）が公開HTTPS応答とSHA-256で一致した。 [公開応答・スマートフォン検証](../../docs/delivery-proofs/traveler-v0.45.11-live.json) · [旧GitHub Pagesの全ファイル照合](../../docs/delivery-proofs/pages-v0.45.11-sha256.json)
 
 [要件](requirements.md) · [設計](design.md) · [タスク](tasks.md)
