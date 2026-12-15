@@ -233,3 +233,9 @@ AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理�
 - AFF-02 追記。TikTokの主サイト情報を修正し、本人承認済みの独自ドメインとInstagramを副サイトに登録。3件を再表示して照合。[管理台帳](affiliate-management.md)・[案件表](research/affiliate-registry.tsv)・運用、準備、収益化の各ガイド・引継ぎ台帳・[仕様086](../specs/086-affiliate-status/validation.md)を更新。
 - OWN-07、REV-03、AFF-03 は継続。23/39件、残り16件。次はTikTokの月間区分、公式サイトの計測開始後30日分の実績、媒体別の掲載許可を確認。提携申請・受取設定・発行・広告開始は未実施。収益化は本人判断待ち。公開記録は v0.45.15（99bfa3a）。運用資料のみでサイトの再配信なし。
 - [登録履歴 8317cf1](https://github.com/rozawa619/japanese-craft-jewelry/commit/8317cf133220d988d1376cf35a36dca56e792b1e)。案件表はA8の2行のみ更新。全17件の収益化停止を維持。文書検査エラー0、アフィリエイトテスト36件合格。
+
+## 2026-12-15 JST · 092 購入ボタンの公開前準備
+
+- REV-03・AFF-03 の実装と隔離検証を[専用ブランチの588be71](https://github.com/rozawa619/japanese-craft-jewelry/commit/588be71e4a08eee04ff983fed5d6d92e96cf74de)で実施。[仕様092とテスト結果](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/specs/092-affiliate-purchase-prep/validation.md)・[設定手順](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/docs/affiliate-operations.md)。販売リンク、開示、販売市場の判定、共通カタログの停止枠、検査スクリプト、テスト、運用資料を更新。mainは作業表・管理台帳・仕様索引・引継ぎのみ。公開記録 v0.45.15（99bfa3a）を維持。
+- 通常版は216テスト、2,342 HTML検査合格、販売店リンク12,132件中広告0件。テスト専用の3商品で独自ドメイン設定の広告延べ28件、旧ホスト・プレビュー各0件。スマホ幅320〜390pxの代表画面で日英と対象外言語を照合。実リンク発行、申請、受取設定、広告配信、広告主の成果計測、公開確認は未実施。
+- OWN-07、REV-03、AFF-03は継続。23/39件、残り16件。本人が兼業等の条件と開始可否を確認後、掲載面と指定形式、国・言語、同じ品番・色・金具・価格・在庫を確認。次は許可のある1商品のみで手順を検証する。リンク形式や広告表記を指定どおり提供できない案件は保留。

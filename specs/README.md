@@ -38,6 +38,8 @@ SORAでは仕様駆動開発（SDD）として、依頼の完成条件を決め�
 
 ## 新しい仕様を書く
 
+仕様092は[購入ボタン準備ブランチ](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/specs/092-affiliate-purchase-prep/requirements.md)で使用済み。次の採番時は未統合の仕様も確認する。
+
 機能や運用の変更で複数の要件があるときは、既存の番号を確認し、`specs/<番号>-<名前>/` に次のひな形をコピーします。単独の文言修正などは既存仕様や検証に追記できます。
 
 | ファイル | 書くこと |

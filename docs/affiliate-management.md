@@ -4,6 +4,8 @@
 
 **収益化は停止中。** 12月15日、運営者ログイン後に5サービスを確認。A8.netでは楽天に参加中で、掲載先9件が商品検索結果と一致。国内BECOSには紹介リンクが表示され、Discovery Japan Mallでは商品リンクの検索画面を利用できた。個別商品の発行・成果計測と報酬受取の両方を検証した案件は0件。本人の依頼で4社の媒体プロフィールを更新。通常リンクを維持し、申請・リンク作成・支払設定は実施していない。
 
+**購入ボタンの準備版**　[仕様092とテスト結果](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/specs/092-affiliate-purchase-prep/validation.md)・[設定手順](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/docs/affiliate-operations.md)。専用ブランチ `codex/092-affiliate-purchase-prep` のみ。mainへの統合前に最新差分を確認し、旧手順だけで実URLを登録しない。楽天9件は販売先候補で、掲載開始の承認は0件。
+
 ## 管理画面の照合結果と再開手順
 
 [案件表](research/affiliate-registry.tsv)は17行。ASP内の広告主や市場も別行として扱う。通知・本人申告より新しい管理画面の表示を優先し、不明な欄は未確認とする。登録情報や受取先の値は保存しない。
