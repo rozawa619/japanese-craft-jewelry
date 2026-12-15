@@ -221,3 +221,8 @@ AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理�
 - AFF-01・AFF-02 の追記。運営者の依頼で国内BECOS、Discovery Japan、リンクシェアの媒体プロフィールを保存し、再表示で照合。[変更内容](affiliate-management.md)・[案件別登録状況](research/affiliate-registry.tsv)・[仕様086の検証](../specs/086-affiliate-status/validation.md)・作業表・引継ぎ台帳を更新。
 - OWN-07、REV-03、AFF-03 は継続。全体23/39件完了、残り16件。次はA8の本人ログイン復旧、Creemaの回答と個別商品の権利・市場条件の確認。受取設定と収益化は本人の別途指示まで保留。契約・申請・個別商品リンクの発行なし。公開記録 v0.45.10（9a60ffe）を維持し、サイトの再配信なし。
 - [履歴コミット 0ebed79](https://github.com/rozawa619/japanese-craft-jewelry/commit/0ebed79b6712df48f1933708102d37f42a7ea068)。案件表の差分は6行のプロフィール関連欄のみ。既存テスト36件と文書検査に合格。
+
+## 2026-12-15 JST · 086 A8.netの提携・販売先確認
+
+- AFF-02 追記。A8の楽天提携と既存9商品の検索結果を照合。アソビューを体験候補に追加。[管理台帳](affiliate-management.md)・[案件表](research/affiliate-registry.tsv)・運用、準備、収益化の各ガイド・引継ぎ台帳・[仕様086](../specs/086-affiliate-status/validation.md)を更新。
+- OWN-07、REV-03、AFF-03 継続。23/39件、残り16件。次は本人の追加認証後に既存の登録媒体とSNSを確認。色・在庫、素材許諾、対象市場と本人の活動開始判断を待つ。プロフィール未変更。申請・受取設定・発行・配信なし。確認時の公開記録は v0.45.14（5aa17f2）。文書のみで再配信なし。
