@@ -104,3 +104,47 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 最新の次の作業
 
 Use unchanged v54 in a wider fixed Ingredients composition from frame zero, with entire head, comfortable lateral margins, complete chain and cat pendant. Keep face, scale and clear cat geometry consistent and maintain subtle motion through 10 seconds. Audition actual speech and lip sync; TikTok caption draft saved, live search/publication unverified. Do not rewind current episode.
+
+## 添付動画検品（2026-12-15 JST）
+
+2026-12-15 JST: inspected attached MP4 841066126_1797245250218409(1).mp4 (512×910, 30 fps, 300 frames, 10.000 s; audio stream 9.982 s). Matched exact v54 original (blob 1b17143fca1e0c1fbeb3c16152429d8761b75d6c) by side braid, blue collared shirt, muted green background, face and cat pendant. Visual samples 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9.8 s; pendant enlarged at 0, 2.5, 5.5, 9.8 s: pointed ears, head, clear tapered body, right curled tail, fine chain and original relative scale broadly consistent; single pendant, fully visible, no obvious added jewelry. Eyes, mouth and pendant fit; crown clipped at top (also clipped in source), no adequate headroom, so strict framing criterion not met. Small skin marks in source; no obvious new pronounced marks in sampled frames. Background, clothing and camera visually stable; expression/gaze change continues after speech. All 300 frames decoded; mean neighboring-frame absolute grayscale difference at 180×320: first ~5 s 1.876, latter ~5 s 1.026 (1 zero-difference pair), not proof of natural motion or loop absence. No obvious long freeze in sampled frames. Audio not listened to; actual words, pronunciation, reverb, repetitions and lip sync unverified. Caption uses planned line, not transcription. Tool/model/actual prompt version unverified. Product search terms grounded in catalog; live search result not tested. No publication or affiliate approval established. Recommend wider fixed opening with crown margin while preserving original image and product scale, then verify audio/full continuity. Instagram draft prepared; post URL null. Current Nara episode unaffected.
+
+## Instagramリール紹介文
+
+2026-12-15 JST — 下書き。予定セリフを使用（実音声の書き起こしではない）。公開未確認。
+
+```text
+Meet me in Itoshima, Fukuoka. 🐈🤍
+
+“Hey, next time, let's go see some cats together.”
+
+A little glass cat close to my heart.
+
+Today, I'm wearing the Neko aroma necklace by Tabinokiseki, handcrafted from clear glass in Itoshima, Japan. Its delicate cat silhouette and silver chain add a little charm to an everyday outfit.
+
+Shall we find another lovely place together?
+
+Discover this piece via the link in my bio. Search for “Tabinokiseki Neko”.
+
+福岡・糸島で待ち合わせ。
+
+「ねえ、今度は猫にも会いに行こうよ。」
+
+胸元には、小さな透明の猫ちゃん。🐈
+
+糸島の工房「タビノキセキ」が手作業で仕上げた、neko 透明ガラスのアロマネックレス。
+
+光を受けて優しく輝くガラスと、可愛らしい猫のシルエットがお気に入り。
+
+次は一緒に、どこへ行こうか？
+
+プロフィールのリンクから「タビノキセキ neko」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #糸島 #Fukuoka #JapaneseJewelry #GlassJewelry
+```
+
+## 最新の次の作業（2026-12-15 JST）
+
+If applying strict headroom criterion, regenerate from unchanged v54 with a wider fixed start framing and visible crown margin, preserving cat geometry/scale, face, blouse, braid, stable background and natural post-speech motion; audition actual line, pronunciation, reverb, repetition and lip sync. Instagram draft saved, publication unverified. Do not change active Nara episode.
