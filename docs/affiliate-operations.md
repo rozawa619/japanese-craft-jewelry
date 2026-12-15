@@ -1,6 +1,6 @@
 # 承認後の広告リンク設定
 
-2026-12-15 JSTの[案件別管理台帳](affiliate-management.md)を優先。国内BECOSは紹介リンク表示あり。Discovery Japanは商品リンク画面を確認。A8経由の楽天は参加中で商品検索9件一致。登録媒体は追加本人確認待ち。リンクシェアはCreema承認待ち、BEAMS提携拒否。受取・公開の全条件を満たした案件は未確認。通常リンクを維持。
+2026-12-15 JSTの[案件別管理台帳](affiliate-management.md)を優先。国内BECOSは紹介リンク表示あり。Discovery Japanは商品リンク画面を確認。A8経由の楽天は参加中で商品検索9件一致。A8にTikTok・公式サイト・Instagramを登録済み。媒体ごとの広告掲載可否は未確認。リンクシェアはCreema承認待ち、BEAMS提携拒否。受取・公開の全条件を満たした案件は未確認。通常リンクを維持。
 
 2026-12-12（JST）に、CreemaとBEAMSが申請済み・承認待ちであることを確認しました。公開サイトの商品リンクは通常の販売店リンクです。本人判断と全掲載条件の確認後に設定を更新すると、共通の`RetailerLink`と`Disclosure`が広告リンクと開示を表示します。 [Creemaの運用履歴](affiliate-creema-2026-12-12.md) · [BEAMSの提携状況](research/affiliate-catalog-match-2026-12-12.md#beamsの提携状況)
 
