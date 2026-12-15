@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[091 県内の別の旅先から店舗を選ぶ](091-second-shop-areas/requirements.md) · [設計](091-second-shop-areas/design.md) · [作業](091-second-shop-areas/tasks.md) · [検証](091-second-shop-areas/validation.md)
+
 [090 全国の写真付き店舗案内](090-national-shop-guides/requirements.md) · [設計](090-national-shop-guides/design.md) · [作業](090-national-shop-guides/tasks.md) · [検証](090-national-shop-guides/validation.md)
 
 [089 旅先で立ち寄れる工芸ジュエリーの店](089-regional-shop-guides/requirements.md) · [設計](089-regional-shop-guides/design.md) · [作業](089-regional-shop-guides/tasks.md) · [検証](089-regional-shop-guides/validation.md)
