@@ -31,6 +31,21 @@
 
 両ホストの公開20ページとEdgeのスマホ幅320px・390pxの40画面を再検証した。CSP、canonical、日英の相互参照、HTTPからの301、広告停止、Google MapsとGA4の同意条件を確認した。非公開試作の経路と公開Gitの照合用URLは404。非公開試作の文言と操作性を見直し、追加商品候補9点を販売元で再確認した。候補別の根拠と残りの確認は非公開作業領域に保持する。
 
+### 翌日の登録状況
+
+2026-12-15 JST、独自ドメインで4件をURL検査した。全件が登録済みで、Googleが選んだ正規URLはすべて検査したURLと一致した。最終クロール日時はSearch Consoleの画面表示を記録した。
+
+| 新規ページ | 最終クロール日時（画面表示） |
+| --- | --- |
+| [イヤリング・日本語](https://soracraftjewelry.com/ja/jewelry/clip-on-earrings/) | 2026-12-15 00:26:51 |
+| [イヤリング・英語](https://soracraftjewelry.com/en/jewelry/clip-on-earrings/) | 2026-12-15 00:39:12 |
+| [土産・日本語](https://soracraftjewelry.com/ja/gifts/japanese-souvenirs/) | 2026-12-15 00:33:04 |
+| [土産・英語](https://soracraftjewelry.com/en/gifts/japanese-souvenirs/) | 2026-12-15 00:17:23 |
+
+4件のURL検査は参照元サイトマップ未検出の表示で、両ホストの公開サイトマップには4件が揃っていた。各ページの応答、正規URL、日英相互参照、内部リンクも再確認した。Search Consoleの最終読込と、以前の未登録70件の結果は[仕様083の再確認](../083-search-console-entry/validation.md#2026-12-15-の再確認)に記録した。
+
+両ホストの公開レスポンスをEdgeのスマートフォン表示（幅320px・390px）で表示し、4ページの計16ケースを確認した。トップと商品一覧からの遷移、同じ特集内の日英切替、特集から商品詳細への移動が動作した。横にはみ出す表示とアプリエラーは0件。試験では第三者への通信を遮断した。
+
 ### 7日・28日の確認手順
 
 1. **2026-12-21 22:19 JST以降**に、上表4件をURL検査し、登録状態、最終クロール時点、Googleが選んだ正規URLを記録する。サイトマップの状態、最終読込日、検出数と「ページ」レポートの更新日も記録する。エラーがある場合は公開テスト・内部リンク・応答を確認する。同じURLを繰り返し送信する必要はない。 [Googleの再クロール手順](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl?hl=ja)

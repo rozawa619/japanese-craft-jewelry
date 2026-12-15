@@ -1,6 +1,6 @@
 # SORA / Japanese Craft Jewelry サイト構築の引継ぎ
 
-**最終更新 2026-12-13（JST）**
+**最終更新 2026-12-15（JST）**
 
 日本全国の地域工芸アクセサリーを日英で紹介し、将来のアフィリエイト収益につなげるサイトです。サイト構築にはこの文書を使います。TikTok・Instagramの投稿文やGoogle Flowの制作は、[動画専用引継ぎ](video/NEW_CHAT_HANDOFF.md)を使います。
 
@@ -115,7 +115,7 @@ Astro 7・TypeScript・Zodを使う日英の静的サイトです。日本地図
 
 | 優先候補 | 進め方・依存条件 |
 | --- | --- |
-| 検索流入の準備 | 公開側のcanonical・hreflang・サイトマップを確認。Search Consoleの対象プロパティは確認時のGoogleアカウントで閲覧権限なし。Googleの登録状況と実績の確認には、権限のあるアカウントが必要。 [検証ガイド](verification-guide.md) |
+| 検索流入の準備 | 12月15日に独自ドメインのSearch Consoleで、新規の日英4ページと以前「クロール済み・未登録」だった70件の登録を個別に確認。集計レポートは更新後に見直し、検索流入は期間が確定してから測る。 [登録の検証記録](../specs/083-search-console-entry/validation.md)・[集客の計測手順](../specs/084-overseas-discovery/validation.md) |
 | 動画から商品への案内 | TikTok公開14投稿から京都4・神奈川7商品へ案内。今後の公開投稿と商品IDを照合できた分を台帳へ追加。Instagramの個別投稿との対応と、プロフィール欄の掲載・実流入は確認待ち。 [仕様034](../specs/034-kyoto-video-jewelry/spec.md) |
 | 購入時の情報差を減らす | 神奈川の動画掲載7商品を再照合済み。他の商品は同じ商品・色・金具・市場・販売単位で、販売元の情報と照合する。 [仕様028](../specs/028-purchase-routes/spec.md)・[仕様032](../specs/032-purchase-selections/spec.md) |
 | 全国版の継続更新 | 商品追加の依頼では、品番や色、販売単位、確認日を一次情報と照合する。変更した仕様の検証と公開記録を更新する。 [編集ガイド](editing-guide.md) |
