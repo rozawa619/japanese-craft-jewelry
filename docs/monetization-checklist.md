@@ -214,4 +214,4 @@ AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理�
 - AFF-01 完了。SORAの独自ドメインとリンクシェアの提携3件を確認。Creemaは承認待ち、BEAMSは提携拒否、リンクシェア紹介は承認待ち。通常リンクを維持。承認そのものは未完了。
 - AFF-02 更新。国内BECOSは既存の紹介リンク、Discovery Japanは商品検索を確認。ZenMarketの通常付与はポイント。支払条件の差異と未確認事項を[管理台帳](affiliate-management.md)と[案件表](research/affiliate-registry.tsv)に記録。affiliate-operations、affiliate-readiness、monetization-affiliate、引継ぎ台帳、仕様086、作業表を更新。
 - OWN-07、REV-03、AFF-03 は継続。次は本人によるA8の新方式確認、公開プロフィール・受取方法・活動開始の判断。個別SKU・市場・素材権利と受取条件を検証してから掲載判断。
-- [検証記録](../specs/086-affiliate-status/validation.md)・[変更履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/docs/research/affiliate-registry.tsv)。調査中の更新を含むmain c1ed9d7が基準。公開記録は v0.45.10 / 9a60ffe。文書変更のみ。再配信・本番リンク切替・設定変更なし。
+- [検証記録](../specs/086-affiliate-status/validation.md)・[台帳変更 1a3f72e](https://github.com/rozawa619/japanese-craft-jewelry/commit/1a3f72ef36ff44a035ef65b616787df28ba09ca9)。調査中の更新を含むmain c1ed9d7が基準。公開記録は v0.45.10 / 9a60ffe。文書変更のみ。再配信・本番リンク切替・設定変更なし。
