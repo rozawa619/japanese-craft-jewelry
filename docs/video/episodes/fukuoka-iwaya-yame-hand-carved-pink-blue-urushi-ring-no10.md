@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10-v37.webp
 - セリフ：「君に似合う色も、探してあげたいな。」
 - 英訳：I'd love to find a color that suits you, too.
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v2-ready（新しい動画の映像確認済み、指先の見切れ・音声未確認、Instagram下書き済み）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -146,3 +146,51 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 次の作業（TikTok追記）
 
 Retain improved episode 9 take for comparison; if regenerating, use unchanged v37 source and v2 prompt with additional right-side clearance for all fingertips, preserving ring shape, deep pink color and subtle blue edge. Maintain fixed background and natural movement throughout ten seconds. Verify fine ring and hand anatomy, actual Japanese audio and lip sync. TikTok draft saved; live search, stock and publication unverified. Preserve current episode and other statuses.
+
+## Instagramリール紹介文
+
+2026-12-15 JST・映像確認後の下書き。実音声・公開URL未確認。セリフは制作指示に基づく演出。内側の青は商品正本による。一点ものの現在庫と検索語の動作は未確認。
+
+```text
+Meet me in Yame, Fukuoka. 🩷
+
+I'd love to find a color that suits you, too.
+
+A soft pink outfit, a gentle smile, and a little touch of Japanese craftsmanship.
+
+Today's accessory is a one-of-a-kind hand-carved urushi lacquer ring by Iwaya.
+
+Its beautiful deep pink exterior hides a playful blue interior. The rounded wooden shape and glossy lacquer finish reflect the traditional craftsmanship of Yame.
+
+What color would you choose for yourself?
+
+Discover this piece via the link in my bio. Search for “Iwaya pink blue ring”.
+
+福岡・八女で待ち合わせ。
+
+「君に似合う色も、探してあげたいな。」
+
+今日のアクセサリーは、漆工房岩弥の「手けずり漆リング 一点もの10 ピンク×ブルー」。
+
+深みのあるピンクと、内側に隠れたブルー。
+
+八女に受け継がれる漆の技術を生かした、木の温かみと美しい艶が魅力的な一点もの。
+
+淡いピンクのニットに、さりげない彩りを添えて。
+
+今度は一緒に、あなたに似合うアクセサリーも探そうね。🩷
+
+プロフィールのリンクから「岩弥 手けずり漆リング」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #漆アクセサリー #Fukuoka #JapaneseJewelry #UrushiJewelry
+```
+
+## Instagram用添付動画確認（2026-12-15 JST）
+
+2026-12-15 JST: Opened uploaded authenticated_video_42d0e8343ced6835c3fa093debff0601be7800055737a67d91faa2447bc8d840(1).mp4. OpenCV/ffprobe confirm 512x910, 30 fps, 300 frames, 10.000 s, audio stream 9.981667 s. Inspected actual decoded samples at 0, 0.5, 1, 2, 3.5, 5, 7 and 9.967 s; compared current main original v37 blob 044527bc6c4aa71757ceefbd89b2fba9df351d9c and authoritative per-product JSON. Pink knitted top, dark updo with bangs, shoulder-resting hand and single glossy pink ring, vase/blossoms and wooden lattice identify Fukuoka episode 9. Whole head, eyes, mouth, ring and wrist visible in sampled frames, but fingertips clipped at right boundary, failing full hand framing. Ring color, outline, placement and apparent scale broadly consistent; exact width and blue interior unverified. No obvious duplicated jewelry or added dark spots at sample resolution; natural smile and blink around 7s. Background vase, flowers and lattice visible from start through final sampled frame without obvious disappearance or major shift; slight subject/crop shifts not excluded. Compared with previous clip review, improved post-dialogue motion: all 300 frames decoded, adjacent-frame grayscale mean absolute difference on 144x256 images ~1.79 first five seconds and ~1.01 last five, ~0.83 after 7s; zero exact adjacent matches at this resolution. This supports continued motion, not proof of natural continuous motion or fixed camera throughout. Audio not auditioned; actual dialogue, pronunciation, echo, repetition, timing, lip sync and ambient audio unverified. Generator/model/mode and actual prompt version unverified; do not assume v2 was used. Retain revision_needed for fingertips, but prior background/near-static concerns improved in sampled comparison. Caption uses planned dialogue not transcript; blue interior and one-off designation from product record, not visual confirmation or current availability. Bilingual profile CTA and three English hashtags follow template; search behavior untested. No publication verified. Preserve current episode pointer and existing history.
+
+## Instagram作成後の次の作業
+
+Retain latest candidate with improved background continuity and post-dialogue motion; regenerate/review with full ring-wearing fingertips and comfortable right margin, preserve ring, original hand pose and locked background. Verify fine ring details, actual audio and lip sync before final acceptance. Instagram draft saved; publication unverified.
