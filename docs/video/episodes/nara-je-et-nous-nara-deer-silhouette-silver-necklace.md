@@ -108,3 +108,47 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 最新の次の作業
 
 Audition actual Japanese dialogue, timing, repetition, reverb and lip sync, review full continuous motion and fine deer antler/chain details before final acceptance. Consider slightly more headroom if regenerating. TikTok caption draft saved; live search and publication unverified. Preserve current Nara episode 2.
+
+## 添付動画検品（2026-12-16 JST）
+
+2026-12-16 JST: inspected attached authenticated_video_b64a95db024c731524b66c4b63ddd54465cd36174ccb21ba869031198e634e31(1).mp4, 512×910, 30 fps, 300 frames, 10.000 s; audio stream 9.982 s. Re-fetched exact v66 original (blob 82746df57552739fe21fa3357cab5731277a4555) and product JSON. Matched short dark hair, face, brown scoop-neck top, pale wall, vase/greenery and deer pendant. Sampled 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9.8 s and enlarged pendant at 0, 2.5, 5.5, 9.8 s. Entire crown, eyes, mouth, chain and single silver deer visible with lower margin; no obvious duplicate jewelry. Deer frontal head, branching antlers, silver finish and bilateral chain attachment broadly consistent; exact antler-tip geometry and fine relative dimensions cannot be conclusively established at 512 px resolution. No clear material design mismatch identified. Face, clothing and background visually stable in samples; slight natural head/expression movement and blinks continue after apparent speech. No obvious new dark marks or long freeze in samples. All 300 frames decoded; mean absolute neighboring grayscale difference at 180×320 first ~5 s 1.2473, latter ~5 s 0.9158 (73.4% of first-half value); zero identical adjacent downscaled grayscale frames, not proof of natural motion or loop absence. Audio stream exists but not auditioned: actual words, pronunciation, echo/repetition and lip sync unverified. Caption uses planned line, not transcription. Actual generation tool/model/prompt version unverified. Search terms grounded in product title; live search results not tested. No publication or affiliate approval established. Instagram draft prepared; preserve existing publication and active Nara episode 2.
+
+## Instagramリール紹介文
+
+2026-12-16 JST — 下書き。予定セリフを使用（実音声の書き起こしではない）。公開未確認。
+
+```text
+Meet me in Nara, Japan. 🦌🤍
+
+“Hey, shall we make some memories in Nara together?”
+
+A little silver deer, a beautiful smile, and a special day with you.
+
+Today's jewelry is the deer silhouette sterling silver necklace by Je et Nous, a jewelry maker in Nara.
+
+Hand-finished with delicate branching antlers, this elegant piece captures the charm of Nara's beloved deer.
+
+Would you take a little piece of Nara home with you?
+
+Discover this piece via the link in my bio. Search for “Je et Nous Nara deer”.
+
+奈良で待ち合わせ。🦌
+
+「ねえ、奈良の思い出、一緒に作ろう？」
+
+今日のアクセサリーは、奈良のジュエヌが手がける鹿のシルエットネックレス。
+
+繊細な鹿の角と、上品に輝くシルバー925。奈良の魅力をそっと胸元に。
+
+一緒に過ごした旅の思い出を、いつまでも身につけていられたら素敵だね。
+
+プロフィールのリンクから「ジュエヌ 鹿」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #奈良 #Nara #JapaneseJewelry #SilverJewelry
+```
+
+## 最新の次の作業（2026-12-16 JST）
+
+Audition actual Japanese line, pronunciation, repetition, reverberation and lip sync; verify exact fine antler geometry and full continuous motion before final acceptance. Instagram draft saved, post URL unverified. Preserve current episode 2.
