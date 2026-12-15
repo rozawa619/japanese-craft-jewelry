@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {budgetGroup, eligibleFeaturePick, featureCollections, unverifiedFeaturePicks} from '../src/lib/feature-collections.ts';
-import {unresolvedCityPicks} from '../src/lib/city-buying-guides.ts';
+import {citiesForProduct,cityBuyingGuideFor,cityBuyingGuideIds,unresolvedCityPicks} from '../src/lib/city-buying-guides.ts';
+import {storeIsInPrefecture} from '../src/lib/prefecture-regions.ts';
+import {visitGuideForProduct} from '../src/lib/visits.ts';
 
 test('Gift comparison uses JPY and includes ¥3,000 and ¥5,000 in the right groups', () => {
   for (const [amount,group] of [[3000,'up-to-3000'],[3001,'3001-to-5000'],[5000,'3001-to-5000'],[5001,null],[0,null]] as const) {
@@ -32,4 +34,33 @@ test('The production sitemap is limited to the initial four localized feature ro
 test('Selected feature products and city stores still resolve to publishable catalog evidence', () => {
   assert.deepEqual(unverifiedFeaturePicks(),[],'Remove or reverify the affected detail rows before release.');
   assert.deepEqual(unresolvedCityPicks(),[],'Check the official shop and item association before restoring a city row.');
+});
+
+test('The travel guides pair the same exact products with verified local shops in both languages', () => {
+  const original = ['kyoto','osaka','tokyo'];
+  const expanded = ['aichi','chiba','fukuoka','hokkaido','hyogo','kanagawa','nara','okinawa','yamanashi'];
+  assert.deepEqual(cityBuyingGuideIds.toSorted(),[...original,...expanded].toSorted());
+  for (const prefecture of cityBuyingGuideIds) {
+    const ja=cityBuyingGuideFor(prefecture,'ja');
+    const en=cityBuyingGuideFor(prefecture,'en');
+    assert.ok(ja&&en,prefecture);
+    const pairs=(guide:typeof ja)=>guide.picks.map(({product,store})=>`${product.id}/${store.id}`);
+    assert.ok(ja.picks.length>=2,prefecture+' needs independently confirmed visit options');
+    assert.deepEqual(pairs(ja),pairs(en),prefecture+' uses the same shops and products in JA and EN');
+    assert.equal(new Set(pairs(ja)).size,ja.picks.length,prefecture+' has no duplicate shop/product pair');
+    for (const {product,store,visit} of en.picks) {
+      const label=prefecture+'/'+product.id+'/'+store.id;
+      assert.equal(product.publishStatus,'published',label);
+      assert.ok(storeIsInPrefecture(store.id,prefecture),label);
+      assert.ok(visitGuideForProduct(product.id,'en').stores.some(known=>known.id===store.id),label);
+      assert.ok(citiesForProduct(product.id).includes(prefecture),label+' has a return guide');
+      if (expanded.includes(prefecture)) {
+        assert.ok(visit.copy.ja.reservation?.trim(),label+' needs JA booking guidance');
+        assert.ok(visit.copy.en.reservation?.trim(),label+' needs EN booking guidance');
+      }
+    }
+  }
+  const foreignStore=cityBuyingGuideFor('kyoto','en')?.picks[0].store.id;
+  assert.ok(foreignStore);
+  assert.equal(storeIsInPrefecture(foreignStore,'tokyo'),false);
 });

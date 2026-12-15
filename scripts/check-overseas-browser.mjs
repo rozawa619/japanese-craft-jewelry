@@ -1,17 +1,24 @@
 import assert from 'node:assert/strict';
-import {readFile,stat,writeFile} from 'node:fs/promises';
-import {extname,resolve,sep} from 'node:path';
+import {mkdir,readFile,stat,writeFile} from 'node:fs/promises';
+import {dirname,extname,resolve,sep} from 'node:path';
 import {chromium,expect} from '@playwright/test';
+import {cityBuyingGuideFor,cityBuyingGuideIds} from '../src/lib/city-buying-guides.ts';
 
 const root = resolve(process.env.CHECK_DIST_DIR || 'dist');
 const origin = process.env.PUBLIC_SITE_URL || 'https://local.sora.test';
 const base = process.env.PUBLIC_BASE_PATH || '/';
-const localeRoutes = ['jewelry/clip-on-earrings/','gifts/japanese-souvenirs/','places/kyoto/','places/tokyo/','places/osaka/'];
-const contentTypes = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'application/javascript','.webp':'image/webp','.svg':'image/svg+xml'};
+const live = process.env.CHECK_OVERSEAS_LIVE === '1';
+const featureRoutes = ['jewelry/clip-on-earrings/','gifts/japanese-souvenirs/'];
+const localeRoutes = [...featureRoutes,...cityBuyingGuideIds.map(id=>'places/'+id+'/')];
+const contentTypes = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'application/javascript','.mjs':'application/javascript','.webp':'image/webp','.svg':'image/svg+xml'};
 const url = path => new URL(base+path,origin).href;
 const blocked = [];
 const issues = [];
 const rows = [];
+const regionHubChecks = [];
+const responses = new Map();
+const allowedBeacon = 'GET https://static.cloudflareinsights.com/beacon.min.js';
+if (live) assert.ok(process.env.PUBLIC_SITE_URL&&origin.startsWith('https://'),'Set the public HTTPS host for replay');
 const browser = await chromium.launch({channel:process.env.CHECK_BROWSER_CHANNEL || 'msedge'});
 const mapFrames = 'iframe[src*="google.com/maps"], [data-inline-map-frame]';
 const aiCaption = /^(AI image|AIイメージ)$/;
@@ -31,6 +38,11 @@ async function tapAnchor(page, link, hash) {
   return target;
 }
 
+async function checkImage(image) {
+  await image.scrollIntoViewIfNeeded();
+  await expect.poll(() => image.evaluate(element=>element.complete&&element.naturalWidth>0)).toBe(true);
+}
+
 async function chooseFeaturePiece(page) {
   const choices = page.locator('[data-feature-quick-choice]');
   assert.ok(await choices.count()>=2,'The feature must offer a comparison');
@@ -48,7 +60,7 @@ async function chooseFeaturePiece(page) {
     assert.equal(await illustration.getAttribute('src'),await comparisonImage.getAttribute('src'));
     assert.ok((await illustration.getAttribute('alt'))?.trim());
     assert.match(await choice.locator('figcaption').innerText(),aiCaption);
-    await illustration.evaluate(img => img.decode());
+    await checkImage(illustration);
   }
   const piece = await tapAnchor(page,choices.first(),destinations[0].hash);
   const sources = piece.locator('details');
@@ -62,42 +74,98 @@ async function chooseFeaturePiece(page) {
   await page.waitForURL(productUrl.href);
 }
 
-async function visitFromCityGuide(page, capture) {
+async function visitFromCityGuide(page, locale, city, width, capture) {
+  const expected = cityBuyingGuideFor(city,locale);
+  assert.ok(expected?.picks.length,city+' expected store visits');
   const guide = await tapAnchor(page,page.locator('[data-city-guide-jump]'),'#shops-and-pieces');
   const phrase = guide.locator('[data-city-shop-phrase] [lang="ja"]');
   assert.match(await phrase.innerText(),/[\p{Script=Hiragana}\p{Script=Han}]/u);
-  const article = guide.locator('[data-city-guide-product]').first();
-  assert.ok((await article.locator('[data-city-guide-area]').innerText()).trim());
-  const thumbnail = article.locator('img[data-type-choice-image]');
-  assert.ok((await thumbnail.getAttribute('alt'))?.trim());
-  assert.match(await article.locator('figcaption').innerText(),aiCaption);
-  await thumbnail.evaluate(img => img.decode());
-  const visitNotes = await article.locator('[data-city-visit] dd').allTextContents();
-  assert.equal(visitNotes.length,2);
-  assert.ok(visitNotes.every(note=>note.trim()));
+  const articles = guide.locator('[data-city-guide-product]');
+  assert.equal(await articles.count(),expected.picks.length);
+  for (const [index,pick] of expected.picks.entries()) {
+    const {product,store,visit} = pick;
+    const article = articles.nth(index);
+    assert.equal(await article.getAttribute('data-city-guide-product'),product.id);
+    assert.equal(await article.getAttribute('data-city-guide-store'),store.id);
+    assert.equal((await article.locator('[data-city-guide-area]').innerText()).trim(),visit.copy[locale].area);
+    assert.ok((await article.locator('img[data-type-choice-image]').getAttribute('alt'))?.trim());
+    assert.match(await article.locator('figcaption').innerText(),aiCaption);
+    const visitNotes = await article.locator('[data-city-visit] dd').allTextContents();
+    assert.equal(visitNotes.length,visit.copy[locale].reservation?3:2);
+    assert.ok(visitNotes.every(note=>note.trim()));
+    assert.deepEqual(await article.locator('[data-city-reservation]').allTextContents(),visit.copy[locale].reservation?[visit.copy[locale].reservation]:[]);
+    const cta = article.locator('[data-city-guide-visit-link]');
+    const productUrl = url(locale+'/objects/'+product.slug+'/#visit-store-'+store.id);
+    assert.equal(new URL(await cta.getAttribute('href'),page.url()).href,productUrl);
+    const links = await article.locator('details li').evaluateAll(items=>items.map(item=>[
+      item.querySelector('a[href]')?.href,
+      item.querySelector('time[datetime]')?.dateTime,
+    ]));
+    const expectedLinks = [
+      [pick.sourceUrl,pick.checkedOn],
+      [visit.sourceUrl,visit.checkedOn],
+      ...(visit.sources??[]).map(source=>[source.url,visit.checkedOn]),
+    ].map(([target,date])=>JSON.stringify([new URL(target).href,date]));
+    assert.deepEqual(links.map(entry=>JSON.stringify(entry)),[...new Set(expectedLinks)]);
+  }
+  const index = width===320?0:expected.picks.length-1;
+  const article = articles.nth(index);
+  const {store} = expected.picks[index];
   if (capture) await page.screenshot({path:capture});
+  await checkImage(article.locator('img[data-type-choice-image]'));
   const sources = article.locator('details');
   assert.equal(await sources.getAttribute('open'),null);
   await sources.locator('summary').tap();
   assert.equal(await sources.getAttribute('open'),'');
-  assert.equal(await sources.locator('a[href^="https://"]').count(),2);
-  assert.equal(await sources.locator('time[datetime]').count(),2);
-  const productId = await article.getAttribute('data-city-guide-product');
-  assert.ok(productId);
-  const stop = await tapAnchor(page,article.locator('[data-city-guide-visit-link]'),'#official-and-visit-'+productId);
-  assert.equal(await stop.getAttribute('data-visit-status'),'confirmed-stores');
-  assert.ok(await stop.locator('[data-store-id] [data-store-official-url]').count());
+  assert.ok(await sources.locator('a[href^="https://"]').first().isVisible());
+  const stop = await tapAnchor(page,article.locator('[data-city-guide-visit-link]'),'#visit-store-'+store.id);
+  assert.equal(await stop.getAttribute('data-store-id'),store.id);
+  assert.equal(await stop.locator('xpath=ancestor::*[@data-visit-status][1]').getAttribute('data-visit-status'),'confirmed-stores');
+  assert.ok(await stop.locator('[data-store-official-url]').count());
   assert.equal(await stop.locator(mapFrames).count(),0,'Maps still require consent');
+  return {stores:expected.picks.length,openedStore:store.id};
+}
+
+async function visitGuideFromRegionHub(page, locale, width) {
+  const path = locale+'/places/';
+  assert.equal((await page.goto(url(path))).status(),200);
+  const hub = page.locator('details.region-shop-guides');
+  assert.equal(await hub.getAttribute('open'),null);
+  const summary = hub.locator('summary');
+  assert.ok((await summary.boundingBox())?.height>=44,locale+' region hub tap target');
+  await summary.tap();
+  assert.equal(await hub.getAttribute('open'),'');
+  const links = hub.locator('a[data-region-shop-guide]');
+  const destinations = await links.evaluateAll(items=>items.map(link=>link.href));
+  const expected = cityBuyingGuideIds.map(city=>url(locale+'/places/'+city+'/#shops-and-pieces'));
+  assert.deepEqual(destinations.toSorted(),expected.toSorted(),locale+' shop links on the regional hub');
+  await tapAnchor(page,width===320?links.first():links.last(),'#shops-and-pieces');
+  return {path,width,guides:destinations.length};
+}
+
+async function replayPublic(requested) {
+  const response = await fetch(requested,{redirect:'error',headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(15000)});
+  return {status:response.status,contentType:response.headers.get('content-type')||'application/octet-stream',body:Buffer.from(await response.arrayBuffer())};
 }
 
 try {
   async function setup(viewport,javaScriptEnabled=true) {
-    const context = await browser.newContext({viewport:{width:viewport,height:850},isMobile:viewport<768,hasTouch:viewport<768,javaScriptEnabled});
+    const context = await browser.newContext({viewport:{width:viewport,height:850},isMobile:viewport<768,hasTouch:viewport<768,javaScriptEnabled,serviceWorkers:'block'});
     await context.route('**/*',async route => {
       const requested = new URL(route.request().url());
-      if (requested.origin !== origin || !requested.pathname.startsWith(base)) {
-        blocked.push(requested.href);
+      const method = route.request().method();
+      if (requested.origin !== origin || !requested.pathname.startsWith(base) || method !== 'GET') {
+        blocked.push(method+' '+requested.href);
         return route.abort();
+      }
+      if (live) {
+        if (!responses.has(requested.href)) responses.set(requested.href,replayPublic(requested));
+        try {
+          return await route.fulfill(await responses.get(requested.href));
+        } catch (error) {
+          issues.push(requested.pathname+' '+String(error));
+          return route.abort();
+        }
       }
       const relative = decodeURIComponent(requested.pathname.slice(base.length));
       const file = resolve(root, relative.endsWith('/') || !relative ? relative+'index.html' : relative);
@@ -117,10 +185,14 @@ try {
     return {context,page};
   }
 
-  for (const width of [320,390,1280]) {
+  for (const width of live?[320,390]:[320,390,1280]) {
     const {context,page} = await setup(width);
     try {
       for (const locale of ['ja','en']) {
+        console.log('Checking '+locale+' at '+width+'px');
+        if (width<768) {
+          regionHubChecks.push(await visitGuideFromRegionHub(page,locale,width));
+        }
         for (const route of localeRoutes) {
           const path = locale+'/'+route;
           assert.equal((await page.goto(url(path))).status(),200);
@@ -131,21 +203,25 @@ try {
           assert.equal(await page.locator(mapFrames).count(),0,path);
           const links = page.locator('main [data-feature-product-link], main [data-city-guide-product] h3 a');
           assert.ok(await links.count()>0,path);
-          if (width===390) {
-            if (path==='en/gifts/japanese-souvenirs/'&&process.env.CHECK_CAPTURE_OVERSEAS) {
-              await page.locator('[data-feature-quick-choice] img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
+          if (width<768) {
+            if (width===390&&path==='en/gifts/japanese-souvenirs/'&&process.env.CHECK_CAPTURE_OVERSEAS) {
+              for (const image of await page.locator('[data-feature-quick-choice] img').all()) await checkImage(image);
+              await page.evaluate(()=>window.scrollTo(0,0));
               await page.screenshot({path:process.env.CHECK_CAPTURE_OVERSEAS});
             }
             if (route.startsWith('places/')) {
-              await visitFromCityGuide(page,path==='en/places/osaka/'?process.env.CHECK_CAPTURE_TRAVEL_GUIDE:undefined);
+              const city = route.split('/')[1];
+              const capture = width===390&&path==='en/places/osaka/'?process.env.CHECK_CAPTURE_TRAVEL_GUIDE:undefined;
+              const target = await visitFromCityGuide(page,locale,city,width,capture);
+              rows.push({path,width,...target});
             } else {
               await chooseFeaturePiece(page);
+              rows.push({path,width});
             }
             assert.ok(await page.locator('[data-product-page]').count(),path);
             assert.ok(await page.locator('main [data-purchase-market], main [data-catalog-reference]').count(),path+' retailer destination missing');
             assert.equal(await page.locator(mapFrames).count(),0,path);
-          }
-          rows.push({path,width});
+          } else rows.push({path,width});
         }
       }
     } finally { await context.close(); }
@@ -156,15 +232,19 @@ try {
     await page.goto(url('en/jewelry/clip-on-earrings/'));
     await chooseFeaturePiece(page);
     assert.ok(await page.locator('[data-product-page]').count(),'Feature comparison must work without JavaScript');
-    await page.goto(url('en/places/osaka/'));
-    await visitFromCityGuide(page);
+    await page.goto(url('en/places/hokkaido/'));
+    await visitFromCityGuide(page,'en','hokkaido',390);
     assert.ok(await page.locator('[data-product-page]').count(),'City visit links must work without JavaScript');
   } finally { await context.close(); }
 
   assert.deepEqual(issues,[]);
-  assert.deepEqual(blocked,[],'No third-party requests before consent');
-  const result = {profile:origin+base,screens:rows.length,offOriginRequests:blocked.length,errors:issues.length,staticLinksWithoutJs:true,rows};
-  await writeFile(process.env.CHECK_OVERSEAS_BROWSER_REPORT || 'artifacts/overseas-084/browser.json',JSON.stringify(result,null,2)+'\n');
+  const unexpected = blocked.filter(request=>!live||request!==allowedBeacon);
+  assert.deepEqual(unexpected,[],'No unapproved third-party requests before consent');
+  for (const [requested,response] of responses) assert.equal((await response).status,200,requested);
+  const result = {mode:live?'public responses':'local build',profile:origin+base,screens:rows.length,offOriginRequests:blocked.length,blockedRequests:[...new Set(blocked)],verifiedPublicResponses:responses.size,errors:issues.length,staticLinksWithoutJs:true,regionHubChecks,rows};
+  const reportPath = process.env.CHECK_OVERSEAS_BROWSER_REPORT || 'artifacts/overseas-084/browser.json';
+  await mkdir(dirname(reportPath),{recursive:true});
+  await writeFile(reportPath,JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify({...result,rows:undefined}));
 } finally {
   await browser.close();

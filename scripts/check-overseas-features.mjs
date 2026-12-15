@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {featureCollections,featureItems} from '../src/lib/feature-collections.ts';
-import {cityBuyingGuideFor} from '../src/lib/city-buying-guides.ts';
+import {cityBuyingGuideFor,cityBuyingGuideIds} from '../src/lib/city-buying-guides.ts';
+import {storeIsInPrefecture} from '../src/lib/prefecture-regions.ts';
+import {visitStoreAnchor} from '../src/lib/visits.ts';
 
 const dist = process.env.CHECK_DIST_DIR || 'dist';
 const base = process.env.PUBLIC_BASE_PATH || '/';
@@ -14,10 +16,17 @@ const sitemap = readFileSync(join(dist,'sitemap.xml'),'utf8');
 const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1].replaceAll('&amp;','&'));
 const urls = new Set(locations(sitemap));
 const featureUrls = featureCollections.flatMap(feature=>locales.map(locale=>origin+base+locale+'/'+feature.route));
+const originalCities = new Set(['kyoto','tokyo','osaka']);
+const attribute = (tag,name) => new RegExp(`\\s${name}="([^"]*)"`).exec(tag)?.[1]?.replaceAll('&amp;','&');
+const markedLinks = (html,marker) => [...html.matchAll(/<a\b[^>]*>/g)].map(([tag])=>tag)
+  .filter(tag=>new RegExp(`\\s${marker}(?=[\\s=>])`).test(tag));
+const hrefs = (html,marker) => markedLinks(html,marker).map(tag=>attribute(tag,'href'));
 let comparisons = 0;
 let cityGuides = 0;
 let quickChoices = 0;
 let visitNotes = 0;
+let reservationNotes = 0;
+let regionalGuideLinks = 0;
 
 for (const locale of locales) {
   for (const feature of featureCollections) {
@@ -56,29 +65,55 @@ for (const locale of locales) {
     }
     comparisons++;
   }
-  for (const city of ['kyoto','tokyo','osaka']) {
-    const html = load(locale+'/places/'+city+'/');
+  const regionIndex = locale+'/places/';
+  const indexLinks = hrefs(load(regionIndex),'data-region-shop-guide');
+  assert.deepEqual(indexLinks.toSorted(),cityBuyingGuideIds.map(city=>base+regionIndex+city+'/#shops-and-pieces').toSorted(),regionIndex+' guide index destinations');
+  regionalGuideLinks+=indexLinks.length;
+  for (const city of cityBuyingGuideIds) {
+    const route = regionIndex+city+'/';
+    const html = load(route);
     const guide = cityBuyingGuideFor(city,locale);
-    assert.ok(guide?.picks.length>=2,city+' needs checked products');
-    assert.ok(html.includes('id="shops-and-pieces"'),city);
-    assert.match(html,/<a\b[^>]*\bdata-city-guide-jump\b[^>]*\bhref="#shops-and-pieces"/);
-    assert.equal([...html.matchAll(/\bdata-city-visit\b/g)].length,guide.picks.length,city+' visit notes');
-    assert.ok(html.includes('data-city-shop-phrase'),city+' missing in-store phrase');
-    for (const {product,visit} of guide.picks) {
-      assert.ok(html.includes('data-city-guide-product="'+product.id+'"'),city+' missing '+product.id);
+    assert.ok(guide?.picks.length>=2,route+' needs checked products');
+    assert.equal([...html.matchAll(/\sid="shops-and-pieces"/g)].length,1,route+' needs one guide anchor');
+    assert.deepEqual(hrefs(html,'data-city-guide-jump'),['#shops-and-pieces'],route+' city guide jump');
+    assert.ok(html.includes('data-city-shop-phrase'),route+' missing in-store phrase');
+    if(!preview) assert.ok(urls.has(origin+base+route),route+' must use an existing prefecture URL');
+    const cards=[...html.matchAll(/<article\b([^>]*\bdata-city-guide-product="[^"\s]+"[^>]*)>([\s\S]*?)<\/article>/g)];
+    assert.equal(cards.length,guide.picks.length,route+' city guide cards');
+    for (const [index,{product,store,visit,sourceUrl,checkedOn}] of guide.picks.entries()) {
+      const [,opening,body]=cards[index];
+      const label=route+product.id+'/'+store.id;
+      assert.equal(attribute(opening,'data-city-guide-product'),product.id,label);
+      assert.equal(attribute(opening,'data-city-guide-store'),store.id,label);
+      assert.ok(storeIsInPrefecture(store.id,city),label+' must belong to this prefecture');
       const productRoute = locale+'/objects/'+product.slug+'/';
-      const visitAnchor = 'official-and-visit-'+product.id;
+      const visitAnchor = visitStoreAnchor(store.id);
       const productHtml = load(productRoute);
-      assert.ok(html.includes('href="'+base+productRoute+'#'+visitAnchor+'"'));
-      assert.ok(productHtml.includes('id="'+visitAnchor+'"'));
-      assert.ok(productHtml.includes(base+locale+'/places/'+city+'/#shops-and-pieces'));
-      assert.ok(html.includes('href="'+visit.sourceUrl.replaceAll('&','&amp;')+'"'));
-      assert.ok(html.includes('datetime="'+visit.checkedOn+'"'));
+      assert.deepEqual(hrefs(body,'data-city-guide-visit-link'),[base+productRoute+'#'+visitAnchor],label+' exact visit link');
+      const storeTargets=[...productHtml.matchAll(/<article\b[^>]*>/g)].map(([tag])=>tag)
+        .filter(tag=>attribute(tag,'id')===visitAnchor);
+      assert.equal(storeTargets.length,1,label+' needs one exact store target');
+      assert.equal(attribute(storeTargets[0],'data-store-id'),store.id,label+' target must match store');
+      assert.ok(productHtml.includes('href="'+base+route+'#shops-and-pieces"'),label+' return link');
+      assert.equal([...body.matchAll(/\sdata-city-visit(?=[\s=>])/g)].length,1,label+' visit facts');
+      const reservation=visit.copy[locale].reservation;
+      if(!originalCities.has(city)) assert.ok(reservation,label+' missing evidence-based booking guidance');
+      assert.equal([...body.matchAll(/\sdata-city-reservation(?=[\s=>])/g)].length,Number(Boolean(reservation)),label+' booking guidance');
+      reservationNotes+=Number(Boolean(reservation));
+
+      const expectedSources=[...new Set([
+        [sourceUrl,checkedOn],[visit.sourceUrl,visit.checkedOn],
+        ...(visit.sources??[]).map(source=>[source.url,visit.checkedOn]),
+      ].map(entry=>entry.join(' ')))];
+      const details=body.match(/<details\b[^>]*>([\s\S]*?)<\/details>/)?.[1]??'';
+      const evidence=[...details.matchAll(/<li\b[^>]*>\s*(<a\b[^>]*>)[\s\S]*?<\/a>[\s\S]*?(<time\b[^>]*>)/g)]
+        .map(([,source,date])=>[attribute(source,'href'),attribute(date,'datetime')].join(' '));
+      assert.deepEqual(evidence,expectedSources,label+' retained, deduplicated evidence');
       visitNotes++;
     }
     cityGuides++;
   }
-  assert.doesNotMatch(load(locale+'/places/hokkaido/'),/data-city-guide-jump|id="shops-and-pieces"/);
+  assert.doesNotMatch(load(regionIndex+'yamagata/'),/data-city-guide-jump|id="shops-and-pieces"/);
 }
 
 assert.ok([...urls].every(url=>!/(?:\/ko\/|\/zh-Hant\/|japanese-hair-ornaments)/u.test(url)));
@@ -89,7 +124,8 @@ if (preview) assert.equal(urls.size,0);
 if (!preview && process.env.CHECK_BASELINE_SITEMAP) {
   const baseline = new Set(locations(readFileSync(process.env.CHECK_BASELINE_SITEMAP,'utf8')));
   assert.deepEqual([...baseline].filter(url=>!urls.has(url)),[],'Existing public sitemap URLs are missing');
-  assert.deepEqual([...urls].filter(url=>!baseline.has(url)).sort(),featureUrls.sort(),'Unexpected sitemap additions');
-  console.log('Sitemap: '+baseline.size+' retained, '+featureUrls.length+' added, '+urls.size+' total');
+  const expectedAdditions=featureUrls.filter(url=>!baseline.has(url)).sort();
+  assert.deepEqual([...urls].filter(url=>!baseline.has(url)).sort(),expectedAdditions,'Unexpected sitemap additions');
+  console.log('Sitemap: '+baseline.size+' retained, '+expectedAdditions.length+' added, '+urls.size+' total');
 }
-console.log(JSON.stringify({profile:preview?'preview':base,comparisons,cityGuides,quickChoices,visitNotes}));
+console.log(JSON.stringify({profile:preview?'preview':base,comparisons,cityGuides,quickChoices,visitNotes,reservationNotes,regionalGuideLinks}));

@@ -26,6 +26,7 @@ export type VisitStore=z.infer<typeof visitStoreSchema>;
 export type ProductVisit=z.infer<typeof productVisitSchema>;
 export type Visits=z.infer<typeof visitsSchema>;
 export const visits=visitsSchema.parse(rawVisits);
+export const visitStoreAnchor=(storeId:string)=>'visit-store-'+storeId;
 
 /** Fixed external Maps actions. Optional reviewed embeds live in store-map-embeds.ts. */
 export function storeMapLinks(store:Pick<VisitStore,'mapQuery'>){

@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[089 旅先で立ち寄れる工芸ジュエリーの店](089-regional-shop-guides/requirements.md) · [設計](089-regional-shop-guides/design.md) · [作業](089-regional-shop-guides/tasks.md) · [検証](089-regional-shop-guides/validation.md)
+
 [088 写真から全国の工芸ジュエリーを選ぶ](088-sitewide-visual-discovery/requirements.md) · [設計](088-sitewide-visual-discovery/design.md) · [作業](088-sitewide-visual-discovery/tasks.md) · [検証](088-sitewide-visual-discovery/validation.md)
 
 [087 旅行者向けの特集と店舗案内](087-traveler-shopping-content/requirements.md) · [設計](087-traveler-shopping-content/design.md) · [作業](087-traveler-shopping-content/tasks.md) · [検証](087-traveler-shopping-content/validation.md)

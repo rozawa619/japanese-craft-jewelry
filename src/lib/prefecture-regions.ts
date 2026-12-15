@@ -35,6 +35,10 @@ export const regionMapAnchor = (id:string) => 'region-'+id;
 
 const makerLocations:Readonly<Record<string,string>> = locations.makers;
 const storeLocations:Readonly<Record<string,string>> = locations.stores;
+export function storeIsInPrefecture(storeId:string,prefectureId:string):boolean {
+ const code = storeLocations[storeId];
+ return !!code && (prefectureRegions[prefectureId]?.regions.some(region=>region.municipalityCodes.includes(code))??false);
+}
 const productStoreLocations = new Map(visits.products.map(visit=>[
  visit.productId,
  visit.storeIds.map(id=>storeLocations[id]).filter(Boolean),

@@ -4,6 +4,7 @@ import TypeChoiceImage from './TypeChoiceImage.astro';
 import type {cityBuyingGuideFor} from '../lib/city-buying-guides';
 import {t,type Locale} from '../lib/i18n';
 import {productThumbnailFor} from '../lib/product-detail-images';
+import {visitStoreAnchor} from '../lib/visits';
 interface Props { guide:NonNullable<ReturnType<typeof cityBuyingGuideFor>>; locale:Locale }
 const {guide,locale}=Astro.props;
 ---
@@ -11,21 +12,29 @@ const {guide,locale}=Astro.props;
   <div class="section-heading"><h2 id="city-buying-title">{guide.copy.heading}</h2></div>
   <p class="city-guide-intro">{guide.copy.intro}</p>
   <div class="city-guide-picks">
-    {guide.picks.map(({product,store,reason,checkedOn,sourceUrl,visit})=><article data-city-guide-product={product.id}>
+    {guide.picks.map(({product,store,reason,checkedOn,sourceUrl,visit})=>{
+      const note=visit.copy[locale];
+      const sources=[
+        {url:sourceUrl,label:t(locale,'Official reference','掲載内容の公式出典'),date:checkedOn},
+        {url:visit.sourceUrl,label:t(locale,'Official visitor information','訪問案内の公式情報'),date:visit.checkedOn},
+        ...(visit.sources??[]).map(source=>({url:source.url,label:source.label[locale],date:visit.checkedOn})),
+      ].filter((source,index,all)=>all.findIndex(entry=>entry.url===source.url&&entry.date===source.date)===index);
+      return <article data-city-guide-product={product.id} data-city-guide-store={store.id}>
       <header class="city-card-header">
         <TypeChoiceImage locale={locale} productId={product.id} image={productThumbnailFor(product.id)}/>
         <div>
-          <p class="city-area" data-city-guide-area>{visit.copy[locale].area}</p>
+          <p class="city-area" data-city-guide-area>{note.area}</p>
           <h3><a href={pagePath(`objects/${product.slug}/`,locale)}>{product.title}</a></h3>
         </div>
       </header>
       <p class="city-store-name">{store.name[locale]}</p>
       <dl class="city-visit" data-city-visit>
-        <div><dt>{t(locale,'Getting there','アクセス')}</dt><dd>{visit.copy[locale].access}</dd></div>
-        <div><dt>{t(locale,'When to fit it in','旅程に入れるなら')}</dt><dd>{visit.copy[locale].tip}</dd></div>
+        <div><dt>{t(locale,'Getting there','アクセス')}</dt><dd>{note.access}</dd></div>
+        {note.reservation&&<div><dt>{t(locale,'Booking and contact','予約・事前連絡')}</dt><dd data-city-reservation>{note.reservation}</dd></div>}
+        <div><dt>{t(locale,'When to fit it in','旅程に入れるなら')}</dt><dd>{note.tip}</dd></div>
       </dl>
       <div class="city-guide-links">
-        <a class="text-link" data-city-guide-visit-link href={pagePath(`objects/${product.slug}/#official-and-visit-${product.id}`,locale)}>{t(locale,'Visit details and map','詳しい訪問案内と地図')} <span aria-hidden="true">→</span></a>
+        <a class="text-link" data-city-guide-visit-link href={pagePath(`objects/${product.slug}/#${visitStoreAnchor(store.id)}`,locale)}>{t(locale,'Visit details and map','詳しい訪問案内と地図')} <span aria-hidden="true">→</span></a>
         <a class="text-link" href={store.officialStoreUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official shop information','公式の店舗案内')} <span aria-hidden="true">↗</span></a>
       </div>
       <p class="city-item-note">{reason[locale]}</p>
@@ -33,11 +42,10 @@ const {guide,locale}=Astro.props;
       {locale==='en'&&<p class="city-original" lang="ja">{product.originalTitle}</p>}
       <details><summary>{t(locale,'Verification source','出典と確認日')}</summary>
         <ul>
-          <li><a href={sourceUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official source for the shop','店舗の公式情報')}</a> · <time datetime={checkedOn}>{checkedOn}</time></li>
-          <li><a href={visit.sourceUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official source for the visit','訪問案内の公式情報')}</a> · <time datetime={visit.checkedOn}>{visit.checkedOn}</time></li>
+          {sources.map(({url,label,date})=><li><a href={url} rel="noopener noreferrer" target="_blank">{label}</a> · <time datetime={date}>{date}</time></li>)}
         </ul>
       </details>
-    </article>)}
+    </article>})}
   </div>
   <p class="city-visit-note">{guide.copy.stockNote}</p>
   <div class="city-phrase" data-city-shop-phrase>
