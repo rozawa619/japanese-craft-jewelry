@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tabinokiseki-itoshima-neko-clear-aroma-necklace-v54.webp
 - セリフ：「ねえ、今度は猫にも会いに行こうよ。」
 - 英訳：Hey, next time, let's go see some cats too.
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v1-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -61,3 +61,46 @@ For the remaining time, she listens as if you are answering, her smile gradually
 ## 次の作業
 
 Generate Fukuoka episode 11 from unchanged v54 using Flow Ingredients unless actual Frames preview fits, or new Gemini chat. Inspect first frame, 0.5s, 1s, speech, post-speech, 7–8s and final frame plus continuous motion: exact cat ears/head/body/curled tail, transparent glass and fine chain, relative scale, face, blouse, braid, background, no freeze/loop. Audition voice/lip sync. Next new selection: Nara, after rechecking latest main and unused published TOP10 coverage; Fukuoka 11/11 started, not all completed.
+
+
+## 2026-12-15 TikTok動画検品
+
+2026-12-15 JST TikTok: Opened actual attachment 841066126_1797245250218409.mp4. ffprobe: 512x910 (approximately 9:16), 30 fps, 10.000 s video, 9.981667 s audio stream. Visually inspected decoded samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.967 s. Compared latest main exact Neko v54 original, product JSON, production/SNS ledgers and alternative v37 Yunagi (white blouse, ocean, colored pendant) and v56 Ice (rose blouse, updo, faceted pendant) originals. Light-blue collared blouse, side braid, muted green background and clear cat pendant with curled tail identify Fukuoka episode 11, not current Nara episode 2. Both eyes, mouth, visible chain and whole pendant fit samples with substantial lower clearance; crown is clipped from opening onward (also clipped in source), side hair tight. Cat silhouette, clear color, count, placement and approximate scale broadly consistent; fine ears, tail and connector geometry not certified. Face, clothes, skin texture, background and lighting broadly stable in samples; no obvious added dark spots or jewelry. Mouth changes early, later expression and gaze change, including around 7 s. OpenCV all consecutive decoded grayscale frames mean absolute pixel difference: 0–5 s 2.206, 5–10 s 1.242, 7–10 s 1.382, 9–10 s 1.518 (0–255 units); late movement present, not proof of natural continuity; 23 transitions below 0.05 in each five-second interval. Full continuous visual viewing not performed. Audio not auditioned; actual dialogue, timing, pronunciation, repetition, reverb and lip sync unverified; caption uses planned dialogue, not transcript. Generator/model/mode unknown. JA/EN terms matched current target bilingual titles and ID with equivalent current normalization/term matching; full catalog uniqueness and live search not tested. Product claims from published JSON, no price/stock/affiliate claim. No public post URL verified. Mark revision_needed for headroom and tight lateral framing; preserve current episode.
+
+## TikTok紹介文（draft・未公開）
+
+ねえ、今度は猫にも会いに行こうよ。🐈🤍
+
+福岡県・糸島で待ち合わせ。
+
+爽やかな水色のブラウスに、小さな透明ガラスの猫を合わせて。
+
+今日のアクセサリーは、糸島の工房「タビノキセキ」の neko 透明ガラスのアロマネックレス。
+
+一つひとつ手作業で成形されたガラスの透明感と、可愛らしい猫のシルエットが魅力です。
+
+次はふたりで、どこに行こうか？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「タビノキセキ neko」で検索してね。
+
+Hey, shall we go see some cats next time? 🐈🤍
+
+A sweet little date in Itoshima, Fukuoka, Japan.
+
+A light-blue blouse paired with a delicate, transparent glass cat necklace.
+
+Today's jewelry is the Neko clear glass aroma necklace by Tabinokiseki, crafted by hand in Itoshima.
+
+Its charming cat silhouette and delicate glass reflections make it a lovely little treasure from Japan.
+
+Where would you take her on your next date?
+
+Discover the jewelry at soracraftjewelry.com and search for “Tabinokiseki Neko”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #糸島 #Fukuoka #JapaneseJewelry #GlassJewelry
+
+## 最新の次の作業
+
+Use unchanged v54 in a wider fixed Ingredients composition from frame zero, with entire head, comfortable lateral margins, complete chain and cat pendant. Keep face, scale and clear cat geometry consistent and maintain subtle motion through 10 seconds. Audition actual speech and lip sync; TikTok caption draft saved, live search/publication unverified. Do not rewind current episode.
