@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[092 承認済み商品の購入ボタン準備](092-affiliate-purchase-prep/requirements.md) · [設計](092-affiliate-purchase-prep/design.md) · [作業](092-affiliate-purchase-prep/tasks.md) · [検証](092-affiliate-purchase-prep/validation.md)
+
 [091 県内の別の旅先から店舗を選ぶ](091-second-shop-areas/requirements.md) · [設計](091-second-shop-areas/design.md) · [作業](091-second-shop-areas/tasks.md) · [検証](091-second-shop-areas/validation.md)
 
 [090 全国の写真付き店舗案内](090-national-shop-guides/requirements.md) · [設計](090-national-shop-guides/design.md) · [作業](090-national-shop-guides/tasks.md) · [検証](090-national-shop-guides/validation.md)

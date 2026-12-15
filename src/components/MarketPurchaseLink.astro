@@ -9,7 +9,7 @@ interface Props{productId:string;locale:Locale;market?:PriceMarket;compact?:bool
 const {productId,locale,market='japan',compact=false,label}=Astro.props;
 const prices=marketPricesFor(productId);
 const normalLinks=market==='japan'?prices.japanLinks:prices.internationalLinks;
-const localIds=linksFor([productId],locale).filter(link=>normalLinks.some(normal=>normal.id===link.id)&&resolve(link)).map(link=>link.id);
+const localIds=linksFor([productId],locale).filter(link=>normalLinks.some(normal=>normal.id===link.id)&&resolve(link,locale)).map(link=>link.id);
 const evidence=purchaseEvidenceFor(productId);
 const reference=market==='japan'&&evidence.kind==='catalog-reference'?officialProductLinks(productId,locale)[0]:undefined;
 const defaultLabel=market==='japan'?t(locale,'Japan official listing','日本向け公式ページ'):t(locale,'International store','海外向け公式ストア');

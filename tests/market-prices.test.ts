@@ -105,6 +105,8 @@ function approvedMarketFixture(){
  const english=source.links.find(link=>link.productId===rinzen.id&&link.locale==='en')!;
  const japanese=source.links.find(link=>link.productId===rinzen.id&&link.locale==='ja')!;
  const program=source.programs.find(program=>program.id===english.programId)!;
+ source.products.find(p=>p.id===rinzen.id)!.availability='in_stock';
+ english.affiliatePlacement={enabled:true,market:'international',locales:['en']};
  program.applicationStatus='approved';program.affiliateAllowedHosts=['tracking.example.test'];
  english.applicationStatus='approved';english.affiliateLinkVerifiedAt='2026-11-16';english.affiliateUrl='https://tracking.example.test/global-approved-reference';
  const attributes=(link:typeof english,market:string,href=link.officialProductUrl!,advertised=false)=>({href,rel:advertised?'sponsored noopener noreferrer':'noopener noreferrer','data-sponsored':String(advertised),'data-purchase-market':market,'data-market-link-id':link.id});
@@ -114,15 +116,15 @@ function approvedMarketFixture(){
 test('generated-site market policy permits explicit ordinary cross-language references',()=>{
  const {source,english,japanese,attributes}=approvedMarketFixture();
  assert.equal(validateMarketRetailerAnchor(attributes(japanese,'japan'),'en',source).valid,true);
- assert.equal(validateMarketRetailerAnchor(attributes(english,'international'),'ja',source).valid,true);
+ assert.equal(validateMarketRetailerAnchor(attributes(english,'international'),'ja',source,true).valid,true);
 });
 
 test('generated-site market policy rejects English advertising on a Japanese cross-market reference',()=>{
  const {source,english,attributes}=approvedMarketFixture();
- assert.equal(validateMarketRetailerAnchor(attributes(english,'international',english.affiliateUrl!,true),'en',source).valid,true);
- assert.equal(validateMarketRetailerAnchor(attributes(english,'international',english.affiliateUrl!,true),'ja',source).valid,false);
- assert.equal(validateMarketRetailerAnchor(attributes(english,'international',english.affiliateUrl!,false),'ja',source).valid,false);
- assert.equal(validateMarketRetailerAnchor(attributes(english,'international'),'en',source).valid,false,'An in-language approved link must still use the common resolver.');
+ assert.equal(validateMarketRetailerAnchor(attributes(english,'international',english.affiliateUrl!,true),'en',source,true).valid,true);
+ assert.equal(validateMarketRetailerAnchor(attributes(english,'international',english.affiliateUrl!,true),'ja',source,true).valid,false);
+ assert.equal(validateMarketRetailerAnchor(attributes(english,'international',english.affiliateUrl!,false),'ja',source,true).valid,false);
+ assert.equal(validateMarketRetailerAnchor(attributes(english,'international'),'en',source,true).valid,false,'An in-language approved link must still use the common resolver.');
 });
 
 test('generated-site market labels cannot bypass the source ID, channel or exact official URL',()=>{

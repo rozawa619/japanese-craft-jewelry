@@ -7,8 +7,10 @@ const links=linksFor([productId],locale).filter(link=>!linkIds||linkIds.includes
 const localCatalog=catalogFor(locale);
 ---
 {links.map(link=>{
- const result=resolve(link);
+ const result=resolve(link,locale);
  const merchant=localCatalog.merchants.find(m=>m.id===link.merchantId);
- const linkLabel=typeof label==='function'?label(link.id):label;
+ const linkLabel=result?.sponsored
+   ? t(locale,'Buy at store (Ad)','販売店で購入（広告）')
+   : typeof label==='function'?label(link.id):label;
  return result&&<a class:list={['retailer-link',{compact}]} href={result.href} rel={result.rel} target="_blank" data-sponsored={String(result.sponsored)} data-purchase-market={purchaseMarket} data-market-link-id={purchaseMarket?link.id:undefined}>{linkLabel||(link.merchantId==='hamamatsuya'?t(locale,'View at maker','工房で見る'):t(locale,'View at retailer','販売店で見る'))} <span aria-hidden="true">↗</span><span class="sr-only"> — {merchant?.name}{t(locale,', opens in a new tab','、新しいタブで開きます')}{result.sponsored?t(locale,', affiliate link','、アフィリエイトリンク'):''}</span></a>
 })}

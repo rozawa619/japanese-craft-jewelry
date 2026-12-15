@@ -1,4 +1,5 @@
 import {catalog} from './catalog.ts';
+import {marketForLink} from './purchase-placement.ts';
 import {safeHttps,isAllowedDestination} from './affiliate.ts';
 import {allowProductDestination,isEditorialOnly,knownPurchaseEvidenceFor} from './purchase-evidence.ts';
 import type {Catalog} from './schema.ts';
@@ -38,11 +39,7 @@ export function marketPricesFor(productId:string,source:MarketCatalog=catalog,{i
   const seen=new Set<string>();
   return source.links.filter(link=>{
    if(link.productId!==productId||!allowProductDestination(productId,link.id))return false;
-   // An explicit Japanese destination is independent of the UI language.
-   // Shared JPY/unpriced maker catalogs stay shared. A shared foreign-currency
-   // storefront is never relabeled as a Japanese domestic destination.
-   if(market==='japan')return link.locale==='ja'||(!link.locale&&(!product.priceCurrency||product.priceCurrency==='JPY'));
-   return !!product.priceCurrency&&product.priceCurrency!=='JPY'&&(!link.locale||link.locale==='en');
+   return marketForLink(link,product)===market;
   }).flatMap(link=>{
    const merchant=source.merchants.find(merchant=>merchant.id===link.merchantId);
    const home=safeHttps(merchant?.url);

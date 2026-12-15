@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { isAllowedDestination, isVerifiedAffiliateDate, policyForLink, resolveRetailerLink, safeHttps } from '../src/lib/affiliate.ts';
+import { resolvePurchaseLink } from '../src/lib/purchase-placement.ts';
 import { catalogSchema, type RetailerLink } from '../src/lib/schema.ts';
 import { collectValidationErrors, loadProjectData } from '../scripts/validate.ts';
 import { serializeJsonLd } from '../src/lib/structured-data.ts';
@@ -55,7 +56,18 @@ test('the production catalog has no automatic permission for any future affiliat
       continue;
     }
     assert.ok(resolved?.href);
-    assert.equal(resolved.sponsored,false);
+    for(const locale of ['ja','en'] as const){
+      const inactive=resolvePurchaseLink(link,data.catalog,locale,false);
+      assert.ok(!inactive?.sponsored,link.id);
+      const live=resolvePurchaseLink(link,data.catalog,locale,true);
+      if(!link.affiliatePlacement?.enabled || !link.affiliatePlacement.locales.includes(locale)){
+        assert.ok(!live?.sponsored,link.id);
+      } else if(live?.sponsored){
+        assert.deepEqual(live,resolved);
+        assert.equal(link.applicationStatus,'approved');
+        assert.equal(live.href,new URL(link.affiliateUrl!).href);
+      }
+    }
   }
 });
 

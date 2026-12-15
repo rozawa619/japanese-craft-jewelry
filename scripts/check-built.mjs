@@ -6,7 +6,8 @@ import { dirname, extname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadEnvFile } from 'node:process';
 import { createHash } from 'node:crypto';
-import { resolveRetailerLink, policyForLink, linksInLocale } from '../src/lib/affiliate.ts';
+import { linksInLocale } from '../src/lib/affiliate.ts';
+import { resolvePurchaseLink } from '../src/lib/purchase-placement.ts';
 import {collectVisitValidationErrors,officialProductLinks,storeMapLinks} from '../src/lib/visits.ts';
 import {isEditorialOnly,purchaseEvidenceFor} from '../src/lib/purchase-evidence.ts';
 import {materialCollections} from '../src/lib/material-collections.ts';
@@ -88,8 +89,7 @@ const visitData=JSON.parse(readFileSync(resolve(root,'src/data/visits.json'),'ut
 const visitSources=JSON.parse(readFileSync(resolve(root,'docs/research/sources.json'),'utf8'));
 for(const error of collectVisitValidationErrors(visitData,catalog,visitSources))errors.push('Visit information: '+error);
 const expectedRetailerLinksFor=(locale)=>new Set(linksInLocale(catalog.links,locale).flatMap(link => {
-  const status = catalog.programs.find(program => program.id === link.programId)?.applicationStatus;
-  const result = resolveRetailerLink(link, status, policyForLink(link, catalog));
+  const result = resolvePurchaseLink(link,catalog,locale,publicEntry);
   return result ? [`${result.sponsored}|${result.href}`] : [];
 }));
 for (const [file, page] of pages) {
@@ -224,7 +224,7 @@ for (const [file, page] of pages) {
         if(evidence.kind==='catalog-reference'&&(actions.length!==1||actions[0]?.attrs['data-catalog-reference']!==evidence.linkId||actions[0]?.attrs.href!==expectedOfficial[0]?.url||actions[0]?.attrs['data-sponsored']!==undefined||actions[0]?.attrs['data-purchase-market']!==undefined))fail(file,'editorial catalog CTA must use the exact ordinary official reference');
         for(const action of actions){
           const linkId=action.attrs['data-market-link-id']??action.attrs['data-catalog-reference'];
-          const expected=linkId===evidence.linkId?routeLabels[evidence.kind]:(locale==='ja'?'日本向け公式ページ':'Japan official listing');
+          const expected=action.attrs['data-sponsored']==='true'?(locale==='ja'?'販売店で購入（広告）':'Buy at store (Ad)'):linkId===evidence.linkId?routeLabels[evidence.kind]:(locale==='ja'?'日本向け公式ページ':'Japan official listing');
           const labelStart=tokenSource.indexOf('>',action.index)+1;
           if(!tokenSource.startsWith(expected+' ',labelStart))fail(file,'primary action label must reflect the confirmed purchase route for its link');
         }
@@ -319,12 +319,15 @@ for (const [file, page] of pages) {
         let href;
         try { href = new URL(tag.attrs.href).href; } catch { fail(file, 'retailer link is not an absolute URL'); }
         if('data-purchase-market' in tag.attrs){
-          const market=validateMarketRetailerAnchor(tag.attrs,localeMatch?.[1]||'en',catalog);
+          const market=validateMarketRetailerAnchor(tag.attrs,localeMatch?.[1]||'en',catalog,publicEntry);
           if(!market.valid)fail(file,'invalid purchase-market retailer link: '+market.reason);
         }else if (!expectedRetailerLinksFor(localeMatch?.[1]||'en').has(`${isSponsored}|${href}`)) fail(file, 'retailer link does not match the page language and current catalog approval state');
       }
       if (isSponsored) {
         sponsoredLinks++;
+        if (!publicEntry || !tag.attrs['data-market-link-id']) fail(file,'sponsored action requires the public custom domain and a verified market link');
+        const cta = localeMatch?.[1]==='ja'?'販売店で購入（広告）':'Buy at store (Ad)';
+        if (!tokenSource.startsWith(cta+' ',tokenSource.indexOf('>',tag.index)+1)) fail(file,'sponsored purchase action must visibly identify advertising');
         if (tag.attrs['data-sponsored'] !== 'true') fail(file, 'sponsored link bypasses common retailer component');
         if (tag.attrs.target === '_blank' && !rel.includes('noopener')) fail(file, 'new-tab sponsored link needs noopener');
       }

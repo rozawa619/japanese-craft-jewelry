@@ -22,6 +22,7 @@
     "check:prefecture-maps": "node scripts/check-prefecture-region-maps.mjs",
     "check:prefecture": "node --experimental-strip-types scripts/check-prefecture-data.ts",
     "check:catalog-coverage": "node scripts/check-catalog-coverage.mjs",
+    "check:placements": "node --import ./scripts/lib/site-data-ready.mjs --experimental-strip-types scripts/check-placements.ts",
     "check:ads": "node scripts/check-ad-build.mjs",
     "package": "node scripts/package-source.mjs",
     "check:prices": "node scripts/check-market-prices.mjs",

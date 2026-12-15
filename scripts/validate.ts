@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { basename, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { marketForLink } from '../src/lib/purchase-placement.ts';
 import { catalogSchema } from '../src/lib/schema.ts';
 import { selection } from '../src/config/selection.ts';
 import type { Catalog } from '../src/lib/schema.ts';
@@ -163,6 +164,12 @@ export function collectValidationErrors(data: ProjectData): string[] {
     const policy = policyForLink(link, catalog);
     if (link.officialProductUrl && !isAllowedDestination(link.officialProductUrl, policy.officialHosts)) errors.push(`link ${link.id}: official URL host must match the merchant URL host`);
     if (link.applicationStatus === 'approved' && program?.applicationStatus === 'approved' && link.affiliateUrl && !isAllowedDestination(link.affiliateUrl, policy.affiliateHosts)) errors.push(`link ${link.id}: approved affiliate URL host is not in verified affiliateAllowedHosts`);
+    const placement = link.affiliatePlacement;
+    if (placement) {
+      if (!product || marketForLink(link,product) !== placement.market) errors.push(`link ${link.id}: placement market differs from the official storefront`);
+      if (link.locale && placement.locales.some(locale => locale !== link.locale)) errors.push(`link ${link.id}: placement outside the link language`);
+      if (!link.officialProductUrl) errors.push(`link ${link.id}: placement requires an ordinary fallback`);
+    }
     if (link.affiliateLinkVerifiedAt && !isVerifiedAffiliateDate(link.affiliateLinkVerifiedAt)) errors.push(`link ${link.id}: affiliateLinkVerifiedAt must be a valid calendar date on or before today in Japan`);
   }
   for (const note of data.notes) {

@@ -56,6 +56,11 @@ function fixture(name) {
   symlinkSync(resolve(root, 'node_modules'), resolve(directory, 'node_modules'), process.platform === 'win32' ? 'junction' : 'dir');
   if (readdirSync(directory).some(name => /^\.env(?:\.|$)/.test(name))) throw new Error('An environment file was copied into a fixture.');
   const catalog = readJson(resolve(directory, 'src/data/catalog.json'));
+  // Never render an existing tracking URL in a synthetic approval test.
+  for (const link of catalog.links) {
+    if (link.affiliatePlacement) link.affiliatePlacement.enabled=false;
+    link.affiliateUrl=null;
+  }
   // Use a test-only identity, never a real BECOS/Millennium agreement.
   catalog.programs.push({ id: 'test-only-build-program', name: 'TEST ONLY — isolated affiliate build fixture', description: 'Synthetic program used only in ignored local test copies; no real merchant agreement.', recruitmentUrl: 'https://affiliate-build-test.invalid/program', applicationUrl: null, recruitmentStatus: 'uncertain', applicationStatus: 'approved', merchantIds: catalog.merchants.map(merchant=>merchant.id), affiliateAllowedHosts:['affiliate-build-test.invalid'], disclosure: 'TEST ONLY: this isolated fixture demonstrates a commission-bearing link; it is not a real partnership.' });
   const draft = { ...structuredClone(catalog.products[0]), id: 'test-only-draft-object', slug: 'test-only-draft-object', title: 'TEST ONLY draft object', publishStatus: 'draft' };
@@ -86,19 +91,24 @@ function writeFixtureCatalog(directory, catalog) {
     writeSiteJson(resolve(folder, 'products', product.id + '.json'), { product });
   }
 }
-function approve(catalog, id) {
+function approve(catalog, id, locales = ['ja','en']) {
   const link = catalog.links.find(link => link.productId === id && (!link.locale || link.locale === 'en'));
   if (!link) throw new Error('Missing fixture product ' + id);
   Object.assign(link, { programId: 'test-only-build-program', applicationStatus: 'approved', affiliateUrl: `https://affiliate-build-test.invalid/track/${id}`, affiliateLinkVerifiedAt: '2026-11-16' });
+  const product = catalog.products.find(p=>p.id===id);
+  product.availability='in_stock';
+  link.affiliatePlacement={enabled:true,market:link.locale==='en'?'international':'japan',locales};
   return link;
 }
 function command(directory, args, logFile, env = baseEnv) {
-  const run = spawnSync(process.execPath, args, { cwd: directory, env, encoding: 'utf8', timeout: 120000, windowsHide: true, maxBuffer: 8 * 1024 * 1024 });
+  const run = spawnSync(process.execPath, args, { cwd: directory, env, encoding: 'utf8', timeout: 420000, windowsHide: true, maxBuffer: 8 * 1024 * 1024 });
   const output = `${run.stdout || ''}${run.stderr || ''}`;
   writeFileSync(logFile, output);
   return { exitCode: run.status, error: run.error?.message || null, log: relative(root, logFile).replaceAll(sep, '/'), summary: output.split(/\r?\n/).filter(line => /^(?:PASS|FAIL)|generated-site problem/.test(line)).slice(-10) };
 }
-function analyze(directory, targetIds, ordinaryRoute, publicMetadata = false) {
+function analyze(directory, targetIds, ordinaryRoute, env) {
+  const publicMetadata=env.PUBLIC_PUBLISH_MODE==='public';
+  const publicBase=env.PUBLIC_SITE_URL+env.PUBLIC_BASE_PATH;
   const dist = resolve(directory, 'dist');
   const errors = [];
   let sponsoredCount = 0;
@@ -119,6 +129,8 @@ function analyze(directory, targetIds, ordinaryRoute, publicMetadata = false) {
         if (!/\bnoopener\b/.test(link[0]) || !link[0].includes('data-sponsored="true"')) errors.push(`${relative(dist, file)}: sponsored rel or data flag incomplete`);
       }
     }
+    if (targetIds.length && file.startsWith(resolve(dist,'en')+sep) && html.includes('affiliate-build-test.invalid/track/'+domesticId)) errors.push(relative(dist,file)+': Japanese-only advertisement on English page');
+    if (html.includes('unlisted-build-test.invalid') || html.includes('affiliate-build-test.invalid/track/'+fallbackId)) errors.push(relative(dist,file)+': blocked advertisement URL present');
     if (html.includes('test-only-draft-object') || html.includes('test-only-draft-guide')) errors.push(`${relative(dist, file)}: draft text or route leaked`);
   }
   const fixtureCatalog=readJson(resolve(directory,'src/data/catalog.json'));
@@ -139,18 +151,31 @@ function analyze(directory, targetIds, ordinaryRoute, publicMetadata = false) {
   if (!publicMetadata && /<loc(?:\s|>)/.test(sitemap)) errors.push('Preview sitemap unexpectedly has indexed URLs');
   if (publicMetadata) {
     const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-    if (!locations.length || locations.some(url => !url.startsWith('https://rozawa619.github.io/japanese-craft-jewelry/'))) errors.push('Public sitemap URL missing or outside configured public base');
+    if (!locations.length || locations.some(url => !url.startsWith(publicBase))) errors.push('Public sitemap URL missing or outside configured public base');
     const robots = readFileSync(resolve(dist, 'robots.txt'), 'utf8');
-    if (!robots.includes('Allow: /') || !robots.includes('Sitemap: https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml') || /^Disallow:\s*\/$/m.test(robots)) errors.push('Public robots policy or sitemap destination is incorrect');
+    if (!robots.includes('Allow: /') || !robots.includes('Sitemap: '+publicBase+'sitemap.xml') || /^Disallow:\s*\/$/m.test(robots)) errors.push('Public robots policy or sitemap destination is incorrect');
     const home = readFileSync(resolve(dist, 'en/index.html'), 'utf8');
-    if (!home.includes('rel="canonical" href="https://rozawa619.github.io/japanese-craft-jewelry/en/"') || !home.includes('property="og:url" content="https://rozawa619.github.io/japanese-craft-jewelry/en/"')) errors.push('Public home canonical or OGP URL is incorrect');
+    if (!home.includes('rel="canonical" href="'+publicBase+'en/"') || !home.includes('property="og:url" content="'+publicBase+'en/"')) errors.push('Public home canonical or OGP URL is incorrect');
     if (/<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/.test(home)) errors.push('Public home remains noindex');
   }
   if (existsSync(resolve(dist, 'en/objects/test-only-draft-object/index.html'))) errors.push('Draft object page generated');
   if (existsSync(resolve(dist, 'en/journal/test-only-draft-guide/index.html'))) errors.push('Draft guide page generated');
   const targetedPage = readFileSync(resolve(dist, ordinaryRoute), 'utf8');
   if (targetIds.length) {
-    if (!targetedPage.includes('data-disclosure="affiliate"') || !tracking.some(url => targetedPage.includes(url))) errors.push('Selected test page did not expose the expected affiliate link and disclosure');
+    for(const id of targetIds){
+      const product=fixtureCatalog.products.find(p=>p.id===id);
+      const link=fixtureCatalog.links.find(l=>l.productId===id && l.affiliatePlacement);
+      for(const locale of ['ja','en']){
+        const html=readFileSync(resolve(dist,locale,'objects',product.slug,'index.html'),'utf8');
+        const allowed=link.affiliatePlacement.locales.includes(locale);
+        const buttons=[...html.matchAll(/<a\b[^>]*data-market-link-id="([^"]+)"[^>]*>([^<]*)/g)].filter(match=>match[1]===link.id);
+        if(!buttons.length || buttons.some(m=>m[0].includes('data-sponsored="true"')!==allowed ||
+           (allowed ? !m[0].includes(link.affiliateUrl) || !m[2].includes(locale==='ja'?'販売店で購入（広告）':'Buy at store (Ad)') : !m[0].includes(link.officialProductUrl.replaceAll('&','&amp;')))))
+          errors.push(locale+'/'+id+': purchase action or official fallback differs from placement');
+        if(!allowed && html.includes(link.affiliateUrl))errors.push(locale+'/'+id+': out-of-scope tracking URL');
+      }
+    }
+    if (!targetedPage.includes('data-disclosure="affiliate"') || !targetedPage.includes('https://affiliate-build-test.invalid/track/'+relatedTarget.id)) errors.push('Selected test page did not expose the expected affiliate link and disclosure');
     if (!sponsoredCount) errors.push('Approved test case generated no sponsored links');
   } else {
     if (sponsoredCount) errors.push('Paused/missing-URL case generated sponsored links');
@@ -165,26 +190,30 @@ function analyze(directory, targetIds, ordinaryRoute, publicMetadata = false) {
   }
   return { status: errors.length ? 'failed' : 'passed', sponsoredCount, sponsoredPages, drafts: 'Draft object and guide absent from generated pages, markup and sitemap when passed.', publicMetadata: publicMetadata ? 'Test-only public URL/base, canonical, OGP, sitemap and robots assertions; does not establish a successful deployment.' : 'Preview noindex/canonical/sitemap rules checked by generated-site checker.', errors };
 }
+// Exercise all placements against the same copy. No approval is written to live data.
+const domesticId='hirose-edo-embroidery-pink-flower-studs';
+const fallbackId='grand-galleria-obihiro-pink-cz-horseshoe-necklace-pdt162';
+const publicEnv={PUBLIC_SITE_URL:'https://soracraftjewelry.com',PUBLIC_BASE_PATH:'/',PUBLIC_PUBLISH_MODE:'public',PUBLIC_OPERATOR_NAME:'Test fixture only',PUBLIC_REPOSITORY_URL:'https://github.com/rozawa619/japanese-craft-jewelry'};
+function placements(catalog) {
+  approve(catalog,domesticId,['ja']);
+  approve(catalog,internationalTarget.id,['en']);
+  approve(catalog,relatedTarget.id);
+  approve(catalog,fallbackId).applicationStatus='paused';
+  approve(catalog,'maruyama-clip-c'); // catalog only, even if approved
+  approve(catalog,'hamamatsuya-clip').affiliateUrl=null;
+  catalog.programs.push({...structuredClone(catalog.programs.at(-1)),id:'test-only-paused-program',applicationStatus:'paused'});
+  approve(catalog,'hamamatsuya-catch-pierced').programId='test-only-paused-program';
+  approve(catalog,'watanabe-sado-red-jasper-bud-brooch-am0066').affiliateUrl='https://unlisted-build-test.invalid/track/one';
+}
 const scenarios = [
-  { name: 'approved-related-product-only', targetIds: [relatedTarget.id], page: relatedFixturePage, mutate(catalog) { approve(catalog, relatedTarget.id); } },
-  { name: 'approved-international-detail-only', targetIds: [internationalTarget.id], page: `en/objects/${internationalTarget.slug}/index.html`, mutate(catalog) { approve(catalog, internationalTarget.id); } },
-  { name: 'approved-lower-retailer-section-only', targetIds: ['maruyama-clip-c'], page: 'en/places/kanagawa/index.html', mutate(catalog) { approve(catalog, 'maruyama-clip-c'); } },
-  { name: 'paused-and-missing-url-fallback', targetIds: [], page: 'en/objects/hamamatsuya-yosegi-non-pierced-earrings/index.html', mutate(catalog) {
-    approve(catalog, 'hamamatsuya-clip').applicationStatus = 'paused';
-    approve(catalog, 'maruyama-clip-c').affiliateUrl = null;
-    catalog.programs.push({ ...structuredClone(catalog.programs.at(-1)), id: 'test-only-paused-program', name: 'TEST ONLY paused program fixture', applicationStatus: 'paused' });
-    approve(catalog, 'hamamatsuya-catch-pierced').programId = 'test-only-paused-program';
-  } },
-  { name: 'unlisted-tracking-host-fallback', targetIds: [], page: 'en/objects/hamamatsuya-yosegi-non-pierced-earrings/index.html', mutate(catalog) {
-    approve(catalog, 'hamamatsuya-clip').affiliateUrl = 'https://unlisted-build-test.invalid/track/one';
-  } },
-  { name: 'test-only-public-base-metadata-and-drafts', targetIds: [], page: 'en/objects/hamamatsuya-yosegi-non-pierced-earrings/index.html', publicMetadata: true,
-    env: { PUBLIC_SITE_URL: 'https://rozawa619.github.io', PUBLIC_BASE_PATH: '/japanese-craft-jewelry/', PUBLIC_PUBLISH_MODE: 'public', PUBLIC_OPERATOR_NAME: 'Test fixture only', PUBLIC_REPOSITORY_URL: 'https://github.com/rozawa619/japanese-craft-jewelry' },
-    mutate() {} },
+  {name:'approved-by-language-and-market',targetIds:[domesticId,internationalTarget.id,relatedTarget.id],page:relatedFixturePage,env:publicEnv,mutate:placements},
+  {name:'preview-keeps-ordinary-links',targetIds:[],page:relatedFixturePage,mutate:placements},
+  {name:'legacy-host-keeps-ordinary-links',targetIds:[],page:relatedFixturePage,
+    env:{...publicEnv,PUBLIC_SITE_URL:'https://rozawa619.github.io',PUBLIC_BASE_PATH:'/japanese-craft-jewelry/'},mutate:placements},
 ];
 try {
   for (const scenario of scenarios) {
-    const result = { name: scenario.name, status: 'running', targetIds:scenario.targetIds, relatedFixturePage:scenario.name==='approved-related-product-only'?relatedFixturePage:undefined };
+    const result = { name: scenario.name, status: 'running', targetIds:scenario.targetIds, relatedFixturePage:scenario.name==='approved-by-language-and-market'?relatedFixturePage:undefined };
     results.scenarios.push(result); progress();
     const { directory, catalog } = fixture(scenario.name);
     scenario.mutate(catalog);
@@ -197,7 +226,7 @@ try {
     result.build = command(directory, [resolve(directory, 'node_modules/astro', astroBin), 'build'], resolve(directory, 'build.log'), env);
     if (result.build.exitCode === 0) {
       result.generatedSiteCheck = command(directory, [resolve(directory, 'scripts/check-built.mjs')], resolve(directory, 'check-built.log'), env);
-      result.htmlAssertions = analyze(directory, scenario.targetIds, scenario.page, scenario.publicMetadata);
+      result.htmlAssertions = analyze(directory, scenario.targetIds, scenario.page, env);
       result.status = result.generatedSiteCheck.exitCode === 0 && result.htmlAssertions.status === 'passed' ? 'passed' : 'failed';
     } else result.status = 'failed';
     progress();

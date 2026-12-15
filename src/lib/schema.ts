@@ -10,6 +10,11 @@ export const linkSchema = z.object({
   id, productId: id, merchantId: id, programId: id.nullable(), locale: z.enum(['en','ja']).optional(),
   officialProductUrl: url.nullable(), affiliateUrl: url.nullable(),
   applicationStatus, affiliateLinkVerifiedAt: date.nullable(),
+  affiliatePlacement: z.object({
+    enabled: z.boolean(),
+    market: z.enum(['japan', 'international']),
+    locales: z.array(z.enum(['ja', 'en'])).min(1).max(2).refine(values => new Set(values).size === values.length),
+  }).strict().optional(),
 });
 export const productSchema = z.object({
   id, slug: id, locale: z.enum(['en','ja']), title: z.string(), originalTitle: z.string(),
