@@ -207,4 +207,4 @@
 
 AFF-01 / AFF-03 / REV-03 / OWN-07 継続、AFF-02 の調査を更新。[管理台帳](affiliate-management.md)・[案件表](research/affiliate-registry.tsv)・[販売先](research/affiliate-links-2026-12-15.tsv)を追加。START_HERE、仕様索引、引継ぎ台帳、affiliate-operations、affiliate-readiness、monetization-affiliateと本表を更新。国内BECOS・Discovery Japan・A8楽天は承認通知あり。Creemaは現況未確認。BEAMSは見送り。管理画面の再認証待ち。リンク発行・受取設定・掲載開始は未確認または未実施。
 
-[検証](../specs/086-affiliate-status/validation.md)は公開日英16画面、販売先626件中200が483、未判定143。調査時main 0632bfc、公開アプリ v0.45.9 / 684a436 を維持。変更コミットは[086のGit履歴](https://github.com/rozawa619/japanese-craft-jewelry/commits/main/specs/086-affiliate-status/)。文書のみで再配信なし。次は本人ログイン後、国内BECOS・A8・Discovery Japan・リンクシェア・ZenMarketで媒体と受取の状態を照合。本人の許可、個別承認、対象市場・画像許諾の確定後に限りAFF-03へ進む。
+[検証](../specs/086-affiliate-status/validation.md)は公開日英16画面、販売先626件中200が483、未判定143。調査時main 0632bfc、公開アプリ v0.45.9 / 684a436 を維持。台帳の変更は[2a6f8bf](https://github.com/rozawa619/japanese-craft-jewelry/commit/2a6f8bf5fcd8e411ce0e714f9b786b7ecbf12cf5)。同コミットの新規複製で引継ぎ事前検査4件、既存の提携テスト36件が成功。文書のみで再配信なし。次は本人ログイン後、国内BECOS・A8・Discovery Japan・リンクシェア・ZenMarketで媒体と受取の状態を照合。本人の許可、個別承認、対象市場・画像許諾の確定後に限りAFF-03へ進む。
