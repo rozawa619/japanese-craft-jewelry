@@ -3,7 +3,6 @@ import {pagePath} from '../config/site';
 import {catalogFor,makerFor,labels} from '../lib/catalog';
 import {t,type Locale} from '../lib/i18n';
 import type {Product} from '../lib/schema';
-import OfficialPreview from './OfficialPreview.astro';
 import MarketPrice from './MarketPrice.astro';
 import {marketPricesFor} from '../lib/market-prices';
 import {isEditorialOnly,purchaseEvidenceFor} from '../lib/purchase-evidence';
@@ -13,34 +12,51 @@ import PurchaseSelection from './PurchaseSelection.astro';
 import EditorialImage from './EditorialImage.astro';
 import ProductImageNote from './ProductImageNote.astro';
 import {productImageFor} from '../lib/editorial-images';
-import {productDetailImageFor} from '../lib/product-detail-images';
+import {productThumbnailFor} from '../lib/product-detail-images';
 interface Props { product:Product; index?:number; locale?:Locale; showNumber?:boolean; uniformImageFrame?:boolean }
 const {product:p,index=0,locale='en',showNumber=true,uniformImageFrame=false}=Astro.props;
 const detail=pagePath(`objects/${p.slug}/`,locale);
 const displayNumber=String(index+1).padStart(2,'0');
 const {japan:japanPrice,japanLinks}=marketPricesFor(p.id);
 const {kind}=purchaseEvidenceFor(p.id);
-const image=productImageFor(p.id)??(uniformImageFrame?productDetailImageFor(p.id):undefined);
+const image=productImageFor(p.id)??productThumbnailFor(p.id);
+const productContext=[labels('productTypes',p.productType,locale),labels('crafts',p.craftIds,locale)].filter(Boolean).join(' · ');
 const maker=makerFor(p,locale);
 const merchant=catalogFor(locale).merchants.find(item=>p.merchantIds.includes(item.id));
 const attribution=maker.id.includes('unidentified')&&merchant
  ?isEditorialOnly(kind)?t(locale,'Source: '+merchant.name,'掲載元：'+merchant.name):t(locale,'Available at '+merchant.name,'取り扱い：'+merchant.name)
  :maker.name;
 ---
-<article class="product-card" data-product-card data-product-id={p.id} data-type={p.productType.join(' ')} data-prefecture={p.prefectureIds.join(' ')} data-material={p.materialIds.join(' ')} data-craft={p.craftIds.join(' ')} data-budget={budgetForJapanPrice(japanPrice?.amount)} data-japan-price={japanPrice?.amount} data-editorial-order={index}>
- <a class="card-art-link" href={detail}><span class="sr-only">{t(locale,`View ${p.title}`,`${p.title}の詳細を見る`)}</span>{image?<EditorialImage image={image} locale={locale} compact uniformFrame={uniformImageFrame}/>:<OfficialPreview product={p} locale={locale} compact/>}{showNumber&&<span class="card-number">{displayNumber}</span>}</a>
- <div class="card-meta">{labels('productTypes',p.productType,locale)} <span>•</span> {labels('crafts',p.craftIds,locale)}</div>
- <h3><a href={detail}>{p.title}</a></h3>
+<article class:list={['product-card',{'card-wide-image':uniformImageFrame}]} data-product-card data-product-id={p.id} data-type={p.productType.join(' ')} data-prefecture={p.prefectureIds.join(' ')} data-material={p.materialIds.join(' ')} data-craft={p.craftIds.join(' ')} data-budget={budgetForJapanPrice(japanPrice?.amount)} data-japan-price={japanPrice?.amount} data-editorial-order={index}>
+ <div class="card-art-link">
+  <EditorialImage image={image} locale={locale} compact uniformFrame/>
+  {showNumber&&<span class="card-number" aria-hidden="true">{displayNumber}</span>}
+  <h3><a href={detail} data-card-detail>{p.title}<span aria-hidden="true">→</span></a></h3>
+ </div>
+ <p class="card-meta">{productContext}</p>
  <p class="maker-name">{attribution}</p>
  <p class="card-summary" data-selection-point>{p.editorialSummary}</p>
  <div class="card-price"><MarketPrice productId={p.id} locale={locale}/>{p.availability==='out_of_stock'&&<small>{t(locale,'Sold out when checked','確認時点で欠品')}</small>}</div>
- {image&&kind!=='unconfirmed'&&<ProductImageNote locale={locale} variant="compact"/>}
+ {kind!=='unconfirmed'&&<ProductImageNote locale={locale} variant="compact"/>}
  {(japanLinks.length>0||kind==='catalog-reference')&&<PurchaseSelection productId={p.id} locale={locale}/>}
- <div class="card-actions"><a class="text-link" href={detail}>{t(locale,'Why this piece','選んだ理由を見る')} <span aria-hidden="true">→</span></a><MarketPurchaseLink productId={p.id} compact locale={locale}/></div>
+ <div class="card-actions"><MarketPurchaseLink productId={p.id} compact locale={locale}/></div>
 </article>
 <style>
- .card-art-link :global(.editorial-image){margin:0}
- .card-art-link :global(.editorial-image:not([data-uniform-frame]) img){aspect-ratio:1;object-position:72% 50%}
- .card-art-link :global(.editorial-image figcaption){font-size:10px;padding:10px 12px;line-height:1.6}
- @media(max-width:720px){.card-art-link :global(.editorial-image:not([data-uniform-frame]) img){aspect-ratio:.9}.card-art-link :global(.editorial-image figcaption){font-size:10px;padding:9px 8px}}
+ .card-art-link:has(a:focus-visible){outline:2px solid var(--forest);outline-offset:4px}
+ .card-art-link :global(.editorial-image){margin:0;border:1px solid var(--line)}
+ .card-art-link :global(.editorial-image[data-uniform-frame] img){aspect-ratio:4/3;object-fit:contain;object-position:center}
+ .card-wide-image .card-art-link :global(.editorial-image[data-uniform-frame] img){aspect-ratio:3/2}
+ .card-art-link :global(.editorial-image figcaption){font-size:10px;padding:6px 10px;line-height:1.5}
+ .product-card .card-art-link h3{margin:.7rem 0 .25rem;font-size:clamp(1rem,2.25vw,1.45rem);line-height:1.35}
+ .card-art-link h3 a{display:flex;justify-content:space-between;align-items:start;gap:8px;min-height:44px;text-decoration:none}
+ .card-art-link h3 a::after{content:'';position:absolute;inset:0}
+ .card-art-link h3 span{flex:none;padding-top:.2rem;color:var(--accent);font:1rem/1 var(--sans)}
+ .card-art-link:hover h3 a,.card-art-link h3 a:focus-visible{text-decoration:underline;text-underline-offset:.16em}
+ .product-card .card-meta{margin:.2rem 0 0;font-size:.75rem;letter-spacing:0;text-transform:none}
+ .product-card .maker-name{margin:.3rem 0 .45rem;font-size:.76rem}
+ .product-card .card-summary{margin-bottom:.65rem}
+ .product-card .card-price{padding-top:.6rem}
+ .product-card .card-actions{margin-top:0}
+ .product-card .card-actions:empty{display:none}
+ .product-card .card-actions :global(.retailer-link.compact){min-height:44px;margin-top:0;font-size:.75rem}
 </style>

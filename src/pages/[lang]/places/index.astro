@@ -7,7 +7,15 @@ const {locale}=Astro.props;
 ---
 <Base title={t(locale,'Japanese jewelry by region','産地から選ぶ、日本の工芸ジュエリー')} description={t(locale,'Explore Japanese craft jewelry by destination. Choose a prefecture, discover its jewelry and find official shops and visiting information.','産地と代表の一品から、日本各地の工芸ジュエリーを選ぶ。都道府県別に商品をまとめ、公式サイトや店舗への行き方も案内します。')} locale={locale}>
  <div class="wrap page-bottom">
-  <header class="page-heading"><p class="eyebrow">{t(locale,'JEWELRY BY REGION','産地別の商品セレクト')}</p><h1>{t(locale,'A place in Japan.','旅先で出会う、')}<br/><em>{t(locale,'A piece to remember.','好きなかたち。')}</em></h1><p>{t(locale,'A color, a material, a way of making. Explore jewelry through the places that give it character.','その土地の色、素材、手仕事。気になる産地から、いつもの装いに連れて帰りたいジュエリーを探してください。')}</p></header>
+  <header class="page-heading">
+   <p class="eyebrow">{t(locale,'JEWELRY BY REGION','産地別の商品セレクト')}</p>
+   <h1>{t(locale,'A place in Japan.','旅先で出会う、')}<br/><em>{t(locale,'A piece to remember.','好きなかたち。')}</em></h1>
+   <p>{t(locale,'Choose a prefecture or town to see its jewelry and find visit information where a shop is listed.','都道府県や街を選ぶと、その土地のジュエリーを探せます。確認できた訪問先は商品ページでご案内します。')}</p>
+   <a class="text-link destination-jump" href="#travel-finder">{t(locale,'Find jewelry near your destination','旅先の都道府県・街から探す')} <span aria-hidden="true">↓</span></a>
+  </header>
   <RegionSelection locale={locale}/>
  </div>
 </Base>
+<style>
+ .destination-jump{min-height:44px;margin-top:.5rem}
+</style>

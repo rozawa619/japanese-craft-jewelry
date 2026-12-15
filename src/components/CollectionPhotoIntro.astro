@@ -1,0 +1,59 @@
+---
+import EditorialImage from './EditorialImage.astro';
+import {pagePath} from '../config/site';
+import {productImageFor} from '../lib/editorial-images';
+import {productDetailImageFor} from '../lib/product-detail-images';
+import {t,type Locale} from '../lib/i18n';
+import type {Product} from '../lib/schema';
+
+interface Props {
+  locale:Locale;
+  title:string;
+  description:string;
+  representative?:Product;
+  action:{href:string;label:string};
+}
+
+const {locale,title,description,representative,action}=Astro.props;
+const image=representative?(productImageFor(representative.id)??productDetailImageFor(representative.id)):undefined;
+const hasImage=!!(representative&&image);
+---
+<header class:list={['page-heading','collection-photo-intro',{'collection-with-photo':hasImage}]} data-collection-photo-intro>
+  <div class="collection-photo-heading">
+    <slot name="breadcrumbs"/>
+    <h1>{title}</h1>
+  </div>
+  {representative&&image&&<a class="collection-representative" data-collection-photo-product={representative.id}
+    href={pagePath(`objects/${representative.slug}/`,locale)}
+    aria-label={t(locale,`View ${representative.title} (AI image)`,`${representative.title}を見る（AIイメージ）`)}>
+    <EditorialImage {image} {locale} compact priority uniformFrame/>
+    <span class="collection-photo-caption">{representative.title}<span aria-hidden="true">↗</span></span>
+  </a>}
+  <div class="collection-photo-copy">
+    <p>{description}</p>
+    <div class="collection-photo-actions">
+      <a href={action.href} class="collection-photo-action" data-collection-photo-action>{action.label} <span aria-hidden="true">↓</span></a>
+      <slot name="actions"/>
+    </div>
+  </div>
+</header>
+<style>
+ .collection-photo-intro{display:grid;max-width:none;gap:.8rem;grid-template-areas:'heading' 'copy';padding-block:clamp(1.4rem,4vw,3rem)}
+ .collection-with-photo{grid-template-areas:'heading' 'photo' 'copy'}
+ .collection-photo-heading{grid-area:heading;align-self:end;min-width:0}
+ .collection-photo-heading h1{font-size:clamp(2rem,4.8vw,3.65rem);margin:0;line-height:1.16;overflow-wrap:anywhere;text-wrap:balance}
+ .collection-photo-heading :global(.breadcrumbs){margin-bottom:.65rem}
+ .collection-representative{grid-area:photo;align-self:center;display:block;min-width:0;max-width:30rem;border:1px solid var(--line);background:var(--paper);text-decoration:none}
+ .collection-representative :global(figure){margin:0;border:0;border-bottom:1px solid var(--line)}
+ .collection-representative :global(figcaption){padding:.25rem .7rem}
+ .collection-photo-caption{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:44px;padding:.4rem .7rem;line-height:1.4;font-size:.9rem;overflow-wrap:anywhere}
+ .collection-representative:hover .collection-photo-caption,.collection-representative:focus-visible .collection-photo-caption{text-decoration:underline}
+ .collection-photo-copy{grid-area:copy;align-self:start;min-width:0}
+ .collection-photo-copy p{margin:0;max-width:58ch;color:var(--muted);overflow-wrap:anywhere}
+ .collection-photo-actions{display:flex;align-items:center;flex-wrap:wrap;gap:0 .9rem;margin-top:.45rem}
+ .collection-photo-actions :global(a){display:inline-flex;align-items:center;gap:.4rem;min-height:44px;line-height:1.35;font-size:.9rem}
+ .collection-photo-action{font-weight:600}
+ @media(min-width:700px){
+  .collection-with-photo{grid-template-columns:minmax(0,1fr) minmax(13rem,min(42%,23rem));grid-template-areas:'heading photo' 'copy photo';column-gap:clamp(1.5rem,5vw,4rem);grid-template-rows:1fr 1fr}
+ }
+</style>

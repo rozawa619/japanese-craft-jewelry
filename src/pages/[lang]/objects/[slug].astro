@@ -18,6 +18,7 @@ import FeatureLinks from '../../../components/FeatureLinks.astro';
 import ProductBuyingGuide from '../../../components/ProductBuyingGuide.astro';
 import ProductDetailImage from '../../../components/ProductDetailImage.astro';
 import ProductImageNote from '../../../components/ProductImageNote.astro';
+import TypeChoiceImage from '../../../components/TypeChoiceImage.astro';
 import {productDetailImageFor} from '../../../lib/product-detail-images';
 import {buyingGuideFor} from '../../../lib/product-buying-guides';
 import PurchaseEvidence from '../../../components/PurchaseEvidence.astro';
@@ -26,7 +27,7 @@ import {selectionNoteFor} from '../../../lib/selection-notes';
 import {catalogFor,productsFor,makerFor,labels} from '../../../lib/catalog';
 import {marketPricesFor,formatMarketPrice} from '../../../lib/market-prices';
 import {isEditorialOnly,purchaseEvidenceFor} from '../../../lib/purchase-evidence';
-import {officialProductLinks} from '../../../lib/visits';
+import {officialProductLinks,visitGuideForProduct} from '../../../lib/visits';
 import {contentFor,contentSlug} from '../../../lib/content';
 import {locales,t} from '../../../lib/i18n';
 import {pagePath} from '../../../config/site';
@@ -53,13 +54,15 @@ const wearingVideos=wearingVideosFor(p);
 const detailImage=productDetailImageFor(p.id);
 const search=productSearchMetadata(p,locale);
 const searchBreadcrumbs=site.url?[{name:t(locale,'The selection','商品セレクト'),url:new URL(href('objects/'),site.url).href},{name:p.title,url:new URL(href('objects/'+p.slug+'/'),site.url).href}]:undefined;
-const candidates=products.filter(product=>product.id!==p.id);
-const related:typeof candidates=[];
-const seenMaterials=new Set(p.materialIds);
-for(const candidate of candidates){const material=candidate.materialIds[0];if(material&&!seenMaterials.has(material)){related.push(candidate);seenMaterials.add(material)}if(related.length===3)break}
-for(const candidate of candidates){if(related.length===3)break;if(!related.some(item=>item.id===candidate.id))related.push(candidate)}
+const related=products.filter(product=>product.id!==p.id).map(product=>{
+ const region=product.prefectureIds.some(id=>p.prefectureIds.includes(id));
+ const craft=product.craftIds.some(id=>p.craftIds.includes(id));
+ const type=product.productType.some(id=>p.productType.includes(id));
+ return {product,score:Number(region)*4+Number(craft)*2+Number(type)};
+}).sort((a,b)=>b.score-a.score).slice(0,3).map(({product})=>product);
 const markets=marketPricesFor(p.id);
 const purchaseEvidence=purchaseEvidenceFor(p.id);
+const hasVisitStores=visitGuideForProduct(p.id,locale).stores.length>0;
 const editorialOnly=isEditorialOnly(purchaseEvidence.kind);
 const historicalPrices=editorialOnly?marketPricesFor(p.id,undefined,{includeHistoricalPrices:true}):markets;
 const hasRetailEvidence=purchaseEvidence.kind==='retail-and-catalog';
@@ -82,7 +85,19 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
  <section class="purchase-hero" data-product-intro data-object-id={p.id} data-object-prefecture={p.prefectureIds[0]} data-object-craft={p.craftIds[0]}>
   <header class="purchase-intro"><p class="eyebrow">{labels('crafts',p.craftIds,locale)} / {labels('productTypes',p.productType,locale)}</p><p class="purchase-product-name">{p.title}</p><h1>{story.headline}</h1></header>
-  <div class="purchase-visual">{image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}{hasDestination&&<a class="official-visual-link" href={primaryUrl} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}</div>
+  <div class="purchase-visual">
+   {image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}
+   <nav class="piece-shortcuts" data-piece-shortcuts aria-label={t(locale,'Piece details and places to visit','作品と訪問先を詳しく見る')}>
+    <a data-piece-detail-jump href="#why-this-piece">
+     {detailImage&&<TypeChoiceImage image={detailImage} locale={locale} productId={p.id}/>}
+     <span>{detailImage?t(locale,'Close-up','作品の細部'):t(locale,'Details of the piece','作品の見どころ')}</span><span aria-hidden="true">↓</span>
+    </a>
+    <a data-piece-visit-jump href={'#official-and-visit-'+p.id}>
+     <span>{hasVisitStores?t(locale,'Shops and directions','取扱店とアクセス'):t(locale,'Official and visit information','公式情報と訪問案内')}</span><span aria-hidden="true">↓</span>
+    </a>
+   </nav>
+   {hasDestination&&<a class="official-visual-link" href={primaryUrl} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}
+  </div>
   <div class="purchase-buy"><p class="purchase-standfirst">{story.standfirst}</p>
    <Disclosure productIds={[p.id,...related.map(v=>v.id)]} locale={locale} linkIds={visibleMarketLinkIds} compact/>
    <div class="purchase-market-block" data-market-section="japan">
@@ -107,7 +122,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
   </div>
  </section>
  <SelectionDecision productId={p.id} locale={locale}/>
- <section class="purchase-story" aria-labelledby="why-this-piece"><div><p class="eyebrow">{t(locale,'WHY WE PICKED IT','このひとつを選んだ理由')}</p><h2 id="why-this-piece">{t(locale,'A detail to fall for.','惹かれる、その理由。')}</h2></div><div class:list={['purchase-story-copy',{'purchase-story-with-art':detailImage}]}>{detailImage&&<ProductDetailImage image={detailImage} locale={locale} officialUrl={primaryUrl}/>} {Content&&<div class="prose"><Content/></div>}</div></section>
+ <section class="purchase-story" aria-labelledby="why-this-piece"><div><p class="eyebrow">{t(locale,'WHY WE PICKED IT','このひとつを選んだ理由')}</p><h2 id="why-this-piece" tabindex="-1">{t(locale,'A detail to fall for.','惹かれる、その理由。')}</h2></div><div class:list={['purchase-story-copy',{'purchase-story-with-art':detailImage}]}>{detailImage&&<ProductDetailImage image={detailImage} locale={locale} officialUrl={primaryUrl}/>} {Content&&<div class="prose"><Content/></div>}</div></section>
  <section class="purchase-outfit" aria-labelledby="outfit-title"><div><p class="eyebrow">{t(locale,'PICTURE YOUR OUTFIT','こんな装いの日に')}</p><h2 id="outfit-title">{story.outfit.title}</h2></div><div><p>{story.outfit.body}</p></div></section>
  <ChoiceDetails productId={p.id} locale={locale}/>
  <ProductBuyingGuide product={p} locale={locale}/>
@@ -158,6 +173,13 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  .purchase-story{grid-template-columns:1fr;gap:26px}.purchase-story-with-art{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:40px;align-items:start}.purchase-story-with-art .prose{min-width:0}
  @media(max-width:720px){.purchase-story-with-art{grid-template-columns:1fr;gap:22px}}
  .official-visual-link{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;font-size:11px;line-height:1.7;padding:13px 16px;border:1px solid var(--line);border-top:0;text-decoration:none}.official-visual-link:hover{background:#eeeee5}
+ .piece-shortcuts{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-top:0}
+ .piece-shortcuts a{--type-choice-image-size:clamp(54px,13vw,68px);display:flex;gap:.5rem;align-items:center;justify-content:space-between;min-width:0;min-height:44px;padding:.35rem .55rem;background:var(--paper);font-size:.82rem;line-height:1.4;overflow-wrap:anywhere;text-decoration:none}
+ .piece-shortcuts :global(figcaption){white-space:nowrap;padding-inline:1px;font-size:9px}
+ .piece-shortcuts a:hover{background:var(--green);text-decoration:underline}
+ .piece-shortcuts a:focus-visible{z-index:1;outline-offset:-2px}
+ .piece-shortcuts a [aria-hidden]{color:var(--forest)}
+ #why-this-piece{scroll-margin-top:5.5rem}
  .purchase-market-block{padding-top:3px}
  .purchase-market-note{font-size:10px;line-height:1.75;color:var(--muted);margin:10px 0 14px}
  .market-official-source{margin:9px 0 0;font-size:10px;line-height:1.7;color:var(--muted);overflow-wrap:anywhere}

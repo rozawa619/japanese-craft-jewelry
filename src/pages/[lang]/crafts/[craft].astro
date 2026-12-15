@@ -6,6 +6,7 @@ import PaginatedProductGrid from '../../../components/PaginatedProductGrid.astro
 import Sources from '../../../components/Sources.astro';
 import Disclosure from '../../../components/Disclosure.astro';
 import FeatureLinks from '../../../components/FeatureLinks.astro';
+import CollectionPhotoIntro from '../../../components/CollectionPhotoIntro.astro';
 import {catalogFor,productsFor,makerFor} from '../../../lib/catalog';
 import {contentFor,contentSlug} from '../../../lib/content';
 import {locales,t} from '../../../lib/i18n';
@@ -25,4 +26,17 @@ const compareLabel=counterpart==='tsugaru-lacquerware'
   ? t(locale,'Compare the mottles of kara-nuri with the small circles of nanako-nuri','唐塗の斑模様と七々子塗の小さな輪を見比べる')
   : t(locale,'See how Fukushi uses lacquer on triangular earrings and a guitar pick pendant','三角の耳飾りとピック形のペンダントで津軽塗を見る');
 ---
-<Base title={title} description={description} locale={locale}><div class="wrap page-bottom"><header class="page-heading"><p class="eyebrow">{t(locale,'JEWELRY BY CRAFT','技法から選ぶ')}</p><h1>{note.data.title}</h1><p>{t(locale,'Explore the selection, compare each piece and continue to its retailer.','気になる商品を選び、詳細を確かめて販売店へ。')}</p>{counterpart && <p><a data-related-craft-link href={pagePath('crafts/'+counterpart+'/',locale)}>{compareLabel} →</a></p>}</header><FeatureLinks features={featureCollections.filter(feature=>feature.relatedCraftIds.includes(note.data.craftId))} locale={locale}/><Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/><PaginatedProductGrid items={items} locale={locale} id="collection-jewelry-grid" pageKey="page"/><details class="collection-context"><summary>{t(locale,'About the craft and materials','技法と素材について')}</summary><div class="prose"><Content/></div></details><div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div></div></Base>
+<Base title={title} description={description} locale={locale}>
+  <div class="wrap page-bottom">
+    <CollectionPhotoIntro {locale} title={note.data.title} description={note.data.description} representative={items[0]}
+      action={{href:'#collection-pieces',label:t(locale,'See the pieces','この技法の作品を見る')}}>
+      {counterpart&&<a slot="actions" class="text-link" data-related-craft-link href={pagePath('crafts/'+counterpart+'/',locale)}>{compareLabel} <span aria-hidden="true">↗</span></a>}
+    </CollectionPhotoIntro>
+    <FeatureLinks features={featureCollections.filter(feature=>feature.relatedCraftIds.includes(note.data.craftId))} locale={locale}/>
+    <div class="section-heading" id="collection-pieces" tabindex="-1"><h2>{t(locale,'Jewelry in this craft','この技法の作品')}</h2></div>
+    <Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
+    <PaginatedProductGrid items={items} locale={locale} id="collection-jewelry-grid" pageKey="page"/>
+    <details class="collection-context"><summary>{t(locale,'About the craft and materials','技法と素材について')}</summary><div class="prose"><Content/></div></details>
+    <div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div>
+  </div>
+</Base>
