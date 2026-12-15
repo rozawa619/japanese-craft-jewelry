@@ -16,6 +16,20 @@
 
 店舗にある同一品番の展示や購入を確約せず、希望する作品名や色・サイズの確認先を添えた。予約や一般来店の根拠が弱い先や、商品と店舗を結べない候補は今回の対象に入れなかった。参照先と確認日は各案内の `picks[].visit` に記録した。 [店舗ごとのデータ](../../src/data/features/README.md)
 
+## 公開前の検証
+
+- 型検査は218ファイルでエラー0件。テスト212件が通過した。
+- 両ホストのビルドでHTML 2,342ページずつを検査した。12都道府県の日英24ページに、店舗カード70枚、新規の予約案内54件、産地の一覧リンク24件が表示された。全カードの作品ID・店舗ID・行き先が一致した。
+- ローカルの両ビルドはEdgeの320・390・1,280pxで各84画面と、産地一覧からの操作各4通りを通過した。JavaScriptを無効にした状態でも特集から商品詳細、店舗案内から該当店舗への移動ができた。
+- 両ビルドのWebP画像1,324枚を前版と比較し、追加・削除・バイト差分はすべて0件だった。ショップカードでは既存の商品別AIイメージを使い、画像の下にラベルを表示した。
+- 参照先の固有URL106件のうち104件が検査用端末からHTTP 200を返した。端末からタイムアウトしたSommの2ページは、公式サイトの店舗案内とFAQの本文を別の閲覧経路で照合した。 [Somm店舗案内](https://somm-jewelry.com/shop/) · [Somm FAQ](https://somm-jewelry.com/question/)
+
+## 公開後の照合
+
+- v0.45.13（`a691231b83586067284b7f347092662a45da20fd`）のGitHub Pages配信、独自ドメイン向けビルド検証、Cloudflare Workers Buildsが成功した。 [GitHub Pages](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777656) · [独自ドメインの検証](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777609)
+- 両ホストの案内・商品詳細・画像など270件とサイトマップ2件を配信バイトで照合した。サイトマップは独自ドメイン2,327件、GitHub Pages 2,326件で前版と同じURL集合だった。GitHub Pagesは全3,684ファイルのSHA-256が一致した。
+- Edgeのタッチ操作でスマホ幅320・390pxを再現し、両ホストの日英112画面、産地一覧からの操作8通り、JavaScriptなしでの操作4通りを確認した。商品詳細で該当する店舗名が画面内に表示され、地図同意前の埋め込みと未許可の外部通信は検出されなかった。奈良の今井町へのリンクも個別に再現し、店舗名の位置を確認してから、全体の操作検査を再実行した。 [公開検証記録](../../docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json) · [公開ファイル照合](../../docs/delivery-proofs/pages-v0.45.13-sha256.json)
+
 ## 再現
 
 両ホストの設定で `pnpm check`、`pnpm test`、`node scripts/check-overseas-features.mjs`、`node scripts/check-overseas-browser.mjs` を実行する。公開後は `CHECK_OVERSEAS_LIVE=1` を設定して同じブラウザー検証を行い、サイトマップと公開ファイルを照合する。 [両ホストの設定](../../docs/setup.md#本番同等のローカル検査)

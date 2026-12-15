@@ -1,0 +1,2510 @@
+{
+  "schemaVersion": 1,
+  "applicationCommit": "a691231b83586067284b7f347092662a45da20fd",
+  "version": "0.45.13",
+  "verifiedAt": "2026-12-15T08:59:29.055Z",
+  "deployment": {
+    "pages": {
+      "runId": 49500777656,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777656",
+      "jobId": 152391204486,
+      "completedAt": "2026-12-15T08:48:47Z"
+    },
+    "customVerification": {
+      "runId": 49500777609,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777609"
+    },
+    "workers": {
+      "checkId": 152391170728,
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/runs/152391170728",
+      "completedAt": "2026-12-15T08:48:20Z"
+    },
+    "pagesArtifact": {
+      "id": 16859409621,
+      "name": "github-pages",
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16859409621/zip",
+      "bytes": 153774180,
+      "digest": "sha256:8465338075c1ba0630db282e1e40021f9221027381d9b90bb933ac786a32e903",
+      "expiresAt": "2026-12-16T08:48:14Z",
+      "headSha": "a691231b83586067284b7f347092662a45da20fd"
+    }
+  },
+  "scope": {
+    "regions": [
+      "aichi",
+      "chiba",
+      "fukuoka",
+      "hokkaido",
+      "hyogo",
+      "kanagawa",
+      "kyoto",
+      "nara",
+      "okinawa",
+      "osaka",
+      "tokyo",
+      "yamanashi"
+    ],
+    "shopEntries": 35,
+    "localizedShopEntriesPerHost": 70,
+    "publicResponses": {
+      "pageAndImageResponses": 270,
+      "sitemapResponses": 2
+    }
+  },
+  "method": {
+    "liveHttp": "Anonymous HTTPS GET. Compare every guide, exact shop-linked product, guide image, destination hub and feature with its local 089 production build; confirm sitemap URLs match 088. Inspect initial HTML for protected provider tags without running scripts.",
+    "browser": "Microsoft Edge touch viewport emulation at 320px and 390px using current public HTTPS response bytes. Non-GET and third-party traffic were blocked. An existing comparison route and one store guide per host were also checked without JavaScript."
+  },
+  "tests": 212,
+  "browserRecheck": {
+    "host": "pages",
+    "scenario": "Japanese Nara store link at 390px",
+    "initialRun": "The original top-half scroll criterion timed out on the Kotabako store link.",
+    "targetedRepeats": 4,
+    "headingTopCssPixels": [
+      75.3125,
+      75.3125,
+      75.3125,
+      75.3125
+    ],
+    "viewportHeightCssPixels": 850,
+    "verifiedResult": "The exact store received focus and its heading was visible in every repeat. The final full Pages test checked heading visibility and allowed up to ten seconds for native scrolling. This adjustment changed the browser test only."
+  },
+  "sites": [
+    {
+      "id": "apex",
+      "origin": "https://soracraftjewelry.com",
+      "base": "/",
+      "sitemapUrls": 2327,
+      "browser": {
+        "mode": "public responses",
+        "profile": "https://soracraftjewelry.com/",
+        "screens": 56,
+        "offOriginRequests": 0,
+        "blockedRequests": [],
+        "verifiedPublicResponses": 259,
+        "errors": 0,
+        "staticLinksWithoutJs": true,
+        "regionHubChecks": [
+          {
+            "path": "ja/places/",
+            "width": 320,
+            "guides": 12
+          },
+          {
+            "path": "en/places/",
+            "width": 320,
+            "guides": 12
+          },
+          {
+            "path": "ja/places/",
+            "width": 390,
+            "guides": 12
+          },
+          {
+            "path": "en/places/",
+            "width": 390,
+            "guides": 12
+          }
+        ],
+        "rows": [
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hario-kodenmacho-store"
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 320,
+            "stores": 2,
+            "openedStore": "sangetsu-sakaihigashi-shop"
+          },
+          {
+            "path": "ja/places/chiba/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "arcos-kamogawa-gallery"
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "mocad-kyoto-museum-shop"
+          },
+          {
+            "path": "ja/places/fukuoka/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "iwaya-yame-shop"
+          },
+          {
+            "path": "ja/places/kanagawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hamamatsuya-hatajuku-main"
+          },
+          {
+            "path": "ja/places/nara/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "atelier-ozaki-naramachi"
+          },
+          {
+            "path": "ja/places/yamanashi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yamanashi-jewelry-museum-shop"
+          },
+          {
+            "path": "ja/places/hokkaido/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yuiq-odori-bisse"
+          },
+          {
+            "path": "ja/places/aichi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kato-shippo-store"
+          },
+          {
+            "path": "ja/places/okinawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kanoa-okinawa-kokusai-street"
+          },
+          {
+            "path": "ja/places/hyogo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "pearl-pearl-kobe-coulee-black-akoya-pierced-earrings-shop"
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hario-kodenmacho-store"
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 320,
+            "stores": 2,
+            "openedStore": "sangetsu-sakaihigashi-shop"
+          },
+          {
+            "path": "en/places/chiba/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "arcos-kamogawa-gallery"
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "mocad-kyoto-museum-shop"
+          },
+          {
+            "path": "en/places/fukuoka/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "iwaya-yame-shop"
+          },
+          {
+            "path": "en/places/kanagawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hamamatsuya-hatajuku-main"
+          },
+          {
+            "path": "en/places/nara/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "atelier-ozaki-naramachi"
+          },
+          {
+            "path": "en/places/yamanashi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yamanashi-jewelry-museum-shop"
+          },
+          {
+            "path": "en/places/hokkaido/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yuiq-odori-bisse"
+          },
+          {
+            "path": "en/places/aichi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kato-shippo-store"
+          },
+          {
+            "path": "en/places/okinawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kanoa-okinawa-kokusai-street"
+          },
+          {
+            "path": "en/places/hyogo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "pearl-pearl-kobe-coulee-black-akoya-pierced-earrings-shop"
+          },
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "sirisiri-akasaka-shop"
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 390,
+            "stores": 2,
+            "openedStore": "ops-zoukei-tennoji-atelier-shop"
+          },
+          {
+            "path": "ja/places/chiba/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "ryuzu-chibadera-workshop-shop"
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "nakajima-zogan-arashiyama"
+          },
+          {
+            "path": "ja/places/fukuoka/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tabinokiseki-itoshima-workshop-shop"
+          },
+          {
+            "path": "ja/places/kanagawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "somm-jewelry-yokohama-motomachi"
+          },
+          {
+            "path": "ja/places/nara/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotabako-imai-kashihara-main-store"
+          },
+          {
+            "path": "ja/places/yamanashi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "foret-fujiyoshida-workshop"
+          },
+          {
+            "path": "ja/places/hokkaido/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotan-ya-akan-ainu-art-gallery"
+          },
+          {
+            "path": "ja/places/aichi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "chugaitoen-seto-omodakaya-shop"
+          },
+          {
+            "path": "ja/places/okinawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tilla-earth-ishigaki-honten"
+          },
+          {
+            "path": "ja/places/hyogo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "okada-himeji-workshop-shop"
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "sirisiri-akasaka-shop"
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 390,
+            "stores": 2,
+            "openedStore": "ops-zoukei-tennoji-atelier-shop"
+          },
+          {
+            "path": "en/places/chiba/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "ryuzu-chibadera-workshop-shop"
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "nakajima-zogan-arashiyama"
+          },
+          {
+            "path": "en/places/fukuoka/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tabinokiseki-itoshima-workshop-shop"
+          },
+          {
+            "path": "en/places/kanagawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "somm-jewelry-yokohama-motomachi"
+          },
+          {
+            "path": "en/places/nara/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotabako-imai-kashihara-main-store"
+          },
+          {
+            "path": "en/places/yamanashi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "foret-fujiyoshida-workshop"
+          },
+          {
+            "path": "en/places/hokkaido/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotan-ya-akan-ainu-art-gallery"
+          },
+          {
+            "path": "en/places/aichi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "chugaitoen-seto-omodakaya-shop"
+          },
+          {
+            "path": "en/places/okinawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tilla-earth-ishigaki-honten"
+          },
+          {
+            "path": "en/places/hyogo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "okada-himeji-workshop-shop"
+          }
+        ]
+      },
+      "http": {
+        "id": "apex",
+        "guideCardLinks": 70,
+        "sitemap": {
+          "urls": 2327,
+          "sha256": "8d25f38a7d349e66e3913e3bc7c76ed05a57b1689394c07de354dcc328a51545",
+          "byteMatch": true,
+          "baselineMembershipEqual": true
+        },
+        "results": [
+          {
+            "route": "ja/places/",
+            "kind": "hub",
+            "sha256": "6582a445b2d3225ac28a5e46b3e2ee1dbefce63dafbd728f5a8a85f44cec6cc6",
+            "bytes": 282321
+          },
+          {
+            "route": "ja/jewelry/clip-on-earrings/",
+            "kind": "feature",
+            "sha256": "2376bc94541fbf0252967da74484cc50ed95bc83ad93b413244c616d9d6a92b0",
+            "bytes": 49998
+          },
+          {
+            "route": "ja/gifts/japanese-souvenirs/",
+            "kind": "feature",
+            "sha256": "ff1283ab0eb4b4ef74c97d675fc3a690a2b27ca0c86816c975e84050f48d455c",
+            "bytes": 45552
+          },
+          {
+            "route": "ja/places/aichi/",
+            "kind": "guide",
+            "sha256": "9fb309869e8e4e4fae6d857a4c65a2498dc7c6aaf4a872e2b9e3ef4b8f1eca6f",
+            "bytes": 157559
+          },
+          {
+            "route": "ja/objects/kato-suke-round-ring/",
+            "kind": "guide product",
+            "sha256": "0e1b634de4f9bbc78d751403f5302b494a044f3bfedaf9dda47f2f03cb21ffc6",
+            "bytes": 71850
+          },
+          {
+            "route": "images/solo-kato-suke-round-ring-v14.webp",
+            "kind": "guide image",
+            "sha256": "c0b9c9fec42999e04a960a3dcfd85c82f8e6f4c86f5446ef8d7acae5991754f0",
+            "bytes": 27238
+          },
+          {
+            "route": "ja/objects/caravella-nagoya-arabesque-silver-pair-rings-11-15/",
+            "kind": "guide product",
+            "sha256": "36398eb3f9614bef623258fcc78753cbe49b648cde66241b7c3f1a4669061834",
+            "bytes": 66159
+          },
+          {
+            "route": "images/solo-caravella-nagoya-arabesque-silver-pair-rings-11-15-v55.webp",
+            "kind": "guide image",
+            "sha256": "2ebb74466986056259e2340efaf254cd19c8e7a6b603177fa93b45c592e17e81",
+            "bytes": 98380
+          },
+          {
+            "route": "ja/objects/chugaitoen-wokashi-engi-mandarin-duck-pin/",
+            "kind": "guide product",
+            "sha256": "87ce993956ea3415fd1e1f8881f00b9be34f1986e7704d7ef5c6c82b14e31591",
+            "bytes": 67297
+          },
+          {
+            "route": "images/solo-chugaitoen-wokashi-engi-mandarin-duck-pin-v72.webp",
+            "kind": "guide image",
+            "sha256": "926192501260c15da1f4b5fbe38686e133e556a694444b48cc1be024dd43748b",
+            "bytes": 249176
+          },
+          {
+            "route": "ja/places/chiba/",
+            "kind": "guide",
+            "sha256": "d0634a627ef08d57d7e75223bc742df5cba90f6d7ab42ed12ed95db138f2e559",
+            "bytes": 159116
+          },
+          {
+            "route": "ja/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "guide product",
+            "sha256": "7f488528426ce78e0b78125a17a681f040a1a5fdcdcb2002f2ddf2b9b35511c3",
+            "bytes": 68601
+          },
+          {
+            "route": "images/solo-arcos-cosmic-spiral-pendant-v14.webp",
+            "kind": "guide image",
+            "sha256": "de76da507983dd83cdb724a4ee3927e6b4865be367d04483f3cd81100474d2e5",
+            "bytes": 85792
+          },
+          {
+            "route": "ja/objects/sghr-lolly-wine-red-glass-ring-13/",
+            "kind": "guide product",
+            "sha256": "25d7e60942a2e6918bdb5f466c319e58436b9317015605f9cd81fc292a7f0568",
+            "bytes": 72165
+          },
+          {
+            "route": "images/solo-sghr-lolly-wine-red-glass-ring-13-v66.webp",
+            "kind": "guide image",
+            "sha256": "bd696c0987346a31dd5a13b4b5af84436edbfe6aa979bf569d2dac9e90265338",
+            "bytes": 33048
+          },
+          {
+            "route": "ja/objects/ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11/",
+            "kind": "guide product",
+            "sha256": "8c6bb2dc270d4756bd8f805f1624cc8139e602c2ca5b0a81b26b96c6ace92234",
+            "bytes": 66829
+          },
+          {
+            "route": "images/solo-ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11-v67.webp",
+            "kind": "guide image",
+            "sha256": "ce16cf72a3df71aced75b9f786be8b5ad87748a0e22d6bbd1a7c9000f49066f8",
+            "bytes": 35150
+          },
+          {
+            "route": "ja/places/fukuoka/",
+            "kind": "guide",
+            "sha256": "01c21cb51b1485e6c8d2fec647f16bbfa00f84ab3859501fe806413e15605499",
+            "bytes": 145056
+          },
+          {
+            "route": "ja/objects/iwaya-yame-hand-carved-pink-blue-urushi-ring-no10/",
+            "kind": "guide product",
+            "sha256": "0ebb9038182983547e695c16374fe9d4796a581de9a1d41cf98b3fff6cb72f63",
+            "bytes": 72065
+          },
+          {
+            "route": "images/solo-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10-v37.webp",
+            "kind": "guide image",
+            "sha256": "58018052fdd8c9adb2662bdc0d249fe21cf9e33aaf597248e40122e7597635e2",
+            "bytes": 35792
+          },
+          {
+            "route": "ja/objects/itohen-kokura-ori-butterfly-necklace/",
+            "kind": "guide product",
+            "sha256": "3baa7bc757203b5de6c2b337781da6faa550c2496f88b69c0ee820db5495908f",
+            "bytes": 69374
+          },
+          {
+            "route": "images/solo-itohen-kokura-ori-butterfly-necklace-v37.webp",
+            "kind": "guide image",
+            "sha256": "e0ec8588f9781d41a319b3ee58763a907af876d6438649c86accddc904d26092",
+            "bytes": 143562
+          },
+          {
+            "route": "ja/objects/tabinokiseki-itoshima-neko-clear-aroma-necklace/",
+            "kind": "guide product",
+            "sha256": "e3cdc3402f6144494d637456a41517102da8c6e423345a6d64c00e713d74b25b",
+            "bytes": 71510
+          },
+          {
+            "route": "images/solo-tabinokiseki-itoshima-neko-clear-aroma-necklace-v66.webp",
+            "kind": "guide image",
+            "sha256": "5c6bdec07167d823b64227b230d2702fe62f3b884739013b26cf8a8cb25c3714",
+            "bytes": 23366
+          },
+          {
+            "route": "ja/places/hokkaido/",
+            "kind": "guide",
+            "sha256": "c4fd24fb65e13c594eb30f677f3d793eb7850e1eacd2becabba5fd928b9e9292",
+            "bytes": 161349
+          },
+          {
+            "route": "ja/objects/toytoy-sirokani-pe-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "ce32a240bea6a1c879370a1cb9cb2edcba47714f8396c2986ffc058eea4ffce9",
+            "bytes": 70665
+          },
+          {
+            "route": "images/solo-toytoy-sirokani-pe-silver-necklace-v66.webp",
+            "kind": "guide image",
+            "sha256": "c54f3b63b7c191ab6b6358ad2f0a417def3396ae5955c9a062b8061ed7f950a9",
+            "bytes": 24956
+          },
+          {
+            "route": "ja/objects/yukieglass-mint-veil-earrings/",
+            "kind": "guide product",
+            "sha256": "165d6c3b63112819865007689aaa8f97062818b5f2caefdc0100ea4e654e5800",
+            "bytes": 69744
+          },
+          {
+            "route": "images/solo-yukieglass-mint-veil-earrings-v14.webp",
+            "kind": "guide image",
+            "sha256": "a56e9b910654fc3f4b95398eabd43c11afdd04bc9b870fe5b00b0aca45465715",
+            "bytes": 22266
+          },
+          {
+            "route": "ja/objects/kotan-ya-akan-ainu-moreu-necklace/",
+            "kind": "guide product",
+            "sha256": "cc2ba7ce283e7fe57ce8477c723b3cd1b34c948afd156cebc1e36d0b61041e21",
+            "bytes": 67202
+          },
+          {
+            "route": "images/solo-kotan-ya-akan-ainu-moreu-necklace-v49.webp",
+            "kind": "guide image",
+            "sha256": "b3f1207051f241ddb982300181cd7eedd02cb6a007684a765213b24396f62296",
+            "bytes": 56716
+          },
+          {
+            "route": "ja/places/hyogo/",
+            "kind": "guide",
+            "sha256": "6efad4f3b91ee6606b892e52300c5e43d685b8801fe7e31fc9decffcf3109134",
+            "bytes": 168736
+          },
+          {
+            "route": "ja/objects/pearl-pearl-kobe-white-akoya-flower-pendant/",
+            "kind": "guide product",
+            "sha256": "13b0aae16b1c29e73e3572842df3dc5a32907a1797d98b0bfa92799ff7829fd3",
+            "bytes": 72234
+          },
+          {
+            "route": "images/solo-pearl-pearl-kobe-white-akoya-flower-pendant-v66.webp",
+            "kind": "guide image",
+            "sha256": "216f8275c30930276846ed663eaef3c88dbb04bac7cfe15d1a1099df3ec223dd",
+            "bytes": 56426
+          },
+          {
+            "route": "ja/objects/carrat-awaji-shimatama-shell-pearl-clip-ons-11/",
+            "kind": "guide product",
+            "sha256": "4984042632da03442dfd5665c6866fc10e43b6d483bf34d4190f0a1317ac913b",
+            "bytes": 69733
+          },
+          {
+            "route": "images/solo-carrat-awaji-shimatama-shell-pearl-clip-ons-11-v49.webp",
+            "kind": "guide image",
+            "sha256": "8ac65b11bfc5b68a738b460501892520b33a6a37cea91485effeae1da9241719",
+            "bytes": 127698
+          },
+          {
+            "route": "ja/objects/okada-himeji-titanium-classic-ring/",
+            "kind": "guide product",
+            "sha256": "47eb43495872f50599f4b992e415d494412d4f039c24ed9c20a06c68f691f164",
+            "bytes": 66767
+          },
+          {
+            "route": "images/solo-okada-himeji-titanium-classic-ring-v72.webp",
+            "kind": "guide image",
+            "sha256": "93906e1fd976cf4a40ec1064805424ce1ecf6b5d04d25b3e12e9bd3866fc3b8b",
+            "bytes": 108490
+          },
+          {
+            "route": "ja/places/kanagawa/",
+            "kind": "guide",
+            "sha256": "1b731f3a05e6d010fb05b2174cce5278d41688556ad9b233376dbb332b52afaa",
+            "bytes": 192830
+          },
+          {
+            "route": "ja/objects/hamamatsuya-muku-yosegi-pendant/",
+            "kind": "guide product",
+            "sha256": "c7d97beb89092a893d5d1a47c6ee1f1ca70bb82d72ef7fb25fb49102d96f7c30",
+            "bytes": 69500
+          },
+          {
+            "route": "images/solo-hamamatsuya-pendant-v14.webp",
+            "kind": "guide image",
+            "sha256": "15430f9240fb340409fa741724cb00a859fe223c950bee791178b6f35101e706",
+            "bytes": 141564
+          },
+          {
+            "route": "ja/objects/yogado-kamakura-bori-camellia-brooch/",
+            "kind": "guide product",
+            "sha256": "e7a8688c824bc207e9a7c89d71ba0ded481187d5c8dec08cfe50b1a5d5f0dc02",
+            "bytes": 66433
+          },
+          {
+            "route": "images/solo-yogado-kamakura-bori-camellia-brooch-v66.webp",
+            "kind": "guide image",
+            "sha256": "949cba8854504d792063f5b6087654c9a0a8de5b42ee1853395d0ea9a06a2541",
+            "bytes": 199846
+          },
+          {
+            "route": "ja/objects/somm-yokohama-sterling-gimmel-hammered-ring-35/",
+            "kind": "guide product",
+            "sha256": "be746600b5fd896f07b7da511fdae11b0a76ccd7a423eeb1219453c767b05c75",
+            "bytes": 68890
+          },
+          {
+            "route": "images/solo-somm-yokohama-sterling-gimmel-hammered-ring-35-v67.webp",
+            "kind": "guide image",
+            "sha256": "6d6e55c33115d5237d7486dde7caaa45c7c91098ac08a36a910e29e02e77406e",
+            "bytes": 28028
+          },
+          {
+            "route": "ja/places/kyoto/",
+            "kind": "guide",
+            "sha256": "bc9c88fb7a4f44b1aa2e8aaf311fb5edd985b7b7665b6e18f7c7345c8722ce2c",
+            "bytes": 155761
+          },
+          {
+            "route": "ja/objects/coyorimi-tamamusubi-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "712e29e6d6757fb86e3e2a52726b0c0f10ddfad07615380c815384d65a562fb9",
+            "bytes": 68655
+          },
+          {
+            "route": "images/solo-coyorimi-tamamusubi-clip-on-earrings-v14.webp",
+            "kind": "guide image",
+            "sha256": "5505bf4b67797d9afb3f26465e140ab6457dac52c53843a0d93760b5c46baedf",
+            "bytes": 31828
+          },
+          {
+            "route": "ja/objects/showen-edo-uchi-silk-bracelet/",
+            "kind": "guide product",
+            "sha256": "98dc7d02d7b2c3ad4a8516b0c1ae28c9ccbe96f5855c65288a0e7883d4af81bd",
+            "bytes": 68751
+          },
+          {
+            "route": "images/solo-showen-edo-uchi-silk-bracelet-v14.webp",
+            "kind": "guide image",
+            "sha256": "a2edb4d93524873110952c05fa47030851b63ff9259fa1a099d77e536e06f392",
+            "bytes": 79504
+          },
+          {
+            "route": "ja/objects/nakajima-openwork-rose-drop-pendant-i420/",
+            "kind": "guide product",
+            "sha256": "68f2f623617ca58d004358208ee6064e2bfe1e5b158cfb145fef31c697b3610b",
+            "bytes": 67961
+          },
+          {
+            "route": "images/solo-nakajima-openwork-rose-drop-pendant-i420-v67.webp",
+            "kind": "guide image",
+            "sha256": "ae955bade1de13698a2d87c9de3480449be3fef5a0b971246b331eb4384de511",
+            "bytes": 60432
+          },
+          {
+            "route": "ja/places/nara/",
+            "kind": "guide",
+            "sha256": "95ea01e1c2145d02bd6567ad7c568010b7f8bc919a39972d964682acae9b7d5c",
+            "bytes": 147465
+          },
+          {
+            "route": "ja/objects/atelier-ozaki-naramachi-sakura-gold-silver-ring/",
+            "kind": "guide product",
+            "sha256": "0b70791d8ffda35c2a68cfd6a918a39ca44e58c3be50725b0efbe93b1d79bcd4",
+            "bytes": 67355
+          },
+          {
+            "route": "images/solo-atelier-ozaki-naramachi-sakura-gold-silver-ring-v37.webp",
+            "kind": "guide image",
+            "sha256": "b7d29010dc7596cb9c67ed1ab7649793431e85d603c7a968e96838ae48853cfe",
+            "bytes": 52706
+          },
+          {
+            "route": "ja/objects/je-et-nous-nara-deer-silhouette-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "c3deaf08f15e2dace587c3d547f7c82c3cfd1aa16f6e7071a7107999868fabf4",
+            "bytes": 66670
+          },
+          {
+            "route": "images/solo-je-et-nous-nara-deer-silhouette-silver-necklace-v66.webp",
+            "kind": "guide image",
+            "sha256": "f1c88804b9de156ca823344f51e2b113a514b9b41691f58794193f7889037121",
+            "bytes": 28542
+          },
+          {
+            "route": "ja/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/",
+            "kind": "guide product",
+            "sha256": "4de2d68252b2f5bc3df704c576584754d92938e2baa52aa303210ff988d97bc4",
+            "bytes": 69166
+          },
+          {
+            "route": "images/solo-sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021-v60.webp",
+            "kind": "guide image",
+            "sha256": "d3fbdd25603538f86e3018d993ba7539648dc46cef8e9aeb531cc550286ace51",
+            "bytes": 160730
+          },
+          {
+            "route": "ja/places/okinawa/",
+            "kind": "guide",
+            "sha256": "2c6319bf08a7725a7a1d0dcbeb6ec08c429ba1a4972a8d1145c1671d4676da83",
+            "bytes": 160673
+          },
+          {
+            "route": "ja/objects/kanoa-okinawa-blue-hotaru-glass-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "03c0467c804a601deb150fb66bd49aaab4021267ddff4a921710535c04e491fd",
+            "bytes": 76292
+          },
+          {
+            "route": "images/solo-kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-v36.webp",
+            "kind": "guide image",
+            "sha256": "7489978f9a73bc77f43ab32f2ddba7e724942a55cba46eefebf234fafe8b6324",
+            "bytes": 101480
+          },
+          {
+            "route": "ja/objects/true-blue-kouri-upcycled-marine-plastic-bracelet-blue/",
+            "kind": "guide product",
+            "sha256": "676bba759e88b0b9834d999e5fca48a732284c576aa0591ec0429730fa5ba2e7",
+            "bytes": 70024
+          },
+          {
+            "route": "images/solo-true-blue-kouri-upcycled-marine-plastic-bracelet-blue-v72.webp",
+            "kind": "guide image",
+            "sha256": "fe4770d05cb45a2c676f53999ba7975aa03dcd0148059aab580e7ba6f4dc2085",
+            "bytes": 295928
+          },
+          {
+            "route": "ja/objects/tilla-earth-ishigaki-minsa-silver-sapphire-ring-l/",
+            "kind": "guide product",
+            "sha256": "93028e42a1761cf5e13755578e8f119c41750dfd971c9ed7744d2010d537bb3a",
+            "bytes": 68209
+          },
+          {
+            "route": "images/solo-tilla-earth-ishigaki-minsa-silver-sapphire-ring-l-v49.webp",
+            "kind": "guide image",
+            "sha256": "6355d52ec2333e72e77e0867e141715cf49ac8d97b56c9f7080cf4c0c92bab20",
+            "bytes": 49398
+          },
+          {
+            "route": "ja/places/osaka/",
+            "kind": "guide",
+            "sha256": "a1d24516b23a15c06d616e2ca6c6ab026181e940e0bfc73808fc9121a092ad1e",
+            "bytes": 156535
+          },
+          {
+            "route": "ja/objects/sangetsu-irodori-tombodama-necklace/",
+            "kind": "guide product",
+            "sha256": "60a718faa3fbf592fd61230621ef48f5f7e142632b1b0a6c9773210036445048",
+            "bytes": 71331
+          },
+          {
+            "route": "images/solo-sangetsu-irodori-tombodama-necklace-v14.webp",
+            "kind": "guide image",
+            "sha256": "2653b9bfb290b6b421c434504d63dcd288f1243b39d9dac8285e8a23876e213b",
+            "bytes": 38800
+          },
+          {
+            "route": "ja/objects/ops-osaka-silver-tone-dragonfly-necklace-4936rp/",
+            "kind": "guide product",
+            "sha256": "add2ab70d8e1f5f4ed5717da7bd1d3e698159d67407c7903e0e4783f5b261c82",
+            "bytes": 66955
+          },
+          {
+            "route": "images/solo-ops-osaka-silver-tone-dragonfly-necklace-4936rp-v56.webp",
+            "kind": "guide image",
+            "sha256": "be63e1f3aed2d0b0d88b2a1cfedb3245edae2b67cf527bae45fa0b717ea28bbe",
+            "bytes": 139532
+          },
+          {
+            "route": "ja/places/tokyo/",
+            "kind": "guide",
+            "sha256": "6aa3c598b9fcaf03ca26fd8c704179a483bdb30f1e92a713492eee523fe9695e",
+            "bytes": 161155
+          },
+          {
+            "route": "ja/objects/hario-little-tears-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "68339180932c686ff87f2608272c3851af92ac4aae24d656cad992e25f8fa60b",
+            "bytes": 71233
+          },
+          {
+            "route": "images/solo-hario-little-tears-clip-on-earrings-v14.webp",
+            "kind": "guide image",
+            "sha256": "62277f20091cefcdad3e6e18077001deb6d39862b288a58824f0cba8bb7d8372",
+            "bytes": 19780
+          },
+          {
+            "route": "ja/objects/rinzen-leaf-glass-pendant/",
+            "kind": "guide product",
+            "sha256": "852259e5f62695592f05c6309ea90711e0cd4190e1c3c699ae08e2e2052d3829",
+            "bytes": 71954
+          },
+          {
+            "route": "images/solo-rinzen-leaf-glass-pendant-v66.webp",
+            "kind": "guide image",
+            "sha256": "5775cee8f581c076d7519f1a49031d0c4fe2db6f453336e1cc0ca53d4b0266d1",
+            "bytes": 52386
+          },
+          {
+            "route": "ja/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "guide product",
+            "sha256": "58cbfc1a445799fd8030874def9b009d1c5d85b2023e929e93691ec961d058dd",
+            "bytes": 69497
+          },
+          {
+            "route": "images/solo-sirisiri-page-blue-enamel-pierced-earrings-r2-v14.webp",
+            "kind": "guide image",
+            "sha256": "a736495306034fedff86e9e6696b41bf172380c90900933cc9afbce866995b07",
+            "bytes": 26336
+          },
+          {
+            "route": "ja/places/yamanashi/",
+            "kind": "guide",
+            "sha256": "0bab9ad5bf69df7667c917fb03b637785ae9de6e969959f5bac48b8a69d3900b",
+            "bytes": 137611
+          },
+          {
+            "route": "ja/objects/simprich-rose-quartz-necklace/",
+            "kind": "guide product",
+            "sha256": "1575e7a99a2d44fb78e370a11944e809658fc925d7b52f58c3270076d0ef6480",
+            "bytes": 71721
+          },
+          {
+            "route": "images/solo-simprich-rose-quartz-necklace-v14.webp",
+            "kind": "guide image",
+            "sha256": "b9fa1c833de94a44f5a06cbf3a6397ad73b4f3c21cd26c646114ab6ec82891c0",
+            "bytes": 23158
+          },
+          {
+            "route": "ja/objects/to-labo-kofu-haku-rectangle-gold-leaf-necklace/",
+            "kind": "guide product",
+            "sha256": "686e8fadf5582049359bfd92adcab72ce3de36758bc8c6da2232b39f05962c48",
+            "bytes": 70718
+          },
+          {
+            "route": "images/solo-to-labo-kofu-haku-rectangle-gold-leaf-necklace-v55.webp",
+            "kind": "guide image",
+            "sha256": "363fab1fbfd6e1c164fdea0b0a83c271b583dcf96870cf62dafa90aa878d6c7f",
+            "bytes": 83286
+          },
+          {
+            "route": "ja/objects/foret-fujiyoshida-fuji-sakura-openwork-ring-10928395/",
+            "kind": "guide product",
+            "sha256": "2cbef0d58d186fe4359185b60acd749cc31d7d87b791ec7eac26f9bd69ce7f3e",
+            "bytes": 67294
+          },
+          {
+            "route": "images/solo-foret-fujiyoshida-fuji-sakura-openwork-ring-10928395-v73.webp",
+            "kind": "guide image",
+            "sha256": "2423c7a1731cf7182b4d9df5bd03206a853c7dd9a4482870c09298e20fe577b8",
+            "bytes": 110420
+          },
+          {
+            "route": "en/places/",
+            "kind": "hub",
+            "sha256": "9c1a97798fb6b20839e13d2b495c9193001d7855ee00542aec1a88a765e6f6e4",
+            "bytes": 270425
+          },
+          {
+            "route": "en/jewelry/clip-on-earrings/",
+            "kind": "feature",
+            "sha256": "26a878b39ac9a667363f1fd0f95e1ebb017baaac7522db8fd0cffda6a2d93ba2",
+            "bytes": 48656
+          },
+          {
+            "route": "en/gifts/japanese-souvenirs/",
+            "kind": "feature",
+            "sha256": "8027f94c90d8083cd23e9c5c34f955a0df486d1cee9cd2df4f9219482c38cfba",
+            "bytes": 44240
+          },
+          {
+            "route": "en/places/aichi/",
+            "kind": "guide",
+            "sha256": "4bdef2fa8d47e92e84dbf76d063f56a8c4805a0a97b3dd47996e777c21cfee68",
+            "bytes": 156083
+          },
+          {
+            "route": "en/objects/kato-suke-round-ring/",
+            "kind": "guide product",
+            "sha256": "8b2f7b6fa768ba996e0b58de719b0ec5732e830dfae4b174a299d8c57fe98696",
+            "bytes": 69554
+          },
+          {
+            "route": "en/objects/caravella-nagoya-arabesque-silver-pair-rings-11-15/",
+            "kind": "guide product",
+            "sha256": "cd38a3f544d503bb0af815b8a778f0478817c63bc738ad92de53c702c612cc97",
+            "bytes": 64299
+          },
+          {
+            "route": "en/objects/chugaitoen-wokashi-engi-mandarin-duck-pin/",
+            "kind": "guide product",
+            "sha256": "6787ec09725d26019df3e18369b2e0da23beb2e202c0cc91fc4ae6b435b0e7eb",
+            "bytes": 65375
+          },
+          {
+            "route": "en/places/chiba/",
+            "kind": "guide",
+            "sha256": "2e7c98042871000df5d10cd327e18453d7293dbfdd69b799faaf08b83e1a3135",
+            "bytes": 156520
+          },
+          {
+            "route": "en/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "guide product",
+            "sha256": "c2a80150ab9ea92ad5f5c6826949b178ccfe22b9c46ac959c564fce2f1a04b47",
+            "bytes": 65641
+          },
+          {
+            "route": "en/objects/sghr-lolly-wine-red-glass-ring-13/",
+            "kind": "guide product",
+            "sha256": "51da160a0ebd9a1c1ebb7e6d54c50dc38ae189a377a5f3730481d50dcfc8b7e1",
+            "bytes": 69322
+          },
+          {
+            "route": "en/objects/ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11/",
+            "kind": "guide product",
+            "sha256": "8b0521317bbaae54f8e9d352972c4447b1bbaa7b0ad315dbe2c8d80446c10248",
+            "bytes": 65363
+          },
+          {
+            "route": "en/places/fukuoka/",
+            "kind": "guide",
+            "sha256": "be639e7ee3df530c18e197640ed3d845f23ffc4b80f30effc2aeab52bc7c2bee",
+            "bytes": 143550
+          },
+          {
+            "route": "en/objects/iwaya-yame-hand-carved-pink-blue-urushi-ring-no10/",
+            "kind": "guide product",
+            "sha256": "b36ad2d6f9d5d32900da8870e8183b881d9ce04050721294cfa5f26dbb67b728",
+            "bytes": 70316
+          },
+          {
+            "route": "en/objects/itohen-kokura-ori-butterfly-necklace/",
+            "kind": "guide product",
+            "sha256": "bf1386b305f9a7332e130811e6c21035137400b3210057e940093935310564ca",
+            "bytes": 67955
+          },
+          {
+            "route": "en/objects/tabinokiseki-itoshima-neko-clear-aroma-necklace/",
+            "kind": "guide product",
+            "sha256": "0672d6d0194764a16c4871ee3dd8cb8e7811cb3bbd2c2e58ff3b26323cc015f4",
+            "bytes": 69401
+          },
+          {
+            "route": "en/places/hokkaido/",
+            "kind": "guide",
+            "sha256": "0d6d4124f2a5409639fe3e684670f06be3c0dd98d10b75dfb12a847f872c7c6d",
+            "bytes": 159878
+          },
+          {
+            "route": "en/objects/toytoy-sirokani-pe-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "55b1f8031396ece41caedd803d75deef82758e4ec3fb7a6b9387277ccc3edc81",
+            "bytes": 68077
+          },
+          {
+            "route": "en/objects/yukieglass-mint-veil-earrings/",
+            "kind": "guide product",
+            "sha256": "a1e18367c85ff57fbf7a86ec9168dab36399d87ea21122c4651f072ba7f530ee",
+            "bytes": 68013
+          },
+          {
+            "route": "en/objects/kotan-ya-akan-ainu-moreu-necklace/",
+            "kind": "guide product",
+            "sha256": "4ed39ba4c541d83c334bb8401d6953356a648a8b4c1ffdc8794273466a1f98e3",
+            "bytes": 65047
+          },
+          {
+            "route": "en/places/hyogo/",
+            "kind": "guide",
+            "sha256": "26aa6ba2ee40148ff3bf0f3e314092e744a2076045283fdc10645119f123238e",
+            "bytes": 166975
+          },
+          {
+            "route": "en/objects/pearl-pearl-kobe-white-akoya-flower-pendant/",
+            "kind": "guide product",
+            "sha256": "390e6d6f6aa68049537cacfb0ad709defd77c3a0318da1b45e442acaa24a24dd",
+            "bytes": 70079
+          },
+          {
+            "route": "en/objects/carrat-awaji-shimatama-shell-pearl-clip-ons-11/",
+            "kind": "guide product",
+            "sha256": "8e3f437e3c181cce73ddd5d122b614a01dbb4b414ce14626255a86d228b908d1",
+            "bytes": 67851
+          },
+          {
+            "route": "en/objects/okada-himeji-titanium-classic-ring/",
+            "kind": "guide product",
+            "sha256": "e00d3739868e28c61dc5565034726235e1f4750c076f322f05493186b4d6d6be",
+            "bytes": 64793
+          },
+          {
+            "route": "en/places/kanagawa/",
+            "kind": "guide",
+            "sha256": "932cbab84b3333d8438e10a2d88155918b547677ea5e28b6468e60bec81f3d00",
+            "bytes": 190274
+          },
+          {
+            "route": "en/objects/hamamatsuya-muku-yosegi-pendant/",
+            "kind": "guide product",
+            "sha256": "c2965640de4fed1841e135f96b841df86ee6ac3b5acb8f7305fb19d25eb6e5da",
+            "bytes": 67653
+          },
+          {
+            "route": "en/objects/yogado-kamakura-bori-camellia-brooch/",
+            "kind": "guide product",
+            "sha256": "cef829753edaa1107695ef7715e6979d3a0e4e758edd7bed6890367032d52cf7",
+            "bytes": 64450
+          },
+          {
+            "route": "en/objects/somm-yokohama-sterling-gimmel-hammered-ring-35/",
+            "kind": "guide product",
+            "sha256": "592e335e38c3e703531fe5f0e506c12d3533f58b58a361af8cc5b5c92efe003f",
+            "bytes": 67003
+          },
+          {
+            "route": "en/places/kyoto/",
+            "kind": "guide",
+            "sha256": "1984769e9b7ecdb05dff23d8a549ea55b44d2e259ea791634ab6c301e096aeb0",
+            "bytes": 153998
+          },
+          {
+            "route": "en/objects/coyorimi-tamamusubi-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "5cf7665641483da4b99dd55da0aca2a970e3eab2ffebd503cfabfab904c1244a",
+            "bytes": 66219
+          },
+          {
+            "route": "en/objects/showen-edo-uchi-silk-bracelet/",
+            "kind": "guide product",
+            "sha256": "8c979ea4ba44d7367714092f76fd50b876f5cbc6f99d8d43f1c4a29e60d25058",
+            "bytes": 66159
+          },
+          {
+            "route": "en/objects/nakajima-openwork-rose-drop-pendant-i420/",
+            "kind": "guide product",
+            "sha256": "5a5f4cf2d98c5c99a6e7ea140a28469c0fdc997ba17666db24bb76fc5cd52bc7",
+            "bytes": 66132
+          },
+          {
+            "route": "en/places/nara/",
+            "kind": "guide",
+            "sha256": "a7183e7b0a8c734f3666347a89494c89571259cb4cb8548dd12ca23c24a98717",
+            "bytes": 145902
+          },
+          {
+            "route": "en/objects/atelier-ozaki-naramachi-sakura-gold-silver-ring/",
+            "kind": "guide product",
+            "sha256": "ded7f8ffd606f7538cf6d1d0261fc17e2c048ac3a10c2ec02500c161a15dac8d",
+            "bytes": 65966
+          },
+          {
+            "route": "en/objects/je-et-nous-nara-deer-silhouette-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "7f8bcd88f1996c0f9cf90a23093d2f3e7f237347097d0b169090262e7eeb89cb",
+            "bytes": 64713
+          },
+          {
+            "route": "en/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/",
+            "kind": "guide product",
+            "sha256": "00c3bda65121a772a3d3cce45807f390b71323744f828084c6d83316a62b63f5",
+            "bytes": 67744
+          },
+          {
+            "route": "en/places/okinawa/",
+            "kind": "guide",
+            "sha256": "1dc841eeaa05e4ee553dd5528da882c8b5447af4083ee22aeb5b36d6918d8036",
+            "bytes": 158535
+          },
+          {
+            "route": "en/objects/kanoa-okinawa-blue-hotaru-glass-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "19644988144bde7d6122e26be4068ee83cecfad1b75def87e217dff56bf50bea",
+            "bytes": 73850
+          },
+          {
+            "route": "en/objects/true-blue-kouri-upcycled-marine-plastic-bracelet-blue/",
+            "kind": "guide product",
+            "sha256": "557591342e3d2d3880fed6fae78da161e38e2137a710b38eed02c7e779fa0278",
+            "bytes": 68120
+          },
+          {
+            "route": "en/objects/tilla-earth-ishigaki-minsa-silver-sapphire-ring-l/",
+            "kind": "guide product",
+            "sha256": "4678a483057419a2ea40f993c007beb0c42f1b004ec40c21f90879fcaf297d3f",
+            "bytes": 66200
+          },
+          {
+            "route": "en/places/osaka/",
+            "kind": "guide",
+            "sha256": "429b58ea82b2b621e1ed489cbff8d12e22ffaa1a8aec77f6f4fa477796ad1b9c",
+            "bytes": 154601
+          },
+          {
+            "route": "en/objects/sangetsu-irodori-tombodama-necklace/",
+            "kind": "guide product",
+            "sha256": "fbecabb90389454187ada0f5519b35d08fb409a0822b194e618149e92e8e57a2",
+            "bytes": 69073
+          },
+          {
+            "route": "en/objects/ops-osaka-silver-tone-dragonfly-necklace-4936rp/",
+            "kind": "guide product",
+            "sha256": "9fb98b3fe44df1c448cef62d00dd0657d0362ae3ce09503c26ea11e5912f9e4d",
+            "bytes": 64850
+          },
+          {
+            "route": "en/places/tokyo/",
+            "kind": "guide",
+            "sha256": "d77379fd85c9d69d7896819dfda02203e31431a0a0569d642d15ced8505134d0",
+            "bytes": 159732
+          },
+          {
+            "route": "en/objects/hario-little-tears-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "afdec327d92a2c9cf22b53fa4c25ff59af8e7d885cd6fb5bbfdc6bc37dec5b30",
+            "bytes": 68771
+          },
+          {
+            "route": "en/objects/rinzen-leaf-glass-pendant/",
+            "kind": "guide product",
+            "sha256": "a2446132210c85f56f57ac8dc089a8decf6a0fbfd6292302ad9f89bc12e050bf",
+            "bytes": 69256
+          },
+          {
+            "route": "en/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "guide product",
+            "sha256": "eafae5dd5e013d349dd10e717ae6626b66402140d8e1c3886c6baa095cf09e2e",
+            "bytes": 67118
+          },
+          {
+            "route": "en/places/yamanashi/",
+            "kind": "guide",
+            "sha256": "badb8c093ce7c8b2f708f6389764e1706ab364516937f2a9dd1fbe27fa1222b9",
+            "bytes": 135493
+          },
+          {
+            "route": "en/objects/simprich-rose-quartz-necklace/",
+            "kind": "guide product",
+            "sha256": "680d3d660677c40a17512224c6e2dc9f30f6081ca64f31b18e1ebc0dde384d21",
+            "bytes": 68822
+          },
+          {
+            "route": "en/objects/to-labo-kofu-haku-rectangle-gold-leaf-necklace/",
+            "kind": "guide product",
+            "sha256": "ca0d2bde0346aab7b88d177b4ec14820ab09c86d31fb99fe8a3e8a2116f8cd53",
+            "bytes": 68943
+          },
+          {
+            "route": "en/objects/foret-fujiyoshida-fuji-sakura-openwork-ring-10928395/",
+            "kind": "guide product",
+            "sha256": "c3eef25de0de02244c1a81eba203119eb1fd737e23c9e35edb39e9609c4d00fa",
+            "bytes": 65894
+          }
+        ]
+      },
+      "httpSummary": {
+        "id": "apex",
+        "sitemap": {
+          "urls": 2327,
+          "sha256": "8d25f38a7d349e66e3913e3bc7c76ed05a57b1689394c07de354dcc328a51545",
+          "byteMatch": true,
+          "baselineMembershipEqual": true
+        },
+        "guideCardLinks": 70,
+        "checked": 135,
+        "counts": {
+          "hub": 2,
+          "feature": 4,
+          "guide": 24,
+          "guide product": 70,
+          "guide image": 35
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "pages",
+      "origin": "https://rozawa619.github.io",
+      "base": "/japanese-craft-jewelry/",
+      "sitemapUrls": 2326,
+      "browser": {
+        "mode": "public responses",
+        "profile": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "screens": 56,
+        "offOriginRequests": 0,
+        "blockedRequests": [],
+        "verifiedPublicResponses": 256,
+        "errors": 0,
+        "staticLinksWithoutJs": true,
+        "regionHubChecks": [
+          {
+            "path": "ja/places/",
+            "width": 320,
+            "guides": 12
+          },
+          {
+            "path": "en/places/",
+            "width": 320,
+            "guides": 12
+          },
+          {
+            "path": "ja/places/",
+            "width": 390,
+            "guides": 12
+          },
+          {
+            "path": "en/places/",
+            "width": 390,
+            "guides": 12
+          }
+        ],
+        "rows": [
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hario-kodenmacho-store"
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 320,
+            "stores": 2,
+            "openedStore": "sangetsu-sakaihigashi-shop"
+          },
+          {
+            "path": "ja/places/chiba/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "arcos-kamogawa-gallery"
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "mocad-kyoto-museum-shop"
+          },
+          {
+            "path": "ja/places/fukuoka/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "iwaya-yame-shop"
+          },
+          {
+            "path": "ja/places/kanagawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hamamatsuya-hatajuku-main"
+          },
+          {
+            "path": "ja/places/nara/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "atelier-ozaki-naramachi"
+          },
+          {
+            "path": "ja/places/yamanashi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yamanashi-jewelry-museum-shop"
+          },
+          {
+            "path": "ja/places/hokkaido/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yuiq-odori-bisse"
+          },
+          {
+            "path": "ja/places/aichi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kato-shippo-store"
+          },
+          {
+            "path": "ja/places/okinawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kanoa-okinawa-kokusai-street"
+          },
+          {
+            "path": "ja/places/hyogo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "pearl-pearl-kobe-coulee-black-akoya-pierced-earrings-shop"
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 320
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 320
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hario-kodenmacho-store"
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 320,
+            "stores": 2,
+            "openedStore": "sangetsu-sakaihigashi-shop"
+          },
+          {
+            "path": "en/places/chiba/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "arcos-kamogawa-gallery"
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "mocad-kyoto-museum-shop"
+          },
+          {
+            "path": "en/places/fukuoka/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "iwaya-yame-shop"
+          },
+          {
+            "path": "en/places/kanagawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "hamamatsuya-hatajuku-main"
+          },
+          {
+            "path": "en/places/nara/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "atelier-ozaki-naramachi"
+          },
+          {
+            "path": "en/places/yamanashi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yamanashi-jewelry-museum-shop"
+          },
+          {
+            "path": "en/places/hokkaido/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "yuiq-odori-bisse"
+          },
+          {
+            "path": "en/places/aichi/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kato-shippo-store"
+          },
+          {
+            "path": "en/places/okinawa/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "kanoa-okinawa-kokusai-street"
+          },
+          {
+            "path": "en/places/hyogo/",
+            "width": 320,
+            "stores": 3,
+            "openedStore": "pearl-pearl-kobe-coulee-black-akoya-pierced-earrings-shop"
+          },
+          {
+            "path": "ja/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "ja/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "ja/places/tokyo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "sirisiri-akasaka-shop"
+          },
+          {
+            "path": "ja/places/osaka/",
+            "width": 390,
+            "stores": 2,
+            "openedStore": "ops-zoukei-tennoji-atelier-shop"
+          },
+          {
+            "path": "ja/places/chiba/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "ryuzu-chibadera-workshop-shop"
+          },
+          {
+            "path": "ja/places/kyoto/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "nakajima-zogan-arashiyama"
+          },
+          {
+            "path": "ja/places/fukuoka/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tabinokiseki-itoshima-workshop-shop"
+          },
+          {
+            "path": "ja/places/kanagawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "somm-jewelry-yokohama-motomachi"
+          },
+          {
+            "path": "ja/places/nara/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotabako-imai-kashihara-main-store"
+          },
+          {
+            "path": "ja/places/yamanashi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "foret-fujiyoshida-workshop"
+          },
+          {
+            "path": "ja/places/hokkaido/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotan-ya-akan-ainu-art-gallery"
+          },
+          {
+            "path": "ja/places/aichi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "chugaitoen-seto-omodakaya-shop"
+          },
+          {
+            "path": "ja/places/okinawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tilla-earth-ishigaki-honten"
+          },
+          {
+            "path": "ja/places/hyogo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "okada-himeji-workshop-shop"
+          },
+          {
+            "path": "en/jewelry/clip-on-earrings/",
+            "width": 390
+          },
+          {
+            "path": "en/gifts/japanese-souvenirs/",
+            "width": 390
+          },
+          {
+            "path": "en/places/tokyo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "sirisiri-akasaka-shop"
+          },
+          {
+            "path": "en/places/osaka/",
+            "width": 390,
+            "stores": 2,
+            "openedStore": "ops-zoukei-tennoji-atelier-shop"
+          },
+          {
+            "path": "en/places/chiba/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "ryuzu-chibadera-workshop-shop"
+          },
+          {
+            "path": "en/places/kyoto/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "nakajima-zogan-arashiyama"
+          },
+          {
+            "path": "en/places/fukuoka/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tabinokiseki-itoshima-workshop-shop"
+          },
+          {
+            "path": "en/places/kanagawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "somm-jewelry-yokohama-motomachi"
+          },
+          {
+            "path": "en/places/nara/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotabako-imai-kashihara-main-store"
+          },
+          {
+            "path": "en/places/yamanashi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "foret-fujiyoshida-workshop"
+          },
+          {
+            "path": "en/places/hokkaido/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "kotan-ya-akan-ainu-art-gallery"
+          },
+          {
+            "path": "en/places/aichi/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "chugaitoen-seto-omodakaya-shop"
+          },
+          {
+            "path": "en/places/okinawa/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "tilla-earth-ishigaki-honten"
+          },
+          {
+            "path": "en/places/hyogo/",
+            "width": 390,
+            "stores": 3,
+            "openedStore": "okada-himeji-workshop-shop"
+          }
+        ]
+      },
+      "http": {
+        "id": "pages",
+        "guideCardLinks": 70,
+        "sitemap": {
+          "urls": 2326,
+          "sha256": "cd29d6febdae5501ba69292ccbdb5765f2e4ec1e620b910a911550ad9dab495f",
+          "byteMatch": true,
+          "baselineMembershipEqual": true
+        },
+        "results": [
+          {
+            "route": "ja/places/",
+            "kind": "hub",
+            "sha256": "ad2acb77f341f48647a26bedd3b78a8cc3a2fad4f69eaae2798c97bf68688fd8",
+            "bytes": 301298
+          },
+          {
+            "route": "ja/jewelry/clip-on-earrings/",
+            "kind": "feature",
+            "sha256": "f78372d8354040c57e43968d81f70bc7e4459a72ea4a70baf4d94e0ae5fc7334",
+            "bytes": 50734
+          },
+          {
+            "route": "ja/gifts/japanese-souvenirs/",
+            "kind": "feature",
+            "sha256": "35e2fcc9edc6ace99140995f3b661742575c9ca8e5dced4a22f4f7fb51f51bc8",
+            "bytes": 46196
+          },
+          {
+            "route": "ja/places/aichi/",
+            "kind": "guide",
+            "sha256": "1e1f4be3d07727c137d0f1bde3d3b945751dc2a7b8ba87e22efe9de1c4cd0451",
+            "bytes": 159188
+          },
+          {
+            "route": "ja/objects/kato-suke-round-ring/",
+            "kind": "guide product",
+            "sha256": "9701359a92c5efded183dd66940af425c2976fd7b35f32768c9d0828db42de7f",
+            "bytes": 72053
+          },
+          {
+            "route": "images/solo-kato-suke-round-ring-v14.webp",
+            "kind": "guide image",
+            "sha256": "c0b9c9fec42999e04a960a3dcfd85c82f8e6f4c86f5446ef8d7acae5991754f0",
+            "bytes": 27238
+          },
+          {
+            "route": "ja/objects/caravella-nagoya-arabesque-silver-pair-rings-11-15/",
+            "kind": "guide product",
+            "sha256": "d24179eb1218785694a994fe632e2c1eeed384a27eb9d0a7cfbf0b510873ea5c",
+            "bytes": 66286
+          },
+          {
+            "route": "images/solo-caravella-nagoya-arabesque-silver-pair-rings-11-15-v55.webp",
+            "kind": "guide image",
+            "sha256": "2ebb74466986056259e2340efaf254cd19c8e7a6b603177fa93b45c592e17e81",
+            "bytes": 98380
+          },
+          {
+            "route": "ja/objects/chugaitoen-wokashi-engi-mandarin-duck-pin/",
+            "kind": "guide product",
+            "sha256": "5ad732196a76492a91bce186e4f06d02864e10fd7e881ef0f4fd69b8e25e7461",
+            "bytes": 67433
+          },
+          {
+            "route": "images/solo-chugaitoen-wokashi-engi-mandarin-duck-pin-v72.webp",
+            "kind": "guide image",
+            "sha256": "926192501260c15da1f4b5fbe38686e133e556a694444b48cc1be024dd43748b",
+            "bytes": 249176
+          },
+          {
+            "route": "ja/places/chiba/",
+            "kind": "guide",
+            "sha256": "dac74c87fb638e372b3615535066ee07b8cbab36587eb28f5f7fa8bd94b897a3",
+            "bytes": 160883
+          },
+          {
+            "route": "ja/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "guide product",
+            "sha256": "62cd1517b6bdc9877fb91aac4946e43d1e73ae4c48f2716e2b21f2c921b5d8a4",
+            "bytes": 68797
+          },
+          {
+            "route": "images/solo-arcos-cosmic-spiral-pendant-v14.webp",
+            "kind": "guide image",
+            "sha256": "de76da507983dd83cdb724a4ee3927e6b4865be367d04483f3cd81100474d2e5",
+            "bytes": 85792
+          },
+          {
+            "route": "ja/objects/sghr-lolly-wine-red-glass-ring-13/",
+            "kind": "guide product",
+            "sha256": "f1935f41506a07334653b3eb1126b1ba607572d3ca2050199f25a73b34595bdc",
+            "bytes": 72355
+          },
+          {
+            "route": "images/solo-sghr-lolly-wine-red-glass-ring-13-v66.webp",
+            "kind": "guide image",
+            "sha256": "bd696c0987346a31dd5a13b4b5af84436edbfe6aa979bf569d2dac9e90265338",
+            "bytes": 33048
+          },
+          {
+            "route": "ja/objects/ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11/",
+            "kind": "guide product",
+            "sha256": "03b6bf9b1ac002bc24cf691a1e8cf259dade742edd5ded87457fe059e8fb7df3",
+            "bytes": 66978
+          },
+          {
+            "route": "images/solo-ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11-v67.webp",
+            "kind": "guide image",
+            "sha256": "ce16cf72a3df71aced75b9f786be8b5ad87748a0e22d6bbd1a7c9000f49066f8",
+            "bytes": 35150
+          },
+          {
+            "route": "ja/places/fukuoka/",
+            "kind": "guide",
+            "sha256": "2b5a64a8ad25de5ee26a08dc60f613a6ba53229fbef9531086d1ae9d225905eb",
+            "bytes": 146775
+          },
+          {
+            "route": "ja/objects/iwaya-yame-hand-carved-pink-blue-urushi-ring-no10/",
+            "kind": "guide product",
+            "sha256": "9cdf0a03c68e6194b44fbdb774151420e54b87630324f17d09e5a329da4a1273",
+            "bytes": 72239
+          },
+          {
+            "route": "images/solo-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10-v37.webp",
+            "kind": "guide image",
+            "sha256": "58018052fdd8c9adb2662bdc0d249fe21cf9e33aaf597248e40122e7597635e2",
+            "bytes": 35792
+          },
+          {
+            "route": "ja/objects/itohen-kokura-ori-butterfly-necklace/",
+            "kind": "guide product",
+            "sha256": "7ffcf389254dee0be4682c8f3ff7da035eb6d0130adb8ca3dc543b929d2b5f1f",
+            "bytes": 69538
+          },
+          {
+            "route": "images/solo-itohen-kokura-ori-butterfly-necklace-v37.webp",
+            "kind": "guide image",
+            "sha256": "e0ec8588f9781d41a319b3ee58763a907af876d6438649c86accddc904d26092",
+            "bytes": 143562
+          },
+          {
+            "route": "ja/objects/tabinokiseki-itoshima-neko-clear-aroma-necklace/",
+            "kind": "guide product",
+            "sha256": "13415aa83f513c1dd3444f69499a3bd944f735b20113beee72f2d3062000c8a3",
+            "bytes": 71663
+          },
+          {
+            "route": "images/solo-tabinokiseki-itoshima-neko-clear-aroma-necklace-v66.webp",
+            "kind": "guide image",
+            "sha256": "5c6bdec07167d823b64227b230d2702fe62f3b884739013b26cf8a8cb25c3714",
+            "bytes": 23366
+          },
+          {
+            "route": "ja/places/hokkaido/",
+            "kind": "guide",
+            "sha256": "fc3ec4f295a9d5c472e00e0ce8f7f62fa0990006fd344fa807437cae3688f78e",
+            "bytes": 163251
+          },
+          {
+            "route": "ja/objects/toytoy-sirokani-pe-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "b83617cd93689938a4eaf7942704bc7f3ba895c184b82d54699ff51ba166f059",
+            "bytes": 70854
+          },
+          {
+            "route": "images/solo-toytoy-sirokani-pe-silver-necklace-v66.webp",
+            "kind": "guide image",
+            "sha256": "c54f3b63b7c191ab6b6358ad2f0a417def3396ae5955c9a062b8061ed7f950a9",
+            "bytes": 24956
+          },
+          {
+            "route": "ja/objects/yukieglass-mint-veil-earrings/",
+            "kind": "guide product",
+            "sha256": "f637da928c5d38e8bd1f801dc638a2ebc4a76d8da4d6754ab491d17b660e983d",
+            "bytes": 69938
+          },
+          {
+            "route": "images/solo-yukieglass-mint-veil-earrings-v14.webp",
+            "kind": "guide image",
+            "sha256": "a56e9b910654fc3f4b95398eabd43c11afdd04bc9b870fe5b00b0aca45465715",
+            "bytes": 22266
+          },
+          {
+            "route": "ja/objects/kotan-ya-akan-ainu-moreu-necklace/",
+            "kind": "guide product",
+            "sha256": "7395be1494e3c6a1edf1eb7b0be9ed5f4d0f1193763b4539a61d1ff27c49872f",
+            "bytes": 67369
+          },
+          {
+            "route": "images/solo-kotan-ya-akan-ainu-moreu-necklace-v49.webp",
+            "kind": "guide image",
+            "sha256": "b3f1207051f241ddb982300181cd7eedd02cb6a007684a765213b24396f62296",
+            "bytes": 56716
+          },
+          {
+            "route": "ja/places/hyogo/",
+            "kind": "guide",
+            "sha256": "ddaf8e4e6679d8062082c2018d0f1a77d87c354fa14a62a644d6056c2d13f065",
+            "bytes": 170480
+          },
+          {
+            "route": "ja/objects/pearl-pearl-kobe-white-akoya-flower-pendant/",
+            "kind": "guide product",
+            "sha256": "f77158f6cf1290ed7a40760c34e41719775a5c0d820cbcd7576d781044f68bde",
+            "bytes": 72391
+          },
+          {
+            "route": "images/solo-pearl-pearl-kobe-white-akoya-flower-pendant-v66.webp",
+            "kind": "guide image",
+            "sha256": "216f8275c30930276846ed663eaef3c88dbb04bac7cfe15d1a1099df3ec223dd",
+            "bytes": 56426
+          },
+          {
+            "route": "ja/objects/carrat-awaji-shimatama-shell-pearl-clip-ons-11/",
+            "kind": "guide product",
+            "sha256": "540e66095b8aea059b14cc673dedd42ce1d6f03b2a102bec6efdbbfe6e949c8f",
+            "bytes": 69887
+          },
+          {
+            "route": "images/solo-carrat-awaji-shimatama-shell-pearl-clip-ons-11-v49.webp",
+            "kind": "guide image",
+            "sha256": "8ac65b11bfc5b68a738b460501892520b33a6a37cea91485effeae1da9241719",
+            "bytes": 127698
+          },
+          {
+            "route": "ja/objects/okada-himeji-titanium-classic-ring/",
+            "kind": "guide product",
+            "sha256": "e29c7b5e3db94ec403aea9483d8f36fb0077b510948ece9ccc9ca40529a6ecd9",
+            "bytes": 66910
+          },
+          {
+            "route": "images/solo-okada-himeji-titanium-classic-ring-v72.webp",
+            "kind": "guide image",
+            "sha256": "93906e1fd976cf4a40ec1064805424ce1ecf6b5d04d25b3e12e9bd3866fc3b8b",
+            "bytes": 108490
+          },
+          {
+            "route": "ja/places/kanagawa/",
+            "kind": "guide",
+            "sha256": "41fe31aa7898bfc25b3a0ce0d4ffea88901788628b5242eb969011dd96feb344",
+            "bytes": 195560
+          },
+          {
+            "route": "ja/objects/hamamatsuya-muku-yosegi-pendant/",
+            "kind": "guide product",
+            "sha256": "80cf18f2267017520ded22f1fa9ad340d18d943193de0362afb5308f4b1fea31",
+            "bytes": 69692
+          },
+          {
+            "route": "images/solo-hamamatsuya-pendant-v14.webp",
+            "kind": "guide image",
+            "sha256": "15430f9240fb340409fa741724cb00a859fe223c950bee791178b6f35101e706",
+            "bytes": 141564
+          },
+          {
+            "route": "ja/objects/yogado-kamakura-bori-camellia-brooch/",
+            "kind": "guide product",
+            "sha256": "b850facc13572434ab0829641488c451cabb72e27b8232c23a9856390041a3c8",
+            "bytes": 66620
+          },
+          {
+            "route": "images/solo-yogado-kamakura-bori-camellia-brooch-v66.webp",
+            "kind": "guide image",
+            "sha256": "949cba8854504d792063f5b6087654c9a0a8de5b42ee1853395d0ea9a06a2541",
+            "bytes": 199846
+          },
+          {
+            "route": "ja/objects/somm-yokohama-sterling-gimmel-hammered-ring-35/",
+            "kind": "guide product",
+            "sha256": "230e9d74b136a197c72c99f53045a2a90ae3422df9830ff47240f53cae78e836",
+            "bytes": 69044
+          },
+          {
+            "route": "images/solo-somm-yokohama-sterling-gimmel-hammered-ring-35-v67.webp",
+            "kind": "guide image",
+            "sha256": "6d6e55c33115d5237d7486dde7caaa45c7c91098ac08a36a910e29e02e77406e",
+            "bytes": 28028
+          },
+          {
+            "route": "ja/places/kyoto/",
+            "kind": "guide",
+            "sha256": "d5d2b752fbb25b80e0346a8196ef55dd3983be166bda935f978b4d18fc48f317",
+            "bytes": 157781
+          },
+          {
+            "route": "ja/objects/coyorimi-tamamusubi-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "a6f595ae446d96ab18b7896339c0dbae1b60a89dd6dc49f88a763c796fd8818d",
+            "bytes": 68865
+          },
+          {
+            "route": "images/solo-coyorimi-tamamusubi-clip-on-earrings-v14.webp",
+            "kind": "guide image",
+            "sha256": "5505bf4b67797d9afb3f26465e140ab6457dac52c53843a0d93760b5c46baedf",
+            "bytes": 31828
+          },
+          {
+            "route": "ja/objects/showen-edo-uchi-silk-bracelet/",
+            "kind": "guide product",
+            "sha256": "8b8eceba72f68c77f7ab9dc725c3786b23441cc55e030eb1a89cee153cabbed3",
+            "bytes": 68968
+          },
+          {
+            "route": "images/solo-showen-edo-uchi-silk-bracelet-v14.webp",
+            "kind": "guide image",
+            "sha256": "a2edb4d93524873110952c05fa47030851b63ff9259fa1a099d77e536e06f392",
+            "bytes": 79504
+          },
+          {
+            "route": "ja/objects/nakajima-openwork-rose-drop-pendant-i420/",
+            "kind": "guide product",
+            "sha256": "3c4a9d82793e05dd49c215644c298e5b699cde787c8edc9b5c00884f07faf5fc",
+            "bytes": 68144
+          },
+          {
+            "route": "images/solo-nakajima-openwork-rose-drop-pendant-i420-v67.webp",
+            "kind": "guide image",
+            "sha256": "ae955bade1de13698a2d87c9de3480449be3fef5a0b971246b331eb4384de511",
+            "bytes": 60432
+          },
+          {
+            "route": "ja/places/nara/",
+            "kind": "guide",
+            "sha256": "e28420f9626c7b329d188ee979d15ec8ff0abf800d69a239b2304d6597dc7a96",
+            "bytes": 149095
+          },
+          {
+            "route": "ja/objects/atelier-ozaki-naramachi-sakura-gold-silver-ring/",
+            "kind": "guide product",
+            "sha256": "074256cd66a51c24f8fcbb012519848698a9650f8ede34d4617132c49d0840fd",
+            "bytes": 67508
+          },
+          {
+            "route": "images/solo-atelier-ozaki-naramachi-sakura-gold-silver-ring-v37.webp",
+            "kind": "guide image",
+            "sha256": "b7d29010dc7596cb9c67ed1ab7649793431e85d603c7a968e96838ae48853cfe",
+            "bytes": 52706
+          },
+          {
+            "route": "ja/objects/je-et-nous-nara-deer-silhouette-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "01b8d89ed1a6ce584e0a7aca2e7fcb8c490c81b466a4969aa500f871a58323a9",
+            "bytes": 66823
+          },
+          {
+            "route": "images/solo-je-et-nous-nara-deer-silhouette-silver-necklace-v66.webp",
+            "kind": "guide image",
+            "sha256": "f1c88804b9de156ca823344f51e2b113a514b9b41691f58794193f7889037121",
+            "bytes": 28542
+          },
+          {
+            "route": "ja/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/",
+            "kind": "guide product",
+            "sha256": "f8e4ac5e6e67e73a3462564f0d92dcd976bd5a71444c3c850cfc82578130725c",
+            "bytes": 69285
+          },
+          {
+            "route": "images/solo-sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021-v60.webp",
+            "kind": "guide image",
+            "sha256": "d3fbdd25603538f86e3018d993ba7539648dc46cef8e9aeb531cc550286ace51",
+            "bytes": 160730
+          },
+          {
+            "route": "ja/places/okinawa/",
+            "kind": "guide",
+            "sha256": "b993f46adb2b6b7231da4c9db3874d79b0959967159a3120be0b827104d0a05a",
+            "bytes": 162484
+          },
+          {
+            "route": "ja/objects/kanoa-okinawa-blue-hotaru-glass-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "6896aa4a858d854b8c83c588b5642c65f883fbc3a9891aa4c9ad2a4d8812dada",
+            "bytes": 76467
+          },
+          {
+            "route": "images/solo-kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-v36.webp",
+            "kind": "guide image",
+            "sha256": "7489978f9a73bc77f43ab32f2ddba7e724942a55cba46eefebf234fafe8b6324",
+            "bytes": 101480
+          },
+          {
+            "route": "ja/objects/true-blue-kouri-upcycled-marine-plastic-bracelet-blue/",
+            "kind": "guide product",
+            "sha256": "47f11a13574a5cda36f29f375ee490b3ae413e2b3ff1cc65ced18e3159187cfc",
+            "bytes": 70148
+          },
+          {
+            "route": "images/solo-true-blue-kouri-upcycled-marine-plastic-bracelet-blue-v72.webp",
+            "kind": "guide image",
+            "sha256": "fe4770d05cb45a2c676f53999ba7975aa03dcd0148059aab580e7ba6f4dc2085",
+            "bytes": 295928
+          },
+          {
+            "route": "ja/objects/tilla-earth-ishigaki-minsa-silver-sapphire-ring-l/",
+            "kind": "guide product",
+            "sha256": "22e78b81806e436450c03527c386995a268b62b2db6cd022f870a43526243b97",
+            "bytes": 68360
+          },
+          {
+            "route": "images/solo-tilla-earth-ishigaki-minsa-silver-sapphire-ring-l-v49.webp",
+            "kind": "guide image",
+            "sha256": "6355d52ec2333e72e77e0867e141715cf49ac8d97b56c9f7080cf4c0c92bab20",
+            "bytes": 49398
+          },
+          {
+            "route": "ja/places/osaka/",
+            "kind": "guide",
+            "sha256": "b71410c45ad9341578e32fe64d908853334c3ea27f78b578fb03baf3dde2a200",
+            "bytes": 158164
+          },
+          {
+            "route": "ja/objects/sangetsu-irodori-tombodama-necklace/",
+            "kind": "guide product",
+            "sha256": "bacd9b17f688ec84a3de4894b0248d66ca4fc29910466ce38f3d77f7390fbd94",
+            "bytes": 71519
+          },
+          {
+            "route": "images/solo-sangetsu-irodori-tombodama-necklace-v14.webp",
+            "kind": "guide image",
+            "sha256": "2653b9bfb290b6b421c434504d63dcd288f1243b39d9dac8285e8a23876e213b",
+            "bytes": 38800
+          },
+          {
+            "route": "ja/objects/ops-osaka-silver-tone-dragonfly-necklace-4936rp/",
+            "kind": "guide product",
+            "sha256": "efaf3a8dd7133656969fe07ef8c0821bd208bacd4b4274f577f88b7ebbd7b275",
+            "bytes": 67085
+          },
+          {
+            "route": "images/solo-ops-osaka-silver-tone-dragonfly-necklace-4936rp-v56.webp",
+            "kind": "guide image",
+            "sha256": "be63e1f3aed2d0b0d88b2a1cfedb3245edae2b67cf527bae45fa0b717ea28bbe",
+            "bytes": 139532
+          },
+          {
+            "route": "ja/places/tokyo/",
+            "kind": "guide",
+            "sha256": "15d4b140f819f48cd57ce13e2b949865b0bb9319a285877e2503e44f113ee1a1",
+            "bytes": 163014
+          },
+          {
+            "route": "ja/objects/hario-little-tears-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "9cc4dbbea366f58fffedf0cd59a546b67a62ea6aa2073f065ca240266fdc868c",
+            "bytes": 71421
+          },
+          {
+            "route": "images/solo-hario-little-tears-clip-on-earrings-v14.webp",
+            "kind": "guide image",
+            "sha256": "62277f20091cefcdad3e6e18077001deb6d39862b288a58824f0cba8bb7d8372",
+            "bytes": 19780
+          },
+          {
+            "route": "ja/objects/rinzen-leaf-glass-pendant/",
+            "kind": "guide product",
+            "sha256": "4754a1c32ccefbbaf0336c3641f8adb834f51a049d019763a2a6d3659b270436",
+            "bytes": 72152
+          },
+          {
+            "route": "images/solo-rinzen-leaf-glass-pendant-v66.webp",
+            "kind": "guide image",
+            "sha256": "5775cee8f581c076d7519f1a49031d0c4fe2db6f453336e1cc0ca53d4b0266d1",
+            "bytes": 52386
+          },
+          {
+            "route": "ja/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "guide product",
+            "sha256": "4ec3f4e1f5eef67f67be64b1c013c2106139fbd8dc4ffc3e6b3e6d8c118584ca",
+            "bytes": 69678
+          },
+          {
+            "route": "images/solo-sirisiri-page-blue-enamel-pierced-earrings-r2-v14.webp",
+            "kind": "guide image",
+            "sha256": "a736495306034fedff86e9e6696b41bf172380c90900933cc9afbce866995b07",
+            "bytes": 26336
+          },
+          {
+            "route": "ja/places/yamanashi/",
+            "kind": "guide",
+            "sha256": "811676a5d69af2876205a23ed133a685165d275a1ff3be84f4dfd7e7f50d214d",
+            "bytes": 139144
+          },
+          {
+            "route": "ja/objects/simprich-rose-quartz-necklace/",
+            "kind": "guide product",
+            "sha256": "fb5c0adf13b2c12869f1a990305c7718d32ae14e42cc278dd0281fe06cb844fe",
+            "bytes": 71915
+          },
+          {
+            "route": "images/solo-simprich-rose-quartz-necklace-v14.webp",
+            "kind": "guide image",
+            "sha256": "b9fa1c833de94a44f5a06cbf3a6397ad73b4f3c21cd26c646114ab6ec82891c0",
+            "bytes": 23158
+          },
+          {
+            "route": "ja/objects/to-labo-kofu-haku-rectangle-gold-leaf-necklace/",
+            "kind": "guide product",
+            "sha256": "150c1343b15f006321aa211771be68de10c732337b71f6ba7eb6342261f9c03b",
+            "bytes": 70872
+          },
+          {
+            "route": "images/solo-to-labo-kofu-haku-rectangle-gold-leaf-necklace-v55.webp",
+            "kind": "guide image",
+            "sha256": "363fab1fbfd6e1c164fdea0b0a83c271b583dcf96870cf62dafa90aa878d6c7f",
+            "bytes": 83286
+          },
+          {
+            "route": "ja/objects/foret-fujiyoshida-fuji-sakura-openwork-ring-10928395/",
+            "kind": "guide product",
+            "sha256": "de6e7d6205c579ef9ab3dc59e4d75555d32fa5b058a3fd7744bf8014e2c10861",
+            "bytes": 67419
+          },
+          {
+            "route": "images/solo-foret-fujiyoshida-fuji-sakura-openwork-ring-10928395-v73.webp",
+            "kind": "guide image",
+            "sha256": "2423c7a1731cf7182b4d9df5bd03206a853c7dd9a4482870c09298e20fe577b8",
+            "bytes": 110420
+          },
+          {
+            "route": "en/places/",
+            "kind": "hub",
+            "sha256": "27248835ec92bfb0fd6f3ecc42c5be0e36767223ef56eabf7564e3eed2c4bd6c",
+            "bytes": 289488
+          },
+          {
+            "route": "en/jewelry/clip-on-earrings/",
+            "kind": "feature",
+            "sha256": "7edadbab1924bf4990fdf5b8329920817ef95054150d1e3e8a9c079a1d51de90",
+            "bytes": 49478
+          },
+          {
+            "route": "en/gifts/japanese-souvenirs/",
+            "kind": "feature",
+            "sha256": "ddc7fb2302770dfa8bc928579770674a067d507415ae22aeee1bff89b85953a7",
+            "bytes": 44970
+          },
+          {
+            "route": "en/places/aichi/",
+            "kind": "guide",
+            "sha256": "8ce45f9f17ed251d0033e816edfcad8785a4735f71392dcd09e290ff227f6e25",
+            "bytes": 157798
+          },
+          {
+            "route": "en/objects/kato-suke-round-ring/",
+            "kind": "guide product",
+            "sha256": "a36a3d3fd60158ffaa330bc5e814ed8182baa4572efcfa37a28fa57a6958b205",
+            "bytes": 69843
+          },
+          {
+            "route": "en/objects/caravella-nagoya-arabesque-silver-pair-rings-11-15/",
+            "kind": "guide product",
+            "sha256": "f3a255d2c7eef50346af65a2615403515f33e53799c6f49ad9f44bf0fb6c772a",
+            "bytes": 64512
+          },
+          {
+            "route": "en/objects/chugaitoen-wokashi-engi-mandarin-duck-pin/",
+            "kind": "guide product",
+            "sha256": "e96f9571a4c6a8a56fdb8138dee7e7cc705b3782ba79bf8e4a2951ca4bb7b4fa",
+            "bytes": 65597
+          },
+          {
+            "route": "en/places/chiba/",
+            "kind": "guide",
+            "sha256": "850796b422b9d99fb1da9bb4e1baced72b03e67119a012d405bd1aedf688eaf4",
+            "bytes": 158373
+          },
+          {
+            "route": "en/objects/arcos-cosmic-spiral-pendant/",
+            "kind": "guide product",
+            "sha256": "d7c236b1343082d52faf628179fbdb2cfde96840e8f274ebd6aec27515a530a9",
+            "bytes": 65923
+          },
+          {
+            "route": "en/objects/sghr-lolly-wine-red-glass-ring-13/",
+            "kind": "guide product",
+            "sha256": "f3ca7c39e90222f5cf3957c6a1fc8da82f92bc1438915c191531827c79b66bc1",
+            "bytes": 69598
+          },
+          {
+            "route": "en/objects/ryuzu-chiba-oxidized-spiral-hammered-silver-ring-11/",
+            "kind": "guide product",
+            "sha256": "3f2550b4057958dd8af1d6318d3692c7f7f75030cebda9b8124e637d4ca48eb2",
+            "bytes": 65598
+          },
+          {
+            "route": "en/places/fukuoka/",
+            "kind": "guide",
+            "sha256": "1f4ac19f5e5c7692525b611bc85ddb2458a6373df0e4299c398e3669e4113227",
+            "bytes": 145355
+          },
+          {
+            "route": "en/objects/iwaya-yame-hand-carved-pink-blue-urushi-ring-no10/",
+            "kind": "guide product",
+            "sha256": "116d34cab88555230eed2718d1ea3008ca606ef3596df453bd614279b1ddbed9",
+            "bytes": 70576
+          },
+          {
+            "route": "en/objects/itohen-kokura-ori-butterfly-necklace/",
+            "kind": "guide product",
+            "sha256": "b913aa62dee022690a63f3d6d8a997cf1c14acaac993fb31915e74479cc4681f",
+            "bytes": 68205
+          },
+          {
+            "route": "en/objects/tabinokiseki-itoshima-neko-clear-aroma-necklace/",
+            "kind": "guide product",
+            "sha256": "6b08235787ab89a4ce327f5d4f9f2b1026a1ad774cfa4d66ca235cd7e3f0bdba",
+            "bytes": 69640
+          },
+          {
+            "route": "en/places/hokkaido/",
+            "kind": "guide",
+            "sha256": "532c6c2752a1daef8a3d2883b9eb3aea408a7f0af430349e159c9e25f5ef6716",
+            "bytes": 161866
+          },
+          {
+            "route": "en/objects/toytoy-sirokani-pe-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "34e680a88162a5848adedf735097617511bf5d0ffccf4a60e5fb2988b7adc15e",
+            "bytes": 68352
+          },
+          {
+            "route": "en/objects/yukieglass-mint-veil-earrings/",
+            "kind": "guide product",
+            "sha256": "6812032caf1dc719f199de4f258c29ea3e1d25f2150863395982a352108ec6de",
+            "bytes": 68293
+          },
+          {
+            "route": "en/objects/kotan-ya-akan-ainu-moreu-necklace/",
+            "kind": "guide product",
+            "sha256": "b7aef55f320e4e6e606b1003e1ef98a0cf19a3ac88d71a604859278968a0f33a",
+            "bytes": 65300
+          },
+          {
+            "route": "en/places/hyogo/",
+            "kind": "guide",
+            "sha256": "e7205d1c47407712cc0c19b2f2a0c3a5612091735a26c4d3bab6e887b3caea1a",
+            "bytes": 168805
+          },
+          {
+            "route": "en/objects/pearl-pearl-kobe-white-akoya-flower-pendant/",
+            "kind": "guide product",
+            "sha256": "5714570753b0aac4e8245f2a3f2ec00158fa44844e3d6003cf62a33a9ccfea7f",
+            "bytes": 70322
+          },
+          {
+            "route": "en/objects/carrat-awaji-shimatama-shell-pearl-clip-ons-11/",
+            "kind": "guide product",
+            "sha256": "bc87c4941cf79de6309e63e7818d2647029afb7ef1ba36a936ef1eca304a8149",
+            "bytes": 68091
+          },
+          {
+            "route": "en/objects/okada-himeji-titanium-classic-ring/",
+            "kind": "guide product",
+            "sha256": "17bc07dfb4c7f674c9312ea4313dfd80242430253bdcb21980da9e1c5681846d",
+            "bytes": 65022
+          },
+          {
+            "route": "en/places/kanagawa/",
+            "kind": "guide",
+            "sha256": "a26856bad581d2c8eef52c50f3556f7f3603f9908654c507e7cd436552126506",
+            "bytes": 193090
+          },
+          {
+            "route": "en/objects/hamamatsuya-muku-yosegi-pendant/",
+            "kind": "guide product",
+            "sha256": "f7dd19a8e60565454b4ee4098f00a9b96e15ac3ab3ca7e84ec7c7ac80bad3ec6",
+            "bytes": 67931
+          },
+          {
+            "route": "en/objects/yogado-kamakura-bori-camellia-brooch/",
+            "kind": "guide product",
+            "sha256": "36d013f524208b0bb5e74f0c40a1d39510776745e6658baaa6217afce2820332",
+            "bytes": 64723
+          },
+          {
+            "route": "en/objects/somm-yokohama-sterling-gimmel-hammered-ring-35/",
+            "kind": "guide product",
+            "sha256": "4981af5e37d88688f48c52049b4edaa7fade20d9ef7c51f9afd6bc474e3cc1f8",
+            "bytes": 67243
+          },
+          {
+            "route": "en/places/kyoto/",
+            "kind": "guide",
+            "sha256": "666f4a1714c6f48d1db16590d491d761e5c7928f291e89bef17f0583b78fe263",
+            "bytes": 156104
+          },
+          {
+            "route": "en/objects/coyorimi-tamamusubi-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "6cebf600073d4d99598e83b35c482549f23124db5e5a8651c47bfc42126e75a2",
+            "bytes": 66515
+          },
+          {
+            "route": "en/objects/showen-edo-uchi-silk-bracelet/",
+            "kind": "guide product",
+            "sha256": "034ba2788daf7bf70e2ea8e379ae72d64e53f0bd955e6de9dadf9923bc99d8ea",
+            "bytes": 66462
+          },
+          {
+            "route": "en/objects/nakajima-openwork-rose-drop-pendant-i420/",
+            "kind": "guide product",
+            "sha256": "33798016cbb27b8b07017d08f77a5432b1053bd6a819340811e85095fc2f2a39",
+            "bytes": 66401
+          },
+          {
+            "route": "en/places/nara/",
+            "kind": "guide",
+            "sha256": "d77bd69fc16b9d950ff3dfd818c9e1a9110a062f0633239b4a6b233a1c5b07bb",
+            "bytes": 147618
+          },
+          {
+            "route": "en/objects/atelier-ozaki-naramachi-sakura-gold-silver-ring/",
+            "kind": "guide product",
+            "sha256": "88f05389955f2c71d71630936f93be3f7a67182465d76f54db89099b502798e1",
+            "bytes": 66205
+          },
+          {
+            "route": "en/objects/je-et-nous-nara-deer-silhouette-silver-necklace/",
+            "kind": "guide product",
+            "sha256": "07ff78de798db4571402a91442009192487e97671c1b09cb3528e9a5f89ec03f",
+            "bytes": 64952
+          },
+          {
+            "route": "en/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/",
+            "kind": "guide product",
+            "sha256": "cf0eeb21736d445053a6875455cd51b1aedc1cafc35e24d7e8c8e96df56ec123",
+            "bytes": 67949
+          },
+          {
+            "route": "en/places/okinawa/",
+            "kind": "guide",
+            "sha256": "29fe02a4509d94327589ef43e5b3a176b51863c152fc5b5ec7e7c1d7687812b2",
+            "bytes": 160432
+          },
+          {
+            "route": "en/objects/kanoa-okinawa-blue-hotaru-glass-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "2d216ea1eac55ae92a2d528ee97aa0d4bc005295097ce199399a193b9634663d",
+            "bytes": 74111
+          },
+          {
+            "route": "en/objects/true-blue-kouri-upcycled-marine-plastic-bracelet-blue/",
+            "kind": "guide product",
+            "sha256": "aedd8d4ede16d7439dda9ba19413fb1e43a02b632926d8c0fab367ff3b989aaa",
+            "bytes": 68330
+          },
+          {
+            "route": "en/objects/tilla-earth-ishigaki-minsa-silver-sapphire-ring-l/",
+            "kind": "guide product",
+            "sha256": "c430282abeafd40348972565bcef6d1826a75b38594c299f3161b5deb0a4aee2",
+            "bytes": 66437
+          },
+          {
+            "route": "en/places/osaka/",
+            "kind": "guide",
+            "sha256": "6a1241c51dbb7510701007a741bad3f58643722275ae2b24fa0f387b7d2bcfcb",
+            "bytes": 156316
+          },
+          {
+            "route": "en/objects/sangetsu-irodori-tombodama-necklace/",
+            "kind": "guide product",
+            "sha256": "779204ec4dd9656ea277c1995f8b9389757200df5e9fa362926176d777898cdd",
+            "bytes": 69347
+          },
+          {
+            "route": "en/objects/ops-osaka-silver-tone-dragonfly-necklace-4936rp/",
+            "kind": "guide product",
+            "sha256": "5fd51e43ca88f43b45d0446d45ef00f77d09bba40e30506a94123b52b81edd75",
+            "bytes": 65066
+          },
+          {
+            "route": "en/places/tokyo/",
+            "kind": "guide",
+            "sha256": "91df34e1158db3149faf17ce0dd9ecea8b8068a1bc221126beea16e94364013f",
+            "bytes": 161677
+          },
+          {
+            "route": "en/objects/hario-little-tears-clip-on-earrings/",
+            "kind": "guide product",
+            "sha256": "1e32f39cd287218913d5be383006602c772f4fcbe0636e663bc817c56547b9d9",
+            "bytes": 69045
+          },
+          {
+            "route": "en/objects/rinzen-leaf-glass-pendant/",
+            "kind": "guide product",
+            "sha256": "4ae8f5c2d7ebae6d7ac18d89b7a23ac92504a08c9239ce7a5b573b9487936095",
+            "bytes": 69540
+          },
+          {
+            "route": "en/objects/sirisiri-page-blue-enamel-pierced-earrings/",
+            "kind": "guide product",
+            "sha256": "026d6244a46794a9692b6aefba26e078d432ed6d7b3131e4168cf04facfd2bfb",
+            "bytes": 67385
+          },
+          {
+            "route": "en/places/yamanashi/",
+            "kind": "guide",
+            "sha256": "b0f9e27e8841d0524f4f8705f2b9a81042744ea0ca4404824bb7bf8eb9cce524",
+            "bytes": 137112
+          },
+          {
+            "route": "en/objects/simprich-rose-quartz-necklace/",
+            "kind": "guide product",
+            "sha256": "be3f31a2baf8af78834db29489dcf411a5ef3b117828c585207915cedd7589f9",
+            "bytes": 69102
+          },
+          {
+            "route": "en/objects/to-labo-kofu-haku-rectangle-gold-leaf-necklace/",
+            "kind": "guide product",
+            "sha256": "4c4ca1dc80be7f31cf4b2ecf6a48de5c2df35c7ecea1f8cd252830f9cda16e80",
+            "bytes": 69183
+          },
+          {
+            "route": "en/objects/foret-fujiyoshida-fuji-sakura-openwork-ring-10928395/",
+            "kind": "guide product",
+            "sha256": "4127702c3493bd0e30a99d89156309af783e10c6b2c247f6888f97b63dcfcb51",
+            "bytes": 66105
+          }
+        ]
+      },
+      "httpSummary": {
+        "id": "pages",
+        "sitemap": {
+          "urls": 2326,
+          "sha256": "cd29d6febdae5501ba69292ccbdb5765f2e4ec1e620b910a911550ad9dab495f",
+          "byteMatch": true,
+          "baselineMembershipEqual": true
+        },
+        "guideCardLinks": 70,
+        "checked": 135,
+        "counts": {
+          "hub": 2,
+          "feature": 4,
+          "guide": 24,
+          "guide product": 70,
+          "guide image": 35
+        },
+        "errors": []
+      }
+    }
+  ],
+  "imageParity": {
+    "checkedAt": "2026-12-15T08:45:19.475Z",
+    "method": "SHA-256 files of the previously published Pages manifest compared with both 089 release-profile WebP sets.",
+    "baseline": "docs/delivery-proofs/pages-v0.45.12-sha256.json",
+    "profiles": [
+      {
+        "profile": "apex",
+        "images": 1324,
+        "missing": 0,
+        "added": 0,
+        "shaDiffered": 0
+      },
+      {
+        "profile": "pages",
+        "images": 1324,
+        "missing": 0,
+        "added": 0,
+        "shaDiffered": 0
+      }
+    ]
+  },
+  "pagesAllFiles": {
+    "method": "SHA-256 of every generated file and the corresponding public GitHub Pages HTTPS response, including index.html files.",
+    "checkedAt": "2026-12-15T08:49:39.567Z",
+    "counts": {
+      "files": 3684,
+      "html": 2342,
+      "webp": 1324,
+      "matchedPublicResponses": 3684,
+      "failures": 0
+    },
+    "manifest": "docs/delivery-proofs/pages-v0.45.13-sha256.json"
+  }
+}

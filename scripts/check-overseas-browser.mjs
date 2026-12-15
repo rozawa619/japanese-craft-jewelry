@@ -31,10 +31,17 @@ async function tapAnchor(page, link, hash) {
   await page.waitForURL(destination.href);
   const target = page.locator('[id="'+hash.slice(1)+'"]:target');
   await target.waitFor({state:'visible'});
-  await expect.poll(() => target.evaluate(element => {
+  const storeTarget = hash.startsWith('#visit-store-');
+  await expect.poll(() => target.evaluate((element,isStore)=>{
+    if (isStore) {
+      const heading = element.querySelector('h3');
+      if (!heading) return false;
+      const {top,bottom} = heading.getBoundingClientRect();
+      return top>=0&&bottom<=window.innerHeight;
+    }
     const { top, bottom } = element.getBoundingClientRect();
     return top >= -2 && top < window.innerHeight / 2 && bottom > 0;
-  }),{message:'The selected section should scroll into view: '+destination.href}).toBe(true);
+  },storeTarget),{message:'The selected section should scroll into view: '+destination.href,timeout:storeTarget?10000:5000}).toBe(true);
   return target;
 }
 

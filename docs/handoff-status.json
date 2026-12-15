@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:28:58.150Z",
+  "updatedAt": "2026-12-15T08:59:29.055Z",
   "entryPoint": "START_HERE.md",
   "monetization": {
     "affiliateAuditCommit": "1a3f72ef36ff44a035ef65b616787df28ba09ca9",
@@ -111,12 +111,12 @@
     "scope": "Bilingual Japanese craft jewelry editorial site with a dedicated SORA contact page. No checkout, shipping or blog."
   },
   "handoff": {
-    "specification": "088-sitewide-visual-discovery",
+    "specification": "089-regional-shop-guides",
     "status": "deployed_ci_and_live_verified",
     "activeSiteImplementationTask": null,
     "nextAction": "県内地図の未掲載エリアと掲載数の少ない県を優先して、15点未満の37都道府県に必要な残り86点を調査する。調査の段階と保留理由は docs/research/prefecture-depth-second-wave-2026-12-13.json に記録。小笠原は今回の対象外。",
     "currentGitHeadCommand": "git rev-parse HEAD",
-    "verificationReport": "specs/088-sitewide-visual-discovery/validation.md",
+    "verificationReport": "specs/089-regional-shop-guides/validation.md",
     "maintenanceVerificationReport": "docs/dependency-security-2026-12-11.md",
     "snsReferralReport": "docs/sns-referral-2026-12-11.md",
     "historicalVerification": {
@@ -181,17 +181,17 @@
     "purchaseAvailabilityNextAction": "For the three priority pieces, obtain a maker or authorized seller response before marking exact on-site stock. Record on-site findings in the research ledger. Keep public purchase routes limited to verified maker or authorized retailer offers."
   },
   "production": {
-    "version": "0.45.12",
-    "applicationCommit": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd",
-    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.12-sha256.json",
+    "version": "0.45.13",
+    "applicationCommit": "a691231b83586067284b7f347092662a45da20fd",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.13-sha256.json",
     "actions": {
-      "id": 49496718281,
-      "headSha": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd",
+      "id": 49500777656,
+      "headSha": "a691231b83586067284b7f347092662a45da20fd",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718281",
-      "deploymentCompletedAt": "2026-12-15T08:24:17Z",
-      "observedAt": "2026-12-15T08:28:58.150Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777656",
+      "deploymentCompletedAt": "2026-12-15T08:48:47Z",
+      "observedAt": "2026-12-15T08:59:29.055Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -840,41 +840,41 @@
       "contactJa": "https://rozawa619.github.io/japanese-craft-jewelry/ja/contact/",
       "contactEn": "https://rozawa619.github.io/japanese-craft-jewelry/en/contact/"
     },
-    "report": "specs/088-sitewide-visual-discovery/validation.md",
-    "verification": "specs/088-sitewide-visual-discovery/validation.md",
-    "outputManifest": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json",
+    "report": "specs/089-regional-shop-guides/validation.md",
+    "verification": "specs/089-regional-shop-guides/validation.md",
+    "outputManifest": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json",
     "outputManifestStatus": "all_pages_profile_files_match_public_and_scoped_dual_host_mobile_verified",
-    "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.11-sha256.json",
+    "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.12-sha256.json",
     "buildArtifact": {
-      "id": 16858585251,
+      "id": 16859409621,
       "name": "github-pages",
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16858585251/zip",
-      "bytes": 153714933,
-      "digest": "sha256:79affefaf6b8fafc62698ee068ed1617066408e5d35098ab3151dba5318420e8",
-      "expiresAt": "2026-12-16T08:23:51Z",
-      "headSha": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd"
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16859409621/zip",
+      "bytes": 153774180,
+      "digest": "sha256:8465338075c1ba0630db282e1e40021f9221027381d9b90bb933ac786a32e903",
+      "expiresAt": "2026-12-16T08:48:14Z",
+      "headSha": "a691231b83586067284b7f347092662a45da20fd"
     },
     "ci": {
       "workflowFilesChanged": 0,
       "bootstrapPnpm": "11.29.0",
-      "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718357",
-      "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718281",
+      "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777609",
+      "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777656",
       "conclusion": "success"
     },
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718357",
+      "applicationCommit": "a691231b83586067284b7f347092662a45da20fd",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777609",
       "workersBuildConclusion": "success",
-      "workersCheckId": 152377414969,
-      "completedAt": "2026-12-15T08:24:13Z",
-      "method": "Public HTML and representative photo bytes, exact sitemap membership, source disclosure and Edge mobile navigation checks.",
+      "workersCheckId": 152391170728,
+      "completedAt": "2026-12-15T08:48:20Z",
+      "method": "Public response bytes, exact sitemap membership and Edge mobile navigation to exact store details.",
       "counts": {
         "sitemapUrls": 2327,
-        "html": 227,
-        "mobile": 40
+        "html": 100,
+        "mobile": 56
       },
-      "record": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json"
+      "record": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json"
     }
   },
   "snapshot": {
@@ -1232,7 +1232,8 @@
     "084-overseas-discovery",
     "085-product-search-review",
     "087-traveler-shopping-content",
-    "088-sitewide-visual-discovery"
+    "088-sitewide-visual-discovery",
+    "089-regional-shop-guides"
   ],
   "historicalOnlyScripts": [
     {
@@ -1267,7 +1268,7 @@
     }
   ],
   "verification": {
-    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718281",
+    "ci": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777656",
     "local": "specs/083-search-console-entry/validation.md",
     "assets": "docs/assets.json",
     "documentation": "specs/083-search-console-entry/validation.md",
@@ -1281,9 +1282,9 @@
     "externalReachability": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/48250629737",
     "externalRecheckPublicView": "docs/verified-national-v40-link-recheck.json",
     "prefectureAreaBrowser": "docs/prefecture-maintenance-v44-browser.json",
-    "customCi": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718357",
+    "customCi": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777609",
     "soraMobile": "docs/sora-mobile-search-2026-12-12-browser.json",
-    "dualHostHttp": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json",
+    "dualHostHttp": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json",
     "imageSourceAccuracy": {
       "record": "specs/065-image-source-accuracy/validation.md",
       "publicEvidence": "docs/image-source-accuracy-v65-live.json",
@@ -1480,9 +1481,10 @@
     "productSearchReview085": "specs/085-product-search-review/validation.md",
     "heldSourceFollowup": "specs/085-product-search-review/validation.md",
     "travelerShoppingContent087": "specs/087-traveler-shopping-content/validation.md",
-    "sitewideVisualDiscovery088": "specs/088-sitewide-visual-discovery/validation.md"
+    "sitewideVisualDiscovery088": "specs/088-sitewide-visual-discovery/validation.md",
+    "regionalShopGuides089": "specs/089-regional-shop-guides/validation.md"
   },
-  "snapshotVersion": "0.45.12",
+  "snapshotVersion": "0.45.13",
   "mapCoverage": {
     "prefectures": 47,
     "prefecturePages": 94,
@@ -1846,32 +1848,32 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "liveVerification": {
-    "recordedAt": "2026-12-15T08:28:58.150Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718281",
-    "applicationCommit": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd",
-    "artifactId": 16858585251,
-    "outputManifest": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json",
+    "recordedAt": "2026-12-15T08:59:29.055Z",
+    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777656",
+    "applicationCommit": "a691231b83586067284b7f347092662a45da20fd",
+    "artifactId": 16859409621,
+    "outputManifest": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json",
     "generatedFiles": 3684,
     "canonicalUrls": 2326,
     "canonicalUrlsBothHosts": 4653,
-    "liveCanonicalPagesChecked": 453,
+    "liveCanonicalPagesChecked": 200,
     "customDomain": {
       "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "a228c7e777d20c89f1a0ff1d3ae1027a92d3a9bd",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49496718357",
+      "applicationCommit": "a691231b83586067284b7f347092662a45da20fd",
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49500777609",
       "workersBuildConclusion": "success",
-      "workersCheckId": 152377414969,
-      "completedAt": "2026-12-15T08:24:13Z",
-      "method": "Public HTML and representative photo bytes, exact sitemap membership, source disclosure and Edge mobile navigation checks.",
+      "workersCheckId": 152391170728,
+      "completedAt": "2026-12-15T08:48:20Z",
+      "method": "Public response bytes, exact sitemap membership and Edge mobile navigation to exact store details.",
       "counts": {
         "sitemapUrls": 2327,
-        "html": 227,
-        "mobile": 40
+        "html": 100,
+        "mobile": 56
       },
-      "record": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json"
+      "record": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json"
     },
-    "responseEvidence": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json",
-    "browserReport": "docs/delivery-proofs/sitewide-visual-v0.45.12-live.json"
+    "responseEvidence": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json",
+    "browserReport": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json"
   },
   "areaLocationReview": {
     "reviewedAt": "2026-12-09",
@@ -2203,5 +2205,42 @@
     },
     "checkedOnJst": "2026-12-15",
     "nextAction": "Use the 088 census and browser checks when changing collection images, product cards or visit anchors. Verify representative images against the existing product-to-image records."
+  },
+  "regionalShopGuides": {
+    "state": "deployed_ci_and_live_verified",
+    "specification": "specs/089-regional-shop-guides/requirements.md",
+    "verification": "specs/089-regional-shop-guides/validation.md",
+    "version": "0.45.13",
+    "applicationCommit": "a691231b83586067284b7f347092662a45da20fd",
+    "evidence": "docs/delivery-proofs/regional-shop-guides-v0.45.13-live.json",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.13-sha256.json",
+    "guideRegions": 12,
+    "activeRegionIds": [
+      "aichi",
+      "chiba",
+      "fukuoka",
+      "hokkaido",
+      "hyogo",
+      "kanagawa",
+      "kyoto",
+      "nara",
+      "okinawa",
+      "osaka",
+      "tokyo",
+      "yamanashi"
+    ],
+    "shopEntries": 35,
+    "localizedShopEntriesPerHost": 70,
+    "liveHttpResponsesChecked": 272,
+    "liveMobileViews": 112,
+    "regionHubFlows": 8,
+    "noScriptFlows": 4,
+    "pagesFilesMatched": 3684,
+    "liveSitemapUrls": {
+      "apex": 2327,
+      "githubPages": 2326
+    },
+    "checkedOnJst": "2026-12-15",
+    "nextAction": "Refresh shop, transport and booking information using the dated official source when visitor conditions change."
   }
 }
