@@ -1,28 +1,36 @@
 ---
 import {pagePath} from '../config/site';
+import TypeChoiceImage from './TypeChoiceImage.astro';
 import type {cityBuyingGuideFor} from '../lib/city-buying-guides';
 import {t,type Locale} from '../lib/i18n';
+import {productThumbnailFor} from '../lib/product-detail-images';
 interface Props { guide:NonNullable<ReturnType<typeof cityBuyingGuideFor>>; locale:Locale }
 const {guide,locale}=Astro.props;
 ---
 <section class="city-buying-guide" id="shops-and-pieces" tabindex="-1" aria-labelledby="city-buying-title">
   <div class="section-heading"><h2 id="city-buying-title">{guide.copy.heading}</h2></div>
-  <p>{guide.copy.intro}</p>
+  <p class="city-guide-intro">{guide.copy.intro}</p>
   <div class="city-guide-picks">
     {guide.picks.map(({product,store,reason,checkedOn,sourceUrl,visit})=><article data-city-guide-product={product.id}>
-      <p class="city-area" data-city-guide-area>{visit.copy[locale].area}</p>
-      <h3><a href={pagePath(`objects/${product.slug}/`,locale)}>{product.title}</a></h3>
-      {locale==='en'&&<p class="city-original" lang="ja">{product.originalTitle}</p>}
-      <p>{reason[locale]}</p>
-      <p><strong>{store.name[locale]}</strong><br/>{store.address[locale]}</p>
+      <header class="city-card-header">
+        <TypeChoiceImage locale={locale} productId={product.id} image={productThumbnailFor(product.id)}/>
+        <div>
+          <p class="city-area" data-city-guide-area>{visit.copy[locale].area}</p>
+          <h3><a href={pagePath(`objects/${product.slug}/`,locale)}>{product.title}</a></h3>
+        </div>
+      </header>
+      <p class="city-store-name">{store.name[locale]}</p>
       <dl class="city-visit" data-city-visit>
         <div><dt>{t(locale,'Getting there','アクセス')}</dt><dd>{visit.copy[locale].access}</dd></div>
         <div><dt>{t(locale,'When to fit it in','旅程に入れるなら')}</dt><dd>{visit.copy[locale].tip}</dd></div>
       </dl>
       <div class="city-guide-links">
-        <a class="text-link" href={store.officialStoreUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official shop information','公式の店舗案内')} <span aria-hidden="true">↗</span></a>
         <a class="text-link" data-city-guide-visit-link href={pagePath(`objects/${product.slug}/#official-and-visit-${product.id}`,locale)}>{t(locale,'Visit details and map','詳しい訪問案内と地図')} <span aria-hidden="true">→</span></a>
+        <a class="text-link" href={store.officialStoreUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official shop information','公式の店舗案内')} <span aria-hidden="true">↗</span></a>
       </div>
+      <p class="city-item-note">{reason[locale]}</p>
+      <p class="city-address">{store.address[locale]}</p>
+      {locale==='en'&&<p class="city-original" lang="ja">{product.originalTitle}</p>}
       <details><summary>{t(locale,'Verification source','出典と確認日')}</summary>
         <ul>
           <li><a href={sourceUrl} rel="noopener noreferrer" target="_blank">{t(locale,'Official source for the shop','店舗の公式情報')}</a> · <time datetime={checkedOn}>{checkedOn}</time></li>
@@ -40,20 +48,26 @@ const {guide,locale}=Astro.props;
 </section>
 <style>
 .city-buying-guide{padding:clamp(1rem,3vw,2rem);margin:1.5rem 0 2rem;border:1px solid var(--line);background:#efeee6;scroll-margin-top:5.5rem}
-.city-guide-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-block:1rem}
-.city-guide-picks article{min-width:0;padding:.9rem;border:1px solid var(--line);background:var(--paper,#faf9f3);overflow-wrap:anywhere}
-.city-guide-picks h3{font-size:1.15rem;line-height:1.35;margin:0 0 .3rem}
-.city-guide-picks h3 a{display:inline-block;min-height:44px}
-.city-guide-picks .text-link{display:inline-flex;align-items:center;min-height:44px}
+.city-buying-guide h2{text-wrap:balance}
+.city-guide-intro{max-width:65ch}
+.city-guide-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin-block:1rem}
+.city-guide-picks article{min-width:0;padding:clamp(.75rem,2vw,1rem);border:1px solid var(--line);background:var(--paper);overflow-wrap:anywhere}
+.city-card-header{--type-choice-image-size:clamp(75px,18vw,110px);display:grid;grid-template-columns:var(--type-choice-image-size) minmax(0,1fr);gap:.75rem;align-items:center;margin-bottom:.8rem}
+.city-guide-picks h3{font-size:clamp(1rem,1.8vw,1.25rem);line-height:1.35;margin:0;letter-spacing:normal}
+.city-guide-picks h3 a{display:inline-flex;align-items:center;min-height:44px;text-wrap:balance}
+.city-guide-picks .text-link{display:inline-flex;align-items:center;min-height:44px;gap:.4rem}
 .city-guide-picks summary{cursor:pointer;font-size:.8rem;min-height:44px}
-.city-area{margin:0 0 .45rem;color:var(--forest);font-weight:600}
-.city-visit{border-block:1px solid var(--line);padding-block:.65rem;margin-block:1rem}
-.city-visit div+div{margin-top:.6rem}
+.city-area{margin:0;color:var(--forest);font-size:.79rem;font-weight:600}
+.city-store-name{margin-bottom:.4rem;font-size:.86rem;font-weight:600}
+.city-visit{border-inline-start:2px solid var(--forest);background:var(--green);padding:.65rem .7rem;margin:0;font-size:.9rem}
+.city-visit div+div{margin-top:.65rem}
 .city-visit dt{font-weight:600}
 .city-visit dd{margin:0}
 .city-guide-links{display:flex;flex-wrap:wrap;column-gap:1rem}
+.city-item-note{margin:.4rem 0 .6rem;font-size:.9rem}
+.city-address,.city-original{margin:0 0 .4rem;font-size:.85rem}
 .city-guide-picks details ul{margin:0;padding-inline-start:1.15rem}
 .city-phrase{padding:.75rem 1rem;border-inline-start:2px solid var(--accent);background:var(--paper,#faf9f3)}
 .city-phrase p{margin:.3rem 0;font-size:.9rem}
-.city-original,.city-visit-note{font-size:.9rem}
+.city-visit-note{font-size:.9rem}
 </style>

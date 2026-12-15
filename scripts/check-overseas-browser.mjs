@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile,stat,writeFile} from 'node:fs/promises';
 import {extname,resolve,sep} from 'node:path';
-import {chromium} from '@playwright/test';
+import {chromium,expect} from '@playwright/test';
 
 const root = resolve(process.env.CHECK_DIST_DIR || 'dist');
 const origin = process.env.PUBLIC_SITE_URL || 'https://local.sora.test';
@@ -14,6 +14,7 @@ const issues = [];
 const rows = [];
 const browser = await chromium.launch({channel:process.env.CHECK_BROWSER_CHANNEL || 'msedge'});
 const mapFrames = 'iframe[src*="google.com/maps"], [data-inline-map-frame]';
+const aiCaption = /^(AI image|AIイメージ)$/;
 
 async function tapAnchor(page, link, hash) {
   const destination = new URL(await link.getAttribute('href'),page.url());
@@ -23,12 +24,10 @@ async function tapAnchor(page, link, hash) {
   await page.waitForURL(destination.href);
   const target = page.locator('[id="'+hash.slice(1)+'"]:target');
   await target.waitFor({state:'visible'});
-  await page.waitForFunction(id => {
-    const element = document.getElementById(id);
-    if (!element) return false;
+  await expect.poll(() => target.evaluate(element => {
     const { top, bottom } = element.getBoundingClientRect();
     return top >= -2 && top < window.innerHeight / 2 && bottom > 0;
-  },hash.slice(1));
+  }),{message:'The selected section should scroll into view: '+destination.href}).toBe(true);
   return target;
 }
 
@@ -43,6 +42,13 @@ async function chooseFeaturePiece(page) {
   for (const {hash,id} of destinations) {
     assert.ok(id,hash+' points to a product card');
     assert.equal(hash,'#piece-'+id);
+    const choice = page.locator(`[data-feature-quick-choice][href="${hash}"]`);
+    const illustration = choice.locator('img');
+    const comparisonImage = page.locator(`[id="piece-${id}"] img`).first();
+    assert.equal(await illustration.getAttribute('src'),await comparisonImage.getAttribute('src'));
+    assert.ok((await illustration.getAttribute('alt'))?.trim());
+    assert.match(await choice.locator('figcaption').innerText(),aiCaption);
+    await illustration.evaluate(img => img.decode());
   }
   const piece = await tapAnchor(page,choices.first(),destinations[0].hash);
   const sources = piece.locator('details');
@@ -62,6 +68,10 @@ async function visitFromCityGuide(page, capture) {
   assert.match(await phrase.innerText(),/[\p{Script=Hiragana}\p{Script=Han}]/u);
   const article = guide.locator('[data-city-guide-product]').first();
   assert.ok((await article.locator('[data-city-guide-area]').innerText()).trim());
+  const thumbnail = article.locator('img[data-type-choice-image]');
+  assert.ok((await thumbnail.getAttribute('alt'))?.trim());
+  assert.match(await article.locator('figcaption').innerText(),aiCaption);
+  await thumbnail.evaluate(img => img.decode());
   const visitNotes = await article.locator('[data-city-visit] dd').allTextContents();
   assert.equal(visitNotes.length,2);
   assert.ok(visitNotes.every(note=>note.trim()));
@@ -123,6 +133,7 @@ try {
           assert.ok(await links.count()>0,path);
           if (width===390) {
             if (path==='en/gifts/japanese-souvenirs/'&&process.env.CHECK_CAPTURE_OVERSEAS) {
+              await page.locator('[data-feature-quick-choice] img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
               await page.screenshot({path:process.env.CHECK_CAPTURE_OVERSEAS});
             }
             if (route.startsWith('places/')) {
