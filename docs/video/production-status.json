@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "nara-atelier-ozaki-naramachi-cobblestone-silver-gold-ring-14",
-  "nextAction": "Generate Nara episode 6 from unchanged v53 original using Frames only if actual 9:16 preview has headroom, both eyes/mouth and entire raised hand/ring/fingertips, otherwise Ingredients, or Gemini new chat. Verify silver cobblestone motif, single gold accent, exact finger and ring size, hand anatomy, fixed background and continuous post-speech expression; audition audio/lip sync. Next new selection: remaining published unused Nara products.",
+  "currentEpisodeId": "nara-sugimura-makie-red-fuji-kaisei-ring",
+  "nextAction": "Generate Nara episode 7 using unchanged v56 original; Flow Ingredients unless actual Frames preview fits full face, headroom, hand and ring; or Gemini new chat. Verify the exact Red Fuji landscape, fixed ornament, scale and same finger, hand anatomy, stable framing and natural post-speech reaction; audition audio/lip sync. Next new selection: remaining published unused Nara products.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -1995,6 +1995,26 @@
       "verification": "2026-12-16 JST: latest main handoff, production/SNS ledgers, spec v1.18, template v2.9, region and affiliate records reviewed. Compared four candidate original portraits (Atelier Ozaki cobblestone ring, jewelbeetle ring, Sugimura red Fuji ring, Atelier Ozaki sakura ring); chose cobblestone for existing vertical portrait, central raised hand and matching seller listings on Creema and minne. Similar ponytail style to Nara 2 but different original, navy top, hand pose and broader framing; full historical visual comparison not completed. Exact product/asset/path absent from 80 production entries and known SNS records. Recent ten dialogue checks [{\"id\":\"fukuoka-tabinokiseki-itoshima-ice-clear-glass-aroma-necklace\",\"matched\":false},{\"id\":\"fukuoka-itohen-kokura-ori-butterfly-necklace\",\"matched\":false},{\"id\":\"fukuoka-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10\",\"matched\":false},{\"id\":\"fukuoka-iwaya-urushi-9mm-hook-earrings\",\"matched\":false},{\"id\":\"fukuoka-tabinokiseki-itoshima-neko-clear-aroma-necklace\",\"matched\":false},{\"id\":\"nara-je-et-nous-nara-deer-silhouette-silver-necklace\",\"matched\":false},{\"id\":\"nara-nanao-shuka-nebula-16g-earrings\",\"matched\":false},{\"id\":\"nara-sakurakotoba-yoshino-cedar-heartwood-earrings\",\"matched\":false},{\"id\":\"nara-sugimura-hosoge-raden-pendant\",\"matched\":false},{\"id\":\"nara-taiankissho-yoshino-cedar-myoga-clip-on\",\"matched\":false}]; repository phrase search 0 matches, not exhaustive. Original 1024x1536 blob 6c6696b1318dd9f48ae28dbb8660ea5ae3adcdbc: estimated central 9:16 crop x80–944 retains both eyes, mouth, raised hand, visible fingertips and ring (~x490–545 y752–805); head top margin only ~10px in original, so verify headroom; side elbow may be clipped, hand remains in frame. Actual Flow preview unverified. Frames only if actual preview fits required elements, otherwise Ingredients. No image modification. Catalog official https://atelierozaki.theshop.jp/items/158333461 JPY36000, listed; direct page inaccessible to web tool today, Dec 15 inventory HTTP200. Same maker's minne https://minne.com/items/46359555 retrieved Dec 16 (crawl today): JPY36000, one remaining displayed, SV925/K10, size14, width approx 5mm, cart available. Same maker Creema https://www.creema.jp/item/21291403/detail indexed with matching title, motif and size14; live page stock and exact physical piece correspondence unverified. minne overseas proxy help https://help.minne.com/hc/ja/articles/4402120813203 and ZenMarket route help https://help.minne.com/hc/ja/articles/4402120714259 / https://help.minne.com/hc/ja/articles/4402120714003; country/SKU eligibility and checkout unverified. BASE overseas purchase help https://help.thebase.in/hc/ja/articles/34656805955481 conditional on shop. No confirmed matching Amazon/Rakuten/BECOS/Discovery product in search. Creema pending under LinkShare; minne/ZenMarket individual commission eligibility, image permission, link issuance, tracking and payout not verified. New purchase routes research only; no site link changes or registration. Monetization stopped.",
       "nextAction": "Generate Nara episode 6 from unchanged v53 original using Frames only if actual 9:16 preview has headroom, both eyes/mouth and entire raised hand/ring/fingertips, otherwise Ingredients, or Gemini new chat. Verify silver cobblestone motif, single gold accent, exact finger and ring size, hand anatomy, fixed background and continuous post-speech expression; audition audio/lip sync. Next new selection: remaining published unused Nara products.",
       "statusReason": "Prompts ready; generation, review, publication and affiliate unverified."
+    },
+    {
+      "id": "nara-sugimura-makie-red-fuji-kaisei-ring",
+      "place": "Nara, Japan",
+      "productIds": [
+        "sugimura-makie-red-fuji-kaisei-ring"
+      ],
+      "status": "prompt_ready",
+      "summary": "Nara episode 7 Sugimura Red Fuji makie ring; dual prompts prepared; seller now describes wood and size 18.",
+      "femaleImageAssetId": "ai-styling-jp-sugimura-makie-red-fuji-kaisei-ring-v56",
+      "femaleImagePath": "public/images/styling-jp-sugimura-makie-red-fuji-kaisei-ring-v56.webp",
+      "femaleImageDimensions": "1448x1086",
+      "episodePath": "docs/video/episodes/nara-sugimura-makie-red-fuji-kaisei-ring.md",
+      "startFrameStatus": "Original crown/lower wrist cropped; estimated central crop includes face and ring but hand margin tight. Ingredients recommended; actual preview unverified.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-16 JST: latest main handoff, production/SNS ledgers, spec v1.18, template v2.9, region and affiliate records reviewed. Compared four remaining original portraits (Sugimura Red Fuji, lotus ring, Atelier Ozaki sakura, jewelbeetle ring). Selected Red Fuji for visually distinctive Japanese landscape, large visible ring near face, and listed availability; international appeal is an editorial hypothesis, not measured. Same maker as episode 4; tied-back hairstyle and muted clothing resemble aspects of previous portraits, but different asset and hand pose; all historical face comparisons not completed. Exact product/asset/path absent from 81 entries and known SNS records. Recent ten dialogue checks [{\"id\":\"fukuoka-itohen-kokura-ori-butterfly-necklace\",\"matched\":false},{\"id\":\"fukuoka-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10\",\"matched\":false},{\"id\":\"fukuoka-iwaya-urushi-9mm-hook-earrings\",\"matched\":false},{\"id\":\"fukuoka-tabinokiseki-itoshima-neko-clear-aroma-necklace\",\"matched\":false},{\"id\":\"nara-je-et-nous-nara-deer-silhouette-silver-necklace\",\"matched\":false},{\"id\":\"nara-nanao-shuka-nebula-16g-earrings\",\"matched\":false},{\"id\":\"nara-sakurakotoba-yoshino-cedar-heartwood-earrings\",\"matched\":false},{\"id\":\"nara-sugimura-hosoge-raden-pendant\",\"matched\":false},{\"id\":\"nara-taiankissho-yoshino-cedar-myoga-clip-on\",\"matched\":false},{\"id\":\"nara-atelier-ozaki-naramachi-cobblestone-silver-gold-ring-14\",\"matched\":false}]; repository phrase search 0 matches, not exhaustive. Original 1448x1086 blob c1ca8d47c127e25b922c2479f88211cf749fc97c inspected. Approx center 9:16 x419–1029 includes eyes, mouth, ring (~x775–861 y780–855) and most visible hand, but original crown and lower wrist are already cut and right edge of hand may be tight. Ingredients recommended with slightly wider initial composition, Frames only if actual preview includes headroom and full hand/ring. No source edits. Catalog JPY110000 and in_stock checked Dec 8; Dec 15 inventory HTTP200. Official product page https://jqppy767.wixsite.com/website/product-page/%E5%95%86%E5%93%81%E5%90%8D-%E8%92%94%E7%B5%B5%E6%8C%87%E8%BC%AA-%E5%87%B1%E9%A2%A8%E5%BF%AB%E6%99%B4-makie-ring-gaihu-kaisei retrieved Dec 16: JPY110000, photo ring size18, wooden construction, cannot resize, remaking offered for fit, add-to-cart display. Catalog size/material note currently omits these seller details; flag discrepancy to site team rather than editing catalog in video workflow. Actual stock, tax, shipping and remake terms not verified; shipping text is generic template. Search for exact same maker/product combined with Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan/ZenMarket did not identify a matching secondary route; search not exhaustive; similarly named Hokusai goods are not equivalent. Overseas delivery/proxy eligibility, individual affiliate links, AI image use, tracking and payment unverified. Monetization stopped. No registration or site changes.",
+      "nextAction": "Generate Nara episode 7 using unchanged v56 original; Flow Ingredients unless actual Frames preview fits full face, headroom, hand and ring; or Gemini new chat. Verify the exact Red Fuji landscape, fixed ornament, scale and same finger, hand anatomy, stable framing and natural post-speech reaction; audition audio/lip sync. Next new selection: remaining published unused Nara products.",
+      "statusReason": "Prompts ready; generation, review, publication and affiliate unverified."
     }
   ],
   "observedLinks": [
@@ -2813,6 +2833,10 @@
     {
       "date": "2026-12-16",
       "summary": "Matched improved Nara episode 2 Nebula attachment; stud visible, TikTok draft saved; generated_unreviewed, prior prompt history and current episode preserved."
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "Prepared Nara episode 7 Sugimura Red Fuji makie ring; noted seller size 18 and wooden construction discrepancy for site team; prior statuses preserved."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -2850,5 +2874,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "nara-taiankissho-yoshino-cedar-myoga-clip-on"
+  "previousWorkCurrentEpisodeId": "nara-atelier-ozaki-naramachi-cobblestone-silver-gold-ring-14"
 }
