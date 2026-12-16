@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/nanao-shuka-nebula-16g-earrings-styling-v13.webp
 - セリフ：「ねえ、今夜は一緒に星を見ない？」
 - 英訳：Hey, shall we watch the stars together tonight?
-- 状態：revision_needed / v3-revision-ready
+- 状態：generated_unreviewed / v3-revision-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -76,3 +76,50 @@ Generate Nara episode 2 using unchanged v13 original via Flow Ingredients unless
 ## 2026-12-16 引継ぎ追記
 
 2026-12-15〜16 JST: user reports both Flow and Gemini outputs did not show the accessory. Prior chat sampled attached 10-second MP4 at 0, 0.5, 5.5 and 9s; face-centered crop excludes the screen-right visible ear/stud. Face/background broadly stable on samples; voice/lip sync unverified. Revised v2 prompts supplied in prior chat emphasizing wider ear-inclusive framing; user subsequently reported Gemini response declining depiction of some public figures. Cause not verified. v3 clarification supplied that the source is a fictional AI adult, not intended as a real person; no successful output confirmed. Do not retry a refusal repeatedly; user requested next episode. Preserve prior v1 prompts and mark revision_needed; previous v2/v3 full text not saved at time of issuance.
+
+
+## 2026-12-16 TikTok動画再検品
+
+2026-12-16 JST TikTok: Opened actual uploaded authenticated_video_050fac0ebd51739d571d7a88f2f43f45f550f17b10fd5aeae1c940e8fc329014.mp4. ffprobe confirms 512x910, approx 9:16, 30 fps, 300 video frames, duration 10.000 s, audio stream 9.981667 s. Visually inspected decoded samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.967 s and full-resolution first frame. Latest main production and SNS ledgers checked; gray crew-neck top, ponytail, wispy bangs, warm pale background and tiny round stud on screen-right earlobe match exact v13 original and published product JSON for Nara episode 2, not current Nara episode 6. Prior failure excluded the ear/stud; this new attachment visibly includes the whole stud and visible ear from frame zero through all nine samples, with lateral clearance. Major improvement. Both eyes and mouth fit. Crown extremely close to top edge (only a few px at opening); no definite major head clipping, comfortable headroom criterion not met. Visible single stud round outline, approximate size (roughly one tenth of pupil spacing), position and shine broadly consistent; appearance is paler blue/white than the richly colored original at sample resolution, exact green/purple/red iridescence and glass detail unconfirmed. No extra visible jewelry or obvious added dark skin marks. Face, hair, clothes, pale background and lighting broadly consistent across samples. Mouth visibly moves at 2.5 and 4 s; gaze lowers around 4 s, then returns, smiles and subtly changes head angle through end. Consecutive grayscale frame mean absolute differences 0–5 s 1.7021 (149 transitions), 5–10 s 1.8385 (150), 7–10 s 1.6967, 9–10 s 1.1498; transitions below 0.05: 18 first half and 14 second half. Late motion detectable, not proof of natural motion or continuous visual review. Audio not auditioned: actual words, pronunciation, timing, echo, repetition and lip sync unverified; caption uses planned line. Generator/model/mode/prompt version used unknown. JA/EN query terms matched target bilingual titles/ID with equivalent current SORA normalization and term matching; full index uniqueness and live site search unverified. Caption product/craft claims grounded in current JSON (burner-worked glass, color effects); no national craft certification, stock or affiliate claims. No publication URL verified. Change previous revision_needed to generated_unreviewed because previously missing stud is now visible in all samples; retain headroom and exact color/detail as final review concerns, not a final pass.
+
+## TikTok紹介文（draft・未公開）
+
+ねえ、今夜は一緒に星を見ない？🌙✨
+
+奈良県で待ち合わせ。
+
+淡いグレーのトップスに、さりげなく輝く小さな星雲。
+
+今日のアクセサリーは、ななお＆朱夏の「星雲16G ガラスのピアス」。
+
+バーナーワークの技法を生かしたガラスに、グリーン、パープル、レッドの色彩が織りなす小さな宇宙。
+
+耳元に、星空のきらめきを。
+
+こんな彼女と、ふたりで星を眺めてみませんか？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「星雲16G」で検索してね。
+
+Hey, shall we watch the stars together tonight? 🌙✨
+
+A sweet little date in Nara, Japan.
+
+A soft gray top paired with a tiny galaxy of shimmering glass.
+
+Today's jewelry is the Nebula 16G glass earrings by Nanao & Shuka.
+
+Created using glass lampworking techniques, these delicate earrings bring together beautiful shades of green, purple and red.
+
+A little universe to wear close to you.
+
+Would you watch the stars with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Nanao Shuka Nebula”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #奈良 #Nara #JapaneseJewelry #GlassJewelry
+
+## 最新の次の作業
+
+Review full continuous video and audition actual dialogue, pronunciation, timing, repetition, echo and lip sync. Confirm tiny stud's original iridescent green/purple/red color detail; if regenerating, give more headroom while preserving visible ear and stud, unchanged v13 original and fixed framing. TikTok draft saved; live search and publication unverified. Preserve current episode and v3-revision-ready history.
