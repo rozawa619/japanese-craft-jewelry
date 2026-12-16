@@ -123,3 +123,49 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 最新の次の作業
 
 Review full continuous video and audition actual dialogue, pronunciation, timing, repetition, echo and lip sync. Confirm tiny stud's original iridescent green/purple/red color detail; if regenerating, give more headroom while preserving visible ear and stud, unchanged v13 original and fixed framing. TikTok draft saved; live search and publication unverified. Preserve current episode and v3-revision-ready history.
+
+## 添付動画検品（2026-12-16 追加テイク）
+
+2026-12-16 JST: inspected attached authenticated_video_050fac0ebd51739d571d7a88f2f43f45f550f17b10fd5aeae1c940e8fc329014(1).mp4 directly: 512×910, 30 fps, 300 frames, 10.000 s; audio stream 9.981667 s. Re-fetched v13 original blob 3d0bc010a2deae7e23c8e149f5d3a9dcc4dc32a6 and exact product JSON. Matched wispy bangs, ponytail, gray crew-neck, warm off-white background, face and screen-right stud. Sampled 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9.8 s, enlarged visible ear at 0, 2.5, 5.5, 9.8 s. Compared with prior recorded failure (ear/stud excluded): this take visibly includes single stud and ear throughout sampled frames, both eyes and mouth fit. Stud roundish, small, but appears predominantly pale cyan/silver/white and more gem-like than original dark green/purple/red iridescent glass; exact product color/finish not reproduced clearly. Crown touches or nearly touches top edge; inadequate headroom. Keep revision_needed; recommend correcting color/finish and headroom before publishing as a product introduction. Face, clothing, background broadly stable, natural gaze lowering, return and blink visible; no obvious prolonged freeze in samples. All 300 frames decoded; mean neighboring-frame absolute grayscale difference at 180×320: first half 1.533511, second half 1.660907 (108.3%); zero identical adjacent downscaled grayscale frames. This metric does not prove natural motion or absence of loops. No obvious added jewelry or new prominent dark marks in samples. Actual audio not listened to; speech, pronunciation, echo, repetition and lip sync unverified; caption uses planned dialogue, not transcription. Actual generation tool and prompt version unknown. English caption identifies jewelry inspiration; color description is grounded in product catalog, not a claim about the exact video appearance. Search terms from catalog, live search untested. Instagram draft prepared, no publication/affiliate approval. Preserve current Nara episode 6 and all prior review history.
+
+## Instagramリール紹介文
+
+2026-12-16 JST — 下書き。予定セリフ使用（実音声の書き起こしではない）。色・質感と頭上余白の修正推奨。公開未確認。
+
+```text
+Meet me in Nara, Japan. 🌙✨
+
+“Hey, shall we watch the stars together tonight?”
+
+A tiny universe filled with beautiful colors.
+
+Today's jewelry inspiration is the Nebula 16G glass earrings by Nanao & Shuka.
+
+Shimmering shades of green, purple and red are captured in delicate glass, like a little piece of the night sky.
+
+Would you watch the stars with me tonight?
+
+Discover this piece via the link in my bio. Search for “Nebula 16G”.
+
+奈良で待ち合わせ。🌙
+
+「ねえ、今夜は一緒に星を見ない？」
+
+小さなガラスの中に広がる、星空のような世界。
+
+今日のアクセサリーは、ななお＆朱夏の「星雲16G ガラスのピアス」。
+
+グリーン、パープル、レッドが織りなす幻想的な色合い。小さなガラスに込められた、繊細なものづくりの魅力。
+
+今夜は二人で、ゆっくり星を眺めようね。
+
+プロフィールのリンクから「星雲16G」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #奈良 #Nara #JapaneseJewelry #GlassJewelry
+```
+
+## 最新の次の作業（2026-12-16）
+
+If regenerating episode 2, use unchanged v13 original with wider fixed framing, sufficient crown margin, original small dark iridescent green/purple/red glass stud on visible ear (not a pale faceted gem). Keep improved ear visibility and continuous motion; verify audio and lip sync. Caption drafted; recommend withholding product-introduction publication until color/finish and framing are corrected. Preserve active Nara episode.
