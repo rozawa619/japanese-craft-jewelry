@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-sakurakotoba-yoshino-cedar-heartwood-earrings-v66.webp
 - セリフ：「君といると、時間がゆっくり流れるね。」
 - 英訳：Time seems to slow down when I'm with you.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -67,3 +67,53 @@ Use a warm, elegant native adult Japanese female voice, natural pitch accent, li
 ## 次の作業
 
 Generate Nara episode 3 from unchanged v66 original; Flow Ingredients unless actual Frames preview fits, or Gemini new chat. Verify full cedar earring from zero to last frame, exact wood color split/shape/hook, original scale, face, fixed background and continuous post-speech response; audition voice and lip sync. Next new selection: remaining published unused Nara products.
+
+
+## 2026-12-17 TikTok動画検品
+
+2026-12-17 JST TikTok: Opened actual uploaded authenticated_video_da0ba88e50726b1ee34d882ce492a5ead41c76155eb2f29127689bac259718ba(1).mp4. ffprobe: 512x910, approx 9:16, 30 fps, 300 frames, 10.000 s video, 9.981667 s audio stream. Visually inspected decoded samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.967 s and full-resolution first frame; compared exact latest main v66 source, current product JSON, production/SNS ledgers. Dark shoulder-length wavy hair, ivory textured blouse, warm beige wall and long two-tone tapered wooden earring on screen left match Nara episode 3, not current episode 8. Both eyes, mouth, entire head, visible ear, hook and pointed earring tip fit all samples; crown clearance about 50px in 910px opening frame, lower clearance ample. Earring tapered outline, contrasting pale and warm reddish wood, gold-colored connector, approximate scale and position broadly consistent with reference; fine grain, exact color boundary and hook detail not fully certified. One visible earring maintained in samples, no obvious added jewelry. Face/hair/clothing broadly consistent; a small dark spot near chin is visible in opening frame; whether newly added relative to source cannot be determined confidently. Camera and beige background stable in samples; source window frame outside portrait crop, no observed mid-shot change. Head turns gently from initial three-quarter toward camera, mouth changes at 1–4s, gentle smiles and blinks at 5.5–8.5s, eyes open at end. No obvious major framing defect. OpenCV consecutive decoded grayscale mean absolute pixel differences (0–255): first 149 transitions 1.565, remaining 150 transitions 0.946; 7–10s 0.691, 9–10s 0.601. Late movement detectable but reduced, not proof of continuous natural motion; no continuous visual playback performed. Audio not auditioned: actual dialogue, pronunciation, timing, echo, repetition and lip sync unverified; caption uses planned dialogue. Generator/model/mode unknown. JA/EN search terms matched target bilingual title and ID using equivalent current SORA normalization and term matching; full catalog uniqueness and live site search unverified. Caption uses catalog craft facts, includes natural wood variation in both languages, no stock/affiliate claims. No public post URL verified. Mark generated_unreviewed pending final audio, continuous playback and fine product detail review.
+
+## TikTok紹介文（draft・未公開）
+
+君といると、時間がゆっくり流れるね。🌿🤍
+
+奈良県・吉野で待ち合わせ。
+
+優しいアイボリーの装いに、木の温もりを感じるアクセサリーを合わせて。
+
+今日のアクセサリーは、サクラコトバの「吉野杉のピアス 赤身と白太」。
+
+奥吉野の無垢の杉を使い、温かみのある赤身と淡い白太の自然な色合いを生かした、繊細な木目が美しいピアスです。
+
+自然の美しさを、さりげなく耳元に。
+
+こんな彼女と、ゆっくり日本を旅してみませんか？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「サクラコトバ 吉野杉」で検索してね。
+
+Time seems to slow down when I'm with you. 🌿🤍
+
+A peaceful little date in Yoshino, Nara, Japan.
+
+A soft ivory outfit paired with elegant wooden earrings.
+
+Today's jewelry is the Yoshino cedar heartwood-and-sapwood earrings by Sakurakotoba.
+
+Crafted from solid Yoshino cedar, these earrings celebrate the natural contrast between warm reddish heartwood and pale sapwood, with beautiful delicate wood grain.
+
+A little piece of Japanese nature to carry with you.
+
+Would you enjoy a peaceful journey through Japan with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Sakurakotoba Yoshino cedar”.
+
+天然木のため、木目や色合いは一点ずつ異なります。
+Natural wood grain and color vary from piece to piece.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #吉野杉 #Nara #JapaneseJewelry #WoodJewelry
+
+## 最新の次の作業
+
+Review full continuous video and audition actual dialogue, pronunciation, timing, repetition, echo and lip sync; check subtle chin mark against original and verify fine wood grain, two-tone boundary, connector and scale. TikTok draft saved; live search and publication unverified. Preserve current episode.
