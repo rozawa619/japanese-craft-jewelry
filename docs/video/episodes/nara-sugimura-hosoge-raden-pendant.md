@@ -114,3 +114,49 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 最新の次の作業
 
 Review continuous video and audition actual dialogue, pronunciation, timing, repetition, echo and lip sync; confirm floral petal geometry, surface and attachment against original, and check subtle late motion. If regenerating preserve original three-quarter pose and more distinct listening reactions. TikTok draft saved; live search and publication unverified. Preserve current episode.
+
+## 添付動画検品（2026-12-17 JST）
+
+2026-12-17 JST: directly decoded attached authenticated_video_bd17ea1a2f796af48ac3efd68557a9e36a9a5a694842c7167c61a3a1a806bcd8.mp4: 512×910, 30 fps, 300 frames, 10.000 s; audio stream 9.981667 s. Re-fetched exact v66 original blob f60f3f20ac76c1be54a903c42a08e203b971c9f8 and catalog. Matched tied-back dark hair, charcoal V-neck, beige wall, dark cord and horizontal oval pendant. Reviewed sampled frames 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9.8 s and enlarged pendant at 0, 2.5, 4.5, 5.5, 9.8 s. Crown, eyes, mouth, complete pendant and cord visible with ample lower space. Pale gray-green pearlescent surface, thin rim, red floral motif on right and single central attachment broadly match the original; motif geometry appears somewhat variable in close crops, exact petal geometry and shell detail not verified at source video resolution. No clear major color/shape/scale mismatch or extra jewelry. Background and outfit remain broadly stable. Subtle smiles, gaze and small head/pose changes after apparent speech; no obvious extended freeze in sampled frames. All 300 frames decoded: mean adjacent absolute grayscale difference at 180×320 first 149 pairs 0.9243235, last 150 pairs 0.47314375 (51.2%); zero identical adjacent downscaled grayscale frames. Motion metric is supplementary, not direct quality score or proof of naturalness/no loop. Audio not auditioned: exact line, pronunciation, echo, repetition and lip sync unverified. Caption uses planned dialogue, not transcription. Generation tool/model/version unknown. Catalog search terms used; live search untested. Instagram draft prepared; no confirmed publication or affiliate approval. Preserve current episode and prior history.
+
+## Instagramリール紹介文
+
+2026-12-17 JST — 下書き。予定セリフを使用（実音声の書き起こしではない）。公開未確認。
+
+```text
+Meet me in Nara, Japan. 🌸🤍
+
+“Today, I'll take you to one of my favorite places.”
+
+A quiet moment, an elegant pendant, and a little journey together.
+
+Today's jewelry is the Hosoge raden pendant by Yamato Urushi Sugimura in Nara.
+
+The delicate floral motif and soft iridescent beauty of raden, a Japanese decorative technique using shell inlay, bring a timeless elegance to this piece.
+
+Shall we discover the beauty of Nara together?
+
+Discover this piece via the link in my bio. Search for “Sugimura Hosoge”.
+
+奈良・西ノ京で待ち合わせ。🌸
+
+「今日は、私の好きな場所に案内するね。」
+
+今日のアクセサリーは、大和漆工芸杉村の「宝相華の螺鈿ペンダント」。
+
+貝殻の美しい輝きを生かす螺鈿の技法と、上品な花の文様。
+
+日本の工芸ならではの繊細な美しさを、そっと胸元に。
+
+今日は一緒に、奈良の素敵な魅力を見つけに行こうね。
+
+プロフィールのリンクから「宝相華」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #螺鈿 #Nara #JapaneseJewelry #Raden
+```
+
+## 最新の次の作業（2026-12-17 JST）
+
+Review full continuous motion and audition speech, pronunciation, reverberation, repetition and lip sync; confirm exact red floral motif geometry and shell detail against source before final acceptance. Instagram draft saved, publication URL unverified. Preserve active episode.
