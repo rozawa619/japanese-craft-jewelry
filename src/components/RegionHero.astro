@@ -69,11 +69,11 @@ const uid='regional-hero';
   </div>
  </div>
  <noscript><details class="hero-fallback"><summary>{t(locale,'All destinations','掲載産地を一覧から選ぶ')}</summary><ul>{regions.map(region=><li><a href={region.url} data-hero-fallback-region={region.id}>{region.name}<span>{region.countLabel}</span></a></li>)}</ul><p>{t(locale,'The map links open each region. Changing the styling image requires JavaScript.','地図から各産地の商品へ進めます。着用イメージの切替にはJavaScriptが必要です。')}</p></details></noscript>
- <script type="application/json" data-hero-data set:html={serializeJsonLd({regions,defaultRegion:first.id,exploreBefore:t(locale,'Explore ',''),exploreAfter:t(locale,'','の商品を見る'),mapLabel:t(locale,'Choose a prefecture to change the styling image. Okinawa is enlarged in a separate inset.','県を選ぶと着用イメージが切り替わります。沖縄は別枠で拡大しています。'),instruction:t(locale,'Select a place to change the image.','県を選ぶと、イメージが変わります。')})}/>
+ <script type="application/json" data-hero-data set:html={serializeJsonLd({regions:regions.map(({image,...region})=>({...region,image:{src:image.src,width:image.width,height:image.height,assetId:image.assetId,preserveRatio:image.preserveRatio,alt:image.alt[locale]}})),defaultRegion:first.id,exploreBefore:t(locale,'Explore ',''),exploreAfter:t(locale,'','の商品を見る'),mapLabel:t(locale,'Choose a prefecture to change the styling image. Okinawa is enlarged in a separate inset.','県を選ぶと着用イメージが切り替わります。沖縄は別枠で拡大しています。'),instruction:t(locale,'Select a place to change the image.','県を選ぶと、イメージが変わります。')})}/>
 </section>
 <script>
  document.querySelectorAll<HTMLElement>('[data-region-hero]').forEach(root=>{
-  type Destination={id:string;name:string;countLabel:string;url:string;productId:string;productTitle:string;productUrl:string;controlLabel:string;image:{src:string;assetId:string;width:number;height:number;preserveRatio?:boolean;alt:{ja:string;en:string}}};
+  type Destination={id:string;name:string;countLabel:string;url:string;productId:string;productTitle:string;productUrl:string;controlLabel:string;image:{src:string;assetId:string;width:number;height:number;preserveRatio?:boolean;alt:string}};
   // Mainland SVG links and the whole HTML Okinawa inset share one selection flow.
   type HeroChoice=HTMLAnchorElement|SVGAElement;
   let data:{regions:Destination[];defaultRegion:string;exploreBefore:string;exploreAfter:string;mapLabel:string;instruction:string};
@@ -94,7 +94,7 @@ const uid='regional-hero';
    root.dataset.heroSelected=id;select.value=id;name.textContent=region.name;count.textContent=region.countLabel;
    figure.dataset.editorialAsset=region.image.assetId;
    if(region.image.preserveRatio)figure.dataset.preserveRatio='true';else delete figure.dataset.preserveRatio;
-   image.width=region.image.width;image.height=region.image.height;image.alt=region.image.alt[locale];image.src=region.image.src;
+   image.width=region.image.width;image.height=region.image.height;image.alt=region.image.alt;image.src=region.image.src;
    for(const card of root.querySelectorAll<HTMLAnchorElement>('[data-hero-card]')){const active=card.dataset.heroCard===id;card.hidden=!active;card.classList.toggle('selection-hero-product',active);}
    destination.href=region.url;destinationLabel.textContent=data.exploreBefore+region.name+data.exploreAfter;
    for(const control of root.querySelectorAll<HeroChoice>('[data-hero-choice]')){const active=control.dataset.heroChoice===id;control.setAttribute('aria-pressed',String(active));if(active)control.dataset.heroActive='true';else delete control.dataset.heroActive;}

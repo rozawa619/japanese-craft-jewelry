@@ -24,9 +24,8 @@ const hasImage=!!(representative&&image);
     <h1>{title}</h1>
   </div>
   {representative&&image&&<a class="collection-representative" data-collection-photo-product={representative.id}
-    href={pagePath(`objects/${representative.slug}/`,locale)}
-    aria-label={t(locale,`View ${representative.title} (AI image)`,`${representative.title}を見る（AIイメージ）`)}>
-    <EditorialImage {image} {locale} compact priority uniformFrame/>
+    href={pagePath(`objects/${representative.slug}/`,locale)}>
+    <EditorialImage {image} {locale} compact priority uniformFrame={!image.preserveRatio}/>
     <span class="collection-photo-caption">{representative.title}<span aria-hidden="true">↗</span></span>
   </a>}
   <div class="collection-photo-copy">
