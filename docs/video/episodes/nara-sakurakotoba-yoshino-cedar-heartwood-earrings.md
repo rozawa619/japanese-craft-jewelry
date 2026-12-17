@@ -117,3 +117,49 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 ## 最新の次の作業
 
 Review full continuous video and audition actual dialogue, pronunciation, timing, repetition, echo and lip sync; check subtle chin mark against original and verify fine wood grain, two-tone boundary, connector and scale. TikTok draft saved; live search and publication unverified. Preserve current episode.
+
+## 添付動画検品（2026-12-17 JST）
+
+2026-12-17 JST: directly decoded attached authenticated_video_da0ba88e50726b1ee34d882ce492a5ead41c76155eb2f29127689bac259718ba.mp4: 512×910, 30 fps, 300 frames, 10.000 s, audio stream 9.981667 s. Re-fetched exact v66 source blob bc4a64de7241db6c46d2b5b9ef3887f038919fd3 and product JSON; matched shoulder-length dark wavy hair, ivory textured top, beige wall and long two-tone cedar earring. Sampled 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9.8 s; enlarged screen-left earring at 0, 2.5, 4.5, 5.5, 7.5, 9.8 s. Crown, both eyes, mouth, gold-colored hook and entire featured pointed earring have margins; pale sapwood left, reddish heartwood right, vertical grain and tapered silhouette broadly consistent, no obvious major scale or design mismatch. Fine grain and fitting details cannot be verified exactly at 512 px. Head turns from three-quarter angle toward camera and a sliver resembling the opposite earring appears around 4.5 s (not visible in source); actual product sold as a pair, not evidence of duplicate on same ear, but exact opposite-side design and single-visible-ornament instruction not fully verified. Recommend checking this before final acceptance; not a confirmed product mismatch. Face, clothing, beige background and framing broadly stable; natural gaze changes, blinks and subtle smile after apparent speech. No obvious new conspicuous dark spot or extended freeze in samples; full naturalness and loops not proven. All 300 frames decoded; mean adjacent absolute grayscale difference at 180×320 first 149 pairs 1.4575263, latter 150 pairs 0.8713091 (59.8%); zero identical adjacent downscaled grayscale frames. This is a supplementary motion measure, not a direct quality score. Audio not auditioned: actual line, pronunciation, reverb, repetitions and lip sync unverified. Planned dialogue used, not transcription. Actual generation tool/model/prompt version unknown. Search terms grounded in product catalog, live search untested. Instagram draft prepared; no confirmed publication or affiliate approval. Preserve active episode and past history.
+
+## Instagramリール紹介文
+
+2026-12-17 JST — 下書き。予定セリフを使用（実音声の書き起こしではない）。公開未確認。
+
+```text
+Meet me in Yoshino, Nara. 🌿🤍
+
+“Time seems to slow down when I'm with you.”
+
+A quiet moment together, surrounded by the warmth of nature.
+
+Today's jewelry is a pair of Yoshino cedar earrings by Sakurakotoba.
+
+Crafted from solid Japanese cedar, the warm heartwood and pale sapwood create a beautiful natural contrast. Each piece has its own unique grain and color.
+
+Shall we enjoy a little more time together?
+
+Discover this piece via the link in my bio. Search for “Sakurakotoba”.
+
+奈良・吉野で待ち合わせ。🌿
+
+「君といると、時間がゆっくり流れるね。」
+
+今日のアクセサリーは、サクラコトバの「吉野杉のピアス 赤身と白太」。
+
+奥吉野の無垢の杉を使い、赤身と白太の自然な色合いを生かした耳飾り。
+
+一つひとつ異なる美しい木目と、優しい木の温もりが魅力です。
+
+今日はもう少しだけ、一緒にゆっくり過ごそうね。
+
+プロフィールのリンクから「サクラコトバ」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #吉野杉 #Nara #JapaneseJewelry #WoodJewelry
+```
+
+## 最新の次の作業（2026-12-17 JST）
+
+Review full continuous motion and audio for exact Japanese line, natural pronunciation, no reverb/repeats and lip sync; confirm opposite-side earring matches the pair and original scale/color/shape. If strict single-visible framing is required, keep original three-quarter angle on regeneration. Instagram draft saved, post URL unverified. Do not change active Nara episode.
