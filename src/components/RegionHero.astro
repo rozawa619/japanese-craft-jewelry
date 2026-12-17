@@ -87,7 +87,6 @@ const uid='regional-hero';
   const count=root.querySelector<HTMLElement>('[data-hero-region-count]');
   const destinationLabel=root.querySelector<HTMLElement>('[data-hero-destination-label]');
   if(!image||!figure||!select||!destination||!name||!count||!destinationLabel||!regions.has(data.defaultRegion))return;
-  const locale=document.documentElement.lang==='ja'?'ja':'en';
   image.dataset.heroImage='';
   function choose(id:string,updateUrl=false){
    const region=regions.get(id);if(!region||!image||!figure||!select||!destination||!name||!count||!destinationLabel)return;
