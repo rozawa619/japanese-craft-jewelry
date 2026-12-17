@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-taiankissho-yoshino-cedar-myoga-clip-on-v44.webp
 - セリフ：「ねえ、今日の私、ちょっと可愛い？」
 - 英訳：Hey, do I look a little cute today?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（2026-12-18 映像抜粋確認・音声等未確認）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -67,3 +67,49 @@ Sweet, elegant native adult Japanese female voice, natural pitch accent, lip syn
 ## 次の作業
 
 Generate Nara episode 5 using unchanged v44 original, Flow Ingredients unless actual Frames preview fits, or Gemini new chat. Verify full ornament, original knot crossings, strand count and single wooden bead, fixed framing, continuous reaction and audio/lip sync. Next new selection: remaining published unused Nara products.
+
+## 添付動画検品（2026-12-18 JST）
+
+2026-12-18 JST: directly decoded attached authenticated_video_d18e5036f250c7504a5a4fd32a3516815939ca8909d598d54dd97319fb4971fe(1).mp4: 512×910, 30 fps, 300 frames, 10.000 s; audio stream 9.981667 s. Re-fetched v44 original blob 1c5d2dceebb06d67c35a721ee946e5afa7a1039a and product JSON. Matched low dark bun, sage-green blouse, pale wall and single screen-left ornament. Inspected sampled frames 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9.8 s; enlarged ear ornament at 0, 2.5, 5.5, 9.8 s. Both eyes, mouth and entire ear ornament visible; crown has margin, outer hair on screen left comes close to edge at opening. Single gold-colored attachment, beige woven knot, double-strand teardrop loop and round golden-brown bead broadly match source, stable size/shape; fine knot crossings and exact dimensions not conclusively verified. No obvious added jewelry or clear major mismatch. Face, blouse and background broadly stable; woman turns slightly toward camera, smiles and gaze changes continue in latter half. No obvious long freeze in sampled frames. All 300 frames decoded: mean absolute adjacent grayscale difference at 180×320 first 149 pairs 1.4009099, latter 150 pairs 0.961099 (68.6%); zero identical adjacent downscaled grayscale frames. Metric does not prove naturalness or no loops. Audio not auditioned; actual words, pronunciation, echo, repetitions and lip sync unverified. Caption uses planned dialogue, not transcription. Generation tool/model/actual prompt version unknown. Search terms based on catalog, live search untested. Catalog price JPY3080 per ear; current stock/lead time and affiliate approval unverified. Instagram draft prepared; no publication verified. Preserve active episode and history.
+
+## Instagramリール紹介文
+
+2026-12-18 JST — 下書き。予定セリフを使用（実音声の書き起こしではない）。公開未確認。
+
+```text
+Meet me in Nara, Japan. 🌿🤍
+
+“Hey, do I look cute today?”
+
+A little smile, a touch of nature, and a special moment with you.
+
+Today's jewelry is the Yoshino cedar and hemp myoga knot earring by Taian Kissho in Nara.
+
+Delicately hand-tied hemp fibers embrace a beautiful wooden bead made from Yoshino cedar. A lovely expression of Japanese craftsmanship and natural beauty.
+
+Do you think it suits me?
+
+Discover this piece via the link in my bio. Search for “Taian Kissho”.
+
+奈良で待ち合わせ。🌿
+
+「ねえ、今日の私、ちょっと可愛い？」
+
+今日のアクセサリーは、鯛安吉祥の「精麻のみょうが結びイヤリング 吉野杉」。
+
+丁寧に手で結ばれた精麻と、温かみのある吉野杉の玉を組み合わせた耳飾り。
+
+自然素材の優しい風合いに、日本のものづくりの魅力が詰まっています。
+
+今日の私に似合ってるかな？🤍
+
+プロフィールのリンクから「鯛安吉祥」で探してみてね。
+
+AIで描いた旅のワンシーン・着用イメージ｜AI-generated video & styling imagery
+
+#SORA旅先で待ち合わせ #吉野杉 #Nara #JapaneseJewelry #JapaneseCraft
+```
+
+## 最新の次の作業（2026-12-18 JST）
+
+Audition actual Japanese speech, pronunciation, repetition, reverberation and lip sync; verify fine knot crossings/strand details and full continuous motion before final acceptance. Instagram draft saved, publication unverified. Preserve active episode.
