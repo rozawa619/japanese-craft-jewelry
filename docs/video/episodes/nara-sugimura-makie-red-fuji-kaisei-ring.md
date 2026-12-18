@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-sugimura-makie-red-fuji-kaisei-ring-v56.webp
 - セリフ：「いつか、二人で富士山を見に行こうね。」
 - 英訳：Someday, let's go see Mount Fuji together.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -58,11 +58,51 @@ Use a warm, elegant native adult Japanese female voice, natural pitch accent, ac
 
 ## 検品・修正履歴
 
-未生成・未検品・公開未確認。
+2026-12-18: 添付10秒動画の5フレームを確認。記録上の服色、顎に添えた手、赤富士のリングと整合。頭頂・手元の余白は狭い。原本画像の直接再照合、音声、全編の精密検品、公開は未確認。
 
-## TikTok紹介文／Instagramリール紹介文
+## TikTok紹介文
 
-未作成。実動画照合後に作成。検索語候補：赤富士 / Red Fuji（公開検索動作未確認）。ANA-05に従い投稿番号・UTMを対応付ける。
+未作成。ANA-05に従い投稿番号・UTMを対応付ける。
+
+## Instagramリール紹介文
+
+2026-12-18 下書き。音声・公開検索動作・投稿URL未確認。セリフは制作記録による。
+
+```text
+Meet me in Nara, Japan. ♡
+
+Someday, let's go see Mount Fuji together.
+
+A little piece of Japan at my fingertips. 🗻
+
+Today's jewelry is the Red Fuji makie ring by Yamato Urushi Kougei Sugimura in Nara.
+
+A beautiful lacquer art landscape that recalls Hokusai's famous Red Fuji.
+
+Where would you like to travel with me?
+
+Discover the jewelry via the link in my bio.
+Search for “Red Fuji”.
+
+奈良で待ち合わせ。
+
+いつか、二人で富士山を見に行こうね。
+
+今日のアクセサリーは、大和漆工芸杉村の「凱風快晴 赤富士の蒔絵リング」。
+
+青い空と赤く染まる富士山。
+葛飾北斎の作品を思わせる美しい風景を、指先に。
+
+日本の伝統工芸を身につけて、素敵な旅へ。
+
+あなたとなら、どこに行こうかな？♡
+
+プロフィールのリンクから「赤富士」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #蒔絵 #NaraJapan #JapaneseJewelry #MakieJewelry
+```
 
 ## 次の作業
 
