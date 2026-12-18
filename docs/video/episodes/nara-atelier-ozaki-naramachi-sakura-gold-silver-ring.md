@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-atelier-ozaki-naramachi-sakura-gold-silver-ring-v37.webp
 - セリフ：「春になったら、一緒に桜を見に行こう？」
 - 英訳：When spring comes, shall we go see the cherry blossoms together?
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v1-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -58,12 +58,90 @@ Sweet, elegant native adult Japanese female voice, natural pitch accent, accurat
 
 ## 検品・修正履歴
 
-未生成・未検品・公開未確認。
+2026-12-18: 添付10秒動画を0、1、3、5、7、9秒で抜粋確認。長い黒髪、くすみピンクの服、胸元の手、銀色の細い腕に金色の花という制作記録と整合。リングは抜粋で見えるが、頭頂と手の外側・手首が見切れるため要修正。原本の直接再照合、花弁の厳密な一致、音声、全編の連続性、公開は未確認。
 
-## TikTok紹介文／Instagramリール紹介文
+## TikTok紹介文
 
-未作成。実動画照合後に作成。検索語候補：桜リング / Sakura ring（公開検索未確認）。ANA-05に従い投稿番号とUTMを対応付ける。
+未作成。ANA-05に従い投稿番号とUTMを対応付ける。
+
+## Instagramリール紹介文
+
+2026-12-18 下書き。音声・公開検索動作・投稿URL未確認。セリフは制作記録による。
+
+```text
+Meet me in Naramachi, Nara. 🌸
+
+When spring comes, shall we go see the cherry blossoms together?
+
+A little golden blossom at my fingertips.
+
+Today's jewelry is the Sakura ring by Atelier Ozaki, a jewelry studio in Naramachi, Japan.
+
+A delicate 10K gold cherry blossom on a sterling silver band captures the gentle beauty of Japanese spring.
+
+Where would you like to see the cherry blossoms with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Sakura ring”.
+
+奈良・ならまちで待ち合わせ。
+
+春になったら、一緒に桜を見に行こう？
+
+今日のアクセサリーは、Atelier Ozakiの「SV925とK10の桜リング」。
+
+銀の指輪に咲く、小さな金色の桜。
+淡いピンクの装いに、ひと足早い春の輝きを。
+
+あなたと一緒に見る桜は、きっと特別だね。♡
+
+プロフィールのリンクから「桜リング」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #ならまち #NaraJapan #JapaneseJewelry #SakuraJewelry
+```
 
 ## 次の作業
 
 Generate Nara episode 8 from unchanged v37 original with Flow Ingredients unless actual Frames preview has sufficient headroom, full hand and ring, or Gemini new chat. Verify single gold blossom, petal geometry, thin silver band, exact finger, hand anatomy, stable background and natural post-speech reaction; audition audio/lip sync. Next new selection: remaining published unused Nara products.
+
+
+## 2026-12-18 TikTok動画検品・紹介文（下書き）
+
+2026-12-18 JST TikTok review: attached authenticated_video_e7d16981b5c0fe5132f61a9c7c95dc3de39802e04763e15b4a7b2b30ea2c586d.mp4, 10.000 s, H264 512×910 (~9:16), 30 fps, 300 decoded frames, AAC audio track duration 9.982 s. Sampled 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s and compared directly with current v37 original blob 40360ab3950e11f6083593e564c253502898f530; long dark hair, dusty pink blouse, face, collarbone hand pose, single gold blossom on thin silver band broadly match. Same visible finger and broadly stable scale; exact petal geometry and fine metalwork not fully resolved. Eyes, mouth, ring and visible fingertips present, crown clipped throughout, hand/wrist and lateral margins tight; revision_needed per framing specification. Natural smile and downward glance visible in samples, background broadly consistent but blossom branches partially cropped and briefly visible at edges. No obvious extra rings or gross finger deformation in samples. Mean absolute grayscale consecutive-frame difference (0–255 scale) 0–5s 2.226, 5–10s 1.219, 7–10s 0.920, final second 1.312; motion metric only, not proof of naturalness or continuous visual fidelity. No actual audio audition or full continuous visual playback; speech, echo, repetition, lip sync and pronunciation unverified. Caption uses planned line. Search terms Atelier Ozaki 桜リング / Atelier Ozaki Sakura Ring match target product titles under current normalization and token matching; all-product uniqueness and live site search unverified. Draft only, actual publication unverified. Preserve parallel Instagram work and active episode.
+
+```text
+春になったら、一緒に桜を見に行こう？🌸
+
+奈良県・ならまちで待ち合わせ。
+
+淡いピンクのブラウスと、指先に咲く小さな桜。
+
+今日のアクセサリーは、Atelier Ozakiの「ならまち SV925とK10の桜リング」。
+
+手仕事の温もりを感じる銀の指輪に、K10ゴールドの桜が一輪。
+日本の春をいつでも身近に感じられる、上品で可愛らしいアクセサリーです。
+
+あなたと一緒に見る桜は、きっともっと綺麗だね。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「Atelier Ozaki 桜リング」で検索してね。
+
+When spring comes, shall we go see the cherry blossoms together? 🌸
+
+A romantic little date in Naramachi, Nara, Japan.
+
+A soft pink blouse and a tiny golden cherry blossom at her fingertips.
+
+Today's jewelry is Atelier Ozaki's Naramachi K10 and Sterling Silver Sakura Ring.
+
+A delicate 10-karat gold blossom on a beautifully textured sterling silver band captures the timeless charm of spring in Japan.
+
+Would you watch the cherry blossoms with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Atelier Ozaki Sakura Ring”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #桜リング #Nara #JapaneseJewelry #SakuraJewelry
+```

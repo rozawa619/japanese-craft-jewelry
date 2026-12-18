@@ -1,0 +1,68 @@
+# SORA｜奈良編 第10話 — さくら屋 西陣織金襴と深緑の四重玉結びピアス
+
+- 商品ID：`sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021`
+- 女性画像ID：`ai-styling-jp-sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021-v60`
+- 原本：`public/images/styling-jp-sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021-v60.webp`（1122×1402）
+- 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021-v60.webp
+- 商品詳細：https://soracraftjewelry.com/ja/objects/sakuraya-kotabako-nishijin-brocade-tamaknot-earrings-l2021/
+- 公式販売：https://kotabako.theshop.jp/items/150819623
+- 参考価格：2,300円、販売ページに残り1点表示（2026-12-18）
+- セリフ：「君の隣だと、なんだか安心する。」
+- 英訳：I just feel so at ease when I'm next to you.
+- 状態：prompt_ready / v1-ready
+
+## 選定・重複・販売経路・原本確認
+2026-12-18 JST: latest main handoff and production/SNS ledgers rechecked; prior handoff spec v1.18/template v2.9, regional and affiliate records consulted. Compared all three remaining Nara published candidates (Sakuraya, Sugimura lotus, Atelier Ozaki Tenkawa garnet) and Nara episodes 2/5 portraits. Selected Sakuraya for lower price, in-stock listing, distinct short bob and beige collared blouse, larger visible earring and no hand motion; similar general portrait styling, full historical face review incomplete. Exact product ID/asset/path absent from 84 production entries and known SNS registry (14 old TikTok links, no Instagram links); current SNS post grid unverified. Last 12 episodes and repository search for なんだか安心する (0 matches) checked; not exhaustive. Original 1122x1402 blob 967ad2da1e250971f9d94a94204c1cb4751b3d82 visually inspected. Approx central 9:16 x167–955 includes both pupils, mouth and visible right-screen earring (~x795–905 y514–702), but left eye edge and entire right ear margin tight; crown already clipped. Horizontal shift trades eye/ear margin; Ingredients with wider initial fixed composition, actual preview unverified; no source edits. Preserve original faint skin details, no new dark marks. Seller https://kotabako.theshop.jp/items/150819623 checked Dec 18: JPY2300, remaining 1 displayed, domestic shipping JPY550, total 3.5cm, button 2.3cm, green brocade with hana-tatewaku pattern and dark-green quadruple round knot, brass back and stainless other hardware. Matches catalog; actual checkout untested. No exact secondary listing established in limited search (Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan not confirmed). BASE overseas selling exists in general; store/item/destination availability unverified. ZenMarket https://zenmarket.jp/ja/quickguide.aspx?PT_linkpage=howto possible proxy after item and country confirmation; affiliate approval unverified. No affiliate item link, tracking, AI image permission or payout verified. Monetization stopped. No registrations or site changes.
+
+## 10秒演出
+- 0〜1秒：目が合い、微笑みが少し深まる。
+- 1〜5秒：セリフを一度だけ自然な日本語で話す。
+- 5〜8秒：返事を待つように瞬き、目元が柔らかくなり、少し照れた笑顔。
+- 8〜10秒：目を合わせたまま微笑みと自然な呼吸・微表情を最後まで継続。頭は大きく動かさず、耳飾りを隠さない。
+
+## Flow指示文 v1
+~~~text
+Flow: Use Ingredients with only the original image. Use Frames only if the actual 9:16 start preview fits all required margins; do not generate a cropped preview.
+
+Use the attached, unchanged site reference image as the sole visual reference. She is a fictional AI-generated adult Japanese woman, not intended to depict a real person or public figure.
+
+Create one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported. From the very first frame establish a slightly wider, fixed eye-level portrait with comfortable margins around the entire head, both eyes, mouth, screen-right ear and complete earring down to its small gold end bead. Preserve her exact facial identity, adult age, short dark bob, swept bangs, beige collared blouse, neutral background, soft lighting and natural skin texture. Keep existing subtle skin details; add no new dark marks. Keep her original three-quarter head angle and hair tucked behind the visible ear. Do not reveal the hidden ear or add jewelry.
+
+Jewelry is the highest priority: preserve the single visible earring exactly as referenced, including the round ivory/light-green woven brocade button with olive-green curved hana-tatewaku pattern, tiny gold connector, compact dark-green knotted sphere and small gold end bead. Preserve all colors, pattern geometry, textures, relative sizes, positions and original count. No enlargement, morphing, replacement, duplicate or extra jewelry. Any tiny natural movement of the drop must keep its structure intact. No hand gestures or hair covering the earring.
+
+0–1s: her eyes warmly meet the camera and her smile gently grows.
+1–5s: she says the following Japanese sentence once, naturally and softly, finishing within five seconds:
+「君の隣だと、なんだか安心する。」
+5–8s: she listens as though waiting for her partner's reply, blinks naturally, and her eyes soften with a slightly shy smile; no large head turn.
+8–10s: she maintains warm eye contact, subtly deepens her smile and continues natural breathing and micro-expressions until the final frame. No frozen pose, still-image hold, repeated frames or loop.
+
+Keep camera, focal length, subject size, framing, lighting and background fixed throughout. No cuts, zoom, camera movement or new objects. Native Japanese adult female voice with natural pitch accent and conversational rhythm, clean dry close-mic sound, precise lip sync. Only the single spoken line; no music, ambient sound, echo, reverb, doubled voice, repeated words, subtitles, text or logos.
+~~~
+
+## Gemini指示文 v1
+~~~text
+Generate a NEW independent video in this new Gemini chat from the single attached reference image. One clip only; do not extend, concatenate, pad with a still image or create multiple scenes. If 10 seconds is unavailable, use the actual supported duration and preserve continuous natural motion through its last frame.
+
+Use the attached, unchanged site reference image as the sole visual reference. She is a fictional AI-generated adult Japanese woman, not intended to depict a real person or public figure.
+
+Create one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported. From the very first frame establish a slightly wider, fixed eye-level portrait with comfortable margins around the entire head, both eyes, mouth, screen-right ear and complete earring down to its small gold end bead. Preserve her exact facial identity, adult age, short dark bob, swept bangs, beige collared blouse, neutral background, soft lighting and natural skin texture. Keep existing subtle skin details; add no new dark marks. Keep her original three-quarter head angle and hair tucked behind the visible ear. Do not reveal the hidden ear or add jewelry.
+
+Jewelry is the highest priority: preserve the single visible earring exactly as referenced, including the round ivory/light-green woven brocade button with olive-green curved hana-tatewaku pattern, tiny gold connector, compact dark-green knotted sphere and small gold end bead. Preserve all colors, pattern geometry, textures, relative sizes, positions and original count. No enlargement, morphing, replacement, duplicate or extra jewelry. Any tiny natural movement of the drop must keep its structure intact. No hand gestures or hair covering the earring.
+
+0–1s: her eyes warmly meet the camera and her smile gently grows.
+1–5s: she says the following Japanese sentence once, naturally and softly, finishing within five seconds:
+「君の隣だと、なんだか安心する。」
+5–8s: she listens as though waiting for her partner's reply, blinks naturally, and her eyes soften with a slightly shy smile; no large head turn.
+8–10s: she maintains warm eye contact, subtly deepens her smile and continues natural breathing and micro-expressions until the final frame. No frozen pose, still-image hold, repeated frames or loop.
+
+Keep camera, focal length, subject size, framing, lighting and background fixed throughout. No cuts, zoom, camera movement or new objects. Native Japanese adult female voice with natural pitch accent and conversational rhythm, clean dry close-mic sound, precise lip sync. Only the single spoken line; no music, ambient sound, echo, reverb, doubled voice, repeated words, subtitles, text or logos.
+~~~
+
+## 重点検品
+0秒、0.5秒、1秒、発話中・直後、5〜6秒、7〜8秒、9秒、終了フレームを原本照合。頭上と両目、口元、画面右の耳全体、金襴ボタンと深緑の結び、小さな金色の末端を余白付きで収める。柄、色、サイズ、個数、位置、髪、肌、背景、画角、発話後の連続動作、音声・口パクを確認。生成未確認。
+
+## SNS
+TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。検索候補：さくら屋 四重玉結び / Sakuraya Nishijin（実サイト検索未検証）。ANA-05の投稿別UTM規則に従う。
+
+## 次の作業
+Generate Nara episode 10 from unchanged v60 original via Flow Ingredients unless actual Frames preview fits full head, both eyes, mouth, visible ear and entire earring with margins, or Gemini new chat. Verify exact brocade geometry, dark-green knot and gold end bead, scale/count, unobstructed ear, fixed background, continuous post-speech movement, voice/lip sync. Next new selection: remaining published Nara lotus ring and out-of-stock Tenkawa garnet ring.

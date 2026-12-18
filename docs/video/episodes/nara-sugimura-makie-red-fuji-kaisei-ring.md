@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-sugimura-makie-red-fuji-kaisei-ring-v56.webp
 - セリフ：「いつか、二人で富士山を見に行こうね。」
 - 英訳：Someday, let's go see Mount Fuji together.
-- 状態：prompt_ready / v1-ready
+- 状態：revision_needed / v1-ready（頭頂部・手元の余白要改善）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -58,12 +58,91 @@ Use a warm, elegant native adult Japanese female voice, natural pitch accent, ac
 
 ## 検品・修正履歴
 
-未生成・未検品・公開未確認。
+2026-12-18: 添付10秒動画の5フレームを確認。記録上の服色、顎に添えた手、赤富士のリングと整合。頭頂・手元の余白は狭い。原本画像の直接再照合、音声、全編の精密検品、公開は未確認。
 
-## TikTok紹介文／Instagramリール紹介文
+## TikTok紹介文
 
-未作成。実動画照合後に作成。検索語候補：赤富士 / Red Fuji（公開検索動作未確認）。ANA-05に従い投稿番号・UTMを対応付ける。
+未作成。ANA-05に従い投稿番号・UTMを対応付ける。
+
+## Instagramリール紹介文
+
+2026-12-18 下書き。音声・公開検索動作・投稿URL未確認。セリフは制作記録による。
+
+```text
+Meet me in Nara, Japan. ♡
+
+Someday, let's go see Mount Fuji together.
+
+A little piece of Japan at my fingertips. 🗻
+
+Today's jewelry is the Red Fuji makie ring by Yamato Urushi Kougei Sugimura in Nara.
+
+A beautiful lacquer art landscape that recalls Hokusai's famous Red Fuji.
+
+Where would you like to travel with me?
+
+Discover the jewelry via the link in my bio.
+Search for “Red Fuji”.
+
+奈良で待ち合わせ。
+
+いつか、二人で富士山を見に行こうね。
+
+今日のアクセサリーは、大和漆工芸杉村の「凱風快晴 赤富士の蒔絵リング」。
+
+青い空と赤く染まる富士山。
+葛飾北斎の作品を思わせる美しい風景を、指先に。
+
+日本の伝統工芸を身につけて、素敵な旅へ。
+
+あなたとなら、どこに行こうかな？♡
+
+プロフィールのリンクから「赤富士」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #蒔絵 #NaraJapan #JapaneseJewelry #MakieJewelry
+```
 
 ## 次の作業
 
 Generate Nara episode 7 using unchanged v56 original; Flow Ingredients unless actual Frames preview fits full face, headroom, hand and ring; or Gemini new chat. Verify the exact Red Fuji landscape, fixed ornament, scale and same finger, hand anatomy, stable framing and natural post-speech reaction; audition audio/lip sync. Next new selection: remaining published unused Nara products.
+
+
+## 2026-12-18 TikTok動画検品・紹介文（下書き）
+
+2026-12-18 JST TikTok review: authenticated_video_d0826a43785ac5900a2b8930b3de9ec8bdb8d73aa54dc9ad050fae16f77c6c1e(1).mp4; 10.000 s, 512×910 (~9:16), 30 fps, 300 decoded frames, stereo AAC audio track 48 kHz (9.982 s). Sampled frames at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s and directly compared current v56 site original (blob c1ca8d47c127e25b922c2479f88211cf749fc97c) and prior Nara ring candidates. Face, center-parted tied-back hair, sage-gray top, chin hand pose, warm beige background and one wide ring match broadly. Red Fuji, dark blue sky, light cloud strokes and green lower area remain recognizable, same visible finger; exact fine line geometry/scale not fully verified. Small cheek dot also present in original. Eyes, mouth and ring visible, fingers broadly natural, but crown clipped throughout sampled frames and wrist/lateral margins tight; revision_needed under framing specification. Background/lighting broadly stable, expression evolves after apparent speech. All-frame mean absolute grayscale difference: first 5 s 1.891, last 5 s 1.078, 7–10 s 0.953, last 1 s 0.682 (0–255 scale); does not prove continuity or naturalness. No continuous real-time visual playback or actual audio audition; actual speech, pronunciation, reverb, repetition and lip sync unverified. Caption uses recorded planned line. Search terms 杉村 赤富士 / Sugimura Red Fuji match target titles under current normalization/token logic; global uniqueness and live search unverified. Seller size/substrate discrepancy remains in prior record; no unverified size/material claim in caption. TikTok draft only; no publication confirmation. Preserve Instagram draft and current Nara episode 9.
+
+```text
+いつか、二人で富士山を見に行こうね。🤍
+
+奈良県・西ノ京で待ち合わせ。
+
+優しい色合いのブラウスに、日本の美しい風景を描いた指輪を合わせて。
+
+今日のアクセサリーは、大和漆工芸杉村の「凱風快晴 赤富士の蒔絵リング」。
+
+葛飾北斎の作品を思わせる赤富士と青い空。日本の伝統工芸である蒔絵の美しさを、指先で楽しめるアクセサリーです。🗻
+
+ねえ、あなたとなら、次はどこに行こうかな？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「杉村 赤富士」で検索してね。
+
+Someday, let's go see Mount Fuji together. 🤍
+
+A sweet little date in Nishinokyo, Nara, Japan.
+
+A soft, elegant outfit paired with a tiny masterpiece of Japanese lacquer art.
+
+Today's jewelry is the Gaifu Kaisei Red Fuji Makie Ring by Yamato Urushi Kougei Sugimura.
+
+Inspired by the beauty of Japan, this piece features a striking red Mount Fuji against a blue sky, recalling Hokusai's iconic artwork. 🗻
+
+Where would you like to travel with her next?
+
+Discover the jewelry at soracraftjewelry.com and search for “Sugimura Red Fuji”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #蒔絵 #Nara #JapaneseJewelry #MakieJewelry
+```
