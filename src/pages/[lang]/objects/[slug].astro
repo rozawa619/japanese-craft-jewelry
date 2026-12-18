@@ -1,4 +1,5 @@
 ---
+import SisterTravel from '../../../components/SisterTravel.astro';
 import {render} from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import OfficialPreview from '../../../components/OfficialPreview.astro';
@@ -140,6 +141,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  </div>
  <FeatureLinks features={featuresForProduct(p.id)} locale={locale}/>
  {cities.length>0&&<nav aria-label={t(locale,'Related shopping guides','関連する店舗ガイド')}>{cities.map(city=><a class="text-link" href={href(`places/${city}/#shops-and-pieces`)}>{t(locale,'Shopping in ','店舗ガイド ')}{catalog.prefectures.find(place=>place.id===city)?.name} <span aria-hidden="true">↗</span></a>)}</nav>}
+ <SisterTravel {locale} ids={p.prefectureIds}/>
  <section class="related purchase-related"><h2>{t(locale,'More pieces to love.','こちらのジュエリーも。')}</h2><div class="product-grid">{related.map((product,i)=><ProductCard product={product} index={i} locale={locale}/>)}</div></section>
  {hasDestination&&!editorialOnly&&<aside class="product-sticky-cta" data-product-sticky-cta hidden aria-label={t(locale,'Japan reference price and official listing','日本向け参考価格と公式ページ')}><div>{purchaseEvidence.listingSelection?<PurchaseSelection productId={p.id} locale={locale} sticky/>:<span class="sticky-product-name">{p.title}</span>}<MarketPrice productId={p.id} locale={locale} variant="sticky"/><ProductImageNote locale={locale} variant="sticky"/></div><MarketPurchaseLink productId={p.id} locale={locale}/></aside>}
 </div>

@@ -1,4 +1,5 @@
 ---
+import SisterTravel from '../../../components/SisterTravel.astro';
 import {render} from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import PaginatedProductGrid from '../../../components/PaginatedProductGrid.astro';
@@ -68,6 +69,7 @@ const representative=preferred&&visitableIds.has(preferred.id)?preferred:local.f
    </section>}
   </div>
   <details class="collection-context"><summary>{t(locale,'About the regional connection','産地との関係について')}</summary><div class="prose"><Content/></div></details>
-  <div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div>
+  <SisterTravel {locale} ids={[prefecture.id]}/>
+ <div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div>
  </div>
 </Base>

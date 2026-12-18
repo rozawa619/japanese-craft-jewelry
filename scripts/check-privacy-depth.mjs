@@ -17,6 +17,9 @@ const prefix=(process.env.CHECK_SCREENSHOT_PREFIX||'visual-mobile-stage').replac
 const readJson=async path=>JSON.parse(await readFile(resolve(root,path),'utf8'));
 const catalog=await readJson('src/data/catalog.json'),translations=await readJson('src/data/translations/ja.json');
 const guides=await readJson('src/data/product-buying-guides.json'),state=await readJson('src/data/advertising-privacy.json');
+const {allowsStylingOnly}=await import('../src/lib/product-image-policy.ts');
+const purchaseKinds=new Map((await readJson('src/data/purchase-evidence.json')).products.map(row=>[row.productId,row.kind]));
+const editorial=await readJson('src/data/editorial-images.json');
 const detailImages=await readJson('src/data/product-detail-images.json');
 const sourceRecords=await readJson('docs/research/sources.json'),sources=Array.isArray(sourceRecords)?sourceRecords:sourceRecords.sources;
 const published=catalog.products.filter(product=>product.publishStatus==='published');
@@ -49,7 +52,7 @@ function expectedGuide(product,locale){
 }
 const report={checkedAt:new Date().toISOString(),origin,base,method:'Fresh Chrome without a user profile. Every published product in EN/JA at1440/390/320 compares all three visible Q&A pairs against independently expanded raw JSON/catalog/JA facts, follows the source-details control and checks footer routing. Six privacy screens inspect inactive status, real external-control hrefs, absence of pretend consent controls, and privacy links. Cookie/local/session storage are checked throughout; each context also inspects IndexedDB/cache/service workers. All external resource requests, page errors and console errors are observed. External settings, merchant pages and applications are not opened. Selected templates use every enabled axe rule. Observed absence of tracking is limited to these scenarios and is not a legal or universal behavior certification.',sourceInputs:{started:initialHashes},checks:[],failures:[],screenshots:[],axePages:[],pageErrors:[],consoleErrors:[],externalRequests:[],adOrCmpRequests:[],detailChecks:0,questionPairs:0,sourceControls:0,privacyScreens:0,footerNavigations:0,storageInspections:0};
 const check=async(name,action)=>{try{const detail=await action();report.checks.push({name,status:'passed',detail});console.log('PASS '+name);}catch(error){const message=error.stack||String(error);report.checks.push({name,status:'failed',message});report.failures.push({name,message});console.error('FAIL '+name+': '+message);}};
-const browser=await chromium.launch({channel:'chrome',headless:true});
+const browser=await chromium.launch(process.env.SORA_BROWSER ? {executablePath:process.env.SORA_BROWSER} : {channel:'chrome',headless:true});
 await mkdir(resolve(root,'artifacts'),{recursive:true});
 async function noOverflow(page,width){
  const value=await page.evaluate(()=>({width:innerWidth,document:document.documentElement.scrollWidth,body:document.body.scrollWidth}));
@@ -118,13 +121,30 @@ try{
    for(const[productIndex,product]of published.entries())await check(locale+' '+width+' product Q&A '+product.id,async()=>{
     assert.equal((await page.goto(route(locale,'objects/'+product.slug+'/'),{waitUntil:'load'})).status(),200);
     assert.equal(await page.locator('html').getAttribute('lang'),locale);
-    const detail=detailImages[product.id];assert.ok(detail,'Registered standalone AI image required');
+    const detail=detailImages[product.id];
+    const official=page.locator('.purchase-story [data-detail-official-photo]');
+    assert.ok(purchaseKinds.has(product.id),'Purchase evidence required');
+    if(!detail){
+     assert.ok(allowsStylingOnly(product.id),'Registered standalone AI image required');
+     assert.equal(await page.locator('[data-product-detail-asset]').count(),0);
+     const styling=page.locator('figure[data-editorial-asset="'+editorial[product.id].assetId+'"] img').first();
+     await styling.scrollIntoViewIfNeeded();await styling.evaluate(image=>image.decode());
+     assert.equal(await styling.getAttribute('src'),base+editorial[product.id].path);
+     assert.equal(await official.count(),0);
+    }else{
     const detailFigure=page.locator('figure[data-product-detail-asset="'+detail.assetId+'"]');assert.equal(await detailFigure.count(),1);
     const detailImg=detailFigure.locator('img');await detailImg.scrollIntoViewIfNeeded();await detailImg.evaluate(image=>image.decode());
     assert.equal(await detailImg.getAttribute('src'),base+detail.path);assert.equal(await detailImg.getAttribute('alt'),detail.alt[locale]);
     const intrinsic=await detailImg.evaluate(image=>({width:image.naturalWidth,height:image.naturalHeight,fit:getComputedStyle(image).objectFit}));
     assert.deepEqual(intrinsic,{width:detail.width,height:detail.height,fit:'contain'});assert.equal(norm(await detailFigure.locator('figcaption').innerText()),locale==='ja'?'AIイメージ':'AI image');
-    assert.equal(await page.locator('.purchase-story [data-detail-official-photo]').count(),1);
+     if(purchaseKinds.get(product.id)==='unconfirmed'){
+      assert.equal(await official.count(),0,'No unsupported official photo link');
+      assert.equal(await page.locator('[data-product-primary-cta] a').count(),0,'No unconfirmed purchase CTA');
+     }else{
+      assert.equal(await official.count(),1);
+      assert.match(await official.getAttribute('href'),/^https?:\/\//i);
+     }
+    }
     for(const link of await page.locator('[data-japan-official-url],[data-official-product-url],[data-official-home-url]').all())assert.doesNotMatch(norm(await link.innerText()),/https?:\/\/|www\./i,'Raw URLs should be replaced by meaningful labels.');
     if([1440,320].includes(width)&&representativeIds.has(product.id)&&locale==='en')await shot(page.locator('.purchase-story'),locale+'-'+width+'-solo-'+product.id);
     const guide=page.locator('[data-product-buying-guide="'+product.id+'"]');assert.equal(await guide.count(),1);const articles=guide.locator('article[data-buying-question]');assert.equal(await articles.count(),3);

@@ -5,7 +5,7 @@ import { assertContact } from './contact-assertions.mjs';
 import {measurementFor,measurementPolicy,analyticsOrigin as origin} from './lib/web-analytics-policy.mjs';
 
 // Route every request through memory. Test choices never reach an external server.
-const browser = await chromium.launch({channel:process.env.CHECK_BROWSER_CHANNEL || 'chrome'});
+const browser = await chromium.launch(process.env.SORA_BROWSER ? {executablePath:process.env.SORA_BROWSER} : {channel:process.env.CHECK_BROWSER_CHANNEL || 'chrome'});
 const script = await readFile('src/lib/measurement-client.mjs','utf8');
 const slug = 'morphosphere-ultramarine-pansy-pierced-earrings';
 const id = 'G-'+'0'.repeat(10);

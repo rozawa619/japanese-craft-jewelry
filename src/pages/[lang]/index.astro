@@ -1,4 +1,5 @@
 ---
+import SisterTravel from '../../components/SisterTravel.astro';
 import Base from '../../layouts/Base.astro';
 import RegionHero from '../../components/RegionHero.astro';
 import TypeChoiceImage from '../../components/TypeChoiceImage.astro';
@@ -42,7 +43,8 @@ const materials=[
 
 <section class="selection-region"><div class="wrap selection-region-inner"><div><p class="eyebrow">{t(locale,'CRAFT, ACROSS JAPAN','日本各地から、ひとつずつ')}</p><h2>{t(locale,'Find jewelry by region.','産地から選ぶ。')}</h2><p>{t(locale,'A different place, a different expression of craft. Explore jewelry through its connections to workshops across Japan.','土地が変わると、ものづくりの表情も変わる。日本各地の工房とのつながりから、気になるジュエリーを見つけてみませんか。')}</p></div><a class="button button-light" href={href('places/')}>{t(locale,'Browse regions','産地別の商品を見る')}<span aria-hidden="true">↗</span></a></div></section>
 <section class="wrap selection-promise"><p>{t(locale,'Designs to discover. Details you can trace.','ひかれるデザインに、確かめられる情報を。')}</p><a class="text-link" href={href('editorial-policy/')}>{t(locale,'How we select','セレクトの方針')}<span aria-hidden="true">→</span></a></section>
-</Base>
+<SisterTravel {locale} mode="home"/>
+ </Base>
 <style>
  .selection-categories .kind-choices{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;border:0}
  .selection-categories .kind-choices>a{--type-choice-image-size:100px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:11px;min-width:0;min-height:190px;padding:17px 12px;border:1px solid var(--line);text-align:center}

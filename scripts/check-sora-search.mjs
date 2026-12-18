@@ -270,7 +270,7 @@ async function checkWithoutJavaScript(page, locale, row) {
 
 try {
   for (const engine of engines) {
-    const browser = await (engine === 'webkit' ? webkit.launch() : chromium.launch({ channel: 'chrome' }));
+    const browser = await (engine === 'webkit' ? webkit.launch() : chromium.launch(process.env.SORA_BROWSER ? {executablePath:process.env.SORA_BROWSER} : { channel: 'chrome' }));
     try {
       for (const locale of ['ja', 'en']) {
         for (const viewport of viewports) {

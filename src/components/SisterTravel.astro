@@ -1,0 +1,47 @@
+---
+import {t,type Locale} from '../lib/i18n';
+import {travelRoot,selectedRegions} from '../lib/sister-travel';
+import {path} from '../config/site';
+interface Props {locale:Locale; ids?:readonly string[]; mode?:'home'|'region'|'inline'}
+const {locale,ids=[],mode='region'}=Astro.props;
+const root=travelRoot(locale);
+const regions=selectedRegions(ids);
+const rel='external noopener noreferrer';
+---
+{mode==='home' ? <section class="wrap sister" data-travel-home>
+  <figure>
+    <img src={path('travel/fushimi-inari-800.webp')} srcset={path('travel/fushimi-inari-480.webp')+' 480w, '+path('travel/fushimi-inari-800.webp')+' 800w'} sizes="(max-width:720px) 95vw, 44vw" width="800" height="533" loading="lazy" decoding="async" alt={t(locale,'Vermilion torii at Fushimi Inari Taisha in Kyoto','京都、伏見稲荷大社に並ぶ朱色の鳥居')}/>
+    <figcaption>{t(locale,'Fushimi Inari Taisha, Kyoto','京都・伏見稲荷大社')} · Balon Greyjoy · CC0 1.0</figcaption>
+  </figure>
+  <div>
+    <p class="kicker">MIORIZORA JAPAN</p>
+    <h2>{t(locale,'A journey behind the jewelry','ジュエリーの産地を旅する。')}</h2>
+    <p>{t(locale,'Trace a piece back to the landscape that shaped it. Our sister guide pairs craft traditions with local dishes and places to stay.','気になる一品をきっかけに、作り手のいる町へ。姉妹サイトで、その土地の工芸体験や郷土料理、旅館を探せます。')}</p>
+    <div class="links"><a href={root} {rel}>{t(locale,'Explore Japan','旅先を探す')} ↗</a><a href={root+'guides'} {rel}>{t(locale,'Browse itineraries','モデルコースを見る')} ↗</a></div>
+  </div>
+</section> : regions.map(region=>mode==='inline' ?
+  <a class="inline-trip" href={root+'region/'+region.id} {rel} data-trip-area={region.id}>{t(locale,region.en+' travel guide',region.ja+'の旅行ガイド')} ↗</a> :
+  <aside class="region-trip" aria-label={t(locale,'Travel in '+region.en,region.ja+'の旅')} data-trip-region={region.id}>
+    <p class="kicker">MIORIZORA JAPAN</p>
+    <h2><a href={root+'region/'+region.id} {rel}>{t(locale,'Explore '+region.en,region.ja+'を旅する')} ↗</a></h2>
+    <ul>{region.picks.map(pick=><li><a href={root+'item/'+pick.id} {rel}>{pick[locale]} ↗</a></li>)}</ul>
+  </aside>
+)}
+<style>
+ .sister,.region-trip{background:#eef1ea;color:#183e37;overflow-wrap:anywhere}
+ .sister{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,4rem);margin-block:clamp(2rem,6vw,5rem)}
+ .sister figure{margin:0;align-self:start}
+ .sister img{display:block;width:100%;height:auto}
+ figcaption{font-size:.76rem;padding:.45rem 1rem;color:#465f57}
+ .sister>div{padding:1.5rem clamp(1rem,3vw,3rem) 1.5rem 0}
+ .kicker{font:600 .72rem/1.6 system-ui;letter-spacing:.2em;color:#75552c;margin:0}
+ h2{font:normal clamp(1.45rem,2.8vw,2.45rem)/1.35 Georgia,"Yu Mincho",serif;margin:.55rem 0}
+ .links,ul{display:flex;gap:.25rem 1.4rem;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+ li{min-width:0}
+ a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.24em;text-decoration-thickness:1px}
+ a:hover{color:#79471e}
+ .region-trip{margin-block:2rem;border-inline-start:3px solid #a8844e;padding:clamp(1rem,3vw,2rem)}
+ .region-trip h2{font-size:1.45rem;margin-block:0 .45rem}
+ .inline-trip{font-size:.92rem;color:#28554a;overflow-wrap:anywhere}
+ @media(max-width:720px){.sister{grid-template-columns:1fr;gap:0}.sister>div{padding:1rem 1.25rem 1.5rem}.region-trip ul{display:grid}}
+</style>

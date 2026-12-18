@@ -51,10 +51,25 @@ const routes={...Object.fromEntries(Object.entries(unillustrated).map(([kind,pro
 const legacyTargets={"":"objects/","hakone-yosegi-pierced-earrings":"objects/hamamatsuya-surgical-stainless-pierced-earrings/","hakone-yosegi-non-pierced-earrings":"objects/hamamatsuya-yosegi-non-pierced-earrings/","everyday-craft-earrings":"objects/","pierced-or-clip-on":"objects/","buying-from-overseas":"objects/","understanding-yosegi":"crafts/hakone-yosegi/"};
 const report={checkedAt:new Date().toISOString(),origin,base,sourceInputs:{started:sourceInputs},method:'Fresh headless Chrome with no existing user profile. EN/JA at 1440, 390 and 320px: all published products, every nonempty maker region from the actual catalog, product-specific decision and comparison copy, price/official destination pairing, native details, no-blog navigation, localized Contact and Privacy routes, all registered styling images and truthful OfficialPreview fallback, filters, language/query/hash and accessibility with every axe rule enabled. Source data hashes are compared at completion. Does not open retailer destinations or submit affiliate applications.',checks:[],pages:[],screenshots:[],pageErrors:[],consoleErrors:[],failures:[]};
 await mkdir(resolve(root,'artifacts'),{recursive:true});
-const browser=await chromium.launch({channel:'chrome',headless:true});
+const browser=await chromium.launch({...(process.env.SORA_BROWSER?{executablePath:process.env.SORA_BROWSER}:{channel:'chrome'}),headless:true});
 const check=async(name,action)=>{try{const detail=await action();report.checks.push({name,status:'passed',...(detail===undefined?{}:{detail})});console.log('PASS '+name)}catch(error){const message=error instanceof Error?error.message:String(error);report.checks.push({name,status:'failed',message});report.failures.push({name,message});console.error('FAIL '+name+': '+message)}};
 async function screenshot(page,file){
- for(const img of await page.locator('img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(node=>node.decode());}
+ // Region results and paginated cards can be intentionally hidden. Decode
+ // those sources offscreen too, without changing the selected page or region.
+ for(const img of await page.locator('img').all()){
+  if(await img.isVisible()){
+   await img.scrollIntoViewIfNeeded();
+   await img.evaluate(node=>node.decode());
+  }else{
+   await img.evaluate(async node=>{
+    const source=node.currentSrc||node.src;
+    if(!source)throw Error('Hidden image is missing its source');
+    const probe=new Image();
+    probe.src=source;
+    await probe.decode();
+   });
+  }
+ }
  await page.evaluate(()=>{if(document.activeElement instanceof HTMLElement)document.activeElement.blur();window.scrollTo(0,0)});
  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
  await page.screenshot({path:resolve(root,file),fullPage:true});report.screenshots.push(file);
@@ -224,13 +239,13 @@ try{
        const official=sourceLinks.find(link=>link.id===purchase.linkId);assert.ok(official?.officialProductUrl);
        const displayed=page.locator('[data-product-primary-cta] a[data-catalog-reference]'),exactUrl=new URL(official.officialProductUrl).href;
        assert.equal(await displayed.getAttribute('data-catalog-reference'),official.id);
-       assert.equal(await displayed.getAttribute('href'),exactUrl,'Both languages must use the exact ordinary catalog URL.');
+       assert.equal(new URL(await displayed.getAttribute('href')).href,exactUrl,'Both languages must use the exact ordinary catalog URL.');
        assert.deepEqual((await displayed.getAttribute('rel')||'').split(/\s+/).sort(),['noopener','noreferrer']);
-       assert.equal(await page.locator('a[data-official-visual-url]').getAttribute('href'),exactUrl);
+       assert.equal(new URL(await page.locator('a[data-official-visual-url]').getAttribute('href')).href,exactUrl);
       }else if(purchase.kind!=='unconfirmed'){
        const official=sourceLinks.find(link=>link.locale==='ja')||sourceLinks.find(link=>!link.locale&&(!activeProduct.priceCurrency||activeProduct.priceCurrency==='JPY'));
        assert.ok(official,'The main Japan reference needs a verified Japan or shared maker destination.');
-       assert.equal(await page.locator('[data-product-primary-cta] a[data-sponsored]').first().getAttribute('href'),official.officialProductUrl,'Both languages must pair the primary Japan reference price with the Japan destination.');
+       assert.equal(new URL(await page.locator('[data-product-primary-cta] a[data-sponsored]').first().getAttribute('href')).href,new URL(official.officialProductUrl).href,'Both languages must pair the primary Japan reference price with the Japan destination.');
       }
       const domestic=activeProduct.localizedPrices?.ja;
       const japanPrice=editorialOnly?null:domestic?.currency==='JPY'?{amount:domestic.amount,currency:domestic.currency,checkedAt:domestic.checkedAt}:activeProduct.priceCurrency==='JPY'&&activeProduct.priceAmount!==null?{amount:activeProduct.priceAmount,currency:'JPY',checkedAt:activeProduct.priceCheckedAt}:null;

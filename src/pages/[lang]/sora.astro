@@ -1,4 +1,5 @@
 ---
+import SisterTravel from '../../components/SisterTravel.astro';
 import Base from '../../layouts/Base.astro';
 import EditorialImage from '../../components/EditorialImage.astro';
 import {profileSelection} from '../../config/selection';
@@ -69,6 +70,7 @@ const description=videoJewelry.length>0
        <span class="profile-video-action">{t(locale,'View product details','この商品の詳細を見る')} <span aria-hidden="true">→</span></span>
       </div>
      </a>
+       <SisterTravel {locale} ids={product.prefectureIds} mode="inline"/>
     </li>)}
    </ul>
   </nav>}

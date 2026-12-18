@@ -17,13 +17,13 @@ export async function assertVisitGuide(page,product,locale,catalog,visits){
  assert.equal(expectedLinks.length>0,evidence.kind!=='unconfirmed');
  for(const expected of expectedLinks){
   const link=section.locator('a[data-official-product-url="'+expected.id+'"]');
-  assert.equal(await link.getAttribute('href'),expected.url);
+  assert.equal(new URL(await link.getAttribute('href')).href,new URL(expected.url).href);
   assert.ok((await link.innerText()).trim().length>5,'The official destination needs a meaningful link name.');
   assert.equal(/https?:\/\//i.test(await link.innerText()),false,'Raw URLs should not replace a readable link name.');
   assert.equal(await link.isVisible(),true);
  }
  const home=section.locator('a[data-official-home-url]');assert.equal(await home.count(),entry.officialHomeUrl?1:0);
- if(entry.officialHomeUrl){assert.equal(await home.getAttribute('href'),new URL(entry.officialHomeUrl).href);assert.equal(await home.getAttribute('data-official-home-role'),entry.officialHomeRole);assert.equal(/https?:\/\//i.test(await home.innerText()),false);assert.ok((await home.innerText()).trim().length>5)}
+ if(entry.officialHomeUrl){assert.equal(new URL(await home.getAttribute('href')).href,new URL(entry.officialHomeUrl).href);assert.equal(await home.getAttribute('data-official-home-role'),entry.officialHomeRole);assert.equal(/https?:\/\//i.test(await home.innerText()),false);assert.ok((await home.innerText()).trim().length>5)}
  const stores=section.locator('[data-store-id]');assert.equal(await stores.count(),entry.storeIds.length);
  for(const id of entry.storeIds){
   const source=visits.stores.find(store=>store.id===id),store=section.locator('[data-store-id="'+id+'"]');assert.ok(source);
@@ -34,7 +34,7 @@ export async function assertVisitGuide(page,product,locale,catalog,visits){
   assert.equal(await dates.locator('time').getAttribute('datetime'),source.checkedAt);
   assert.equal(await dates.isVisible(),false,'Store dates belong to the initially closed source list.');
   assert.equal(await store.locator('.visit-stock-note').isVisible(),true,'Pre-visit stock/contact guidance must stay visible.');
-  assert.equal(await store.locator('[data-store-official-url]').getAttribute('href'),new URL(source.officialStoreUrl).href);
+  assert.equal(new URL(await store.locator('[data-store-official-url]').getAttribute('href')).href,new URL(source.officialStoreUrl).href);
   const maps=storeMapLinks(source);assert.ok(maps);
   for(const action of ['search','directions']){
    const link=store.locator('[data-map-action="'+action+'"]');assert.equal(await link.getAttribute('href'),maps[action]);assert.equal(await link.isVisible(),true);

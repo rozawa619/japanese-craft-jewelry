@@ -29,7 +29,7 @@ const attribution=maker.id.includes('unidentified')&&merchant
 ---
 <article class:list={['product-card',{'card-wide-image':uniformImageFrame}]} data-product-card data-product-id={p.id} data-type={p.productType.join(' ')} data-prefecture={p.prefectureIds.join(' ')} data-material={p.materialIds.join(' ')} data-craft={p.craftIds.join(' ')} data-budget={budgetForJapanPrice(japanPrice?.amount)} data-japan-price={japanPrice?.amount} data-editorial-order={index}>
  <div class="card-art-link">
-  <EditorialImage image={image} locale={locale} compact uniformFrame/>
+  <EditorialImage image={image} locale={locale} compact uniformFrame={uniformImageFrame || !image.preserveRatio}/>
   {showNumber&&<span class="card-number" aria-hidden="true">{displayNumber}</span>}
   <h3><a href={detail} data-card-detail>{p.title}<span aria-hidden="true">→</span></a></h3>
  </div>

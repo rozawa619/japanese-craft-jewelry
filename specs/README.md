@@ -1,5 +1,9 @@
 # SORAの仕様索引
 
+[096 姉妹サイト連携](096-sister-travel/requirements.md) · [実測・保留](096-sister-travel/validation.md)
+
+[095 非公開の画像比較](095-visual-qa/requirements.md) · [検査手順](095-visual-qa/design.md) · [実測](095-visual-qa/validation.md)
+
 [091 県内の別の旅先から店舗を選ぶ](091-second-shop-areas/requirements.md) · [設計](091-second-shop-areas/design.md) · [作業](091-second-shop-areas/tasks.md) · [検証](091-second-shop-areas/validation.md)
 
 [090 全国の写真付き店舗案内](090-national-shop-guides/requirements.md) · [設計](090-national-shop-guides/design.md) · [作業](090-national-shop-guides/tasks.md) · [検証](090-national-shop-guides/validation.md)
