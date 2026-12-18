@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-jewelbeetle-heguri-elytra-stainless-ring-141319996-v61.webp
 - セリフ：「ねえ、私のこと、もう少し見てて？」
 - 英訳：Hey, keep looking at me a little longer, okay?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -58,11 +58,52 @@ Sweet, elegant native adult Japanese female voice, natural pitch accent, accurat
 
 ## 検品・修正履歴
 
-未生成・未検品・公開未確認。
+2026-12-19 JST: attachment 626341306_1797557479483690.mp4, 300 frames at 30 fps (10 seconds); visually inspected frames at 0, 1, 3, 5, 7 and 9 seconds. Charcoal blouse, tied-back dark hair, cheek hand pose and narrow green-blue ring consistent with documented v61 features. Crown, eyes, mouth, ring, fingertips and wrist visible in sampled frames; headroom modest. Downward gaze and later smile visible. Direct original image comparison, exact inlay fidelity, actual audio, full continuous playback, live search and publication unverified. Caption uses planned line.
 
-## TikTok紹介文／Instagramリール紹介文
+## TikTok紹介文
 
-未作成。実動画照合後に作成。検索語候補：玉虫 / jewelbeetle（公開検索動作未確認）。ANA-05に従い実投稿番号とUTMを対応付ける。
+未作成。ANA-05に従い実投稿番号とUTMを対応付ける。
+
+## Instagramリール紹介文
+
+2026-12-19 下書き。音声・公開検索動作・投稿URL未確認。セリフは制作記録による。
+
+```text
+Meet me in Heguri, Nara. 💚
+
+Hey, will you keep looking at me a little longer?
+
+A gentle smile and a little sparkle of nature.
+
+Today's jewelry is an iridescent stainless steel ring by jewelbeetle*, a jewelry maker from Heguri, Nara, Japan.
+
+Made using naturally fallen jewel beetle wing cases, its beautiful colors shift from blue to green with the light.
+
+A tiny treasure created by nature.
+
+Did you notice my ring, or were you looking at me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “jewelbeetle”.
+
+奈良・平群で待ち合わせ。
+
+ねえ、私のこと、もう少し見てて？
+
+今日のアクセサリーは、jewelbeetle*の「平群の玉虫の翅鞘 ステンレスリング」。
+
+自然に落ちたヤマトタマムシの翅を使った、神秘的な輝きのアクセサリー。
+
+光の加減で青から緑へと表情を変える、自然が生み出した小さな宝物。
+
+指輪を見てた？ それとも、私のこと？♡
+
+プロフィールのリンクから「玉虫」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #玉虫アクセサリー #NaraJapan #JapaneseJewelry #NatureJewelry
+```
 
 ## 次の作業
 
