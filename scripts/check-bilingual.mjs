@@ -54,7 +54,22 @@ await mkdir(resolve(root,'artifacts'),{recursive:true});
 const browser=await chromium.launch({...(process.env.SORA_BROWSER?{executablePath:process.env.SORA_BROWSER}:{channel:'chrome'}),headless:true});
 const check=async(name,action)=>{try{const detail=await action();report.checks.push({name,status:'passed',...(detail===undefined?{}:{detail})});console.log('PASS '+name)}catch(error){const message=error instanceof Error?error.message:String(error);report.checks.push({name,status:'failed',message});report.failures.push({name,message});console.error('FAIL '+name+': '+message)}};
 async function screenshot(page,file){
- for(const img of await page.locator('img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(node=>node.decode());}
+ // Region results and paginated cards can be intentionally hidden. Decode
+ // those sources offscreen too, without changing the selected page or region.
+ for(const img of await page.locator('img').all()){
+  if(await img.isVisible()){
+   await img.scrollIntoViewIfNeeded();
+   await img.evaluate(node=>node.decode());
+  }else{
+   await img.evaluate(async node=>{
+    const source=node.currentSrc||node.src;
+    if(!source)throw Error('Hidden image is missing its source');
+    const probe=new Image();
+    probe.src=source;
+    await probe.decode();
+   });
+  }
+ }
  await page.evaluate(()=>{if(document.activeElement instanceof HTMLElement)document.activeElement.blur();window.scrollTo(0,0)});
  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
  await page.screenshot({path:resolve(root,file),fullPage:true});report.screenshots.push(file);
