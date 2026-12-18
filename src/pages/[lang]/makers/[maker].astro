@@ -18,7 +18,7 @@ const compareLabel=counterpart==='ozaki-kogei-ishii'
   ? t(locale,'Compare Rin, with silver-tone rings between indigo beads','藍の木玉に銀色の輪を合わせた「凛」と比べる')
   : t(locale,'Compare Its, with five graduated wooden beads on a cord','紐に大小の木玉を五つ並べた「イッツ」と比べる');
 ---
-<Base title={title} description={maker.productionNote} locale={locale}>
+<Base travelIds={travelArea("makers",maker.id)} title={title+t(locale,' | Maker guide','｜作り手の紹介')} description={maker.productionNote} locale={locale}>
   <div class="wrap page-bottom">
     <CollectionPhotoIntro {locale} title={maker.name} description={maker.productionNote} representative={items[0]}
       action={{href:'#collection-pieces',label:t(locale,'See the pieces','掲載商品を見る')}}>

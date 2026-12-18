@@ -81,7 +81,7 @@ const showInternational=!editorialOnly&&(!!markets.international||markets.intern
 const visibleMarketLinkIds=[...markets.japanLinks,...(showInternational?markets.internationalLinks:[]),...related.flatMap(product=>marketPricesFor(product.id).japanLinks)].map(link=>link.id);
 const destinationNote=t(locale,'Opens the official website in a new tab.','公式サイトが新しいタブで開きます。');
 ---
-<Base title={search.title} titleBrand={productSearchBrand} description={search.description} locale={locale} socialImage={image||false} breadcrumbs={searchBreadcrumbs} subjectName={p.title}>
+<Base travelIds={p.prefectureIds} title={search.title} titleBrand={productSearchBrand} description={search.description} locale={locale} socialImage={image||false} breadcrumbs={searchBreadcrumbs} subjectName={p.title}>
 <div class="wrap product-shopping-page" data-product-page>
  <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
  <section class="purchase-hero" data-product-intro data-object-id={p.id} data-object-prefecture={p.prefectureIds[0]} data-object-craft={p.craftIds[0]}>

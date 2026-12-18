@@ -11,9 +11,19 @@ for(const name of ['.env.production.local','.env.production','.env.local','.env'
 const dist=resolve(root,process.env.CHECK_DIST_DIR||'dist');
 const rawBase=process.env.PUBLIC_BASE_PATH||'/';
 const parts=rawBase.split('/').filter(Boolean);
-const base='/'+parts.join('/')+(parts.length?'/':'');
-const origin=process.env.PUBLIC_SITE_URL?new URL(process.env.PUBLIC_SITE_URL).origin:'';
-const entryAllowed=origin==='https://soracraftjewelry.com'&&base==='/'&&process.env.PUBLIC_PUBLISH_MODE==='public';
+const servingBase='/'+parts.join('/')+(parts.length?'/':'');
+const servingOrigin=process.env.PUBLIC_SITE_URL?new URL(process.env.PUBLIC_SITE_URL).origin:'';
+const mirror=servingOrigin==='https://rozawa619.github.io'&&servingBase==='/japanese-craft-jewelry/';
+const origin=mirror?'https://soracraftjewelry.com':servingOrigin;
+const base=mirror?'/':servingBase;
+function displayedURL(src,canonical){
+ const visible=new URL(src||'',canonical);
+ if(mirror&&visible.origin===origin&&visible.pathname.startsWith(servingBase)){
+  return origin+'/'+visible.pathname.slice(servingBase.length)+visible.search+visible.hash;
+ }
+ return visible.href;
+}
+const entryAllowed=!mirror&&origin==='https://soracraftjewelry.com'&&base==='/'&&process.env.PUBLIC_PUBLISH_MODE==='public';
 const reportPath=resolve(root,process.env.SEO_REPORT_PATH||'docs/visual-mobile-stage-seo-results.json');
 const catalog=JSON.parse(readFileSync(resolve(root,'src/data/catalog.json'),'utf8'));
 const ja=JSON.parse(readFileSync(resolve(root,'src/data/translations/ja.json'),'utf8'));
@@ -57,7 +67,7 @@ if(errors.length){finish();}else{
    continue;
   }
   const canonical=new URL(route,origin).href;
-  requireCondition(canonicals.length===1&&canonicals[0].attrs.href===canonical,route,'Self canonical must preserve origin/base and exclude query/hash.');
+  requireCondition(canonicals.length===1&&canonicals[0].attrs.href===canonical,route,'Canonical must preserve the preferred origin/base and exclude query/hash.');
   requireCondition(/\bindex\b/.test(robots)&&/\bfollow\b/.test(robots)&&/max-image-preview:large/.test(robots),route,'Public robots must permit indexing, following and large image preview.');
   const locale=entry?'en':route.slice(base.length).split('/')[0];
   requireCondition(['en','ja'].includes(locale),route,'Public canonical must have a supported language path.');
@@ -90,7 +100,7 @@ if(errors.length){finish();}else{
   if(primary){
    requireCondition(primary['@type']==='ImageObject'&&primary.contentUrl===primary.url,route,'Primary image must be a consistent ImageObject.');
    requireCondition(primary.caption===(locale==='ja'?'AIイメージ':'AI image')&&primary.digitalSourceType==='https://schema.org/TrainedAlgorithmicMediaDigitalSource',route,'Primary styling image must retain AI provenance.');
-   requireCondition(tags.some(tag=>tag.name==='img'&&new URL(tag.attrs.src||'',canonical).href===primary.contentUrl),route,'Primary image is not displayed on this page.');
+   requireCondition(tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,canonical)===primary.contentUrl),route,'Primary image is not displayed on this page.');
    for(const key of ['license','acquireLicensePage','copyrightNotice','author'])requireCondition(!Object.hasOwn(primary,key),route,'Do not invent image '+key+'.');
   }
   pages.set(canonical,{route,html,tags,title,description:descriptions[0],page,graph,alternates});
@@ -121,7 +131,7 @@ if(errors.length){finish();}else{
    const expectedImage=new URL(base+image.path,origin).href;
    requireCondition(primary?.contentUrl===expectedImage&&primary?.width===image.width&&primary?.height===image.height&&primary?.description===image.alt[locale],route,'AI page image differs from the reviewed image registry.');
    requireCondition(meta(entry.tags,'property','og:image')[0]===expectedImage&&meta(entry.tags,'property','og:image:alt')[0]===image.alt[locale],route,'Localized Open Graph image/alt differs from the registry.');
-   requireCondition(entry.tags.some(tag=>tag.name==='img'&&new URL(tag.attrs.src||'',canonical).href===expectedImage&&tag.attrs.alt===image.alt[locale]),route,'Visible product image and localized alt differ from metadata.');
+   requireCondition(entry.tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,canonical)===expectedImage&&tag.attrs.alt===image.alt[locale]),route,'Visible product image and localized alt differ from metadata.');
    const imageFile=fileForUrl(expectedImage);
    requireCondition(!!imageFile&&existsSync(imageFile),route,'Primary image is not present in generated files.');
    const caption=locale==='ja'?'AIイメージ':'AI image';

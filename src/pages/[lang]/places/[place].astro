@@ -38,7 +38,7 @@ const representative=preferred&&visitableIds.has(preferred.id)?preferred:local.f
  .prefecture-page:has(:global([data-prefecture-region-result]:target)) [data-prefecture-wide-results]{display:none}
  @media(max-width:360px){.section-heading h2{text-wrap:balance;line-break:strict}}
 </style>
-<Base title={note.data.title} description={note.data.description} locale={locale}>
+<Base travelIds={[prefecture.id]} title={note.data.title} description={t(locale,`Explore ${local.length} pieces of craft jewelry from ${prefecture.name} and plan your trip. `,`${prefecture.name}の工芸アクセサリー${local.length}点を旅のお土産選びに。 `)+note.data.description} locale={locale}>
  <div class="wrap page-bottom prefecture-page">
   <CollectionPhotoIntro {locale} {representative} title={note.data.title} description={note.data.description}
    action={prefectureMap?{href:'#prefecture-map',label:t(locale,'Explore by area','エリアから探す')}:{href:'#prefecture-jewelry',label:t(locale,'See the pieces','掲載商品を見る')}}>

@@ -1,9 +1,9 @@
 ---
-title: "Japanese Craft Jewelryについて"
+title: "SORA｜日本の工芸ジュエリーについて"
 description: "SORA が日本各地の工芸ジュエリーと、その作り手や購入できるお店を紹介します。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-18"
 sourceIds: []
 ---
 
