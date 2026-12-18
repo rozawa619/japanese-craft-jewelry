@@ -145,3 +145,39 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 
 #SORA旅先で待ち合わせ #桜リング #Nara #JapaneseJewelry #SakuraJewelry
 ```
+
+## 2026-12-18 Instagram紹介文・別案
+
+添付 `(3).mp4` の10秒動画を0、1、3、5、7、9秒で抜粋確認。第8話の映像特徴と一致。リングが見える一方、頭頂と手首の見切れは残る。別ファイルとのバイト同一性、音声、公開は未確認。既存の下書き・要修正状態と進行中の回は維持。季節表現は12月の投稿を想定し「次の春」とする。
+
+```text
+Meet me in Naramachi, Nara. 🌸
+
+When spring comes, let's go see the cherry blossoms together.
+
+A little golden cherry blossom, a gentle smile, and a promise for our next date.
+
+Today's jewelry is the Sakura ring by Atelier Ozaki, featuring a delicate 10K gold blossom on a sterling silver band.
+
+Would you spend a spring day in Japan with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Sakura ring”.
+
+奈良・ならまちで待ち合わせ。
+
+春になったら、一緒に桜を見に行こう？
+
+今日のアクセサリーは、Atelier Ozakiの「SV925とK10の桜リング」。
+
+銀の指輪に咲く、小さな金色の桜。
+淡いピンクの装いに、ひと足早い春を添えて。
+
+次の春は、あなたと素敵な思い出を作りたいな。♡
+
+プロフィールのリンクから「桜リング」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #桜リング #NaraJapan #JapaneseJewelry #SakuraJewelry
+```
