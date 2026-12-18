@@ -20,3 +20,5 @@ SHA-256 `eeab35c018390857e22650cbcda92f50a31e0be243fe6ed9930955be14588bc0`
 SHA-256 `d0191957eb8ffb2ddb3bffd4c8bae51c208236eea7da6433a963a2aed37482bd`
 
 215 tests passed. Production profile built 2342 HTML pages. Link, CSP and sponsored-link checks passed. Both languages in Chromium 1440/412 and WebKit 390 decoded the three new images in 18 views with no horizontal overflow.
+
+上記は納品時の値。WebPの圧縮データを保持してAI生成のIPTC情報を追記。配信ファイルの照合値と旧版は [生成台帳](../../docs/image-generation-solo-v98.json) に記録。
