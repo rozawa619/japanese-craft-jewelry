@@ -9,7 +9,7 @@
 - 参考価格：2,300円、販売ページに残り1点表示（2026-12-18）
 - セリフ：「君の隣だと、なんだか安心する。」
 - 英訳：I just feel so at ease when I'm next to you.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・重複・販売経路・原本確認
 2026-12-18 JST: latest main handoff and production/SNS ledgers rechecked; prior handoff spec v1.18/template v2.9, regional and affiliate records consulted. Compared all three remaining Nara published candidates (Sakuraya, Sugimura lotus, Atelier Ozaki Tenkawa garnet) and Nara episodes 2/5 portraits. Selected Sakuraya for lower price, in-stock listing, distinct short bob and beige collared blouse, larger visible earring and no hand motion; similar general portrait styling, full historical face review incomplete. Exact product ID/asset/path absent from 84 production entries and known SNS registry (14 old TikTok links, no Instagram links); current SNS post grid unverified. Last 12 episodes and repository search for なんだか安心する (0 matches) checked; not exhaustive. Original 1122x1402 blob 967ad2da1e250971f9d94a94204c1cb4751b3d82 visually inspected. Approx central 9:16 x167–955 includes both pupils, mouth and visible right-screen earring (~x795–905 y514–702), but left eye edge and entire right ear margin tight; crown already clipped. Horizontal shift trades eye/ear margin; Ingredients with wider initial fixed composition, actual preview unverified; no source edits. Preserve original faint skin details, no new dark marks. Seller https://kotabako.theshop.jp/items/150819623 checked Dec 18: JPY2300, remaining 1 displayed, domestic shipping JPY550, total 3.5cm, button 2.3cm, green brocade with hana-tatewaku pattern and dark-green quadruple round knot, brass back and stainless other hardware. Matches catalog; actual checkout untested. No exact secondary listing established in limited search (Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan not confirmed). BASE overseas selling exists in general; store/item/destination availability unverified. ZenMarket https://zenmarket.jp/ja/quickguide.aspx?PT_linkpage=howto possible proxy after item and country confirmation; affiliate approval unverified. No affiliate item link, tracking, AI image permission or payout verified. Monetization stopped. No registrations or site changes.
@@ -59,10 +59,53 @@ Keep camera, focal length, subject size, framing, lighting and background fixed 
 ~~~
 
 ## 重点検品
-0秒、0.5秒、1秒、発話中・直後、5〜6秒、7〜8秒、9秒、終了フレームを原本照合。頭上と両目、口元、画面右の耳全体、金襴ボタンと深緑の結び、小さな金色の末端を余白付きで収める。柄、色、サイズ、個数、位置、髪、肌、背景、画角、発話後の連続動作、音声・口パクを確認。生成未確認。
+0秒、0.5秒、1秒、発話中・直後、5〜6秒、7〜8秒、9秒、終了フレームを原本照合。頭上と両目、口元、画面右の耳全体、金襴ボタンと深緑の結び、小さな金色の末端を余白付きで収める。柄、色、サイズ、個数、位置、髪、肌、背景、画角、発話後の連続動作、音声・口パクを確認。生成済み・抜粋確認。
+
+## 検品記録
+
+2026-12-19 JST: attachment authenticated_video_b8533310e33089eeeb885a417bcefff552b1eccf1f0612cc90185db5107c6b54(1).mp4 decoded at 30 fps, 300 frames, 10 seconds. Inspected frames at 0, 1, 3, 5, 7, 9 seconds: short dark bob, beige collared blouse, visible pale green/ivory round button, dark green knot and gold end bead consistent with recorded v60 features. Both eyes, mouth and entire visible earring in frame, top margin tight but crown appears visible. Smile changes in later samples. Direct comparison with original, exact weave/knot geometry, continuous playback, actual audio, live search and publication unverified. Caption uses planned line.
 
 ## SNS
-TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。検索候補：さくら屋 四重玉結び / Sakuraya Nishijin（実サイト検索未検証）。ANA-05の投稿別UTM規則に従う。
+TikTok紹介文未作成。投稿未確認。ANA-05の投稿別UTM規則に従う。
 
 ## 次の作業
 Generate Nara episode 10 from unchanged v60 original via Flow Ingredients unless actual Frames preview fits full head, both eyes, mouth, visible ear and entire earring with margins, or Gemini new chat. Verify exact brocade geometry, dark-green knot and gold end bead, scale/count, unobstructed ear, fixed background, continuous post-speech movement, voice/lip sync. Next new selection: remaining published Nara lotus ring and out-of-stock Tenkawa garnet ring.
+
+## Instagramリール紹介文
+
+2026-12-19 下書き。音声・公開検索動作・投稿URL未確認。セリフは制作記録による。
+
+```text
+Meet me in Imai, Nara, Japan. 💚
+
+I just feel so at ease when I'm next to you.
+
+A gentle smile, a quiet moment, and a touch of Japanese elegance.
+
+Today's jewelry is Sakuraya's Nishijin brocade and round-knot earrings.
+
+The delicate woven patterns and deep green decorative knots bring the beauty of traditional Japanese textiles into everyday fashion.
+
+Would you take a little walk with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Sakuraya Nishijin”.
+
+奈良・今井町で待ち合わせ。
+
+君の隣だと、なんだか安心する。
+
+今日のアクセサリーは、さくら屋の「西陣織金襴と深緑の四重玉結びピアス」。
+
+美しい西陣織の模様と、耳元で揺れる深緑の玉結び。
+
+日本の伝統工芸の魅力を、普段の装いにもさりげなく。
+
+あなたと過ごす何気ない時間が、いちばん好きかも。♡
+
+プロフィールのリンクから「さくら屋 四重玉結び」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #西陣織 #NaraJapan #JapaneseJewelry #NishijinTextiles
+```
