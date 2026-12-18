@@ -181,3 +181,7 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #桜リング #NaraJapan #JapaneseJewelry #SakuraJewelry
 ```
+
+### 2026-12-18 添付動画の再照合
+
+2026-12-18 JST TikTok recheck: attached authenticated_video_e7d16981b5c0fe5132f61a9c7c95dc3de39802e04763e15b4a7b2b30ea2c586d(2).mp4. Decoded 300 frames, 10.000 s, 512×910, 30 fps; audio 9.981667 s. Compared with earlier attached e7d16981...mp4: decoded audio SHA256 identical, decoded video hashes differ, but corresponding 300-frame mean absolute BGR pixel difference 0.286/255 (maximum frame mean 1.136), visually near-identical; do not infer whether regenerated or re-encoded. Nine samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s show same v37 portrait features and ring; crown remains clipped, hand/wrist margin tight. Original product and existing v37 asset reference rechecked against main and prior direct visual comparison. Mean grayscale frame differences first 5 s 2.227, second 5 s 1.219, 7–10 s 0.920, final second 1.312. Actual audio not auditioned, continuous visual playback and fine ring detail unverified. Existing TikTok draft retained (only paragraph spacing in user-facing display differs); no new episode, no publication confirmation. Keep revision_needed and existing Instagram draft and current active episode. Search terms still match target titles; global uniqueness and live search unverified.
