@@ -1,21 +1,21 @@
 {
-  "version": "0.45.16",
-  "specification": "096-sister-travel",
+  "version": "0.45.17",
+  "specification": "097-service-switch",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-18T07:39:50Z",
-  "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
+  "recordedAt": "2026-12-18T12:33:22Z",
+  "applicationCommit": "c5e789e043346dc6a780e49d49dbba2b23731768",
   "actions": {
-    "id": 50249272636,
-    "headSha": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
+    "id": 50294876973,
+    "headSha": "c5e789e043346dc6a780e49d49dbba2b23731768",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272636",
-    "deploymentCompletedAt": "2026-12-18T07:36:59Z",
-    "observedAt": "2026-12-18T07:39:50Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50294876973",
+    "deploymentCompletedAt": "2026-12-18T12:28:01Z",
+    "observedAt": "2026-12-18T12:33:22Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/a710b8cf7d6ae81a3b31dbc7407990802144ae11/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/c5e789e043346dc6a780e49d49dbba2b23731768/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -856,19 +856,19 @@
     "prefecturesWithAtLeastFifteen": 10,
     "prefecturalShortfallToFifteen": 86
   },
-  "outputManifest": "docs/delivery-proofs/sister-travel-v0.45.16-live.json",
-  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.16-sha256.json",
-  "verification": "specs/096-sister-travel/validation.md",
-  "verificationSummary": "4,080 bilingual views, 3,738 product privacy views. Live sister references and full Pages hashes passed. See linked evidence for scope.",
+  "outputManifest": "docs/delivery-proofs/sister-travel-v0.45.17-live.json",
+  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.17-sha256.json",
+  "verification": "specs/097-service-switch/validation.md",
+  "verificationSummary": "Live 2,327 SORA canonicals and 3,686 Pages files checked. 282 bilingual regional round trips across three browser profiles. See linked evidence for the first-run exception.",
   "outputManifestStatus": "all_pages_files_match_and_sister_links_checked",
-  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.15-sha256.json",
+  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.16-sha256.json",
   "buildArtifact": {
-    "id": 17205961143,
-    "headSha": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
+    "id": 17226445637,
+    "headSha": "c5e789e043346dc6a780e49d49dbba2b23731768",
     "name": "github-pages",
-    "digest": "sha256:5b012891111d14f4a218617aa2ab9fbd0408782dc519ea336a9d7ca3a3d5af7e",
-    "sizeInBytes": 156470332,
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/17205961143/zip"
+    "digest": "sha256:3fcc133451988a29528fdc252d67b09eb12c2c13666a546fbfdc76e413530896",
+    "sizeInBytes": 158074409,
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/17226445637/zip"
   },
   "mapCoverage": {
     "prefectures": 47,
@@ -1233,27 +1233,24 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "previousRelease": {
-    "version": "0.45.15",
-    "applicationCommit": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
+    "version": "0.45.16",
+    "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
     "actions": {
-      "id": 49531022707,
-      "headSha": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
+      "id": 50249272636,
+      "headSha": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022707",
-      "deploymentCompletedAt": "2026-12-15T11:38:59Z",
-      "observedAt": "2026-12-15T11:43:31.000Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272636",
+      "deploymentCompletedAt": "2026-12-18T07:36:59Z",
+      "observedAt": "2026-12-18T07:39:50Z"
     }
   },
   "contentBasis": "The v0.43.0 product selection, evidence and images were retained. See the original area research and the v0.44.0 data parity verification.",
   "liveVerification": {
-    "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
-    "version": "0.45.16",
-    "checkedAt": "2026-12-18T07:39:50Z",
+    "applicationCommit": "c5e789e043346dc6a780e49d49dbba2b23731768",
+    "version": "0.45.17",
+    "checkedAt": "2026-12-18T12:33:22Z",
     "customCanonicals": 2327,
-    "legacySample": 112,
-    "travelTargets": 462,
-    "regionReturnLinks": 94,
     "legacyFiles": {
       "files": 3686,
       "html": 2342,
@@ -1261,72 +1258,39 @@
       "matchedPublicResponses": 3686,
       "failures": 0
     },
-    "method": "HTTP GET, 200 without redirect, language, canonical and per-page travel href comparison. Checked static sponsored links, ad scripts and initial Maps iframes. Root checked separately with curl 200 (default Python urllib returned 403), canonical and both entry links. Separate artifact byte verification for Pages.",
-    "screenshots": "Live Chromium at 390 and 1440, EN/JA homepage and travel introduction. Third-party requests blocked for screenshots. Not physical devices.",
-    "localBrowser": [
+    "method": "GET SEO fields and service URLs vs output for 2342 HTML routes including noindex. Legacy Pages SHA-256 match. Actual clicks and taps in emulation. Regional bulk test omits media and fonts. Representative pages include images. No claim of indexing.",
+    "browser": [
       {
-        "width": 320,
-        "lang": "ja",
-        "checks": 697,
-        "views": 680,
-        "products": 623,
-        "regions": 47,
-        "axeViolations": 0
-      },
-      {
-        "width": 320,
-        "lang": "en",
-        "checks": 697,
-        "views": 680,
-        "products": 623,
-        "regions": 47,
-        "axeViolations": 0
-      },
-      {
-        "width": 390,
-        "lang": "ja",
-        "checks": 697,
-        "views": 680,
-        "products": 623,
-        "regions": 47,
-        "axeViolations": 0
-      },
-      {
-        "width": 390,
-        "lang": "en",
-        "checks": 697,
-        "views": 680,
-        "products": 623,
-        "regions": 47,
-        "axeViolations": 0
-      },
-      {
+        "engine": "chromium",
         "width": 1440,
-        "lang": "ja",
-        "checks": 696,
-        "views": 680,
-        "products": 623,
-        "regions": 47,
-        "axeViolations": 0
+        "roundTrips": 94,
+        "representative": 22,
+        "secondary": 12
       },
       {
-        "width": 1440,
-        "lang": "en",
-        "checks": 696,
-        "views": 680,
-        "products": 623,
-        "regions": 47,
-        "axeViolations": 0
+        "engine": "chromium",
+        "width": 412,
+        "roundTrips": 94,
+        "representative": 22,
+        "secondary": 12
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "roundTrips": 94,
+        "representative": 22,
+        "secondary": 12
       }
     ],
+    "firstRun": "WebKit 390 English Hiroshima failed an interaction assertion once. Full WebKit rerun passed 94/94 without source changes.",
     "sources": [
-      "specs/096-sister-travel/routes.csv",
-      "specs/096-sister-travel/validation.md",
-      "docs/delivery-proofs/pages-v0.45.16-sha256.json"
+      "specs/097-service-switch/validation.md",
+      "docs/delivery-proofs/pages-v0.45.17-sha256.json",
+      "scripts/check-sister-roundtrips.cjs"
     ]
   },
   "preMergeVerification": {
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50248566371",
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50294379644",
     "passed": true
   },
   "externalReachability": {
@@ -1497,8 +1461,8 @@
   },
   "ci": {
     "workflowFilesChanged": 0,
-    "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272709",
-    "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272636"
+    "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50294877130",
+    "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50294876973"
   },
   "snsReferral": {
     "record": "docs/sns-referral-2026-12-11.md",
@@ -1603,16 +1567,16 @@
   },
   "customDomain": {
     "origin": "https://soracraftjewelry.com",
-    "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
-    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272709",
+    "applicationCommit": "c5e789e043346dc6a780e49d49dbba2b23731768",
+    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50294877130",
     "workersBuildConclusion": "success",
-    "workersCheckId": 154980446097,
-    "completedAt": "2026-12-18T07:35:49Z",
-    "method": "HTTP GET, 200 without redirect, language, canonical and per-page travel href comparison. Checked static sponsored links, ad scripts and initial Maps iframes. Root checked separately with curl 200 (default Python urllib returned 403), canonical and both entry links. Separate artifact byte verification for Pages.",
+    "workersCheckId": 155134067385,
+    "completedAt": "2026-12-18T12:27:31Z",
+    "method": "GET SEO fields and service URLs vs output for 2342 HTML routes including noindex. Legacy Pages SHA-256 match. Actual clicks and taps in emulation. Regional bulk test omits media and fonts. Representative pages include images. No claim of indexing.",
     "counts": {
       "canonicals": 2327
     },
-    "record": "docs/delivery-proofs/sister-travel-v0.45.16-live.json"
+    "record": "docs/delivery-proofs/sister-travel-v0.45.17-live.json"
   },
   "maintenance": {
     "record": "specs/064-sora-mobile-search/validation.md",

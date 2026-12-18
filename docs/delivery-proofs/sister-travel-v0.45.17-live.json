@@ -1,0 +1,43 @@
+{
+  "applicationCommit": "c5e789e043346dc6a780e49d49dbba2b23731768",
+  "version": "0.45.17",
+  "checkedAt": "2026-12-18T12:33:22Z",
+  "customCanonicals": 2327,
+  "legacyFiles": {
+    "files": 3686,
+    "html": 2342,
+    "webp": 1326,
+    "matchedPublicResponses": 3686,
+    "failures": 0
+  },
+  "method": "GET SEO fields and service URLs vs output for 2342 HTML routes including noindex. Legacy Pages SHA-256 match. Actual clicks and taps in emulation. Regional bulk test omits media and fonts. Representative pages include images. No claim of indexing.",
+  "browser": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "roundTrips": 94,
+      "representative": 22,
+      "secondary": 12
+    },
+    {
+      "engine": "chromium",
+      "width": 412,
+      "roundTrips": 94,
+      "representative": 22,
+      "secondary": 12
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "roundTrips": 94,
+      "representative": 22,
+      "secondary": 12
+    }
+  ],
+  "firstRun": "WebKit 390 English Hiroshima failed an interaction assertion once. Full WebKit rerun passed 94/94 without source changes.",
+  "sources": [
+    "specs/097-service-switch/validation.md",
+    "docs/delivery-proofs/pages-v0.45.17-sha256.json",
+    "scripts/check-sister-roundtrips.cjs"
+  ]
+}
