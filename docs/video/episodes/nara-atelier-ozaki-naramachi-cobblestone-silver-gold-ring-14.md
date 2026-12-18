@@ -10,7 +10,7 @@
 - 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-atelier-ozaki-naramachi-cobblestone-silver-gold-ring-14-v53.webp
 - セリフ：「次の休みも、私に会いに来てくれる？」
 - 英訳：Will you come see me again on your next day off?
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready（TikTokサンプル検品済み・最終検品待ち）
 
 ## 選定・縦画角・重複・収益化確認
 
@@ -67,3 +67,40 @@ Warm, sweet native adult Japanese female voice, natural pitch accent, accurate l
 ## 次の作業
 
 Generate Nara episode 6 from unchanged v53 original using Frames only if actual 9:16 preview has headroom, both eyes/mouth and entire raised hand/ring/fingertips, otherwise Ingredients, or Gemini new chat. Verify silver cobblestone motif, single gold accent, exact finger and ring size, hand anatomy, fixed background and continuous post-speech expression; audition audio/lip sync. Next new selection: remaining published unused Nara products.
+
+
+## 2026-12-18 TikTok動画検品・紹介文（下書き）
+
+2026-12-18 JST TikTok: inspected attached 1047220956_1797413342836617(2).mp4, 10.000 s, 512×910 (~9:16), 30 fps, 300 decoded frames, AAC stereo 48 kHz audio track (9.982 s). Sampled 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s. Compared four Nara ring originals; v53 cobblestone portrait matches high ponytail, bangs, navy top, chest-level hand, pale background and silver ring with gold accent. Headroom ~42 px at start, eyes/mouth/ring and visible fingertips within frame; outer arms cropped but no critical clipping in samples. Single ring and placement broadly consistent; small individual cobblestone geometry and relative size not fully resolvable, fingers broadly natural, no clear extra jewelry. Background and lighting stable in samples; warm smile and blinks continue after apparent speech. Mean grayscale absolute frame difference on all decoded consecutive frames: 0–5 s 0.928, 5–10 s 0.808, 7–10 s 0.679, 9–10 s 0.542 (0–255 scale); not proof of natural continuity. No full continuous visual playback or actual audio audition; dialogue, pronunciation, echo, repetition, lip sync and actual speech duration unverified. Caption uses planned line. Search terms Atelier Ozaki 石畳 / Atelier Ozaki Cobblestone match both titles and search normalization/token logic for target product; global uniqueness and live UI search unverified. Caption draft only, publication unverified. Preserve existing Instagram work and active Nara episode 9.
+
+```text
+次の休みも、私に会いに来てくれる？🤍
+
+奈良県・ならまちで待ち合わせ。
+
+ネイビーの装いに、さりげなく輝く銀と金のリング。
+
+今日のアクセサリーは、Atelier Ozakiの「石畳模様の銀とK10リング」。
+
+ならまちの石畳を思わせる立体的な銀の模様と、小さな金のアクセントが魅力的な金工アクセサリーです。
+
+こんな彼女と、奈良の街をゆっくり歩いてみませんか？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「Atelier Ozaki 石畳」で検索してね。
+
+Will you come see me again on your next day off? 🤍
+
+A sweet little date in Naramachi, Nara, Japan.
+
+A simple navy outfit paired with a beautiful silver and gold ring.
+
+Today's jewelry is Atelier Ozaki's Naramachi Cobblestone Silver and K10 Ring, featuring a textured sterling silver surface and a delicate 10-karat gold accent.
+
+Would you explore the charming streets of Nara with her?
+
+Discover the jewelry at soracraftjewelry.com and search for “Atelier Ozaki Cobblestone”.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #ならまち #Nara #JapaneseJewelry #SilverJewelry
+```
