@@ -1,0 +1,79 @@
+{
+  "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
+  "version": "0.45.16",
+  "checkedAt": "2026-12-18T07:39:50Z",
+  "customCanonicals": 2327,
+  "legacySample": 112,
+  "travelTargets": 462,
+  "regionReturnLinks": 94,
+  "legacyFiles": {
+    "files": 3686,
+    "html": 2342,
+    "webp": 1326,
+    "matchedPublicResponses": 3686,
+    "failures": 0
+  },
+  "method": "HTTP GET, 200 without redirect, language, canonical and per-page travel href comparison. Checked static sponsored links, ad scripts and initial Maps iframes. Root checked separately with curl 200 (default Python urllib returned 403), canonical and both entry links. Separate artifact byte verification for Pages.",
+  "screenshots": "Live Chromium at 390 and 1440, EN/JA homepage and travel introduction. Third-party requests blocked for screenshots. Not physical devices.",
+  "localBrowser": [
+    {
+      "width": 320,
+      "lang": "ja",
+      "checks": 697,
+      "views": 680,
+      "products": 623,
+      "regions": 47,
+      "axeViolations": 0
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "checks": 697,
+      "views": 680,
+      "products": 623,
+      "regions": 47,
+      "axeViolations": 0
+    },
+    {
+      "width": 390,
+      "lang": "ja",
+      "checks": 697,
+      "views": 680,
+      "products": 623,
+      "regions": 47,
+      "axeViolations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "checks": 697,
+      "views": 680,
+      "products": 623,
+      "regions": 47,
+      "axeViolations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "ja",
+      "checks": 696,
+      "views": 680,
+      "products": 623,
+      "regions": 47,
+      "axeViolations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "checks": 696,
+      "views": 680,
+      "products": 623,
+      "regions": 47,
+      "axeViolations": 0
+    }
+  ],
+  "sources": [
+    "specs/096-sister-travel/routes.csv",
+    "specs/096-sister-travel/validation.md",
+    "docs/delivery-proofs/pages-v0.45.16-sha256.json"
+  ]
+}

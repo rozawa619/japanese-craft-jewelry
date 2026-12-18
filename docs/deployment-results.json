@@ -1,21 +1,21 @@
 {
-  "version": "0.45.15",
-  "specification": "091-second-shop-areas",
+  "version": "0.45.16",
+  "specification": "096-sister-travel",
   "repository": "https://github.com/rozawa619/japanese-craft-jewelry",
   "branch": "main",
   "status": "deployed_ci_and_live_verified",
-  "recordedAt": "2026-12-15T11:43:31.000Z",
-  "applicationCommit": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
+  "recordedAt": "2026-12-18T07:39:50Z",
+  "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
   "actions": {
-    "id": 49531022707,
-    "headSha": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
+    "id": 50249272636,
+    "headSha": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
     "status": "completed",
     "conclusion": "success",
-    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022707",
-    "deploymentCompletedAt": "2026-12-15T11:38:59Z",
-    "observedAt": "2026-12-15T11:43:31.000Z"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272636",
+    "deploymentCompletedAt": "2026-12-18T07:36:59Z",
+    "observedAt": "2026-12-18T07:39:50Z"
   },
-  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/c378cfb3631c08d80251c6c2c29b54ab166d22de/docs/deployment-results.json",
+  "previousRecord": "https://github.com/rozawa619/japanese-craft-jewelry/blob/a710b8cf7d6ae81a3b31dbc7407990802144ae11/docs/deployment-results.json",
   "publicUrls": {
     "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
     "en": "https://rozawa619.github.io/japanese-craft-jewelry/en/",
@@ -856,31 +856,19 @@
     "prefecturesWithAtLeastFifteen": 10,
     "prefecturalShortfallToFifteen": 86
   },
-  "outputManifest": "docs/delivery-proofs/second-shop-areas-v0.45.15-live.json",
-  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.15-sha256.json",
-  "verification": "specs/091-second-shop-areas/validation.md",
-  "verificationSummary": {
-    "generatedFiles": 3684,
-    "generatedHtml": 2342,
-    "canonicalUrls": 2326,
-    "publishedProducts": 623,
-    "liveCanonicalPagesChecked": 620,
-    "publicMobileChecks": 392,
-    "tests": 212,
-    "sponsoredAnchors": 0,
-    "customCanonicalUrls": 2327,
-    "legacyCanonicalUrls": 2326
-  },
-  "outputManifestStatus": "all_pages_profile_files_match_public_and_scoped_dual_host_mobile_verified",
-  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.14-sha256.json",
+  "outputManifest": "docs/delivery-proofs/sister-travel-v0.45.16-live.json",
+  "githubPagesFileManifest": "docs/delivery-proofs/pages-v0.45.16-sha256.json",
+  "verification": "specs/096-sister-travel/validation.md",
+  "verificationSummary": "4,080 bilingual views, 3,738 product privacy views. Live sister references and full Pages hashes passed. See linked evidence for scope.",
+  "outputManifestStatus": "all_pages_files_match_and_sister_links_checked",
+  "previousFullOutputManifest": "docs/delivery-proofs/pages-v0.45.15-sha256.json",
   "buildArtifact": {
-    "id": 16872828540,
+    "id": 17205961143,
+    "headSha": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
     "name": "github-pages",
-    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/16872828540/zip",
-    "bytes": 153918512,
-    "digest": "sha256:e0047377839f585b4cd829da12d8466c63a05b79c5442de91e38755cd07ba496",
-    "expiresAt": "2026-12-16T11:38:31Z",
-    "headSha": "99bfa3a8dc508a539dd185d539d94d81a2e033b4"
+    "digest": "sha256:5b012891111d14f4a218617aa2ab9fbd0408782dc519ea336a9d7ca3a3d5af7e",
+    "sizeInBytes": 156470332,
+    "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/17205961143/zip"
   },
   "mapCoverage": {
     "prefectures": 47,
@@ -1245,52 +1233,101 @@
     "scope": "Historical status when spec 049 concluded. See mapCoverage and snapshot for current counts."
   },
   "previousRelease": {
-    "version": "0.45.6",
-    "applicationCommit": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
+    "version": "0.45.15",
+    "applicationCommit": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
     "actions": {
-      "id": 49276843357,
-      "headSha": "bbe1aa5ea4f6c0dab05c215de856370643455b44",
+      "id": 49531022707,
+      "headSha": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49276843357",
-      "deploymentCompletedAt": "2026-12-14T11:36:10Z",
-      "observedAt": "2026-12-14T11:39:13.921Z"
-    },
-    "record": "https://github.com/rozawa619/japanese-craft-jewelry/blob/d8fe2042887fa988c2a14be9e1371c4b988cd00e/docs/deployment-results.json"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022707",
+      "deploymentCompletedAt": "2026-12-15T11:38:59Z",
+      "observedAt": "2026-12-15T11:43:31.000Z"
+    }
   },
   "contentBasis": "The v0.43.0 product selection, evidence and images were retained. See the original area research and the v0.44.0 data parity verification.",
   "liveVerification": {
-    "recordedAt": "2026-12-15T11:43:31.000Z",
-    "run": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022707",
-    "applicationCommit": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
-    "artifactId": 16872828540,
-    "outputManifest": "docs/delivery-proofs/second-shop-areas-v0.45.15-live.json",
-    "generatedFiles": 3684,
-    "canonicalUrls": 2326,
-    "canonicalUrlsBothHosts": 4653,
-    "liveCanonicalPagesChecked": 620,
-    "customDomain": {
-      "origin": "https://soracraftjewelry.com",
-      "applicationCommit": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022715",
-      "workersBuildConclusion": "success",
-      "workersCheckId": 152495714512,
-      "completedAt": "2026-12-15T11:37:55Z",
-      "method": "Public response bytes, exact sitemap membership and Edge mobile navigation to exact store details.",
-      "counts": {
-        "sitemapUrls": 2327,
-        "html": 310,
-        "mobile": 196
-      },
-      "record": "docs/delivery-proofs/second-shop-areas-v0.45.15-live.json"
+    "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
+    "version": "0.45.16",
+    "checkedAt": "2026-12-18T07:39:50Z",
+    "customCanonicals": 2327,
+    "legacySample": 112,
+    "travelTargets": 462,
+    "regionReturnLinks": 94,
+    "legacyFiles": {
+      "files": 3686,
+      "html": 2342,
+      "webp": 1326,
+      "matchedPublicResponses": 3686,
+      "failures": 0
     },
-    "responseEvidence": "docs/delivery-proofs/second-shop-areas-v0.45.15-live.json",
-    "browserReport": "docs/delivery-proofs/second-shop-areas-v0.45.15-live.json"
+    "method": "HTTP GET, 200 without redirect, language, canonical and per-page travel href comparison. Checked static sponsored links, ad scripts and initial Maps iframes. Root checked separately with curl 200 (default Python urllib returned 403), canonical and both entry links. Separate artifact byte verification for Pages.",
+    "screenshots": "Live Chromium at 390 and 1440, EN/JA homepage and travel introduction. Third-party requests blocked for screenshots. Not physical devices.",
+    "localBrowser": [
+      {
+        "width": 320,
+        "lang": "ja",
+        "checks": 697,
+        "views": 680,
+        "products": 623,
+        "regions": 47,
+        "axeViolations": 0
+      },
+      {
+        "width": 320,
+        "lang": "en",
+        "checks": 697,
+        "views": 680,
+        "products": 623,
+        "regions": 47,
+        "axeViolations": 0
+      },
+      {
+        "width": 390,
+        "lang": "ja",
+        "checks": 697,
+        "views": 680,
+        "products": 623,
+        "regions": 47,
+        "axeViolations": 0
+      },
+      {
+        "width": 390,
+        "lang": "en",
+        "checks": 697,
+        "views": 680,
+        "products": 623,
+        "regions": 47,
+        "axeViolations": 0
+      },
+      {
+        "width": 1440,
+        "lang": "ja",
+        "checks": 696,
+        "views": 680,
+        "products": 623,
+        "regions": 47,
+        "axeViolations": 0
+      },
+      {
+        "width": 1440,
+        "lang": "en",
+        "checks": 696,
+        "views": 680,
+        "products": 623,
+        "regions": 47,
+        "axeViolations": 0
+      }
+    ],
+    "sources": [
+      "specs/096-sister-travel/routes.csv",
+      "specs/096-sister-travel/validation.md",
+      "docs/delivery-proofs/pages-v0.45.16-sha256.json"
+    ]
   },
   "preMergeVerification": {
-    "status": "passed",
-    "method": "Both release profiles, unit tests, shop routes and booking sources, scoped mobile navigation and unchanged sitemap membership.",
-    "record": "specs/091-second-shop-areas/validation.md"
+    "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50248566371",
+    "passed": true
   },
   "externalReachability": {
     "id": 48250629737,
@@ -1460,10 +1497,8 @@
   },
   "ci": {
     "workflowFilesChanged": 0,
-    "bootstrapPnpm": "11.29.0",
-    "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022715",
-    "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022707",
-    "conclusion": "success"
+    "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272709",
+    "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272636"
   },
   "snsReferral": {
     "record": "docs/sns-referral-2026-12-11.md",
@@ -1568,18 +1603,16 @@
   },
   "customDomain": {
     "origin": "https://soracraftjewelry.com",
-    "applicationCommit": "99bfa3a8dc508a539dd185d539d94d81a2e033b4",
-    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/49531022715",
+    "applicationCommit": "a710b8cf7d6ae81a3b31dbc7407990802144ae11",
+    "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/50249272709",
     "workersBuildConclusion": "success",
-    "workersCheckId": 152495714512,
-    "completedAt": "2026-12-15T11:37:55Z",
-    "method": "Public response bytes, exact sitemap membership and Edge mobile navigation to exact store details.",
+    "workersCheckId": 154980446097,
+    "completedAt": "2026-12-18T07:35:49Z",
+    "method": "HTTP GET, 200 without redirect, language, canonical and per-page travel href comparison. Checked static sponsored links, ad scripts and initial Maps iframes. Root checked separately with curl 200 (default Python urllib returned 403), canonical and both entry links. Separate artifact byte verification for Pages.",
     "counts": {
-      "sitemapUrls": 2327,
-      "html": 310,
-      "mobile": 196
+      "canonicals": 2327
     },
-    "record": "docs/delivery-proofs/second-shop-areas-v0.45.15-live.json"
+    "record": "docs/delivery-proofs/sister-travel-v0.45.16-live.json"
   },
   "maintenance": {
     "record": "specs/064-sora-mobile-search/validation.md",
