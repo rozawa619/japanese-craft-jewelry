@@ -22,6 +22,8 @@ const base = `/${rawBase.split('/').filter(Boolean).join('/')}${rawBase.split('/
 const siteUrl = process.env.PUBLIC_SITE_URL || '';
 const publicMode = process.env.PUBLIC_PUBLISH_MODE === 'public' && /^https:\/\//.test(siteUrl);
 const origin = siteUrl ? new URL(siteUrl).origin : 'https://ito-build-check.invalid';
+const searchRoot=publicMode&&origin==='https://rozawa619.github.io'&&base==='/japanese-craft-jewelry/'?'https://soracraftjewelry.com/':origin+base;
+const searchPath=route=>searchRoot+route.slice(base.length);
 const publicEntry=publicMode&&origin==='https://soracraftjewelry.com'&&base==='/';
 const analytics = measurementPolicy();
 const ga4 = measurementFor(process.env);
@@ -171,11 +173,11 @@ for (const [file, page] of pages) {
       for(const alternateLocale of ['en','ja']){
         const expected=routePath.replace('/'+locale+'/','/'+alternateLocale+'/');
         const alternate=tags.find(tag=>tag.name==='link'&&(tag.attrs.rel||'').split(/\s+/).includes('alternate')&&tag.attrs.hreflang===alternateLocale);
-        if(!alternate||alternate.attrs.href!==origin+expected)fail(file,'missing correct '+alternateLocale+' hreflang alternate');
+        if(!alternate||alternate.attrs.href!==searchPath(expected))fail(file,'missing correct '+alternateLocale+' hreflang alternate');
       }
       const fallback=tags.find(tag=>tag.name==='link'&&tag.attrs.hreflang==='x-default');
       const expectedDefault=publicEntry&&routePath===base+locale+'/'?base:routePath.replace('/'+locale+'/','/en/');
-      if(fallback?.attrs.href!==origin+expectedDefault)fail(file,'incorrect x-default language fallback');
+      if(fallback?.attrs.href!==searchPath(expectedDefault))fail(file,'incorrect x-default language fallback');
     }
   }
   const objectRoute=routePath.slice(base.length).match(/^(en|ja)\/objects\/([^/]+)\/$/);
@@ -286,7 +288,7 @@ for (const [file, page] of pages) {
     if (getMeta('property', 'og:url')) fail(file, 'preview must not emit og:url');
   } else if (!redirect && !is404 && (!isLanguageEntry || publicEntry)) {
     if (canonical.length !== 1) fail(file, 'public content needs exactly one canonical');
-    else if (canonical[0].attrs.href !== `${origin}${requestPath(file)}`) fail(file, 'canonical does not match actual route and configured base');
+    else if (canonical[0].attrs.href !== searchPath(requestPath(file))) fail(file, 'canonical does not match actual route and configured base');
     if (!getMeta('property', 'og:url')) fail(file, 'public content needs og:url');
     if (robots.split(/[\s,]+/).includes('noindex')) fail(file, 'public content unexpectedly noindex');
   }
@@ -297,7 +299,7 @@ for (const [file, page] of pages) {
     if(caption!==(locale==='ja'?'AIイメージ':'AI image'))fail(file,'editorial imagery must use exactly the requested short AI image caption');
   }
   const ogImage=getMeta('property','og:image');
-  if(ogImage){const target=internalTarget(file,ogImage);if(!target||!publicMode)fail(file,'social image must use a local public asset in a public build')}
+  if(ogImage){const target=ogImage.startsWith(searchRoot)&&internalTarget(file,origin+base+ogImage.slice(searchRoot.length));if(!target||!publicMode)fail(file,'social image must use a local public asset in a public build')}
   const disclosureTags = tags.filter(tag => tag.attrs['data-disclosure']);
   const renderedSponsored = tags.filter(tag => tag.name === 'a' && (tag.attrs.rel || '').split(/\s+/).includes('sponsored'));
   if (renderedSponsored.length) {
@@ -349,13 +351,13 @@ for (const file of sitemapFiles) {
   if (!publicMode && /<loc(?:\s|>)/.test(xml)) fail(file, 'preview sitemap must have no URLs');
   if (publicMode) {
     const locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decode(match[1]));
-    if(locations.includes(origin+base)!==publicEntry)fail(file,'selector sitemap policy mismatch');
+    if(locations.includes(searchRoot)!==publicEntry)fail(file,'selector sitemap policy mismatch');
     if (!locations.length) fail(file, 'public sitemap is empty');
-    for(const lang of ['en','ja'])if(!locations.includes(origin+base+lang+'/contact/'))fail(file,'missing '+lang+' Contact in sitemap');
+    for(const lang of ['en','ja'])if(!locations.includes(searchRoot+lang+'/contact/'))fail(file,'missing '+lang+' Contact in sitemap');
     for (const location of locations) {
-      if (!location.startsWith(`${origin}${base}`)) fail(file, `sitemap URL does not match public origin/base: ${location}`);
+      if (!location.startsWith(searchRoot)) fail(file, `sitemap URL does not match public origin/base: ${location}`);
       if(/\/(?:en|ja)\/journal\//.test(location))fail(file,'retired reading redirect is included in the public sitemap');
-      internalTarget(file, location);
+      internalTarget(file, origin+base+location.slice(searchRoot.length));
     }
   }
 }

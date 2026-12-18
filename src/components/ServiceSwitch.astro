@@ -1,0 +1,27 @@
+---
+import type {Locale} from '../lib/i18n';
+import {travelRoot,selectedRegions} from '../lib/sister-travel';
+interface Props {locale: Locale; ids?:readonly string[]}
+const {locale,ids=[]}=Astro.props;
+const ja=locale==='ja';
+const regions=selectedRegions(ids);
+const region=regions.length===1?regions[0]:undefined;
+const url=travelRoot(locale)+(region?'region/'+region.id:'');
+---
+<nav class="service-switch" data-service-switch aria-label={ja?'姉妹サイトを切り替える':'Switch sister sites'}>
+  <span aria-current="true"><b>SORA</b><small>{ja?'工芸アクセサリー':'Japanese Craft Jewelry'}</small></span>
+  <a href={url} rel="external noopener noreferrer"><b>Miorizora Japan</b><small>{ja?'日本の旅行ガイド':'Japan Travel Guide'}{region?' · '+region[locale]:''}</small></a>
+</nav>
+<style>
+.service-switch{display:flex;justify-content:center;align-items:stretch;gap:0;background:#f3f1ea;color:#263f38;font-family:system-ui,sans-serif;text-align:center;font-size:13px;line-height:1.4;letter-spacing:normal;border-bottom:1px solid #dedfd5}
+.service-switch>a,.service-switch>[aria-current]{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px;padding:9px 19px;min-height:46px;color:inherit;text-decoration:none}
+.service-switch>[aria-current]{box-shadow:inset 0 -3px #356151;background:#e1e9df}
+.service-switch b{font-family:Georgia,serif;font-size:16px;white-space:nowrap}
+.service-switch small{font-size:12px}
+.service-switch small:before{content:'｜'}
+.service-switch a b:after{content:' ↗';font-size:12px}
+.service-switch a:hover{background:#fcfaf4;text-decoration:underline}
+.service-switch a:focus-visible{outline:3px solid #8a482d;outline-offset:-3px}
+@media(max-width:720px){.service-switch{display:grid;grid-template-columns:46% 54%}.service-switch>a,.service-switch>[aria-current]{padding:6px 2px 8px;gap:1px;flex-direction:column;min-height:54px}.service-switch b{font-size:14px}.service-switch small{font-size:clamp(10px,3vw,12px)}.service-switch small:before{content:none}}
+@media print{.service-switch{display:none}}
+</style>

@@ -21,3 +21,14 @@ export function localizedPath(pathname:string,locale:Locale){
 }
 export const isPublic=site.publishMode==='public'&&/^https:\/\//.test(site.url);
 export const publicEntry=languageEntryUrl(isPublic,site.url,path(''));
+
+// The GitHub Pages mirror keeps its own asset/navigation base and privacy profile.
+// Search signals point only to the equivalent path on SORA's production origin.
+export function searchUrl(value:string) {
+ const url=new URL(value,site.url);
+ const mirror='/japanese-craft-jewelry/';
+ if(isPublic&&site.url==='https://rozawa619.github.io'&&path('')===mirror&&url.origin===site.url&&url.pathname.startsWith(mirror)){
+  return 'https://soracraftjewelry.com/'+url.pathname.slice(mirror.length);
+ }
+ return url.href;
+}

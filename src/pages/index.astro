@@ -1,10 +1,11 @@
 ---
+import ServiceSwitch from '../components/ServiceSwitch.astro';
 import {pageSearchData} from '../lib/seo';
 import {serializeJsonLd} from '../lib/structured-data';
 import {pagePath,path,publicEntry} from '../config/site';
 import {adsenseVerificationId} from '../lib/adsense-site-verification';
-const title='SORA | Japanese Craft Jewelry · 日本の工芸ジュエリー';
-const description='Explore selected Japanese craft earrings and necklaces in English or Japanese. 日本各地の工芸から選んだピアス、イヤリング、ネックレスを日英で紹介します。';
+const title='SORA Craft Jewelry | Japanese Craft Jewelry · 日本の工芸ジュエリー';
+const description='SORA Craft Jewelry is an independent guide to Japanese artisan jewelry, makers and where to buy their work. 日本各地の工芸ジュエリーと作り手、取扱店を紹介します。';
 const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env) : undefined;
 ---
 <!doctype html>
@@ -28,11 +29,12 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
   <link rel="icon" type="image/svg+xml" href={path('favicon.svg')}/>
   <title>{title}</title>
 </head>
-<body><main data-language-entry>
+<body><ServiceSwitch locale="en"/><main data-language-entry>
  <a class="entry-brand" href={pagePath('', 'en')}>Japanese<br/>Craft Jewelry<span>.</span></a>
  <p class="eyebrow">CRAFT JEWELRY, FROM JAPAN</p>
  <h1>Find your next piece.<br/><span lang="ja">日本の工芸から、自分らしいひとつを。</span></h1>
  <p class="entry-intro">Selected earrings, clip-ons and necklaces.<br/><span lang="ja">素材やかたちから選ぶ、ピアス・イヤリング・ネックレス。</span></p>
+ <a class="entry-travel" href="https://miorizora.pages.dev/ja/" rel="external noopener noreferrer" lang="ja">Miorizora Japan｜日本の旅行ガイド ↗</a>
  <nav class="entry-video-links" aria-label="SORA video jewelry / SORAの動画で紹介したジュエリー">
   <p>Seen the SORA videos? <span lang="ja">SNSで気になったジュエリーはこちら。</span></p>
   <div><a href={pagePath('sora/','en')+'#video-jewelry'} lang="en">Find jewelry from the videos →</a><a href={pagePath('sora/','ja')+'#video-jewelry'} lang="ja">動画で見た商品を探す →</a></div>
@@ -55,6 +57,7 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
  document.querySelectorAll<HTMLAnchorElement>('[data-entry-language]').forEach(link=>{const target=new URL(link.href);target.search=location.search;target.hash=location.hash;link.href=target.href});
 </script>
 <style>
+ .entry-travel{display:inline-flex;align-items:center;min-height:44px;color:#304b3c;font-size:14px}
  footer{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;padding:0 20px 24px;font:15px/1.6 Arial,sans-serif}
  footer a{display:inline-flex;align-items:center;min-height:44px;color:#20372b}
  footer a:focus-visible{outline:3px solid #a6442a;outline-offset:3px}

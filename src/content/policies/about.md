@@ -1,9 +1,9 @@
 ---
-title: "About Japanese Craft Jewelry"
+title: "About SORA Craft Jewelry"
 description: "SORA’s independent guide to Japanese craft jewelry, the makers behind each piece and where to find it."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-18"
 sourceIds: []
 ---
 

@@ -29,7 +29,7 @@ const materials=[
  return representative?[{id,label,representative,image:productThumbnailFor(representative.id)}]:[];
 });
 ---
-<Base title={t(locale,'Japanese Craft Jewelry | Earrings, Rings & Necklaces','日本の工芸ジュエリー｜ピアス・イヤリング・ネックレス')} description={t(locale,'Explore Japanese craft jewellery: earrings, clip-ons, rings and necklaces in glass, silver, porcelain and textile. Compare designs, Japan prices and official shops.','ガラス、陶磁器、銀、布、七宝、木。日本各地の工芸ジュエリーを、デザインと装いのヒントから紹介。ピアスやイヤリング、ネックレスを素材から選べます。')} locale={locale}>
+<Base title={t(locale,'SORA Craft Jewelry | Japanese Craft Jewelry by Region','SORA｜日本の工芸ジュエリーと旅先で出会うアクセサリー')} description={t(locale,'Explore Japanese craft jewellery: earrings, clip-ons, rings and necklaces in glass, silver, porcelain and textile. Compare designs, Japan prices and official shops.','ガラス、陶磁器、銀、布、七宝、木。日本各地の工芸ジュエリーを、デザインと装いのヒントから紹介。ピアスやイヤリング、ネックレスを素材から選べます。')} locale={locale}>
 <RegionHero locale={locale}/>
 <div class="wrap section-space"><RegionSelection locale={locale} id="selected-pieces"/></div>
 <section class="wrap selection-categories"><div class="section-heading"><h2>{t(locale,'Find your kind.','種類から選ぶ。')}</h2></div><div class="type-links type-links-four kind-choices">{kinds.map(group=><a href={href('objects/?type='+group.type+'#all-jewelry')} data-home-type-choice={group.type}>

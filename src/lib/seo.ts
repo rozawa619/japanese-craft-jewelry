@@ -46,6 +46,10 @@ export function pageSearchData(input:PageSearchData){
   };
  }
  const graph:Record<string,unknown>[]=[page];
+ if(input.canonical==='https://soracraftjewelry.com/'){
+  graph.push({'@type':'WebSite','@id':input.canonical+'#website',url:input.canonical,name:'SORA Craft Jewelry',alternateName:['SORA｜日本の工芸ジュエリー','SORA｜旅先で待ち合わせ','Japanese Craft Jewelry'],inLanguage:['en','ja']});
+  page.isPartOf={'@id':input.canonical+'#website'};
+ }
  if(input.breadcrumbs?.length){
   const id=input.canonical+'#breadcrumb';
   for(const crumb of input.breadcrumbs){if(!crumb.name.trim()||new URL(crumb.url).origin!==origin)throw new Error('Breadcrumb names and same-site canonical destinations are required.');}
