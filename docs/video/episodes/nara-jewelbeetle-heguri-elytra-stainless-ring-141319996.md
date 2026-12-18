@@ -108,3 +108,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 ## 次の作業
 
 Generate Nara episode 9 with unchanged v61 reference via Flow Ingredients unless actual Frames preview fits face/hand/ring with margins, or Gemini new chat. Verify single narrow green-blue inlay, original scale and finger, hand anatomy, continuous post-speech movement, fixed background, audio and lip sync. Next selection: remaining published unused Nara products.
+
+## 2026-12-19 TikTok動画検品・紹介文（下書き）
+
+2026-12-19 JST TikTok review: attached 626341306_1797557479483690(1).mp4, H264 10.000 s, 512×910 (~9:16), 30 fps, 300 decoded frames; AAC stereo 48 kHz audio track 9.981667 s. Sampled 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s and directly compared latest v61 original (blob a192b164cec8afe10aa75805de74e82e7325be61). Dark tied-back hair, charcoal blouse, cheek-level hand pose, small horizontal green-blue ring broadly match; framing is wider and face angle more frontal. Crown, both eyes, mouth, visible fingertips, wrist and ring fit with margins in samples. Single narrow green-blue inlay and silver-colored band visible, apparent same finger; exact inlay texture, metal rim and relative scale not fully resolvable. No obvious gross hand deformation or new jewelry; pale background and lighting broadly stable. Smile, downward glance and blink visible late. Mean absolute grayscale consecutive-frame difference (0–255 scale, interval assigned by later-frame timestamp): 0–5 s 1.333, 5–10 s 1.261, 7–10 s 1.057, final second 0.768; motion metric only, not proof of continuity or naturalness. Actual audio not auditioned, speech duration, pronunciation, repetition, reverberation, lip sync and full continuous visual review unverified. Caption uses planned line, natural material variation disclosed; no overseas shipping or stock promise. Search terms jewelbeetle 玉虫 / jewelbeetle Heguri match target product title tokens; global uniqueness and live UI search unverified. TikTok draft only, publication unverified. Preserve active episode and parallel Instagram work.
+
+```text
+ねえ、私のこと、もう少し見てて？🤍
+
+奈良県・平群町で待ち合わせ。
+
+落ち着いたチャコールカラーのブラウスに、青緑色に輝く小さなリング。
+
+今日のアクセサリーは、jewelbeetle*の「平群の玉虫の翅鞘 ステンレスリング」。
+
+自然に落ちたヤマトタマムシの翅鞘を使い、光の角度によって青から緑へと表情を変える美しいアクセサリーです。
+
+自然が生み出した小さな輝き、あなたにも見てほしいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「jewelbeetle 玉虫」で検索してね。
+
+Hey, keep looking at me a little longer, okay? 🤍
+
+A sweet little date in Heguri, Nara, Japan.
+
+An elegant charcoal blouse paired with a delicate, iridescent ring.
+
+Today's jewelry is the Heguri Jewel-Beetle Stainless Ring by jewelbeetle*.
+
+Made with naturally fallen jewel-beetle wing cases, its beautiful colors shift from blue to jade green with the light.
+
+A little treasure created by nature and Japanese craftsmanship.
+
+Would you explore Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “jewelbeetle Heguri”.
+
+※天然素材のため、実商品の色や模様には個体差があります。
+Natural materials vary in color and pattern.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #玉虫アクセサリー #Nara #JapaneseJewelry #NatureInspiredJewelry
+```
