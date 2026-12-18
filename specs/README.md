@@ -73,3 +73,5 @@ SORAでは仕様駆動開発（SDD）として、依頼の完成条件を決め�
 | 動画制作 | [動画専用仕様](../docs/video/spec.md) |
 
 既存の `spec.md` は当時の要件、`plan.md` は設計や手順、`validation.md` は実測です。その作業の仕様・配信版・検証条件を確認して参照します。 [公開記録](../docs/deployment-results.json) · [引継ぎ台帳](../docs/handoff-status.json)
+
+[098 商品画像の照合](098-reviewed-product-details/requirements.md) · [検証](098-reviewed-product-details/validation.md)
