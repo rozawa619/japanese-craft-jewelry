@@ -111,3 +111,47 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 
 #SORA旅先で待ち合わせ #甲府ジュエリー #Yamanashi #JapaneseJewelry #SilverJewelry
 ```
+
+## Instagramリール紹介文
+
+2026-12-20 下書き。2026-12-20 JST: Instagram attachment authenticated_video_5054f8066ea97424d065087c65829f9b7ac69888f4534238b862644e19d6c0fe(2).mp4 opened in OpenCV; 300 frames at 30 fps, 512x910. Inspected samples at 0, 1, 3, 5, 7 and 9 s. Short dark brown bob, black round-neck top, beige backdrop and one elongated two-tone ear ornament broadly match episode 4 and prior TikTok review. Full crown, both eyes, mouth and visible ornament fit samples; smile changes after 5 s. Exact mechanism and metal finish not resolved, no direct original or seller-photo comparison this turn; prior seller-photo verification limitation remains. Actual audio, full continuous playback, live search and publication unverified. Caption uses planned line, describes colors rather than gold content, identifies AI-inspired styling and one-ear made-to-order sale. Verify real product photo before publication. Preserve existing status and active episode.
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🤍
+
+Hey, are you having fun with me?
+
+A little smile and a touch of understated elegance.
+
+Today's look is inspired by the reversible silver Piaring by SIMPRICH, a jewelry brand born in Kofu.
+
+Its elegant gold-and-silver-toned design can be enjoyed without pierced ears.
+
+Two colors, two moods, and endless styling possibilities.
+
+Would you spend another day with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “SIMPRICH Piaring”.
+
+山梨・甲府で待ち合わせ。
+
+ねえ、私といると楽しい？
+
+今日のアクセサリーは、SIMPRICHの「SV925 バイカラー ピアリング〈片耳用〉」をイメージ。
+
+ゴールドとシルバー、二つの表情を楽しめるリバーシブルデザイン。
+
+ピアスホールがなくても楽しめる耳飾りで、シンプルな黒のニットに上品な輝きを添えて。
+
+あなたと一緒にいると、自然と笑顔になっちゃうんだ。♡
+
+プロフィールのリンクから「SIMPRICH ピアリング」で探してみてね。
+
+※片耳用・受注制作商品です。
+Sold individually for one ear and made to order.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #SilverJewelry
+```
