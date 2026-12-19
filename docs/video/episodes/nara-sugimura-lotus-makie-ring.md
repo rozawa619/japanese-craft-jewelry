@@ -110,3 +110,45 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #蒔絵 #NaraJapan #JapaneseJewelry #MakieJewelry
 ```
+
+## 2026-12-19 TikTok動画検品・紹介文（下書き）
+
+2026-12-19 JST TikTok review: attached authenticated_video_dc690924953f81ea2c420db4d93303e0dbb277b933826287366242de33af88d6.mp4; ffprobe H264 512×910 (~9:16), 30 fps, 10.000 s, AAC stereo 48 kHz audio 9.981667 s. OpenCV decoded all 300 frames, sampled 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s. Direct comparison with latest v9 original blob 1b9b8e0da11478b6606b1a22ba73e46ba6ba5718: shoulder-length side-parted hair, dusty rose blouse, tabletop resting hand, pale wall, wooden chair, wide dark ring with peach lotus and gold-toned leaf pattern broadly match; wider portrait, full crown visible in inspected samples though top clearance small (~15 px estimated), both eyes/mouth, ring and visible hand/wrist/fingertips within frame. Outer sleeve/forearm runs to left edge. Single ring, apparently same finger, hand broadly natural; fine lotus petal and leaf geometry, exact relative scale and metal powder not established. Background and lighting broadly stable; smiles and blinks continue in sampled frames. Mean grayscale absolute consecutive-frame difference (0–255; later-frame timestamp, half-open intervals): first 5 s 1.122401, last 5 s 0.809968, 7–10 s 0.741805, final second 0.781022. Motion metric only, not proof of naturalness or continuous fidelity. Mouth opens at 5.5 s sample; actual speech ending within 5 s cannot be verified without audition. Actual audio not auditioned; pronunciation, echo, repetition, lip sync and continuous visual playback unverified. Caption uses recorded planned dialogue; wood cannot resize, consult maker for other sizes per catalog. No price, stock or shipping promises. Search terms 杉村 蓮 / Sugimura Lotus match target bilingual titles under current normalization/token logic; global uniqueness and live UI search unverified. TikTok draft only, publication unverified. Preserve existing Instagram work and active Yamanashi episode.
+
+```text
+今日のこと、ずっと覚えていたいな。🤍
+
+奈良県・西ノ京で待ち合わせ。
+
+テーブル越しに見つめ合う、穏やかで幸せなひととき。
+
+今日のアクセサリーは、大和漆工芸杉村の「蓮の蒔絵 木製リング」。
+
+艶やかな黒い指輪に咲く、美しい蓮の花。
+日本の伝統工芸である蒔絵の繊細な美しさを、指先で楽しめる上品なアクセサリーです。
+
+あなたと過ごす時間が、素敵な思い出になりますように。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「杉村 蓮」で検索してね。
+
+I want to remember today forever. 🤍
+
+A romantic little date in Nishinokyo, Nara, Japan.
+
+A gentle smile, a soft rose-pink blouse, and a beautiful lotus flower at her fingertips.
+
+Today's jewelry is the Lotus Makie Wooden Ring by Yamato Urushi Kougei Sugimura.
+
+A delicate lotus motif on a glossy wooden ring captures the timeless elegance of Japanese lacquer art.
+
+Would you spend a peaceful afternoon in Nara with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Sugimura Lotus”.
+
+※木製リングのためサイズ調整はできません。別サイズについては作り手にご確認ください。
+This wooden ring cannot be resized. Please consult the maker about other sizes.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #蒔絵 #Nara #JapaneseJewelry #MakieJewelry
+```
