@@ -15,7 +15,8 @@ interface Props{locale:Locale}
 const{locale}=Astro.props;
 const products=productsFor(locale),catalog=catalogFor(locale);
 const notes=(await contentFor('places',locale)).filter(note=>note.body?.trim());
-const preferred=products.find(product=>product.id===selection.heroProductId)||products[0];
+const preferred=products.find(product=>product.id===selection.heroProductId&&!productImageFor(product.id)?.underReview)
+ ||products.find(product=>!productImageFor(product.id)?.underReview);
 if(!preferred)throw new Error('The regional hero requires a published product');
 const firstRegion=preferred.prefectureIds.find(id=>notes.some(note=>note.data.prefectureId===id));
 const regions=geometry.prefectures.flatMap(prefecture=>{
@@ -23,7 +24,8 @@ const regions=geometry.prefectures.flatMap(prefecture=>{
  const note=notes.find(item=>item.data.prefectureId===prefecture.id);
  const local=products.filter(product=>product.prefectureIds.includes(prefecture.id));
  if(!region||!note||!local.length)return[];
- const representative=(region.id===firstRegion?local.find(product=>product.id===preferred.id):undefined)||local.find(product=>product.id===regionalRepresentatives[region.id])||local.find(product=>productImageFor(product.id));
+ const visible=local.filter(product=>!productImageFor(product.id)?.underReview);
+ const representative=(region.id===firstRegion?visible.find(product=>product.id===preferred.id):undefined)||visible.find(product=>product.id===regionalRepresentatives[region.id])||visible[0];
  const image=representative&&productImageFor(representative.id);
  if(!representative||!image)throw new Error('A regional hero destination needs its sourced styling image: '+region.id);
  return[{id:region.id,name:region.name,count:local.length,countLabel:t(locale,`${local.length} ${local.length===1?'piece':'pieces'}`,`${local.length}点のジュエリー`),url:pagePath(`places/${contentSlug(note)}/`,locale),productId:representative.id,productTitle:representative.title,productUrl:pagePath(`objects/${representative.slug}/`,locale),headline:storyFor(representative.id,locale).headline,image:{...image,src:path(image.path)},controlLabel:t(locale,`Show the styling image for ${region.name}`,`${region.name}の着用イメージに切り替える`)}];

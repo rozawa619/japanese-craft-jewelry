@@ -1,3 +1,4 @@
+import holds from '../data/product-image-holds.json' with {type:'json'};
 import registry from '../data/editorial-images.json' with {type:'json'};
 import type {Locale} from './i18n';
 
@@ -7,6 +8,7 @@ export interface EditorialImage {
   width: number;
   height: number;
   preserveRatio?: boolean;
+  underReview?: true;
   alt: Record<Locale,string>;
 }
 
@@ -49,11 +51,24 @@ export function collectEditorialImageErrors(input:unknown,products:readonly Prod
 }
 
 /** Styling imagery is tied to a stable product ID, separately from verified product facts. */
-export function productImageFor(productId: string): EditorialImage | undefined {
+export function registeredStylingFor(productId: string): EditorialImage | undefined {
   const image=Object.hasOwn(registry,productId)?(registry as Record<string,EditorialImage>)[productId]:undefined;
   if (!image) return undefined;
   if (!localImagePath.test(image.path)) {
     throw new Error(`Product styling image must use a local, reviewed asset: ${productId}`);
   }
   return image;
+}
+
+/** Preserve the original ledger and video bindings. Never substitute another product. */
+export function displayImage(productId:string,image:EditorialImage):EditorialImage {
+  const paths:Record<string,string[]>=holds;
+  if(!Object.hasOwn(paths,productId)||!paths[productId].includes(image.path))return image;
+  return {assetId:'sora-review',path:'image-review.png',underReview:true,width:1200,height:1200,
+    alt:{ja:'SORA 商品画像を確認中です',en:'SORA product image under review'}};
+}
+
+export function productImageFor(productId:string):EditorialImage|undefined {
+  const image=registeredStylingFor(productId);
+  return image && displayImage(productId,image);
 }

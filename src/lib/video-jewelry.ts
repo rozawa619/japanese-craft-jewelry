@@ -1,6 +1,6 @@
 import registry from '../../docs/video/tiktok-publication-registry.json' with {type:'json'};
 import assetLedger from '../../docs/assets.json' with {type:'json'};
-import {productImageFor,type EditorialImage} from './editorial-images.ts';
+import {registeredStylingFor,productImageFor,type EditorialImage} from './editorial-images.ts';
 import type {Product} from './schema.ts';
 
 type VideoMatch={
@@ -56,7 +56,7 @@ function matchesImage(post:VideoMatch,current:EditorialImage|undefined):boolean{
 export function wearingVideosFor(product:Pick<Product,'id'|'publishStatus'>,posts:readonly VideoMatch[]=recordedPosts):WearingVideo[]{
  if(product.publishStatus!=='published')return [];
  const result:WearingVideo[]=[],seen=new Set<string>();
- const withMatchedImage=unambiguousVideos(posts,({post,productId})=>matchesImage(post,productImageFor(productId)));
+ const withMatchedImage=unambiguousVideos(posts,({post,productId})=>matchesImage(post,registeredStylingFor(productId)));
  for(const {platform,url,key,productId} of withMatchedImage){
   if(productId!==product.id||seen.has(key))continue;
   seen.add(key);
@@ -78,7 +78,7 @@ export function videoJewelryFor<T extends Pick<Product,'id'|'publishStatus'>>(
   const previous=matches.get(product.id);
   if(previous?.image)continue;
   const current=productImageFor(product.id);
-  const image=matchesImage(post,current)?current:undefined;
+  const image=matchesImage(post,registeredStylingFor(product.id))?current:undefined;
   if(!previous||image)matches.set(product.id,{product,image});
  }
  return [...matches.values()];
