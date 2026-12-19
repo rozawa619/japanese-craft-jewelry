@@ -66,3 +66,7 @@ TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。�
 
 ## 次の作業
 Generate Yamanashi episode 6 from unchanged v9 original via Flow Ingredients unless actual Frames preview fits head, both eyes, mouth, visible ear and stud with margins, or Gemini new chat. Verify round domed quartz stud, subtle pink/green iridescence, scale/count/attachment, hair clearance, fixed background, post-speech motion and audio/lip sync. Confirm official photo fidelity before publication. Next select remaining six published unused Yamanashi products; Nara Tenkawa deferred.
+
+
+## 2026-12-20 添付動画の検品（要修正）
+2026-12-20 JST: user-uploaded authenticated_video_e1c8419a060684cd773df13e281ebb75ee677e65ea05f12294c207bf3270014e.mp4, duration 10.000 s. Prior chat inspected sampled frames at 0, 0.5, 1, 2, 4.5, 5.5, 7.5 and 9 s: screen-right ear/stud outside frame throughout sampled frames, excessive face crop. Face broadly retained, background broadly stable, some post-speech facial variation. Audio pronunciation, noise/reverb, precise lip sync, final frame and full continuous playback unverified. Original supplied again by user visibly contains round stud at right ear; framing rather than missing source jewelry. Generation mode unknown. Revision needed, no publication. Previous chat offered revised prompts emphasizing Ingredients, wider right-aligned opening and preview check; full revised text not stored here, v1 remains recorded version. Do not repeat generation until preview fits ear and stud; consider future site-team vertical source improvement, no source modification authorized.
