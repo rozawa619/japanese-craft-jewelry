@@ -44,7 +44,8 @@ ChatGPTで公開資料から現状を把握する場合は、[START_HERE.md](STA
 - 新規・修正画像は実寸で目視する。着用画像では肘から手首までのつながり、指の向きと重なり、装身具の接点、頭頂と手元の余白を確認する。単体画像では無関係な部品が周縁にないかを確認する。採用後は日英の商品詳細とスマートフォン幅で再確認し、既存の動画原本URLは参照元を確認して保護する。 [仕様041](specs/041-image-quality-corrections/spec.md)
 - 公式写真を許可なく取得・転載・hotlink・生成入力に流用しない。人物editorial-imagesと単体product-detail-images、docs/assets、生成記録を分離する。[画像ガイド023](docs/japanese-model-styling-v21.md)と[原本の取得手順](docs/handoff-assets.md)を使う。
 - 実物写真の許諾状況は公開商品ごとに docs/assets.json の productPhotography に1行記録する。許諾未取得は not-obtained、imageAssetIds は空。AI画像の利用根拠は別に確認する。[仕様076](specs/076-editorial-rights-and-links/requirements.md)
-- 公式写真との再照合は[仕様066](specs/066-official-photo-comparison/spec.md)と[商品別の目視台帳](docs/research/official-photo-audit-2026-12-12.tsv)を参照する。品番・型・色を識別し、画像から確かめられた特徴と、角度や仕様違いで判断できなかった箇所を区別する。
+- 公式写真との再照合は[仕様099](specs/099-product-fidelity/requirements.md)と[商品別の照合記録](docs/research/fidelity-099/decisions.json)を参照する。品番・型・色を識別し、画像から確かめられた特徴と、角度や仕様違いで判断できなかった箇所を区別する。
+- 商品画像に相違があっても原則として現行表示を続ける。公式商品の同一仕様と独立検収で一致を確認した修正版から差し替える。差し替え前に元画像や動画記録を保存し、日英の商品ページ・一覧・OGPを検証する。
 - 023の22置換・36人物保持・単体60保持は完了。旧22はretired/Git追跡解除/ignore・dist/ZIP除外済みで、旧ログ/原本は保持。042時点で退役画像は48枚。京都の動画原本3枚は、元のURLとハッシュを台帳に記録している。v12baselineの着用参照を修正する場合は、旧バイト・archived記録・新生成記録でつながりを照合する。 [仕様042](specs/042-site-visual-review/spec.md)
 - `scripts/apply-japanese-model-styling.mjs`は完了した023移行専用。起動・通常検証・次の画像更新のために再実行しない。旧bytesを必要とする一回限りのpreservation検査も通常buildの条件にしない。
 - Heroは左の人物画像/右の日本地図。明示的な県選択で画像・商品・国内参考価格を切り替え、region query・他query/hash・履歴・言語を保持する。写真は自然比率・上下人工帯なし。沖縄別枠はPC200px/スマホ80pxを継承する。
