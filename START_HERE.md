@@ -30,6 +30,7 @@ SORAの保守を引き継ぐ場合の入口です。添付だけで送られた�
 | 県別の商品・工房・店舗を更新する | [県別データ](src/data/README.md)で県IDと商品IDを特定し、[編集ガイドの実例](docs/editing-guide.md#1-商品名と紹介文を変える)へ進む。県に属する商品は `src/data/prefectures/<県ID>/products/<商品ID>.json` にある |
 | 商品の検索タイトルや選び方を見直す | [検索タイトル・比較の設計](specs/085-product-search-review/design.md)・[商品別の出典再確認](specs/085-product-search-review/source-recheck.md)を確認し、商品IDのJSONを編集する。 |
 | 商品画像の参照を変える | 商品JSONの `editorialImage` と `detailImage` が編集元。画像のバイトは `public/images/`、権利と出所は[画像台帳](docs/assets.json)を確認する。 `src/data/editorial-images.json` は生成される一覧 |
+| 商品画像を公式写真と照合する | [一致性の基準と差し替え手順](specs/099-product-fidelity/requirements.md)・[照合と候補の台帳](docs/research/fidelity-099/decisions.json) |
 | 検索・地図・UIを修正する | [サイト引継ぎ](docs/SITE_NEW_CHAT_HANDOFF.md)・[構造](docs/architecture.md)・[仕様索引](specs/README.md) |
 | 全体の写真付きの導線を更新する | [作品・産地・工房・技法・素材の導線](specs/088-sitewide-visual-discovery/design.md)・[検証手順](specs/088-sitewide-visual-discovery/validation.md) |
 | 海外向けの比較・店舗案内を更新する | [仕様084と公開手順](specs/084-overseas-discovery/validation.md)・[別の観光エリアへの店舗案内追加](specs/091-second-shop-areas/requirements.md)・[県別データと更新手順](src/data/features/README.md) |

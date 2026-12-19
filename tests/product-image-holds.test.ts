@@ -31,17 +31,24 @@ test('every hold corresponds to an independently compared major or critical refe
   const expected=records.products[id];
   assert.equal(expected?.[role].verdict??'UNVERIFIED',verdict,key);
   if(!expected)assert.equal(stage,'NOT_REVIEWED',key);
-  const held=verdict==='CRITICAL'||verdict==='MAJOR';
+  const action=expected?.[role].publicationAction;
+  const held=action==='REVIEW_HOLD_PUBLISHED';
+  if(expected && (verdict==='CRITICAL'||verdict==='MAJOR')){
+   assert.ok(held||action==='KEEP_PENDING_REPLACEMENT',key);
+  }
   const current=role==='B'?productImageFor(id):productDetailImageFor(id);
   assert.equal(!!current?.underReview,held,key);
   assert.equal(current?.path,held?'image-review.png':path,key);
   if(held){
+   assert.ok(verdict==='CRITICAL'||verdict==='MAJOR',key);
    assert.ok(expected.officialPhotos.length && expected[role].reason && expected.features,key);
    assert.equal(createHash('sha256').update(readFileSync('public/'+path)).digest('hex'),sha,key);
   }
  }
  assert.equal(seen.size,1245);
  assert.equal(Object.values(holds).flat().length,44);
+ assert.equal(records.products['hamamatsuya-clip'].B.publicationAction,'KEEP_PENDING_REPLACEMENT');
+ assert.equal(records.products['hamamatsuya-clip'].C.publicationAction,'KEEP_PENDING_REPLACEMENT');
  assert.equal(records.candidates.length,81);
  assert.equal(new Set(records.candidates.map((item:{no:number})=>item.no)).size,81);
 });
