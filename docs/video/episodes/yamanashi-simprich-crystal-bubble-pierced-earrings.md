@@ -1,0 +1,68 @@
+# SORA｜山梨編 第6話 — SIMPRICH K18イエローゴールド 水晶しゃぼん玉ピアス
+
+- 商品ID：`simprich-crystal-bubble-pierced-earrings`
+- 女性画像ID：`ai-simprich-crystal-bubble-styling-v9`
+- 原本：`public/images/simprich-crystal-bubble-styling-v9.webp`（1536×1024）
+- 原本URL：https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/simprich-crystal-bubble-styling-v9.webp
+- 商品詳細：https://soracraftjewelry.com/ja/objects/simprich-crystal-bubble-pierced-earrings/
+- 公式販売：https://shop.simprich.jp/products/oy-k1%EF%BC%98sha-pi-1
+- 参考価格：52,800円（税込・1ペア）、K18イエローゴールド、水晶＋白蝶貝、7×7×7mm、受注生産
+- セリフ：「今日は、無理しないでね。」
+- 英訳：Don't push yourself too hard today, okay?
+- 状態：prompt_ready / v1-ready
+
+## 選定・重複・販売経路・原本確認
+2026-12-19 JST: latest handoff, production/SNS ledgers, all 12 Yamanashi product JSONs, spec v1.18/template v2.9, region and affiliate management/Dec15 link table checked. Five Yamanashi products started before selection. Compared bubble, agate hoop and rose quartz originals and prior L&Co opal portrait. Chose bubble for official current price and order button, both eyes visible, no hands and simple backdrop; agate is near-profile, rose quartz would repeat necklace category. Similar iridescent stud to L&Co but distinct long wavy dark hair, pale blue collared shirt and portrait; full historic face audit incomplete. Exact product ID/asset/path absent from 91 production entries and known SNS links (14 old TikTok, 0 Instagram); live SNS grid unverified. Recent eight dialogue records and repository search 無理しないでね (0 matches) checked; not exhaustive. Original 1536x1024 blob f763f5b17f037dd269897968f4a14c5aa9a56892 visually inspected. Center 9:16 x480–1056 excludes visible screen-right ear and stud (~x1280–1310 y430–460). Right-offset x800–1376 fits both pupils but screen-left eye margin tight; crown clipped already, full hair width exceeds crop. Ingredients recommended, actual preview unverified; no source edit. Official https://shop.simprich.jp/collections/earrings-pierced-earrings-20000-49999/products/oy-k1%EF%BC%98sha-pi-1 retrieved Dec19, JPY52800 tax included pair, SKU OY-K1８SHA-PI-1, K18 yellow gold post/catch 0.7x10mm, quartz/mother-of-pearl doublet, 7x7x7mm, made to order, dispatch 1–4 weeks, domestic free shipping and add-to-cart text. Checkout untested. Two official photo links attempted but failed (https://shop.simprich.jp/cdn/shop/files/OY-K18SHA-PI-1.jpg?v=1769391886 and https://shop.simprich.jp/cdn/shop/files/OY-K18SHA-PI-1_e4a666e5-c685-4ddf-bd93-eacb6c538485.jpg?v=1769391887). Exact photo fidelity unverified, check before publication; no assertion of exact match. Limited exact name search with Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan did not establish identical product. ZenMarket general proxy https://zenmarket.jp/ja/buy-japan/ and restrictions https://zenmarket.jp/ja/shipping.aspx; direct international shipping, individual item/country and mother-of-pearl restrictions unverified. Affiliate eligibility, AI image permission, tracking and payout unverified; monetization paused. No site or affiliate setting changes.
+
+## 10秒演出
+- 0〜1秒：目が合い、相手を気遣う優しい表情。
+- 1〜5秒：セリフを一度だけ自然な日本語で話す。
+- 5〜8秒：返事を聞くように瞬き、ごく小さくうなずく。
+- 8〜10秒：目元が柔らかくなり、温かな笑顔と自然な呼吸・微表情を最後まで維持。
+
+## Flow指示文 v1
+~~~text
+Flow: use Ingredients with the original image only. Use Frames only if the actual 9:16 preview fits the whole head, both eyes, mouth, visible ear and complete stud with margins. Do not generate from a clipped preview.
+
+Use only the attached unchanged site reference of a fictional AI-generated adult Japanese woman. Create one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported.
+
+Establish a slightly wider fixed eye-level portrait from frame zero, aligned with the woman on the right of the landscape source. Keep her whole head, both eyes, mouth, screen-right ear and entire small stud comfortably inside the frame. Preserve her exact face, long dark wavy hair with swept bangs, pale blue collared shirt, original three-quarter angle, soft lighting and pale background. Keep the visible ear clear of hair.
+
+Jewelry fidelity comes first. Preserve exactly the one visible small round domed quartz-and-mother-of-pearl stud, its subtle milky pink-green iridescence, tiny gold setting details, size, position and original count. Keep its shape stable and its reflections natural. No enlargement, extra earrings, dangling parts or new jewelry. Keep the hidden ear hidden and hands out of frame.
+
+0–1s: she meets her partner's eyes with a gentle, caring expression.
+1–5s: she says the following Japanese sentence once, in a warm natural voice, finishing within five seconds:
+「今日は、無理しないでね。」
+5–8s: she listens as if her partner replies, blinks naturally and gives a very small reassuring nod, keeping the visible ear and stud unobstructed.
+8–10s: her eyes soften and her smile becomes warmer, with natural breathing and tiny cheek and eye movements through the last frame. No freeze, still-image hold, repeated frames or loop.
+
+Keep camera, framing, focal length, subject scale, lighting and background fixed from start to finish. No zoom, cuts or new objects. Preserve natural skin texture; add no dark facial marks. Native Japanese adult female voice, natural pitch accent, dry close-mic audio and accurate lip sync. Only the single spoken line; no other voices, repetition, echo, reverb, music, ambient sound, captions, text or logos.
+~~~
+
+## Gemini指示文 v1
+~~~text
+Generate a NEW standalone clip in a new Gemini chat using only the attached original image. No extension, concatenation, multiple scenes or still-image padding. If 10 seconds is unsupported, use the actual supported duration and continue natural motion until its final frame.
+
+Use only the attached unchanged site reference of a fictional AI-generated adult Japanese woman. Create one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported.
+
+Establish a slightly wider fixed eye-level portrait from frame zero, aligned with the woman on the right of the landscape source. Keep her whole head, both eyes, mouth, screen-right ear and entire small stud comfortably inside the frame. Preserve her exact face, long dark wavy hair with swept bangs, pale blue collared shirt, original three-quarter angle, soft lighting and pale background. Keep the visible ear clear of hair.
+
+Jewelry fidelity comes first. Preserve exactly the one visible small round domed quartz-and-mother-of-pearl stud, its subtle milky pink-green iridescence, tiny gold setting details, size, position and original count. Keep its shape stable and its reflections natural. No enlargement, extra earrings, dangling parts or new jewelry. Keep the hidden ear hidden and hands out of frame.
+
+0–1s: she meets her partner's eyes with a gentle, caring expression.
+1–5s: she says the following Japanese sentence once, in a warm natural voice, finishing within five seconds:
+「今日は、無理しないでね。」
+5–8s: she listens as if her partner replies, blinks naturally and gives a very small reassuring nod, keeping the visible ear and stud unobstructed.
+8–10s: her eyes soften and her smile becomes warmer, with natural breathing and tiny cheek and eye movements through the last frame. No freeze, still-image hold, repeated frames or loop.
+
+Keep camera, framing, focal length, subject scale, lighting and background fixed from start to finish. No zoom, cuts or new objects. Preserve natural skin texture; add no dark facial marks. Native Japanese adult female voice, natural pitch accent, dry close-mic audio and accurate lip sync. Only the single spoken line; no other voices, repetition, echo, reverb, music, ambient sound, captions, text or logos.
+~~~
+
+## 重点検品
+0、0.5、1秒、発話中・直後、5〜6、7〜8、9秒、終了フレームを原本照合。頭、両目、口元、耳とピアスの余白。丸い水晶と白蝶貝の淡い干渉色、金色の金具、相対サイズ、位置、個数、髪・肌・服、背景固定、発話後の微動作、音声・口パク。公式写真の細部照合と生成は未確認。
+
+## SNS
+TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。検索候補：SIMPRICH しゃぼん玉 / SIMPRICH crystal bubble（実サイト検索未検証）。ANA-05に従う。
+
+## 次の作業
+Generate Yamanashi episode 6 from unchanged v9 original via Flow Ingredients unless actual Frames preview fits head, both eyes, mouth, visible ear and stud with margins, or Gemini new chat. Verify round domed quartz stud, subtle pink/green iridescence, scale/count/attachment, hair clearance, fixed background, post-speech motion and audio/lip sync. Confirm official photo fidelity before publication. Next select remaining six published unused Yamanashi products; Nara Tenkawa deferred.
