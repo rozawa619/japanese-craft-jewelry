@@ -9,7 +9,7 @@
 - 参考価格：14,300円（税込・ペア）、K10イエローゴールド・オパール、約7.5×4.7mm
 - セリフ：「会えるの、楽しみにしてたんだ。」
 - 英訳：I've been looking forward to seeing you.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・重複・販売経路・原本確認
 2026-12-19 JST: latest main handoff, production and SNS ledgers, spec v1.18/template v2.9, catalog order, region ranking and affiliate management/link inventory reviewed. Nara 12 published, 11 started; remaining Tenkawa garnet official item still SOLD OUT with JPY999999 display (historical catalog JPY60000); defer, not count as started. Yamanashi 12 published products inspected by catalog, five exact original images visually compared (Foret Fuji ring, L&Co. opal, SIMPRICH agate hoop, Fukasawa quartz long necklace, TO LABO HAKU). Choose L&Co. for full headroom, visible ear, straightforward hand-free motion and exact alternate seller SKU listings. Foret hand clipped risk; SIMPRICH profile only one eye; Fukasawa crown already clipped; TO LABO pendant/crown tight. Original L&Co. image 1536x1024 blob 59f1748b3a9c9dfe7959be361242d132d96f391e. Center 9:16 x480–1056 clips screen-left eye and much of face; estimated left-offset x200–776 includes both eyes, mouth, screen-right ear and complete small opal stud (~x638–655 y510–534) with original crown visible but hair side margins tight. Ingredients unless actual Frames preview fully fits; no source edit. Compared these five images and recent Nara reference portraits from preceding work; similar bob styling to Nara 10 but visibly different light brown hairstyle, neckline and pose; full historical face review incomplete. Exact product ID/asset/path absent from 86 production entries and known SNS links (14 old TikTok, 0 Instagram); current post grid unverified. Recent eight episode dialogues and GitHub phrase search 楽しみにしてたんだ (0 matches) checked; not exhaustive. Catalog price JPY14300/pair, K10 yellow gold, natural opal, max 7.5x4.7mm. Official https://l-co-shop.jp/products/43-7740 current retrieved price JPY14300 including tax and cart button, but also reservation/sold-out strings in retrieved markup; actual availability/checkout unverified; Dec15 inventory HTTP429. Same SKU seller listing Yahoo https://store.shopping.yahoo.co.jp/l-co/43-7740.html cached JPY14300 low stock, current stock unverified; Locondo https://www.locondo.jp/shop/commodity/SLUC2181D/LC6225DU000020 exact SKU and K10 yellow gold, dimensions match. Amazon/Rakuten/BECOS/Discovery Japan exact item not established in limited search; Creema/minne exact listing unverified. L&Co. domestic FAQ https://l-co-shop.jp/pages/q-a says no overseas delivery; brand overseas shop https://lcojapan.com/pages/qa exists but exact SKU not confirmed. Proxy purchase may be possible subject to seller/item/destination, gemstone jewelry restrictions and insurance; no guaranteed overseas route. Affiliate eligibility, AI imagery permission, tracking and payout unverified, monetization remains paused. No site, registration or ad changes.
@@ -59,10 +59,55 @@ Lock camera, framing, focal length, subject scale, lighting and background for t
 ~~~
 
 ## 重点検品
-0、0.5、1秒、発話中・直後、5〜6、7〜8、9秒、終了フレームで原本照合。頭全体、両目、口元、耳、ピアスの余白。小さなオパールの輪郭、乳白色、金縁、同じ装着位置・個数・相対サイズ、髪の見切れ、顔・服・肌、背景、後半の微動作、実音声と口パク。生成未確認。
+0、0.5、1秒、発話中・直後、5〜6、7〜8、9秒、終了フレームで原本照合。頭全体、両目、口元、耳、ピアスの余白。小さなオパールの輪郭、乳白色、金縁、同じ装着位置・個数・相対サイズ、髪の見切れ、顔・服・肌、背景、後半の微動作、実音声と口パク。生成済み・抜粋確認。
+
+## 検品記録
+
+2026-12-19 JST: attached 357661289_1797671356283332(1).mp4, 300 frames at 30 fps, 10 seconds. Visually inspected samples at 0, 1, 3, 5, 7, 9 seconds. Light brown side-parted bob, white round-neck blouse, neutral wall and small pale stud on screen-right ear consistent with documented v44 reference features. Crown, both eyes, mouth and visible stud fit sampled frames; later smile changes visible. Exact opal color, setting and scale not resolved at contact-sheet resolution; direct original comparison, actual audio, continuous playback, live search and publication unverified. Caption uses planned line.
 
 ## SNS
-TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。検索候補：L&Co. 43-7740 / L&Co. opal（実サイト検索未検証）。ANA-05に従う。
+TikTok紹介文未作成。投稿未確認。ANA-05に従う。
 
 ## 次の作業
 Generate Yamanashi episode 1 from unchanged v44 original via Flow Ingredients unless actual left-offset Frames preview fits full head, both eyes, mouth, ear and entire tiny stud with margins, or Gemini new chat. Verify exact opal shape, thin gold rim, size/count, original ear position, stable backdrop, post-speech reaction, audio/lip sync. Next select remaining 11 published unused Yamanashi products. Nara Tenkawa garnet remains deferred sold out; recheck later.
+
+## Instagramリール紹介文
+
+2026-12-19 下書き。音声・公開検索動作・投稿URL未確認。セリフは制作記録による。
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🤍
+
+I've been looking forward to seeing you.
+
+A soft smile, a little sparkle, and a special moment together.
+
+Today's jewelry is a pair of K10 yellow gold opal earrings by L&Co., a jewelry brand with an atelier in Kofu.
+
+The delicate colors of opal change with the light, adding a touch of elegance to a simple white blouse.
+
+Where shall we go together today? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “L&Co. opal”.
+
+山梨・甲府で待ち合わせ。
+
+会えるの、楽しみにしてたんだ。
+
+今日のアクセサリーは、L&Co.の「K10 オパールピアス」。
+
+光の当たり方で表情を変えるオパールと、イエローゴールドの優しい輝き。
+
+白いブラウスに合わせて、さりげなく上品な装いに。
+
+あなたに会える日は、いつもより少しおしゃれしたくなるんだ。♡
+
+今日はどこに連れていってくれる？
+
+プロフィールのリンクから「L&Co. 43-7740」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #OpalJewelry
+```
