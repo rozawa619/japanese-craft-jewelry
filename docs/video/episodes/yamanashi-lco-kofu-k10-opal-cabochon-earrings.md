@@ -111,3 +111,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #OpalJewelry
 ```
+
+## 2026-12-19 TikTok動画検品・紹介文（下書き）
+
+2026-12-19 JST TikTok review: attached 357661289_1797671356283332.mp4; ffprobe 512×910 (~9:16), 30 fps, 10.000 s, audio stream 9.981667 s. OpenCV decoded 300 frames, sampled 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and two Yamanashi earring references, directly identified v44 L&Co. opal original blob 59f1748b3a9c9dfe7959be361242d132d96f391e by light brown bob, white round-neck blouse, neutral textured wall, face and small pale stud on screen-right ear. Head and visible ear, eyes, mouth and stud all fit sampled frames with margins. One visible stud, broadly consistent size/position and pale color; exact oval outline, gold rim and natural opal iridescence not fully resolved at video resolution. No obvious dangling or additional jewelry in samples; skin and lighting broadly consistent; smile deepens around 7 s, softens by end. Mean absolute grayscale consecutive-frame difference (0–255, later-frame timestamp, half-open intervals): first 5 s 1.296552, last 5 s 0.767140, 7–10 s 0.806661, final second 0.741483. Motion metric only, not proof of naturalness or continuous fidelity. Actual audio not auditioned, exact dialogue, speech completion, pronunciation, echo, repetition and lip sync unverified; continuous visual playback not performed. Caption uses planned line, natural stone variation note based on natural opal recorded in episode. Product sold as pair; one earring visible in portrait. No stock, price or international shipping promises. Search terms L&Co. 43-7740 / L&Co. Opal 43-7740 match target bilingual product titles under current normalization/token logic; global uniqueness and live UI search unverified. TikTok draft only, publication unverified. Preserve any parallel Instagram work and active episode.
+
+```text
+会えるの、楽しみにしてたんだ。🤍
+
+山梨県・甲府で待ち合わせ。
+
+ナチュラルな白いブラウスに、耳元で優しく輝く小さなオパール。
+
+今日のアクセサリーは、L&Co.の「K10 オパールピアス 43-7740」。
+
+光の当たり方によって表情を変えるオパールと、温かみのあるK10イエローゴールド。
+
+ジュエリーの街、甲府にアトリエを構えるL&Co.の、上品で可愛らしいアクセサリーです。
+
+ねえ、今日は二人でどこに行こうか？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「L&Co. 43-7740」で検索してね。
+
+I've been looking forward to seeing you. 🤍
+
+A sweet little date in Kofu, Yamanashi, Japan.
+
+A natural white blouse paired with delicate, softly glowing opal earrings.
+
+Today's jewelry is the K10 Opal Cabochon Earrings (43-7740) by L&Co.
+
+The subtle colors of opal and the warm glow of 10-karat yellow gold create an elegant design from a jewelry brand based in Kofu.
+
+Where would you like to go with her today? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “L&Co. Opal 43-7740”.
+
+※天然石のため、実商品の色や模様には個体差があります。
+Natural gemstones may vary in color and pattern.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #Yamanashi #JapaneseJewelry #OpalJewelry
+```
