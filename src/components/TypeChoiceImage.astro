@@ -7,7 +7,7 @@ const {image,locale,productId}=Astro.props;
 ---
 <figure class="type-choice-image" data-type-choice-product={productId} data-type-choice-asset={image.assetId}>
  <img data-type-choice-image src={path(image.path)} width={image.width} height={image.height} alt={image.alt[locale]} loading="lazy" decoding="async"/>
- <figcaption>{t(locale,'AI image','AIイメージ')}</figcaption>
+ <figcaption>{image.underReview?t(locale,'Image under review','画像確認中'):t(locale,'AI image','AIイメージ')}</figcaption>
 </figure>
 <style>
  .type-choice-image{flex:none;width:var(--type-choice-image-size,84px);max-width:100%;margin:0;background:#f2efe8;border:1px solid var(--line)}

@@ -37,7 +37,7 @@ const attribution=maker.id.includes('unidentified')&&merchant
  <p class="maker-name">{attribution}</p>
  <p class="card-summary" data-selection-point>{p.editorialSummary}</p>
  <div class="card-price"><MarketPrice productId={p.id} locale={locale}/>{p.availability==='out_of_stock'&&<small>{t(locale,'Sold out when checked','確認時点で欠品')}</small>}</div>
- {kind!=='unconfirmed'&&<ProductImageNote locale={locale} variant="compact"/>}
+ {kind!=='unconfirmed'&&<ProductImageNote reviewing={image.underReview} locale={locale} variant="compact"/>}
  {(japanLinks.length>0||kind==='catalog-reference')&&<PurchaseSelection productId={p.id} locale={locale}/>}
  <div class="card-actions"><MarketPurchaseLink productId={p.id} compact locale={locale}/></div>
 </article>

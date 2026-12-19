@@ -1,0 +1,74 @@
+{
+  "applicationCommit": "e9c38015c4025df61a171226ffa7bd220db51bb1",
+  "recordedAt": "2026-12-19T03:55:54Z",
+  "githubPagesArtifact": "docs/delivery-proofs/pages-v0.45.18-sha256.json",
+  "releaseChecks": [
+    [
+      "https://soracraftjewelry.com/",
+      "images/solo-senshu-pearl-stud-earrings-v15.webp",
+      "1043bc19b513adfd5155e684a6cbb15c9f61a20fb1f0a6194347225d9708791d"
+    ],
+    [
+      "https://soracraftjewelry.com/",
+      "images/solo-senshu-pearl-swing-earrings-v15.webp",
+      "6e1d34bfa150514fb74a18ffb437e9d8920be88af82eeaa560c50f843b8457a7"
+    ],
+    [
+      "https://soracraftjewelry.com/",
+      "images/solo-kuji-amber-dark-teardrop-pierced-earrings-v67.webp",
+      "c29a407f06a43542d723b74f27c139887c775ec4a00b294b86fca13652b9ecdc"
+    ],
+    [
+      "https://rozawa619.github.io/japanese-craft-jewelry/",
+      "images/solo-senshu-pearl-stud-earrings-v15.webp",
+      "1043bc19b513adfd5155e684a6cbb15c9f61a20fb1f0a6194347225d9708791d"
+    ],
+    [
+      "https://rozawa619.github.io/japanese-craft-jewelry/",
+      "images/solo-senshu-pearl-swing-earrings-v15.webp",
+      "6e1d34bfa150514fb74a18ffb437e9d8920be88af82eeaa560c50f843b8457a7"
+    ],
+    [
+      "https://rozawa619.github.io/japanese-craft-jewelry/",
+      "images/solo-kuji-amber-dark-teardrop-pierced-earrings-v67.webp",
+      "c29a407f06a43542d723b74f27c139887c775ec4a00b294b86fca13652b9ecdc"
+    ]
+  ],
+  "customDomainRecheck": {
+    "origin": "https://soracraftjewelry.com/",
+    "localizedProductPages": 1246,
+    "expectedReferencesPerLanguage": 1245,
+    "distinctImageHashesMatchedAgainstPagesArtifact": 1243,
+    "scope": "HTML img sources on JA and EN product pages plus public WebP bytes. Does not attest to visual fidelity."
+  },
+  "ci": [
+    {
+      "completed_at": "2026-12-18T23:03:45Z",
+      "conclusion": "success",
+      "head_sha": "e9c38015c4025df61a171226ffa7bd220db51bb1",
+      "id": 155523507677,
+      "name": "deploy"
+    },
+    {
+      "completed_at": "2026-12-18T23:02:37Z",
+      "conclusion": "success",
+      "head_sha": "e9c38015c4025df61a171226ffa7bd220db51bb1",
+      "id": 155522542662,
+      "name": "Workers Builds: japanese-craft-jewelry"
+    },
+    {
+      "completed_at": "2026-12-18T23:03:26Z",
+      "conclusion": "success",
+      "head_sha": "e9c38015c4025df61a171226ffa7bd220db51bb1",
+      "id": 155522458809,
+      "name": "build"
+    },
+    {
+      "completed_at": "2026-12-18T23:03:18Z",
+      "conclusion": "success",
+      "head_sha": "e9c38015c4025df61a171226ffa7bd220db51bb1",
+      "id": 155522457732,
+      "name": "verify"
+    }
+  ]
+}

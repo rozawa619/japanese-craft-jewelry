@@ -6,7 +6,7 @@ import type {WearingVideo} from '../lib/video-jewelry';
 interface Props {image:EditorialImage;locale:Locale;compact?:boolean;priority?:boolean;videos?:readonly WearingVideo[];uniformFrame?:boolean}
 const {image,locale,compact=false,priority=false,videos=[],uniformFrame=false}=Astro.props;
 ---
-<figure class:list={['editorial-image',{'editorial-image-card':compact}]} data-editorial-asset={image.assetId} data-preserve-ratio={image.preserveRatio||undefined} data-uniform-frame={uniformFrame||undefined}>
+<figure class:list={['editorial-image',{'editorial-image-card':compact}]} data-editorial-asset={image.underReview?undefined:image.assetId} data-image-review={image.underReview} data-preserve-ratio={image.preserveRatio||undefined} data-uniform-frame={uniformFrame||undefined}>
   {videos.length>0?<details class="wearing-video" data-wearing-video>
    <summary>
   <img src={path(image.path)} alt={image.alt[locale]} width={image.width} height={image.height} loading={priority?'eager':'lazy'} decoding="async" fetchpriority={priority?'high':'auto'}/>
@@ -19,7 +19,7 @@ const {image,locale,compact=false,priority=false,videos=[],uniformFrame=false}=A
     </div>
    </div>
   </details>:<img src={path(image.path)} alt={image.alt[locale]} width={image.width} height={image.height} loading={priority?'eager':'lazy'} decoding="async" fetchpriority={priority?'high':'auto'}/>}
-  <figcaption>{t(locale,'AI image','AIイメージ')}</figcaption>
+  <figcaption>{image.underReview?t(locale,'Image under review','画像確認中'):t(locale,'AI image','AIイメージ')}</figcaption>
 </figure>
 <style>
  /* Full-frame styling compositions must keep the face and the selected ear,

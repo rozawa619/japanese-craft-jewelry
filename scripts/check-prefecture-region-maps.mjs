@@ -8,6 +8,7 @@ const readJson=async file=>JSON.parse(await readFile(file,'utf8'));
 const regions={...await readJson('src/data/prefecture-regions-east.json'),...await readJson('src/data/prefecture-regions-west.json')};
 const catalog=(await readJson('src/data/catalog.json')).products.filter(product=>product.publishStatus==='published');
 const expansion=(await readJson('docs/research/empty-area-jewelry-2026-12-09.json')).products;
+const holds=await readJson('src/data/product-image-holds.json');
 const images=await readJson('src/data/editorial-images.json');
 const locations=await readJson('src/data/prefecture-map-locations.json');
 const storesByProduct=new Map((await readJson('src/data/visits.json')).products.map(visit=>[visit.productId,visit.storeIds]));
@@ -175,6 +176,7 @@ async function verifyEveryArea(page){
     const image=product.querySelector('[data-type-choice-image]');
     const {width,height}=image.getBoundingClientRect();
     return {id:product.dataset.prefectureRegionProduct,kind:product.dataset.areaImageKind,
+     src:image.getAttribute('src'),caption:image.closest('figure').querySelector('figcaption').textContent.trim(),lang:document.documentElement.lang,
      asset:image.closest('[data-type-choice-asset]').dataset.typeChoiceAsset,width,height};
    });
    rows.push({
@@ -194,7 +196,11 @@ async function verifyEveryArea(page){
    assert.ok(photo.width>=80&&Math.abs(photo.width-photo.height)<=1,state.expected+' thumbnail size for '+photo.id);
    if(images[photo.id]){
     assert.equal(photo.kind,'styling',state.expected+' should show the wearing image for '+photo.id);
-    assert.equal(photo.asset,images[photo.id].assetId);
+    const original=images[photo.id];
+    const held=holds[photo.id]?.includes(original.path);
+    assert.equal(photo.asset,held?'sora-review':original.assetId);
+    assert.equal(new URL(photo.src,base).href,new URL(held?'image-review.png':original.path,base).href);
+    if(held)assert.equal(photo.caption,photo.lang==='ja'?'画像確認中':'Image under review');
    }
   }
   assert.equal(state.fullVisible,false,state.expected);

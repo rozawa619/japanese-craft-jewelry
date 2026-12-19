@@ -19,7 +19,9 @@ const regions=geometry.prefectures.flatMap(prefecture=>{
  const note=notes.find(item=>item.data.prefectureId===prefecture.id);
  if(!items.length||!region||!note)return [];
  const configured=regionalRepresentatives[region.id];
- const representative=items.find(item=>item.id===configured)||items[0];
+ const visible=items.filter(item=>!productThumbnailFor(item.id).underReview);
+ const representative=visible.find(item=>item.id===configured)||visible[0];
+ if(!representative)throw new Error('No visible map thumbnail for '+region.id);
  const image=productThumbnailFor(representative.id);
  const japan=marketPricesFor(representative.id).japan;
  return [{id:region.id,name:region.name,url:pagePath(`places/${contentSlug(note)}/`,locale),count:items.length,countLabel:t(locale,`${items.length} ${items.length===1?'piece':'pieces'}`,`${items.length}点のジュエリー`),crafts:labels('crafts',[...new Set(items.flatMap(item=>item.craftIds))],locale),productId:representative.id,title:representative.title,productUrl:pagePath(`objects/${representative.slug}/`,locale),image:{src:path(image.path),alt:image.alt[locale],width:image.width,height:image.height},price:formatMarketPrice(japan,locale)}];

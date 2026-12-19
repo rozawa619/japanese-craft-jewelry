@@ -27,10 +27,11 @@ const entryAllowed=!mirror&&origin==='https://soracraftjewelry.com'&&base==='/'&
 const reportPath=resolve(root,process.env.SEO_REPORT_PATH||'docs/visual-mobile-stage-seo-results.json');
 const catalog=JSON.parse(readFileSync(resolve(root,'src/data/catalog.json'),'utf8'));
 const ja=JSON.parse(readFileSync(resolve(root,'src/data/translations/ja.json'),'utf8'));
+const holds=JSON.parse(readFileSync(resolve(root,'src/data/product-image-holds.json'),'utf8'));
 const registry=JSON.parse(readFileSync(resolve(root,'src/data/editorial-images.json'),'utf8'));
 const products=catalog.products.filter(product=>product.publishStatus==='published');
 const errors=[];
-const report={checkedAt:new Date().toISOString(),method:'Read-only inspection of final local public HTML, sitemap, robots and local image files; not a Google indexing, ranking or traffic measurement.',dist:relative(root,dist).replaceAll(sep,'/'),origin,base,canonicalPages:0,noindexPages:0,productPages:0,productImages:0,checks:[],errors};
+const report={checkedAt:new Date().toISOString(),method:'Read-only inspection of final local public HTML, sitemap, robots and local image files; not a Google indexing, ranking or traffic measurement.',dist:relative(root,dist).replaceAll(sep,'/'),origin,base,canonicalPages:0,noindexPages:0,productPages:0,productImages:0,reviewNotices:0,checks:[],errors};
 const fail=(route,message)=>errors.push(route+': '+message);
 const requireCondition=(condition,route,message)=>{if(!condition)fail(route,message);};
 const decode=value=>value.replace(/&(?:amp|quot|apos|lt|gt|#\d+|#x[\da-f]+);/gi,entity=>{
@@ -45,7 +46,7 @@ const tagsIn=html=>[...html.matchAll(/<([a-z][\w:-]*)\b((?:"[^"]*"|'[^']*'|[^'">
 const meta=(tags,name,value)=>tags.filter(tag=>tag.name==='meta'&&tag.attrs[name]?.toLowerCase()===value).map(tag=>tag.attrs.content||'');
 function structuredTypes(value,found=[]){if(!value||typeof value!=='object')return found;if(Array.isArray(value)){for(const entry of value)structuredTypes(entry,found);return found;}if(value['@type'])found.push(...[value['@type']].flat());for(const entry of Object.values(value))structuredTypes(entry,found);return found;}
 function fileForUrl(value){const url=new URL(value);if(url.origin!==origin||!url.pathname.startsWith(base))return undefined;const pathname=decodeURIComponent(url.pathname.slice(base.length));const file=resolve(dist,pathname,pathname.endsWith('/')||!extname(pathname)?'index.html':'');return file===dist||file.startsWith(dist+sep)?file:undefined;}
-function finish(){report.status=errors.length?'failed':'passed';mkdirSync(dirname(reportPath),{recursive:true});writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log(`PASS ${report.canonicalPages} canonical pages; reciprocal hreflang, metadata, JSON-LD and sitemap; ${report.productPages} product pages / ${report.productImages} AI page images; ${report.noindexPages} noindex pages. Google index/ranking/traffic unverified.`);}
+function finish(){report.status=errors.length?'failed':'passed';mkdirSync(dirname(reportPath),{recursive:true});writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log(`PASS ${report.canonicalPages} canonical pages; reciprocal hreflang, metadata, JSON-LD and sitemap; ${report.productPages} product pages / ${report.productImages} AI page images, ${report.reviewNotices} review notices; ${report.noindexPages} noindex pages. Google index/ranking/traffic unverified.`);}
 
 if(process.env.PUBLIC_PUBLISH_MODE!=='public'||!origin.startsWith('https://'))fail('configuration','A real public-mode build with configured HTTPS origin/base is required.');
 if(!existsSync(dist))fail('build','No generated directory. Build the final site before running this checker.');
@@ -127,7 +128,14 @@ if(errors.length){finish();}else{
   requireCondition(entry.page?.breadcrumb?.['@id']===breadcrumbs?.['@id']&&items?.length===2&&items[0].position===1&&items[0].name===(locale==='ja'?'商品セレクト':'The selection')&&items[0].item===new URL(base+locale+'/objects/',origin).href&&items[1].position===2&&items[1].name===local.title&&items[1].item===canonical,route,'Visible selection/product breadcrumb hierarchy is incomplete.');
   const image=registry[product.id],primary=entry.page?.primaryImageOfPage;
   requireCondition(!!image,route,'Published product lacks a registered styling image.');
-  if(image){
+  if(image && holds[product.id]?.includes(image.path)){
+   const mark=new URL(base+'image-review.png',origin).href;
+   const alt=locale==='ja'?'SORA 商品画像を確認中です':'SORA product image under review';
+   requireCondition(!primary&&!entry.html.includes('/'+image.path),route,'Held styling image or primary product metadata leaked.');
+   requireCondition(meta(entry.tags,'property','og:image')[0]===mark&&meta(entry.tags,'property','og:image:alt')[0]===alt,route,'Expected localized review Open Graph card.');
+   requireCondition(entry.tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,canonical)===mark&&tag.attrs.alt===alt)&&entry.html.includes(locale==='ja'?'画像確認中':'Image under review'),route,'Missing visible review notice.');
+   report.reviewNotices++;
+  }else if(image){
    const expectedImage=new URL(base+image.path,origin).href;
    requireCondition(primary?.contentUrl===expectedImage&&primary?.width===image.width&&primary?.height===image.height&&primary?.description===image.alt[locale],route,'AI page image differs from the reviewed image registry.');
    requireCondition(meta(entry.tags,'property','og:image')[0]===expectedImage&&meta(entry.tags,'property','og:image:alt')[0]===image.alt[locale],route,'Localized Open Graph image/alt differs from the registry.');
@@ -140,7 +148,7 @@ if(errors.length){finish();}else{
   }
  }
  for(const locale of ['en','ja'])requireCondition(new Set(descriptionsByLocale[locale]).size===products.length,locale,'Localized published product descriptions must be distinct and complete.');
- requireCondition(report.productPages===products.length*2&&report.productImages===products.length*2,'products','All published products need both localized page/image records.');
+ requireCondition(report.productPages===products.length*2&&report.productImages+report.reviewNotices===products.length*2,'products','All published products need both localized page/image records.');
  const sitemapFile=resolve(dist,'sitemap.xml');
  if(!existsSync(sitemapFile))fail('sitemap','Missing sitemap.xml.');else{
   const locations=[...readFileSync(sitemapFile,'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>decode(match[1]));

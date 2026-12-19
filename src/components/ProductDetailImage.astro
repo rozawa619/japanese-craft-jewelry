@@ -9,9 +9,9 @@ const{image,locale,officialUrl}=Astro.props;
 <div class="product-detail-art">
  <figure data-product-detail-asset={image.assetId}>
   <img src={path(image.path)} width={image.width} height={image.height} alt={image.alt[locale]} loading="lazy" decoding="async"/>
-  <figcaption>{t(locale,'AI image','AIイメージ')}</figcaption>
+  <figcaption>{image.underReview?t(locale,'Image under review','画像確認中'):t(locale,'AI image','AIイメージ')}</figcaption>
  </figure>
- {officialUrl&&<ProductImageNote locale={locale} variant="compact"/>}
+ {officialUrl&&<ProductImageNote reviewing={image.underReview} locale={locale} variant="compact"/>}
  {officialUrl&&<a href={officialUrl} target="_blank" rel="noopener noreferrer" class="product-detail-photo-link" data-detail-official-photo>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}
 </div>
 <style>
