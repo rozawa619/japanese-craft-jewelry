@@ -115,3 +115,47 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 
 #SORA旅先で待ち合わせ #甲府ジュエリー #Yamanashi #JapaneseJewelry #QuartzJewelry
 ```
+
+## Instagramリール紹介文
+
+2026-12-20 下書き。2026-12-20 JST: Instagram attachment authenticated_video_b8249d26d5a41edb36e2ebfaa68f0c5249e25bca0579389f147aae71c345b5b4(1).mp4 inspected at 0, 1, 3, 5, 7 and 9 s; OpenCV reports 300 frames at 30 fps, 512x910. Frontal face, tied-up dark hair, dark blouse and full visible U-shaped necklace with nine prominent beads consistent with episode and prior TikTok review. Crown clipped in samples; later smile visible. Exact seller-photo fidelity discrepancy remains unresolved, audio and continuous playback unverified. Caption identifies AI styling inspired by product, explicitly notes potential stone shape and bead arrangement differences. Recommend holding product-introduction publication until discrepancy addressed. Live search and publication unverified; planned line used. Existing revision status and active episode preserved.
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🤍
+
+Hey, how far shall we walk together today?
+
+A gentle smile and the sparkling beauty of clear quartz.
+
+Today's look is inspired by the 70 cm clear quartz necklace by Fukasawa in Kofu.
+
+Nine wave-cut quartz stones, combined with smaller quartz and glass beads, create an elegant sparkle that complements a simple black blouse.
+
+Let's discover the beauty of Japanese jewelry together.
+
+Where would you take me on our next date? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Fukasawa Quartz”.
+
+山梨・甲府で待ち合わせ。
+
+ねえ、今日はどこまで一緒に歩こうか？
+
+今日の装いは、フカサワ宝石の「甲府の水晶ロングネックレス 70cm」をイメージ。
+
+大小9つのウェーブカット水晶と、小粒の水晶やガラスビーズを組み合わせた、透明感あふれるアクセサリー。
+
+シンプルな黒のブラウスに、上品な輝きを添えて。
+
+あなたと一緒なら、どこまでも歩いていけそう。♡
+
+プロフィールのリンクから「フカサワ宝石 水晶」で探してみてね。
+
+※AI着用イメージと実商品では、水晶の形やビーズの配列などが異なる場合があります。
+The AI styling imagery may differ from the actual product in stone shapes and bead arrangements.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #QuartzJewelry
+```
