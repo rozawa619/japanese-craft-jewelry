@@ -107,3 +107,48 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #12月誕生石 #YamanashiJapan #JapaneseJewelry #TanzaniteJewelry
 ```
+
+## 2026-12-20 TikTok動画検品・紹介文（下書き）
+
+2026-12-20 JST TikTok review: attached authenticated_video_3b31f44f4646e2b8e4608a28cb1a86f6ff6065e2386654717e6f941f5200523d(1).mp4. ffprobe: H264, 512×910 (~9:16), 30 fps, 10.000 s; AAC audio duration 9.981667 s. OpenCV decoded all 300 frames, visual samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v37 original blob 34148f374a40393e8c02f621ef743ada3ec4c0c9. Low tied dark hair, navy V-neck blouse, face, tiny blue-violet vertical pendant, vase/branches left and warm lamp right broadly consistent; video is wider and more frontal than original. Full crown, both eyes, mouth and whole visible chain and pendant fit sampled frames with margins. Single necklace visible; exact gemstone facets, small diamond accent, gold setting, relative scale and attachment not fully resolvable. Background and lighting broadly stable in samples; props already present at frame zero. Closed-eye tooth-showing smile around 7 s and softened smile at 8.5 s/final sample. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp, half-open intervals): first 5 s 0.782361678, last 5 s 0.734326823, 7–10 s 0.739709201, final second 0.506184037. Motion metric only; no proof of continuous naturalness or actual speech timing. No actual audio audition or continuous real-time visual playback; pronunciation, exact line, repetition, reverb and lip sync unverified. Caption uses recorded planned dialogue and canonical product description; made-to-order and natural gemstone color variation note, no price, shipping or stock promise. Existing seller-photo comparison limitation and price discrepancy remain unresolved; verify before product-introduction publication. Search terms SIMPRICH タンザナイト / SIMPRICH Tanzanite match target bilingual title tokens under current search normalization; global uniqueness/live UI search unverified. Draft only, publication unverified. Preserve parallel Instagram work and active episode.
+
+```text
+君に会うと、つい笑っちゃうね。🤍
+
+山梨県・甲府で待ち合わせ。
+
+ネイビーのブラウスに、胸元で優しく輝く青紫色の宝石。
+
+今日のアクセサリーは、SIMPRICHの「甲府のK10タンザナイト バゲットカットネックレス」。
+
+12月の誕生石であるタンザナイトと、繊細に輝くダイヤモンド。K10イエローゴールドを組み合わせた、上品で美しいジュエリーです。
+
+大切な人への贈り物にも、自分へのご褒美にも素敵ですね。
+
+ねえ、あなたの誕生石は何？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「SIMPRICH タンザナイト」で検索してね。
+
+I can't help smiling when I see you. 🤍
+
+A romantic little date in Kofu, Yamanashi, Japan.
+
+An elegant navy blouse paired with a delicate blue-violet gemstone.
+
+Today's jewelry is the K10 Tanzanite Baguette Necklace by SIMPRICH, a jewelry brand born in Kofu.
+
+Featuring December's birthstone, tanzanite, alongside a sparkling diamond and 10-karat yellow gold, this necklace brings a subtle touch of elegance to everyday styling.
+
+A beautiful gift for someone special, or a little treasure for yourself.
+
+What's your birthstone? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “SIMPRICH Tanzanite”.
+
+※受注生産の商品です。天然石の色合いには個体差があります。
+Made to order. Natural gemstones may vary in color.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #12月誕生石 #Yamanashi #JapaneseJewelry #TanzaniteJewelry
+```
