@@ -9,7 +9,7 @@ import { createHash } from 'node:crypto';
 import { resolveRetailerLink, policyForLink, linksInLocale } from '../src/lib/affiliate.ts';
 import {collectVisitValidationErrors,officialProductLinks,storeMapLinks} from '../src/lib/visits.ts';
 import {isEditorialOnly,purchaseEvidenceFor} from '../src/lib/purchase-evidence.ts';
-import {materialCollections} from '../src/lib/material-collections.ts';
+import {matchesMaterialCollection,materialCollections} from '../src/lib/material-collections.ts';
 import {validateMarketRetailerAnchor} from './market-link-policy.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -364,8 +364,9 @@ for (const file of sitemapFiles) {
 const robotsFile = resolve(dist, 'robots.txt');
 if (!existsSync(robotsFile)) errors.push('Missing robots.txt.');
 else if (!publicMode && !/^Disallow:\s*\/\s*$/im.test(readFileSync(robotsFile, 'utf8'))) errors.push('Preview robots.txt must disallow all crawling.');
-for (const {id,route} of materialCollections) {
-  const expected = new Set(catalog.products.filter(product=>product.publishStatus==='published'&&product.materialIds.includes(id)).map(product=>product.id));
+for (const collection of materialCollections) {
+  const {route}=collection;
+  const expected = new Set(catalog.products.filter(product=>product.publishStatus==='published'&&matchesMaterialCollection(product,collection)).map(product=>product.id));
   for (const locale of ['en','ja']) {
     const file = resolve(dist,locale,route,'index.html');
     const items = pages.get(file)?.tags.filter(tag=>'data-product-card' in tag.attrs).map(tag=>tag.attrs['data-product-id']) ?? [];

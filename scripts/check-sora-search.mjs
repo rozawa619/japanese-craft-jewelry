@@ -268,6 +268,63 @@ async function checkWithoutJavaScript(page, locale, row) {
   row.staticProductLinks = items.length;
 }
 
+async function checkCatalogSearch(page, locale, row) {
+  const catalogUrl = route(locale, 'objects/#all-jewelry');
+  const indexRequests = [];
+  row.stage = 'open';
+  page.on('request', request => {
+    const url = new URL(request.url());
+    if (url.pathname.endsWith('/search-index.js')) indexRequests.push(url);
+  });
+  await openPage(page, catalogUrl);
+  const input = page.locator('#catalog-query');
+  const submit = page.locator('#object-filters button[type="submit"]');
+  const visibleCards = page.locator('#object-results > [data-product-card]:visible');
+  await expect(input).toBeVisible();
+  const inputArea = await input.boundingBox(), submitArea = await submit.boundingBox();
+  assert.ok(inputArea && inputArea.height >= 44 && submitArea && submitArea.height >= 44);
+  assert.equal(indexRequests.length, 0, 'Loading the list does not request the search index');
+
+  const query = locale === 'ja' ? 'HARIO NETSHOP リトルティアーズ' : 'ハリオランプワークファクトリー Little Tears';
+  await input.fill(query);
+  row.stage = 'submit';
+  await submit.click();
+  await expect(page.locator('#result-count')).toHaveText(locale === 'ja' ? '1点' : '1 piece');
+  await expect(visibleCards).toHaveCount(1);
+  await expect(visibleCards.first()).toHaveAttribute('data-product-id', example.id);
+  assert.equal(new URL(page.url()).searchParams.get('q'), query);
+  assert.equal(indexRequests.length, 1);
+  assert.equal(indexRequests[0].search, '', 'The search phrase stays in the browser');
+
+  const prefecture = page.locator('#object-filters select[name="prefecture"]');
+  row.stage = 'filters';
+  await prefecture.selectOption('kyoto');
+  await expect(page.locator('#empty-state')).toBeVisible();
+  await expect(visibleCards).toHaveCount(0);
+  await prefecture.selectOption('tokyo');
+  await expect(visibleCards.first()).toHaveAttribute('data-product-id', example.id);
+  row.stage = 'reload';
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await expect(input).toHaveValue(query);
+  await expect(prefecture).toHaveValue('tokyo');
+  await expect(visibleCards).toHaveCount(1);
+
+  const translated = locale === 'ja' ? 'en' : 'ja';
+  row.stage = 'language';
+  await page.locator('a.language-switch').click();
+  await expect(page.locator('html')).toHaveAttribute('lang', translated);
+  await expect(input).toHaveValue(query);
+  await expect(visibleCards.first()).toHaveAttribute('data-product-id', example.id);
+  row.stage = 'reset';
+  await page.locator('#object-filters button[type="reset"]').click();
+  await expect(input).toHaveValue('');
+  await expect(prefecture).toHaveValue('');
+  await expect(page.locator('#result-count')).toContainText(String(publishedIds.length));
+  assert.equal(new URL(page.url()).search, '');
+  row.searchProduct = example.id;
+  delete row.stage;
+}
+
 try {
   for (const engine of engines) {
     const browser = await (engine === 'webkit' ? webkit.launch() : chromium.launch(process.env.SORA_BROWSER ? {executablePath:process.env.SORA_BROWSER} : { channel: 'chrome' }));
@@ -285,6 +342,8 @@ try {
           withPage(browser, locale, viewport, row.name, page => checkJourney(page, locale, row)));
         await check(report.journeys, { name: name + ' static product links', engine, locale }, row =>
           withPage(browser, locale, viewport, row.name, page => checkWithoutJavaScript(page, locale, row), { javascript: false }));
+        await check(report.journeys, { name: name + ' catalog search and filters', engine, locale }, row =>
+          withPage(browser, locale, viewport, row.name, page => checkCatalogSearch(page, locale, row)));
       }
     } finally {
       await browser.close();

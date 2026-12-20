@@ -1,12 +1,13 @@
-// Static bilingual search for the SORA profile. Only public catalog data is indexed.
+// Static bilingual search for the catalog and SORA profile. Only public catalog data is indexed.
 type Named = {id:string;name:string};
 type SearchProduct = {
  id:string;slug:string;title:string;originalTitle:string;publishStatus:string;makerId:string;
  prefectureIds:readonly string[];materialIds:readonly string[];craftIds:readonly string[];
+ merchantIds?:readonly string[];
 };
 type SearchCatalog = {
  products:readonly SearchProduct[];makers:readonly (Named&{location:string})[];prefectures:readonly Named[];
- materials:readonly Named[];crafts:readonly Named[];
+ materials:readonly Named[];crafts:readonly Named[];merchants?:readonly Named[];
 };
 type Localized = {en:string;ja:string};
 type SearchVisits = {products:readonly {productId:string;storeIds:readonly string[]}[];stores:readonly {id:string;name:Localized;address:Localized}[]};
@@ -52,6 +53,8 @@ export function soraProductSearchEntries<T extends SearchProduct>(
  const otherMaterials=new Map(alternate.materials.map(({id,name})=>[id,name]));
  const crafts=new Map(catalog.crafts.map(({id,name})=>[id,name]));
  const otherCrafts=new Map(alternate.crafts.map(({id,name})=>[id,name]));
+ const merchants=new Map(catalog.merchants?.map(({id,name})=>[id,name]));
+ const otherMerchants=new Map(alternate.merchants?.map(({id,name})=>[id,name]));
  const storeIdsByProduct=new Map(visits.products.map(visit=>[visit.productId,visit.storeIds]));
  const stores=new Map(visits.stores.map(store=>[store.id,store]));
  return products.filter(product=>product.publishStatus==='published').map(product=>{
@@ -71,6 +74,7 @@ export function soraProductSearchEntries<T extends SearchProduct>(
    ...(productAliases.get(product.id)??[]),...(makerAliases.get(product.makerId)??[]),
    ...materialTerms,...craftTerms,
    ...product.prefectureIds,...prefectureNames,...otherPrefectureNames,...visitTerms,
+   ...(product.merchantIds??[]).flatMap(id=>[merchants.get(id),otherMerchants.get(id)]),
   ].map(value=>normalizeSoraSearch(value??'')).filter(Boolean);
   const searchText=[...new Set(terms)].join(' ');
   return {product,makerName:maker?.name??'',prefectureNames,searchText};

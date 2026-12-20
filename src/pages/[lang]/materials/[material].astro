@@ -7,7 +7,7 @@ import {pagePath, site} from '../../../config/site';
 import {productsFor} from '../../../lib/catalog';
 import {productImageFor} from '../../../lib/editorial-images';
 import {locales, t} from '../../../lib/i18n';
-import {materialCollections} from '../../../lib/material-collections';
+import {matchesMaterialCollection,materialCollections} from '../../../lib/material-collections';
 
 export function getStaticPaths() {
   return locales.flatMap(locale => materialCollections.map(collection => ({
@@ -18,9 +18,16 @@ export function getStaticPaths() {
 
 const {collection, locale} = Astro.props;
 const copy = collection.copy[locale];
-const items = productsFor(locale).filter(product => product.materialIds.includes(collection.id));
+const items = productsFor(locale).filter(product => matchesMaterialCollection(product,collection));
+const representative = items.find(product => {
+  const image = productImageFor(product.id);
+  return image && !image.underReview;
+});
 const selectionLabel = t(locale, 'The selection', '商品セレクト');
 const selectionPath = pagePath('objects/', locale);
+const filterPath = collection.materialIds.length === 1
+  ? pagePath(`objects/?material=${collection.id}#all-jewelry`, locale)
+  : `${selectionPath}#all-jewelry`;
 const breadcrumbs = site.url ? [
   {name: selectionLabel, url: new URL(selectionPath, site.url).href},
   {name: copy.label, url: new URL(pagePath(collection.route, locale), site.url).href},
@@ -31,20 +38,26 @@ const breadcrumbs = site.url ? [
   description={copy.description}
   locale={locale}
   breadcrumbs={breadcrumbs}
-  socialImage={productImageFor(items[0].id) ?? false}
+  socialImage={representative ? productImageFor(representative.id) : false}
 >
   <div class="wrap page-bottom">
-    <CollectionPhotoIntro {locale} title={copy.title} description={copy.description} representative={items[0]}
+    <CollectionPhotoIntro {locale} title={copy.title} description={copy.description} {representative}
       action={{href:'#material-products',label:t(locale,'Compare the pieces','作品を見比べる')}}>
       <div class="breadcrumbs" slot="breadcrumbs">
         <a href={selectionPath}>{selectionLabel}</a>
         <span aria-hidden="true">/</span>
         <span>{copy.label}</span>
       </div>
-      <a class="text-link" slot="actions" href={pagePath(`objects/?material=${collection.id}#all-jewelry`, locale)}>
+      <a class="text-link" slot="actions" href={filterPath}>
         {t(locale,'See price order and filters','価格順・絞り込みを見る')} <span aria-hidden="true">↗</span>
       </a>
     </CollectionPhotoIntro>
+    <section class="collection-context prose" aria-labelledby="material-comparison">
+      <h2 id="material-comparison">{t(locale,'How to compare the pieces','見比べるポイント')}</h2>
+      <p>{copy.guide}</p>
+      {copy.comparison && <p>{copy.comparison}</p>}
+      {copy.sources && <p>{t(locale,'Material reference: ','素材の参考資料：')}{copy.sources.map(source => <a href={source.url}>{source.name}</a>)}</p>}
+    </section>
     <section aria-labelledby="material-products" data-material-collection={collection.id}>
       <div class="section-heading">
         <h2 id="material-products">{t(locale, `${items.length} pieces to compare`, `掲載商品 ${items.length}点`)}</h2>
@@ -52,9 +65,10 @@ const breadcrumbs = site.url ? [
       <Disclosure productIds={items.map(product => product.id)} locale={locale} purchaseMarket="japan" />
       <PaginatedProductGrid items={items} locale={locale} id="material-jewelry-grid" pageKey="page" showNumber={false}/>
     </section>
-    <details class="collection-context">
-      <summary>{t(locale,'How to compare the pieces','見比べるポイント')}</summary>
-      <p>{copy.guide}</p>
-    </details>
+    <nav class="material-guide-links" aria-label={t(locale,'Other material guides','ほかの素材ガイド')}>
+      {materialCollections.filter(other => other.id !== collection.id).map(other =>
+        <a class="text-link" href={pagePath(other.route,locale)}>{other.copy[locale].label}</a>
+      )}
+    </nav>
   </div>
 </Base>
