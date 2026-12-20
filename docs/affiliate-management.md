@@ -6,6 +6,10 @@
 
 **購入ボタンの準備版**　[仕様092とテスト結果](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/specs/092-affiliate-purchase-prep/validation.md)・[設定手順](https://github.com/rozawa619/japanese-craft-jewelry/blob/588be71e4a08eee04ff983fed5d6d92e96cf74de/docs/affiliate-operations.md)。専用ブランチ `codex/092-affiliate-purchase-prep` のみ。mainへの統合前に最新差分を確認し、旧手順だけで実URLを登録しない。楽天9件は販売先候補で、掲載開始の承認は0件。
 
+## 2026-12-20 TikTok Shop（SNS試験準備・別台帳）
+
+[Shop専用の制作・運用台帳](video/tiktok-shop-affiliate-log.md) に応募資格・商品マーケットプレイス・第1弾 SHEIL AP0153（表示価格1,881円、報酬282円）・Instagramストーリーズのリンク追加画面・広告/AI開示案・次候補を記録。商品追加とストーリーズ編集は画面で確認したが、公開、追跡付きリンクの確定、成果、受取は未確認。既存サイトの収益化停止・承認ゲートは維持し、サイト広告や商品カタログは変更していない。
+
 ## 管理画面の照合結果と再開手順
 
 [案件表](research/affiliate-registry.tsv)は17行。ASP内の広告主や市場も別行として扱う。通知・本人申告より新しい管理画面の表示を優先し、不明な欄は未確認とする。登録情報や受取先の値は保存しない。
