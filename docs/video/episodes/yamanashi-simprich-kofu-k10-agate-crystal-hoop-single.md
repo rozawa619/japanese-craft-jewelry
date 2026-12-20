@@ -66,3 +66,50 @@ TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。�
 
 ## 次の作業
 Generate Yamanashi episode 9 from unchanged v53 original, Flow Ingredients unless actual left-offset Frames preview fits visible eye/nose/mouth/ear and full earring with margins, or Gemini new chat. Preserve profile (one visible eye exception), gold hoop, triangular gray/white stone, tiny natural swing, no face rotation, continuous post-speech motion. Verify official photos and actual audio/lip sync before publication. Remaining three Yamanashi products all TO LABO; reconfirm order availability and defer unavailable items before Aichi.
+
+
+## 2026-12-20 添付動画の検品・v2修正
+2026-12-20 JST: user supplied authenticated_video_85e18d2a0d1755fd21be15b84cd5ab188a8c1e665fdf130e183f3734f19f4787.mp4. ffprobe duration 10.000 s, 512x910, 30 fps, audio stream present. Visually sampled 0, 0.5, 1, 2.5, 4.5, 5.5, 7.5, 9 and 9.94 s. Earring visible throughout samples; gold hoop/pointed gray-white stone broadly consistent with original, no obvious background change, natural smile deepens after speech. Near-profile persists, little direct camera eye contact. User requested facing forward. Revision for creative engagement, not a confirmed jewelry defect. Audio pronunciation, exact lip sync and full continuous playback unverified. v2: gentle turn to near-frontal three-quarter angle early, both eyes visible where natural, maintain ear/earring visibility and original identity, retain original dialogue. Unseen facial side necessarily inferred by model, verify identity and earring in new video. No source image edits or publication.
+
+### Flow指示文 v2
+~~~text
+Flow: use Ingredients with only the original image. Use Frames only if the actual starting preview has sufficient margins for her entire face, visible ear, complete earring and the planned gentle turn. Cancel a clipped preview.
+
+Use only the attached unchanged site image of a fictional AI-generated adult Japanese woman. Create one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported.
+
+Start with a slightly wider fixed eye-level head-and-shoulders composition. Leave room for a gentle turn toward the camera, keeping her head, face, visible ear and entire earring including its pointed tip inside the frame throughout.
+
+0–1.5s: starting from the reference profile, she gently turns toward her partner at the camera, stopping at a near-frontal three-quarter angle where both eyes can naturally be seen and the original earring remains clearly visible. Preserve her facial identity and low ponytail. Do not turn so far that the ear or earring disappears.
+
+1.5–5s: looking directly into the lens, she says once in natural Japanese:
+「この景色、好きになりそう。」
+5–8s: she listens silently, blinks naturally and smiles a little more, maintaining eye contact.
+8–10s: her smile deepens naturally; subtle breathing and facial movement continue until the last frame. Maintain the three-quarter angle.
+
+Preserve the exact single thin gold hoop, tiny connector and narrow pointed gray agate and translucent white quartz pendant from the reference. Keep the stone pattern, shape, size and attachment unchanged; allow only a tiny natural swing during the turn. Hair stays behind the jewelry-bearing ear. Do not add an earring on the opposite ear. Hands remain out of frame.
+
+Keep the camera, framing, lighting, gray knit top and pale wall unchanged. One continuous shot; no zoom, cuts, new objects, frozen frames or loop. Preserve natural skin texture without new facial marks. Native Japanese adult female voice, natural pitch accent, clean dry close-mic audio and accurate lip sync. Only her single spoken line; no other voices, repetition, echo, music, ambient sound, subtitles or logos.
+~~~
+
+### Gemini指示文 v2
+~~~text
+Generate one NEW standalone video in a new Gemini chat using only the attached original image. No extension, concatenation or still-image padding. If 10 seconds is unsupported, use the actual supported duration, finish the line within five seconds and maintain natural motion through the last frame.
+
+Use only the attached unchanged site image of a fictional AI-generated adult Japanese woman. Create one continuous vertical 9:16 boyfriend-POV shot, 10 seconds if supported.
+
+Start with a slightly wider fixed eye-level head-and-shoulders composition. Leave room for a gentle turn toward the camera, keeping her head, face, visible ear and entire earring including its pointed tip inside the frame throughout.
+
+0–1.5s: starting from the reference profile, she gently turns toward her partner at the camera, stopping at a near-frontal three-quarter angle where both eyes can naturally be seen and the original earring remains clearly visible. Preserve her facial identity and low ponytail. Do not turn so far that the ear or earring disappears.
+
+1.5–5s: looking directly into the lens, she says once in natural Japanese:
+「この景色、好きになりそう。」
+5–8s: she listens silently, blinks naturally and smiles a little more, maintaining eye contact.
+8–10s: her smile deepens naturally; subtle breathing and facial movement continue until the last frame. Maintain the three-quarter angle.
+
+Preserve the exact single thin gold hoop, tiny connector and narrow pointed gray agate and translucent white quartz pendant from the reference. Keep the stone pattern, shape, size and attachment unchanged; allow only a tiny natural swing during the turn. Hair stays behind the jewelry-bearing ear. Do not add an earring on the opposite ear. Hands remain out of frame.
+
+Keep the camera, framing, lighting, gray knit top and pale wall unchanged. One continuous shot; no zoom, cuts, new objects, frozen frames or loop. Preserve natural skin texture without new facial marks. Native Japanese adult female voice, natural pitch accent, clean dry close-mic audio and accurate lip sync. Only her single spoken line; no other voices, repetition, echo, music, ambient sound, subtitles or logos.
+~~~
+
+### 次の作業（v2）
+Generate v2 from unchanged v53 image using Ingredients (or adequately framed Frames) or Gemini new chat; turn gently toward camera in first 1.5s to three-quarter angle, maintain eye contact and full original earring visibility, finish line by 5s, continue natural smile through final frame. Compare v2 with v1 and verify audio/lip sync. Next new episode remains TO LABO availability recheck; do not rewind production.
