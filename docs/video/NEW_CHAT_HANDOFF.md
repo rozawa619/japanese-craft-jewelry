@@ -6,6 +6,13 @@ SNSから商品詳細へのリンクは[計測手順とUTM規則](../monetizatio
 
 新しいチャットや別のAIは、このページを最初に開き、**毎回GitHubの最新 `main` を読む**。進行中の回と次の作業は[制作台帳](production-status.json)の `currentEpisodeId` と `nextAction` で確認する。回ごとの記録は `episodePath`、現行指示文は `currentPromptVersion` を参照する。添付やTikTokを閲覧できない場合は該当項目を未確認として扱う。 [コピペ用の引継ぎ文](#6-新しいチャットや別のaiに渡す引継ぎ文)
 
+## TikTok Shop アフィリエイト別枠（2026-12-20 追記）
+
+- **[TikTok Shop制作・運用台帳](tiktok-shop-affiliate-log.md)** を参照。通常の地域工芸動画とは別に、ユーザーが明示的に依頼したShop商品を扱う。
+- 第1弾 #29 SHEIL accessory AP0153 はAI画像・制作指示文・日英投稿文を準備し、Instagramストーリーズのリンクスタンプと文字を追加した編集画面まで確認。実公開・成果計測・報酬は未確認。
+- 次のアフィリエイト動画は **#35 揺れるドロップピアス＆イヤリング**。商品詳細を確認後に制作し、その後 #3、#18、#1 の順。通常動画の currentEpisodeId は変更しない。
+- Shop商品は工芸性・日本製を根拠なく主張しない。画像権利・実商品照合・広告/AI開示・アフィリエイトリンク計測を個別に確認する。サイトの広告有効化・カタログ追加とは別。
+
 ## 0. 初めに開くURL（動画とサイトは別ワークフロー）
 
 - **GitHubリポジトリ**：https://github.com/rozawa619/japanese-craft-jewelry
