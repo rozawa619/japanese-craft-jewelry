@@ -36,9 +36,11 @@ import {productSearchBrand,productSearchMetadata} from '../../../lib/seo';
 import {site} from '../../../config/site';
 import {featuresForProduct} from '../../../lib/feature-collections';
 import {citiesForProduct} from '../../../lib/city-buying-guides';
+import {matchesMaterialCollection,materialCollections} from '../../../lib/material-collections';
 export function getStaticPaths(){return locales.flatMap(locale=>productsFor(locale).map(product=>({params:{lang:locale,slug:product.slug},props:{product,locale}})))}
 const {product:p,locale}=Astro.props;
 const cities=citiesForProduct(p.id);
+const materials=materialCollections.filter(collection=>matchesMaterialCollection(p,collection));
 const catalog=catalogFor(locale),products=productsFor(locale),story=storyFor(p.id,locale);
 const href=(route='')=>pagePath(route,locale);
 const maker=makerFor(p,locale),merchant=catalog.merchants.find(m=>m.id===p.merchantIds[0])!;
@@ -140,6 +142,9 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
   </Sources>
  </div>
  <FeatureLinks features={featuresForProduct(p.id)} locale={locale}/>
+ {materials.length>0&&<nav class="material-guide-links" data-product-material-guides aria-label={t(locale,'Compare materials','素材の特徴を知る')}>
+  {materials.map(collection=><a class="text-link" href={href(collection.route)}>{collection.copy[locale].label}</a>)}
+ </nav>}
  {cities.length>0&&<nav aria-label={t(locale,'Related shopping guides','関連する店舗ガイド')}>{cities.map(city=><a class="text-link" href={href(`places/${city}/#shops-and-pieces`)}>{t(locale,'Shopping in ','店舗ガイド ')}{catalog.prefectures.find(place=>place.id===city)?.name} <span aria-hidden="true">↗</span></a>)}</nav>}
  <SisterTravel {locale} ids={p.prefectureIds}/>
  <section class="related purchase-related"><h2>{t(locale,'More pieces to love.','こちらのジュエリーも。')}</h2><div class="product-grid">{related.map((product,i)=><ProductCard product={product} index={i} locale={locale}/>)}</div></section>

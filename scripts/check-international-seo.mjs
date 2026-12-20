@@ -4,6 +4,7 @@ import {dirname,extname,relative,resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {loadEnvFile} from 'node:process';
 import {productSearchBrand,productSearchMetadata} from '../src/lib/seo.ts';
+import {productDetailImageFor} from '../src/lib/product-detail-images.ts';
 
 // Inspect generated public HTML, not Search Console or Google indexing.
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
@@ -151,14 +152,35 @@ if(errors.length){finish();}else{
  requireCondition(report.productPages===products.length*2&&report.productImages+report.reviewNotices===products.length*2,'products','All published products need both localized page/image records.');
  const sitemapFile=resolve(dist,'sitemap.xml');
  if(!existsSync(sitemapFile))fail('sitemap','Missing sitemap.xml.');else{
-  const locations=[...readFileSync(sitemapFile,'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>decode(match[1]));
+  const xml=readFileSync(sitemapFile,'utf8');
+  const locations=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>decode(match[1]));
   report.sitemapUrls=locations.length;
   requireCondition(new Set(locations).size===locations.length,'sitemap','Duplicate URL.');
   requireCondition(locations.length===pages.size&&locations.every(url=>pages.has(url)),'sitemap','Sitemap and indexable canonical page set must match.');
   for(const url of locations){const parsed=new URL(url);requireCondition(parsed.origin===origin&&parsed.pathname.startsWith(base)&&!parsed.search&&!parsed.hash&&!/\/journal\//.test(parsed.pathname),'sitemap','Noncanonical, retired or out-of-base URL.');}
+  const productByPage=new Map(products.flatMap(product=>['ja','en'].map(locale=>[new URL(base+locale+'/objects/'+product.slug+'/',origin).href,product])));
+  requireCondition(xml.includes('xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"'),'sitemap','Image extension namespace missing.');
+  report.sitemapImageReferences=0;
+  for(const [,row] of xml.matchAll(/<url>([^]*?)<\/url>/g)){
+   const url=decode(row.match(/<loc>([^<]+)<\/loc>/)[1]);
+   const images=[...row.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map(match=>decode(match[1]));
+   const product=productByPage.get(url);
+   const expected=new Set();
+   if(product){
+    const styling=registry[product.id],detail=productDetailImageFor(product.id);
+    if(styling&&!holds[product.id]?.includes(styling.path))expected.add(new URL(base+styling.path,origin).href);
+    if(detail&&!detail.underReview)expected.add(new URL(base+detail.path,origin).href);
+   }
+   requireCondition(images.length===expected.size&&new Set(images).size===expected.size&&images.every(image=>expected.has(image)),url,'Sitemap image references differ from current non-held product images.');
+   for(const image of images){
+    const file=fileForUrl(image);
+    requireCondition(file&&existsSync(file)&&pages.get(url)?.tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,url)===image),url,'Sitemap image is missing from the generated page or public files.');
+   }
+   report.sitemapImageReferences+=images.length;
+  }
  }
  const robotsFile=resolve(dist,'robots.txt');
  if(!existsSync(robotsFile))fail('robots','Missing robots.txt.');else{const robots=readFileSync(robotsFile,'utf8');requireCondition(/User-agent:\s*\*/i.test(robots)&&/^Allow:\s*\/$/m.test(robots)&&!/^Disallow:\s*\/$/m.test(robots)&&robots.includes('Sitemap: '+new URL(base+'sitemap.xml',origin).href),'robots','Public crawl or sitemap instructions are incorrect.');}
- report.checks=['Final public canonical and sitemap URL sets match','Localized metadata and reciprocal en/ja/x-default hreflang','All published product metadata derives from canonical copy','Visible breadcrumb hierarchy and editorial WebPage subject','Registered local AI images, visible caption and localized OG/HTML alt','No invented Product/Offer/review/rating or image licensing claims','Public robots and noindex utility isolation'];
+ report.checks=['Final public canonical and sitemap URL sets match','Localized metadata and reciprocal en/ja/x-default hreflang','All published product metadata derives from canonical copy','Visible breadcrumb hierarchy and editorial WebPage subject','Registered local AI images, visible caption and localized OG/HTML alt','Sitemap includes only visible local product images and excludes held images','No invented Product/Offer/review/rating or image licensing claims','Public robots and noindex utility isolation'];
  finish();
 }

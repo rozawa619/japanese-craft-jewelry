@@ -48,9 +48,20 @@ groups.push({key:'budget',name:t(locale,'Japan reference price','国内参考価
 <section class="all-jewelry-section" id="all-jewelry">
  <div class="section-heading"><h2>{t(locale,'All jewelry','すべての商品')}</h2></div>
  <Disclosure locale={locale} purchaseMarket="japan"/>
- <form class="filters" id="object-filters" data-locale={locale} aria-label={t(locale,'Filter jewelry','ジュエリーの絞り込み')}>
-  {groups.map(g=><label>{g.name}<select name={g.key} aria-label={g.name}><option value="">{t(locale,'All options','すべて')}</option>{g.items.map(i=><option value={i.id}>{i.name}</option>)}</select></label>)}
-  <button class="reset-button" type="reset">{t(locale,'Clear filters','絞り込みを解除')}</button>
+ <form id="object-filters" data-locale={locale} data-search-index={pagePath('objects/search-index.js',locale)} aria-label={t(locale,'Filter jewelry','ジュエリーの絞り込み')}>
+  <div class="catalog-search" hidden data-catalog-search>
+   <label for="catalog-query">{t(locale,'Search by product, maker or shop','商品名・工房名・取扱店名で検索')}</label>
+   <div class="catalog-search-row">
+    <input id="catalog-query" name="q" type="search" maxlength="120" autocomplete="off" aria-describedby="catalog-search-help catalog-search-status" aria-controls="object-results"/>
+    <button type="submit" class="reset-button">{t(locale,'Search','検索')}</button>
+   </div>
+   <p id="catalog-search-help">{t(locale,'Japanese and English both work. Try a craft, material or destination together with the filters below.','日本語・英語に対応。技法、素材、旅先でも探せます。下の絞り込みと併用できます。')}</p>
+   <p id="catalog-search-status" role="status"></p>
+  </div>
+  <div class="filters">
+   {groups.map(g=><label>{g.name}<select name={g.key} aria-label={g.name}><option value="">{t(locale,'All options','すべて')}</option>{g.items.map(i=><option value={i.id}>{i.name}</option>)}</select></label>)}
+   <button class="reset-button" type="reset">{t(locale,'Clear filters','絞り込みを解除')}</button>
+  </div>
  </form>
  <div class="sort-row"><p>{t(locale,'Filter by Japan reference price. Check the retailer for current prices and availability.','国内参考価格で予算を絞れます。現在の価格と在庫は取扱店でご確認ください。')}</p><label>{t(locale,'Order','表示順')}<select id="price-sort" name="sort" form="object-filters"><option value="">{t(locale,'Our selection','おすすめ順')}</option><option value="price-asc">{t(locale,'Japan price: low to high','国内参考価格の安い順')}</option><option value="price-desc">{t(locale,'Japan price: high to low','国内参考価格の高い順')}</option></select></label></div>
  <noscript><p class="notice">{t(locale,'All jewelry is shown. Enable JavaScript to use filters and price order.','すべてのジュエリーを表示しています。絞り込みと並べ替えにはJavaScriptを有効にしてください。')}</p></noscript>
@@ -66,24 +77,58 @@ groups.push({key:'budget',name:t(locale,'Japan reference price','国内参考価
 <script>
 import {compareJapanPrices,type PriceSort} from '../../../lib/shopping-filters';
 import {createListPager,readListPage} from '../../../lib/list-pagination';
+import {matchesSoraSearch,soraSearchTerms} from '../../../lib/sora-product-search';
 const form=document.querySelector<HTMLFormElement>('#object-filters')!;
 const selects=Array.from(form.querySelectorAll('select'));
 const sort=document.querySelector<HTMLSelectElement>('#price-sort')!;
+const search=form.querySelector<HTMLInputElement>('#catalog-query')!;
+const searchStatus=form.querySelector<HTMLElement>('#catalog-search-status')!;
+const isJapanese=form.dataset.locale==='ja';
 const cards=Array.from(document.querySelectorAll<HTMLElement>('[data-product-card]'));
 const container=document.querySelector<HTMLElement>('#object-results')!;
 const pager=createListPager(container,'page',form.dataset.locale!);
 const priceOf=(card:HTMLElement)=>({amount:card.dataset.japanPrice===undefined?null:Number(card.dataset.japanPrice),order:Number(card.dataset.editorialOrder)});
-const update=(writeUrl=true)=>{
- const sorted=[...cards].sort((a,b)=>compareJapanPrices(priceOf(a),priceOf(b),sort.value as PriceSort));
- const matching=sorted.filter(card=>selects.every(s=>!s.value||(card.getAttribute('data-'+s.name)||'').split(' ').includes(s.value)));
+let searchIndex:Promise<Map<string,string>>|undefined;
+function loadSearchIndex(){
+ searchIndex??=import(/* @vite-ignore */ form.dataset.searchIndex!)
+  .then((module:{default:readonly [string,string][]})=>new Map(module.default))
+  .catch(error=>{searchIndex=undefined;throw error});
+ return searchIndex;
+}
+let query='';
+let sequence=0;
+let sorted=cards;
+let order='';
+const update=async(writeUrl=true)=>{
+ const request=++sequence;
+ const terms=soraSearchTerms(query);
+ let index:Map<string,string>|undefined;
+ if(terms.length){
+  searchStatus.textContent=isJapanese?'検索しています…':'Searching…';
+  try{index=await loadSearchIndex()}
+  catch{
+   if(request===sequence)searchStatus.textContent=isJapanese?'検索データを読み込めませんでした。もう一度検索してください。':'The search data could not be loaded. Try searching again.';
+   return;
+  }
+ }
+ if(request!==sequence)return;
+ searchStatus.textContent='';
+ if(order!==sort.value){
+  order=sort.value;
+  sorted=[...cards].sort((a,b)=>compareJapanPrices(priceOf(a),priceOf(b),order as PriceSort));
+  for(const card of sorted)container.append(card);
+ }
+ const matching=sorted.filter(card=>selects.every(s=>!s.value||(card.getAttribute('data-'+s.name)||'').split(' ').includes(s.value))
+  &&(!index||matchesSoraSearch(index.get(card.dataset.productId??'')??'',terms)));
  const count=matching.length;
- for(const card of sorted)container.append(card);
  pager.update(matching,writeUrl?1:readListPage('page'),'replace');
  document.querySelector('#result-count')!.textContent=form.dataset.locale==='ja'?`${count}点`:`${count} piece${count===1?'':'s'}`;
  (document.querySelector('#empty-state') as HTMLElement).hidden=count!==0;
  if(writeUrl){
   const url=new URL(location.href);
   url.searchParams.delete('page');
+  if(query)url.searchParams.set('q',query);
+  else url.searchParams.delete('q');
   for(const field of [...selects,sort]){
    if(field.value)url.searchParams.set(field.name,field.value);
    else url.searchParams.delete(field.name);
@@ -91,8 +136,33 @@ const update=(writeUrl=true)=>{
   history.replaceState(history.state,'',url);
  }
 };
-function readUrl(){const query=new URLSearchParams(location.search);for(const select of [...selects,sort]){const value=query.get(select.name)||'';select.value=Array.from(select.options).some(option=>option.value===value)?value:''}update(false)}
-form.addEventListener('change',()=>update());sort.addEventListener('change',()=>update());form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>{for(const select of [...selects,sort])select.value='';update()});document.querySelector('#empty-reset')!.addEventListener('click',()=>form.reset());window.addEventListener('popstate',readUrl);readUrl();
+function readUrl(){
+ const params=new URLSearchParams(location.search);
+ query=(params.get('q')??'').slice(0,search.maxLength).trim();
+ search.value=query;
+ for(const select of [...selects,sort]){
+  const value=params.get(select.name)||'';
+  select.value=Array.from(select.options).some(option=>option.value===value)?value:'';
+ }
+ void update(false);
+}
+for(const select of [...selects,sort])select.addEventListener('change',()=>void update());
+form.addEventListener('submit',event=>{
+ event.preventDefault();
+ query=search.value.slice(0,search.maxLength).trim();
+ void update();
+});
+form.addEventListener('reset',event=>{
+ event.preventDefault();
+ for(const select of [...selects,sort])select.value='';
+ query='';
+ search.value='';
+ void update();
+});
+document.querySelector('#empty-reset')!.addEventListener('click',()=>form.reset());
+window.addEventListener('popstate',readUrl);
+form.querySelector<HTMLElement>('[data-catalog-search]')!.hidden=false;
+readUrl();
 </script>
 
 <style>
@@ -102,8 +172,13 @@ form.addEventListener('change',()=>update());sort.addEventListener('change',()=>
  .catalog-type-links a:hover{background:var(--green)}
  .catalog-type-links a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
  .catalog-type-links a>span>span{color:var(--accent);white-space:nowrap}
- .material-guide-links{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:20px}
- .material-guide-links a{display:inline-flex;align-items:center;min-height:44px}
+ .catalog-search{max-width:44rem;margin:0 0 1rem}
+ .catalog-search label{display:block;margin-bottom:.4rem;font-weight:600}
+ .catalog-search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem}
+ .catalog-search-row input,.catalog-search-row button{min-width:0;min-height:44px}
+ .catalog-search-row input{padding:.5rem .75rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:1rem var(--sans)}
+ .catalog-search p{font-size:.85rem;color:var(--muted);margin:.4rem 0}
+ .catalog-search p:empty{display:none}
  @media(max-width:780px){.catalog-type-links ul{grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-type-links a{gap:.45rem;padding:.4rem;font-size:.8rem}}
 </style>
 

@@ -4,11 +4,20 @@ import {catalogFor} from '../src/lib/catalog.ts';
 import {matchesSoraSearch,normalizeSoraSearch,soraProductSearchEntries,soraSearchTerms} from '../src/lib/sora-product-search.ts';
 import {visits as publicVisits} from '../src/lib/visits.ts';
 
-const currentProduct={id:'blue-glass-pierced',slug:'blue-glass-pierced',title:'コバルトブルー ピアス',originalTitle:'grain plate pierce',publishStatus:'published',makerId:'grain',prefectureIds:['akita'],materialIds:['glass'],craftIds:['flamework']};
+const currentProduct={id:'blue-glass-pierced',slug:'blue-glass-pierced',title:'コバルトブルー ピアス',originalTitle:'grain plate pierce',publishStatus:'published',makerId:'grain',merchantIds:['retailer'],prefectureIds:['akita'],materialIds:['glass'],craftIds:['flamework']};
 const draft={...currentProduct,id:'draft-hidden',slug:'draft-hidden',title:'非公開商品',publishStatus:'draft'};
 const current={products:[currentProduct,draft],makers:[{id:'grain',name:'ガラス工房グレイン',location:'秋田市'}],prefectures:[{id:'akita',name:'秋田県'}],materials:[{id:'glass',name:'ガラス'}],crafts:[{id:'flamework',name:'バーナーワーク'}]};
 const alternate={products:[{...currentProduct,title:'Cobalt blue glass pierced earrings'}],makers:[{id:'grain',name:'Glass Jewelry grain',location:'Akita City'}],prefectures:[{id:'akita',name:'Akita'}],materials:[{id:'glass',name:'Glass'}],crafts:[{id:'flamework',name:'Flamework'}]};
 const visits={products:[{productId:currentProduct.id,storeIds:['shop','missing']}],stores:[{id:'shop',name:{ja:'工芸店',en:'Craft Shop'},address:{ja:'横手市',en:'Yokote'}}]};
+
+test('a linked merchant name is searchable without assuming it has a visit location',()=>{
+ const japanese={...current,merchants:[{id:'retailer',name:'蒼の店'},{id:'unrelated',name:'朱の店'}]};
+ const english={...alternate,merchants:[{id:'retailer',name:'Indigo Store'}]};
+ const [{searchText}]=soraProductSearchEntries(current.products,japanese,english,visits);
+ assert.ok(matchesSoraSearch(searchText,soraSearchTerms('蒼の店')));
+ assert.ok(matchesSoraSearch(searchText,soraSearchTerms('Indigo Store')));
+ assert.equal(matchesSoraSearch(searchText,soraSearchTerms('朱の店')),false);
+});
 
 test('SORA search indexes only published products using local display labels',()=>{
  const rows=soraProductSearchEntries(current.products,current,alternate,visits);
