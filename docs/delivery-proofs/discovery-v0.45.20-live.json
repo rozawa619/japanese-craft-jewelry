@@ -1,0 +1,178 @@
+{
+  "version": "0.45.20",
+  "applicationCommit": "737c936d5a16cea8dd997d59f0357792e952f0f7",
+  "recordedAt": "2026-12-20T23:02:19Z",
+  "githubPagesArtifact": "docs/delivery-proofs/pages-v0.45.20-sha256.json",
+  "scope": "Public catalog search, material guide links, image sitemap, Kyoto links in both directions and legacy deployment bytes.",
+  "legacyLive": {
+    "origin": "https://rozawa619.github.io/japanese-craft-jewelry/",
+    "method": "HTTPS GET without redirect following. Compare bytes of all file routes to the official GitHub Pages Actions artifact; index.html is served through each canonical directory URL.",
+    "startedAt": "2026-12-20T22:58:57.684Z",
+    "completedAt": "2026-12-20T23:01:56.181Z",
+    "counts": {
+      "files": 3703,
+      "html": 2350,
+      "webp": 1329,
+      "matched": 3703,
+      "mismatched": 0
+    }
+  },
+  "legacyMismatches": [],
+  "retriedLegacyResponses": [
+    {
+      "path": "images/solo-minus-nine-glass-iwaki-flower-rain-red-necklace-v67.webp",
+      "url": "https://rozawa619.github.io/japanese-craft-jewelry/images/solo-minus-nine-glass-iwaki-flower-rain-red-necklace-v67.webp",
+      "status": 200,
+      "bytes": 26352,
+      "sha256": "063311a527f386807210880a36ef80a3328413a5bd56a8658f7455b683280c28",
+      "match": true,
+      "previousAttempts": [
+        {
+          "observedAt": "2026-12-20T23:01:19.317Z",
+          "status": 503
+        }
+      ]
+    }
+  ],
+  "browser": {
+    "checks": [
+      {
+        "lang": "ja",
+        "engine": "chromium",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "target": "all",
+        "status": "pass"
+      },
+      {
+        "lang": "en",
+        "engine": "chromium",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "target": "all",
+        "status": "pass"
+      },
+      {
+        "lang": "ja",
+        "engine": "chromium",
+        "viewport": {
+          "width": 412,
+          "height": 892
+        },
+        "target": "all",
+        "status": "pass"
+      },
+      {
+        "lang": "en",
+        "engine": "chromium",
+        "viewport": {
+          "width": 412,
+          "height": 892
+        },
+        "target": "all",
+        "status": "pass"
+      },
+      {
+        "lang": "ja",
+        "engine": "webkit",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "target": "all",
+        "status": "pass"
+      },
+      {
+        "lang": "en",
+        "engine": "webkit",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "target": "all",
+        "status": "pass"
+      }
+    ],
+    "scope": "Both SORA hosts: search by product and the shop in JA/EN, then silver material guide. Kyoto cross-site navigation and photo filter checked separately in each case.",
+    "physicalDevices": false
+  },
+  "http": {
+    "observedAt": "2026-12-20T22:58:51.677364+00:00",
+    "responses": [
+      {
+        "url": "https://soracraftjewelry.com/",
+        "finalUrl": "https://soracraftjewelry.com/",
+        "status": 200,
+        "sha256": "0b437efec9d79272fbcb14310e73326536c35fc3a01fb29871aef29310be076a",
+        "bytes": 13081
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/",
+        "finalUrl": "https://soracraftjewelry.com/ja/",
+        "status": 200,
+        "sha256": "e2124ab82ac7d951b86d1b2cc724949a4c3f48bef0d6d4668c8a96ab7789aefd",
+        "bytes": 478387
+      },
+      {
+        "url": "https://soracraftjewelry.com/en/",
+        "finalUrl": "https://soracraftjewelry.com/en/",
+        "status": 200,
+        "sha256": "8a90f694245995a0bf86f45b01a72a0881f962d22d6ffe089ea1842227b56f3f",
+        "bytes": 459980
+      },
+      {
+        "url": "https://soracraftjewelry.com/ja/objects/",
+        "finalUrl": "https://soracraftjewelry.com/ja/objects/",
+        "status": 200,
+        "sha256": "fbe8df4255a36166bb7e7114dbe8e8c2a910f9c10d456d6cd9681e293e41b96b",
+        "bytes": 2495713
+      },
+      {
+        "url": "https://soracraftjewelry.com/robots.txt",
+        "finalUrl": "https://soracraftjewelry.com/robots.txt",
+        "status": 200,
+        "sha256": "a763f650a98f34d43f226700eddec85274e22d10d9b50192d377caf00c1b311e",
+        "bytes": 73
+      },
+      {
+        "url": "https://soracraftjewelry.com/sitemap.xml",
+        "finalUrl": "https://soracraftjewelry.com/sitemap.xml",
+        "status": 200,
+        "sha256": "e770f0c0f36a6bbe9b6e9408ed7b373344c5aa38508a32c93b4d728ae38fdc77",
+        "bytes": 578134,
+        "locations": 2335,
+        "images": 2402
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
+        "finalUrl": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
+        "status": 200,
+        "sha256": "c938d1dc15d92f47606033db3ced77debb62d3228dd1b959b0e0d406abd3b6c7",
+        "bytes": 504122
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/robots.txt",
+        "finalUrl": "https://rozawa619.github.io/japanese-craft-jewelry/robots.txt",
+        "status": 200,
+        "sha256": "a763f650a98f34d43f226700eddec85274e22d10d9b50192d377caf00c1b311e",
+        "bytes": 73
+      },
+      {
+        "url": "https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml",
+        "finalUrl": "https://rozawa619.github.io/japanese-craft-jewelry/sitemap.xml",
+        "status": 200,
+        "sha256": "a7911a51203d8637fb64e0c3c150402d82351c1a8d529b6f0e8385e48b128c33",
+        "bytes": 578083,
+        "locations": 2334,
+        "images": 2402
+      }
+    ]
+  },
+  "searchConsole": {
+    "newReleaseIndexing": "pending verification in Search Console"
+  }
+}
