@@ -70,3 +70,46 @@ Generate Yamanashi episode 6 from unchanged v9 original via Flow Ingredients unl
 
 ## 2026-12-20 添付動画の検品（要修正）
 2026-12-20 JST: user-uploaded authenticated_video_e1c8419a060684cd773df13e281ebb75ee677e65ea05f12294c207bf3270014e.mp4, duration 10.000 s. Prior chat inspected sampled frames at 0, 0.5, 1, 2, 4.5, 5.5, 7.5 and 9 s: screen-right ear/stud outside frame throughout sampled frames, excessive face crop. Face broadly retained, background broadly stable, some post-speech facial variation. Audio pronunciation, noise/reverb, precise lip sync, final frame and full continuous playback unverified. Original supplied again by user visibly contains round stud at right ear; framing rather than missing source jewelry. Generation mode unknown. Revision needed, no publication. Previous chat offered revised prompts emphasizing Ingredients, wider right-aligned opening and preview check; full revised text not stored here, v1 remains recorded version. Do not repeat generation until preview fits ear and stud; consider future site-team vertical source improvement, no source modification authorized.
+
+## Instagramリール紹介文
+
+2026-12-21 下書き。2026-12-21 JST: attachment 985367542_1797722996106271(1).mp4, ffprobe 512×910, 30 fps, 300 video frames, 10.000 s, audio track duration 9.981667 s. Visually inspected five contact-sheet samples at approximately two-second intervals. Long wavy dark hair, pale blue collared shirt and small pale round stud match documented episode 6 features broadly. Unlike earlier cropped attachment, both eyes, mouth, crown and a visible stud fit all five samples. However, stud appears on screen-left rather than documented original screen-right; possible mirrored or altered pose, not confirmed. Fine stone geometry, relative scale and gold fittings unresolved. Direct original and official seller photo comparison not performed this turn. Expression changes in samples; audio not auditioned, full continuous playback, live search and publication unverified. Caption uses planned dialogue and product data, identifies AI-inspired styling. Keep revision_needed pending confirmation of orientation and fidelity; previous crop failure improved in samples. Preserve current active episode.
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🫧
+
+Don't push yourself too hard today, okay?
+
+A gentle smile and a little sparkle to brighten your day.
+
+Today's look is inspired by SIMPRICH's Crystal Bubble Earrings, from a Japanese jewelry brand born in Kofu.
+
+Clear quartz combined with mother-of-pearl creates a soft, iridescent glow, complemented by 18K yellow gold posts and catches.
+
+A little touch of elegance for everyday moments.
+
+Shall we spend some relaxing time together? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “SIMPRICH Crystal Bubble”.
+
+山梨・甲府で待ち合わせ。
+
+今日は、無理しないでね。
+
+今日のアクセサリーは、SIMPRICHの「K18イエローゴールド 水晶しゃぼん玉ピアス」をイメージ。
+
+水晶と白蝶貝を組み合わせた、しゃぼん玉のような優しい輝き。
+
+淡いブルーのシャツに合わせて、清楚で上品な装いに。
+
+頑張っているあなたに、少しでも癒やしを届けられたらいいな。
+
+今日は私とゆっくり過ごそう？♡
+
+プロフィールのリンクから「SIMPRICH しゃぼん玉」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #QuartzJewelry
+```
