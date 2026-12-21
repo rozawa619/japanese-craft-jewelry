@@ -113,3 +113,49 @@ Keep the camera, framing, lighting, gray knit top and pale wall unchanged. One c
 
 ### 次の作業（v2）
 Generate v2 from unchanged v53 image using Ingredients (or adequately framed Frames) or Gemini new chat; turn gently toward camera in first 1.5s to three-quarter angle, maintain eye contact and full original earring visibility, finish line by 5s, continue natural smile through final frame. Compare v2 with v1 and verify audio/lip sync. Next new episode remains TO LABO availability recheck; do not rewind production.
+
+## Instagramリール紹介文
+
+2026-12-21 下書き。2026-12-21 JST: Instagram attachment authenticated_video_13f002de813508472967c0e96827b605be922001a31c00b822c2725cf0efeb75(1).mp4 opened with OpenCV, 512x910, 30 fps, 300 frames (10 s). Six visually inspected samples at 0, 1, 3, 5, 7 and 9 s show gray knit, low dark ponytail, neutral background and a single gold-colored hoop with pointed pale stone. Profile at 0 and 1 s, near-frontal three-quarter angle with both eyes visible by 3 s, maintained at 5, 7 and 9 s; gentle smile grows. Earring visible in all six samples; crown fits. Requested turn and eye contact improved in sampled frames. Exact turning timing, original identity and stone/setting fidelity, direct original and official photo comparison, audio audition, continuous playback, live search and publication unverified. Caption uses planned line and canonical product description; single-ear, made-to-order and natural stone variation disclosed; no stock or shipping promise. Keep current active episode; prior v1 review retained.
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🤍
+
+I think I'm falling in love with this view.
+
+A gentle glance, a sweet smile, and a little sparkle of nature.
+
+Today's look is inspired by SIMPRICH's K10 yellow gold agate and crystal quartz hoop earring, from a jewelry brand born in Kofu.
+
+The beautiful combination of gray agate, white quartz and a delicate golden hoop adds understated elegance to a simple gray knit.
+
+Beautiful scenery becomes even more special when shared with someone you love.
+
+Where would you take me on our next adventure? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “SIMPRICH Agate”.
+
+山梨・甲府で待ち合わせ。
+
+この景色、好きになりそう。
+
+今日のアクセサリーは、SIMPRICHの「K10 アゲートと水晶のフープピアス」をイメージ。
+
+グレーのアゲートと白い水晶、繊細なゴールドのフープ。
+
+シンプルなグレーのニットに、天然石ならではの美しさを添えて。
+
+どんな景色も、あなたと一緒なら特別な思い出になりそう。
+
+次はどんな場所に連れていってくれる？♡
+
+プロフィールのリンクから「SIMPRICH アゲート」で探してみてね。
+
+※片耳用・受注制作商品です。天然石の色や模様には個体差があります。
+Sold individually and made to order. Natural stones vary in color and pattern.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #AgateJewelry
+```
