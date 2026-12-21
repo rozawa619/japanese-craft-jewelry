@@ -9,7 +9,7 @@
 - 参考価格：59,400円（税込）、SP-255288、K10イエローゴールド、ローズクォーツ8×10mm、45cmチェーン、受注生産
 - セリフ：「一緒にいるだけで幸せだな。」
 - 英訳：Just being with you makes me happy.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・重複・販売経路・原本確認
 2026-12-20 JST: latest handoff, production/SNS ledgers, Yamanashi inventory and unused product JSONs, spec v1.18/template v2.9 and affiliate management/link inventory checked. Six of 12 published Yamanashi products started before selection. Compared four exact source portraits: SIMPRICH rose quartz and agate hoop, TO LABO Matte & Clear and HAKU. Rose quartz chosen for both eyes, full pendant, no hands, clear current order listing; TO LABO square has better crown margin but another official storefront marks sold out and individual Shopify detail inaccessible, HAKU detail inaccessible; agate near-profile fails both-eye criterion. Rose quartz original 1536x1024 blob 3810288d7707fe06b58c2901316a5794be012eab visually inspected. Central 9:16 x480–1056 clips right eye and pendant; right-offset x800–1376 includes both eyes, mouth and visible necklace (approx x930–1240, y680–906) with pendant near x1090 y885, but crown clipped in original and side hair tight. Ingredients recommended; actual preview unverified; no source edit. Different half-up shoulder-length dark hair and ivory V-neck versus previous episode pale blue shirt/long waves; overall similar AI portrait style, full historical face audit incomplete. Exact product ID/asset/path absent from 92 production entries and known SNS registry (14 old TikTok, 0 Instagram); current SNS grid unverified. Recent eight dialogues and repository search 一緒にいるだけで幸せ (0 matches) checked, not exhaustive. Official product https://shop.simprich.jp/collections/new_item/products/k10%E3%82%A4%E3%82%A8%E3%83%AD%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%BA%E3%82%AF%E3%82%A9%E3%83%BC%E3%83%84-%E3%83%8D%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B9 opened Dec20: SKU SP-255288, JPY59400 including tax, K10 yellow gold, rose quartz 8x10mm, 45cm chain, made to order, dispatch 1–4 weeks, domestic free shipping, add-to-cart text; checkout untested. Matches catalog. Two official images 255288_1.png and 255288_2.png on seller CDN attempted but inaccessible; exact visual match unverified; compare before public posting. Limited exact SKU searches including Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan did not establish matching alternate listing; not exhaustive. ZenMarket general proxy https://zenmarket.jp/ja/shipping.aspx possible, exact product/destination/insurance and direct overseas shipping unverified. Affiliate eligibility, AI imagery permissions, tracking and payout unverified; monetization paused. No site or affiliate settings changed.
@@ -66,3 +66,46 @@ TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。�
 
 ## 次の作業
 Generate Yamanashi episode 7 from unchanged v9 original via Flow Ingredients unless actual right-offset Frames preview fits whole head, both eyes, mouth, visible chain and pendant with margins, or Gemini new chat. Verify pale pink oval stone, fine chain, original scale/count/position, fixed background and natural post-speech movement; actual audio/lip sync. Confirm official photo fidelity before publication. Next select remaining five published unused Yamanashi products; Nara Tenkawa deferred.
+
+## Instagramリール紹介文
+
+2026-12-21 下書き。2026-12-21 JST: attachment 770193393_1797752818549255(2).mp4 opened in OpenCV; reported 300 frames at 30 fps (10 s). Visually inspected six sampled frames at 0, 1, 3, 5, 7 and 9 s. Half-up dark shoulder-length hair with bangs, ivory V-neck blouse, pale background and single small pink pendant on fine gold-colored chain broadly match recorded episode 7 reference features. Both eyes, mouth, crown and pendant visible in sampled frames; crown clearance modest. Smile broadens by 9 s. Exact stone shape, relative scale, setting and official product image fidelity not established; no direct original comparison performed this turn. Audio not auditioned, continuous playback, live search and publication unverified. Caption uses recorded planned line and canonical product data; AI-inspired styling explicitly identified. Verify seller photograph before publication. Preserve active episode.
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🩷
+
+Just being with you makes me happy.
+
+A sweet smile, a soft pink sparkle, and a little moment of happiness.
+
+Today's look is inspired by the K10 yellow gold rose quartz necklace by SIMPRICH, a jewelry brand born in Kofu.
+
+The delicate oval rose quartz and fine gold chain bring a touch of warmth and feminine elegance to a simple ivory blouse.
+
+Sometimes, the happiest moments are the simplest ones.
+
+Would you spend another day with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “SIMPRICH Rose Quartz”.
+
+山梨・甲府で待ち合わせ。
+
+一緒にいるだけで幸せだな。
+
+今日のアクセサリーは、SIMPRICHの「K10イエローゴールド ローズクォーツ ネックレス」をイメージ。
+
+淡いピンクのローズクォーツと、繊細なゴールドの輝き。
+
+アイボリーのブラウスに合わせて、優しく上品な装いに。
+
+特別なことをしなくても、あなたの隣にいるだけで笑顔になれるんだ。
+
+これからも、たくさん一緒に笑おうね。♡
+
+プロフィールのリンクから「SIMPRICH ローズクォーツ」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #RoseQuartzJewelry
+```
