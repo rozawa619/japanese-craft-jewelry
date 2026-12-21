@@ -9,7 +9,7 @@
 - 参考価格：36,300円（税込）、SP-503954-S01、K10ホワイトゴールド、ホワイトトパーズ・ルビー、1〜12号、トップ約5mm、受注生産
 - セリフ：「君の話、もっと聞きたいな。」
 - 英訳：I'd love to hear more of what you have to say.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・重複・販売経路・原本確認
 2026-12-20 JST: latest main handoff, production/SNS ledgers, Yamanashi product inventory and remaining five published product JSONs, spec v1.18/template v2.9 and affiliate management/Dec15 link inventory checked. Seven of 12 Yamanashi products started. Compared four exact original portraits: SIMPRICH topaz/ruby chain ring and agate hoop, TO LABO square necklace and crystal dome ring. Chose chain ring for official current made-to-order listing, both eyes and small ring visible, different accessory category from previous episode. Agate hoop is near-profile, one eye only; TO LABO square necklace and dome ring official STORES listings show SOLD OUT, HAKU gold variant also SOLD OUT, Shopify individual details not confirmed. Do not count these as permanently unavailable. Source 1536x1024 blob 7fd538df0421df3f86a3fe2681db1be08beebc42 visually inspected. Center 9:16 x480–1056 risks clipping screen-right eye; right-offset crop around x650–1226 includes eyes and ring but clips lower wrist/forearm; crown clipped already in source. Ingredients with wider fixed head-and-chest opening and ring-wearing hand/wrist required; actual preview unverified; no source edits. Distinct white collared blouse, dark updo, hand beside neck compared with recent portraits; full historic face audit incomplete. Product ID/asset/path absent from 93 production records and known SNS registry (14 old TikTok links, zero Instagram); live SNS post grid unverified. Recent eight dialogue records and repository search もっと聞きたいな (0 matches) checked; not exhaustive. Official https://shop.simprich.jp/products/503954 retrieved Dec20: SP-503954-S01, JPY36300 tax included, reversible square four white topaz/four ruby settings, K10 white gold, top 5mm, adjustable 1–12 Japanese sizes, made-to-order 1–4 weeks, domestic free shipping, add-to-cart text. Checkout not tested. Original visible pale four-stone face and delicate silver-colored chain retained; do not expose or invent reverse side. Official photos https://shop.simprich.jp/cdn/shop/files/0000s_0009_0503954_1.png?v=1696921554 and https://shop.simprich.jp/cdn/shop/files/0000s_0008_0503954_2.png?v=1696921555 inaccessible; exact image fidelity unverified, check before public posting. Limited exact name/SKU searches including Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan did not establish matching alternate listings, not exhaustive. ZenMarket https://zenmarket.jp/ja/shipping.aspx and https://zen.group/zenmarket general proxy possible; direct overseas shipping, product/destination eligibility and jewelry delivery restrictions unverified. No affiliate eligibility, AI usage permission, tracking or payout verified; monetization paused. No site or affiliate settings changed.
@@ -66,3 +66,46 @@ TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。�
 
 ## 次の作業
 Generate Yamanashi episode 8 from unchanged v23 original via Flow Ingredients unless actual Frames preview fits full head, both eyes, mouth, ring-wearing hand/wrist/fingertips and ring with margins, or Gemini new chat. Verify clear four-stone cluster, original chain/scale/finger/orientation, no red-side flip, fixed hand anatomy/background, post-speech motion and audio/lip sync. Confirm official photo fidelity before publication. Next select remaining four published unused Yamanashi products; TO LABO availability needs reconfirmation; Nara Tenkawa deferred.
+
+## Instagramリール紹介文
+
+2026-12-21 下書き。2026-12-21 JST: attached authenticated_video_0ffb5cf81a256be39f0a72b3929b2e3c5dc1012f5c87506a5f98fad33c27cdc9(1).mp4; ffprobe reports 512×910, 30 fps, 300 frames, duration 10 s; audio duration 9.981667 s. Five visual samples at two-second intervals inspected. White collared shirt, dark updo, beige background, raised hand beside neck and small clear-colored ring broadly match recorded episode 8 reference features. Ring and face visible in all samples; top head margin very tight, fingers partially curled; smile deepens in later samples. Exact four-stone geometry, chain and attachment, direct original and official photograph comparison, audio audition and continuous playback unverified. Caption uses planned line and canonical description, including reversible ruby side as product feature, not as visible in clip. AI-inspired styling disclosed. Search behavior and publication unverified. Preserve active episode and any parallel work.
+
+```text
+Meet me in Kofu, Yamanashi, Japan. 🤍
+
+I'd love to hear more of what you have to say.
+
+A gentle smile, a little sparkle, and a moment just for us.
+
+Today's look is inspired by SIMPRICH's reversible K10 white gold chain ring, from a Japanese jewelry brand born in Kofu.
+
+Featuring white topaz on one side and ruby on the other, this delicate ring lets you enjoy two different expressions depending on your mood and outfit.
+
+Which would you choose — elegant white or romantic red?
+
+I could listen to you all day. ♡
+
+Discover the jewelry via the link in my bio.
+Search for “SIMPRICH Topaz Ruby”.
+
+山梨・甲府で待ち合わせ。
+
+君の話、もっと聞きたいな。
+
+今日のアクセサリーは、SIMPRICHの「K10 ホワイトトパーズ×ルビー チェーンリング」をイメージ。
+
+ホワイトトパーズとルビー、二つの輝きを楽しめるリバーシブルデザイン。
+
+華奢なホワイトゴールドのチェーンが、白いシャツにさりげない上品さを添えてくれます。
+
+あなたは透明感のある白と、華やかな赤、どちらが好き？
+
+もっとあなたのこと、知りたいな。♡
+
+プロフィールのリンクから「SIMPRICH ホワイトトパーズ」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #GemstoneJewelry
+```
