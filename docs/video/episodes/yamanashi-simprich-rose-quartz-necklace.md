@@ -109,3 +109,48 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #RoseQuartzJewelry
 ```
+
+## 2026-12-21 TikTok動画検品・紹介文（下書き）
+
+2026-12-21 JST TikTok review: attached 770193393_1797752818549255(1).mp4; ffprobe H264 512×910, 30 fps, 10.000 s, AAC audio duration 9.981667 s. OpenCV decoded 300 frames and sampled 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s. Compared latest production ledger and directly inspected v9 original blob 3810288d7707fe06b58c2901316a5794be012eab. Half-up shoulder-length dark hair, ivory V-neck blouse, pale background, face and fine gold chain with one pale pink oval pendant broadly match. Wider centered composition than original; crown, both eyes, mouth, visible chain and entire pendant fit sampled frames, with space below pendant. No obvious extra jewelry. Fine stone facets, exact gold bail/setting, relative size and official seller photo fidelity not fully established. Background and lighting broadly stable in samples; downward gaze at 5.5 s, renewed eye contact at 7 s, tooth-showing closed-eye smile around 8.5 s, smile through final frame. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp, half-open intervals): 0–5 s 1.3853597155, 5–10 s 1.2851576236, 7–10 s 1.2017589810, final second 1.1782299536. Motion metric only, not proof of continuous visual naturalness. Actual audio not auditioned; speech timing, exact line, pronunciation, echo, repetition and lip sync unverified; continuous visual playback not performed. Caption uses planned line and canonical product details, made-to-order and gemstone color variation note. No price, shipping or stock promise. Existing seller photo retrieval limitation unresolved. Search terms SIMPRICH ローズクォーツ / SIMPRICH Rose Quartz match target bilingual title tokens under current normalization; global uniqueness/live UI search unverified. TikTok draft only; publication unverified. Preserve existing Instagram work and active episode.
+
+```text
+一緒にいるだけで幸せだな。🤍
+
+山梨県・甲府で待ち合わせ。
+
+アイボリーのブラウスに、胸元で優しく輝く淡いピンクの宝石。
+
+今日のアクセサリーは、SIMPRICHの「K10イエローゴールド ローズクォーツ ネックレス」。
+
+柔らかな色合いのローズクォーツを、K10イエローゴールドで包み込んだ上品なデザイン。
+
+ジュエリーの街、甲府で生まれたブランドが届ける、日常にそっと彩りを添えるアクセサリーです。
+
+特別なことをしなくても、あなたと一緒なら幸せだね。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「SIMPRICH ローズクォーツ」で検索してね。
+
+Just being with you makes me happy. 🤍
+
+A romantic little date in Kofu, Yamanashi, Japan.
+
+A soft ivory blouse paired with a delicate pink gemstone.
+
+Today's jewelry is the K10 Yellow Gold Rose Quartz Necklace by SIMPRICH.
+
+A beautiful oval rose quartz framed in 10-karat yellow gold brings a gentle touch of color and elegance to everyday styling.
+
+Discover the beauty of jewelry from Kofu, Japan's renowned jewelry-making city.
+
+Would you share a peaceful moment with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “SIMPRICH Rose Quartz”.
+
+※受注生産の商品です。天然石の色合いには個体差があります。
+Made to order. Natural gemstones may vary in color.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #Yamanashi #JapaneseJewelry #RoseQuartzJewelry
+```
