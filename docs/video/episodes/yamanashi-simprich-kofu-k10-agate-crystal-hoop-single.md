@@ -159,3 +159,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #AgateJewelry
 ```
+
+## 2026-12-21 TikTok動画検品・紹介文（下書き）
+
+2026-12-21 JST TikTok review: attached authenticated_video_13f002de813508472967c0e96827b605be922001a31c00b822c2725cf0efeb75.mp4. ffprobe H264 512×910, 30 fps, 10.000 s; AAC stereo 48 kHz duration 9.981667 s. OpenCV decoded 300 frames, visual samples 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v53 original blob bdc046d72c60a1661999da2224516e9dc9619e10. Left-facing opening profile, low ponytail, gray knit, pale wall with daylight, thin gold hoop with pointed gray/white stone broadly match. Unlike prior recorded clip, by 2.5 s she faces camera in near-frontal three-quarter pose with both eyes visible, addressing user-requested v2 change. Actual generation prompt/version not independently confirmed. Full crown, face and one visible earring fit all nine samples; rear ponytail near edge at opening, no earring clipping. No obvious duplicated ornament. Exact natural stone markings, connector, scale and official product-photo fidelity not fully established; prior seller-image retrieval limitation remains. Background and lighting broadly stable in samples. Smile develops in later samples; mouth appears parted/rounded again at final sample, so repeated speech or extra dialogue must be checked by actual audio audition, not inferred from image. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamps, half-open intervals): first 5 s 1.6099632999, last 5 s 1.0552902358, 7–10 s 1.1499803018, final second 1.2679155935. Motion metric only, not proof of naturalness or full continuity. Actual audio not auditioned; precise speech, timing, pronunciation, echo, repetition and lip sync unverified; continuous visual playback not performed. Caption uses recorded planned line and canonical product details; single-ear, made-to-order and natural stone variation explicitly stated. No stock/price/shipping promise. Search terms SIMPRICH アゲート / SIMPRICH Agate match target bilingual titles using current normalization/token logic; global uniqueness/live search unverified. Draft only; publication unverified. Preserve any parallel Instagram work, prior revision records and current active episode.
+
+```text
+この景色、好きになりそう。🤍
+
+山梨県・甲府で待ち合わせ。
+
+柔らかな日差しの中、グレーのニットに合わせた上品な耳飾り。
+
+今日のアクセサリーは、SIMPRICHの「K10 アゲートと水晶のフープピアス 片耳用」。
+
+灰色のアゲートと透明感のある水晶を組み合わせた三角形のモチーフ。K10イエローゴールドのフープが、耳元に優しい輝きを添えてくれます。
+
+ジュエリーの街、甲府で生まれたブランドが手がける、自然の美しさを楽しめるアクセサリーです。
+
+あなたと一緒なら、どんな景色も好きになれそう。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「SIMPRICH アゲート」で検索してね。
+
+I think I'm falling in love with this view. 🤍
+
+A romantic little date in Kofu, Yamanashi, Japan.
+
+Soft daylight, a cozy gray knit top, and an elegant gemstone earring.
+
+Today's jewelry is the K10 Agate and Crystal Hoop Earring by SIMPRICH.
+
+A delicate triangular motif combining gray agate and clear quartz hangs from a 10-karat yellow gold hoop, bringing the beauty of natural stones to everyday styling.
+
+Would you enjoy a beautiful view of Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “SIMPRICH Agate”.
+
+※片耳1点の受注生産商品です。天然石の色や模様には個体差があります。
+Sold individually for one ear and made to order. Natural stones vary in color and pattern.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #Yamanashi #JapaneseJewelry #AgateJewelry
+```
