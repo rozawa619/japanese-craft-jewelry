@@ -1,0 +1,53 @@
+# SORA 愛知編第4話 — 中外陶園 瀬戸焼のおしどりピンブローチ
+
+2026-12-21 JST | prompt_ready / v1-ready
+
+- Product: `chugaitoen-wokashi-engi-mandarin-duck-pin`
+- Original: `ai-styling-jp-chugaitoen-wokashi-engi-mandarin-duck-pin-v72` / `public/images/styling-jp-chugaitoen-wokashi-engi-mandarin-duck-pin-v72.webp` (1122×1402)
+- [Original](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-chugaitoen-wokashi-engi-mandarin-duck-pin-v72.webp) · [SORA](https://soracraftjewelry.com/ja/objects/chugaitoen-wokashi-engi-mandarin-duck-pin/)
+- [Official product](https://chugaitoen.com/products/suhara-wokashi-engi-8815) · [International shopping guide](https://chugaitoen.com/pages/international-shopping-guide)
+- Dialogue: 「これからも、仲良くいようね。」
+- English: Let's always stay close, okay?
+- 0–1s eye contact; 1–4.5s dialogue; 4.5–6s listen; 6–8s smile grows; 8–10s natural slight tooth-showing smile, breathing and blinks.
+
+## Selection and verification
+
+2026-12-21 JST: latest main production/SNS ledgers (98 entries before addition; current Aichi 3), catalog order, affiliate Dec15 inventory and Flow v2.9 checked. Six current portraits retrieved from GitHub and visually compared: Chugai duck, tetoccio silver, KOTORODROP gold, Caravella pair ring, Kato round ring and Tamura La Fleur. Selected Chugai for near-frontal eye contact, vertical original, distinctive dark collared shirt/low updo and ceramic craft diversity, accessible official listing, affordable JPY2200 and official international purchasing guide. KOTORODROP official photo retrieved (a6d9e8b7ae3d71fb741faa89611e424f.jpg): five stones but sequence/layout differs from AI, flag site AI before publishing. tetoccio official page inaccessible, Kato/Caravella hand/crop risks, Tamura La Fleur discrepancy previously recorded. Original 1122x1402 blob 0706d98be424bc5611bb8ed46f0c8e13caa71b30 visually inspected: near-frontal face, dark collared shirt, visible original small facial marks, single porcelain brooch depicting two white overlapping birds with turquoise, blue, orange and gold details on screen-right chest. Central 9:16 width ~789 x167–956 retains eyes, mouth and brooch (~x710–910 y1100–1245), right margin modest and some outer hair cut; original crown already clipped. Ingredients wider framing required, actual preview unverified, inferred crown/identity risk. Preserve existing skin details, do not add marks. No image edits. Exact product/asset/path absent from 98 production entries and known SNS registry (14 old TikTok, zero IG links); current live SNS and full historic face audit incomplete. GitHub phrase search これからも、仲良くいようね returned 0 matches (not exhaustive). Official https://chugaitoen.com/products/suhara-wokashi-engi-8815 retrieved Dec21: JPY2200, SKU8815, porcelain, H2 x W3 cm, boxed weight 30g, add-to-cart button, hand-colored and individual variation; domestic free shipping above JPY8800, Dec25–Jan5 closure notice; actual checkout/stock quantity untested. Official https://chugaitoen.com/pages/international-shopping-guide confirms WorldShopping purchasing agent for eligible items, domestic shipping/proxy fee followed by international shipping/handling and possible duties; exact product banner, country and checkout unverified. Seller photos 8815_1024x1024.jpg and other sizes inaccessible; exact bird shapes, motif colors, relative scale and original-vs-product fidelity unverified; compare before public release. Limited exact SKU/marketplace search did not establish same product on Rakuten/Amazon or alternate affiliate routes. BECOS, Discovery, Creema, minne and ZenMarket eligibility not established; exhaustive marketplace checks and WorldShopping affiliate eligibility pending. No item-level affiliate approval, AI material permission, tracking or payout verified. Monetization paused, no site or registration changes.
+
+## Flow — Ingredients / v1
+
+```text
+Use the supplied original site image as the sole visual reference. Vertical 9:16, 10 seconds if supported, one continuous boyfriend-POV shot in Seto, Aichi, Japan.
+
+From the first frame, use a slightly wider fixed eye-level portrait with comfortable headroom, both eyes, the whole mouth and the entire brooch on her screen-right chest visible with generous margins. Preserve her original face, hairstyle, natural skin details, dark collared shirt, background and lighting.
+
+Keep exactly one porcelain brooch depicting two overlapping white mandarin ducks. Preserve their original silhouettes, relative positions, painted turquoise, blue, orange and gold details, size and attachment position. The brooch remains a rigid ceramic object, never animated independently. Her hands stay outside the frame. Do not add jewelry or new facial marks.
+
+She meets the viewer's eyes with a gentle smile. She says exactly once in natural conversational Japanese:
+これからも、仲良くいようね。
+Use a warm, affectionate native Japanese voice, natural pitch accent and accurate lip sync. Finish by 4.5 seconds. She listens silently, her eyes soften, and her smile gradually grows into a natural, slightly tooth-showing smile. Continue subtle breathing, blinking and facial movement through the final frame.
+
+Fixed camera, subject scale, background and lighting. One clean dry close-miked female voice only. No echo, reverb, repeated speech, ambient sound, music, subtitles, logos, cuts, zoom, freeze frames or loops.
+```
+
+## Gemini — v1
+
+```text
+Create ONE new standalone vertical 9:16 video from the attached original site still image only, 10 seconds if supported. One continuous fixed eye-level boyfriend-POV take in Seto, Aichi, Japan, not an extension or edit.
+
+Start with a slightly wider portrait showing comfortable headroom, both eyes, the entire mouth and the whole brooch on her screen-right chest with clear margins. Preserve the same fictional adult Japanese woman's face, hairstyle, natural skin details, dark collared shirt, background and lighting.
+
+Keep the exact single porcelain brooch with two overlapping white mandarin ducks, original silhouettes, painted turquoise, blue, orange and gold details, relative size and attachment position. The brooch remains a rigid ceramic object. Her hands stay outside the frame. No additional jewelry or new facial marks.
+
+She looks warmly into the camera and says exactly once in native conversational Japanese:
+これからも、仲良くいようね。
+Natural affectionate delivery and accurate lip sync, finishing by 4.5 seconds. She then silently listens, her eyes soften, and her smile gradually becomes a natural smile showing a little of her teeth. Continue gentle breathing, blinking and subtle facial changes until the final frame or the end of the supported duration.
+
+Lock camera, framing, background and light. Clear dry close-miked female voice only. No echo, reverb, repeated speech, background sound, music, captions, logos, cuts, zoom, still-frame padding or loops.
+```
+
+## QC and next action
+
+Generate Aichi episode 4 from unchanged v72 original via Ingredients or Gemini new chat only if the wider initial composition retains headroom, both eyes, mouth and entire screen-right brooch. Keep two ducks rigid and attached as one pin; maintain colors, shape, scale and position, direct gaze, smile and continuous post-speech motion. Verify inferred crown/identity, official photo fidelity and actual audio/lip sync before publication. If framing fails defer for site AI. Next new episode from remaining nine Aichi products; preserve previous statuses.
+
+Generation, inspection, actual audio, captions and publication unverified. No captions finalized before inspection.
