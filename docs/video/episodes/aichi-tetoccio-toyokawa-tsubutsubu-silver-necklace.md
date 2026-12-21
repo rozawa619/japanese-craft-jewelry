@@ -1,0 +1,49 @@
+# SORA 愛知編第6話 — テトッチオ 豊川のつぶつぶシルバーネックレス
+
+2026-12-22 JST | prompt_ready / v1-ready
+
+- Product: `tetoccio-toyokawa-tsubutsubu-silver-necklace`
+- Original: `ai-styling-jp-tetoccio-toyokawa-tsubutsubu-silver-necklace-v60` / `public/images/styling-jp-tetoccio-toyokawa-tsubutsubu-silver-necklace-v60.webp` (1122×1402)
+- [Original](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tetoccio-toyokawa-tsubutsubu-silver-necklace-v60.webp) · [SORA](https://soracraftjewelry.com/ja/objects/tetoccio-toyokawa-tsubutsubu-silver-necklace/)
+- [Official maker](https://tetoccio.com/) · [Official product](https://tetoccio.official.ec//items/68509376)
+- Dialogue: 「君と笑ってる時間が好き。」
+- English: I love the moments we spend laughing together.
+- 0–1s warm eye contact and bright smile; 1–4s dialogue; 4–7s silent listening, cheeks lift and eyes crinkle; 7–10s relaxed warm smile, breathing and blinks.
+
+## Selection and verification
+
+2026-12-22 JST: latest production/SNS ledgers (100 entries before addition), catalog order, Flow v2.9, Dec15 affiliate links and county product JSON checked. Three current original portraits retrieved and visually compared: tetoccio, Tamura Kaisai, Caravella. Selected tetoccio for bright near-frontal smile, short bob, vertical original and craft diversity; no moving hands. Tamura Kaisai lateral crop and Caravella hand crop risks; Caravella official list JPY24200 while older item page shows JPY15600, recheck before selecting. Original 1122x1402 blob 5e5aaa74a0d554cf6c35650dc00581f57e0035a9 inspected: center 9:16 width ~789 x167–956 retains both eyes, mouth, visible chain and small pendant near x625 y1175, but hair near sides and crown already clipped. Ingredients only for wider fixed initial composition; inferred crown and identity risk; actual preview unverified, stop if inadequate. No source edits. Exact product/asset/path absent from 100 production entries and known SNS registry (14 old TikTok, zero Instagram); live SNS and complete historical visual face audit not verified. GitHub phrase search 君と笑ってる時間が好き returned zero matches, not exhaustive. Official maker homepage https://tetoccio.com/ links to https://tetoccio.official.ec//items/68509376 (single slash inaccessible in tool; double slash link retrieved via homepage). Dec22 listing JPY8000, polished and matte each display remaining 1, cart available, made to order approx one month, silver925, diameter 9.6mm, thickness 2.2mm, chain 40 or 45cm and optional slide chain, domestic shipping from JPY500, free from JPY30000. Checkout untested. Official photos retrieved https://baseec-img-mng.akamaized.net/images/item/origin/8916a19a057fae4198ebd38aca642872.jpg and https://baseec-img-mng.akamaized.net/images/item/origin/d60e29530301279a10f5ba090d350bbd.jpg; broad open circle of rounded silver beads and fine chain match original concept, but official beads appear closely contiguous while AI beads appear more spaced and exact bead count not established; flag for site AI review, no exact match claim, hold publication pending comparison. Limited exact maker/product searches on Rakuten/Amazon/BECOS/Creema/minne/Discovery found no confirmed same SKU; similar other makers excluded. ZenMarket proxy possibility only, item/country eligibility, direct overseas shipping and checkout unverified. No affiliate item-level approval, AI material permission, tracking or payout confirmed. Monetization paused. No site or image changes.
+
+## Flow — Ingredients / v1
+
+```text
+Use the supplied original site image as the sole visual reference. Vertical 9:16, 10 seconds if supported, one continuous eye-level boyfriend-POV shot in Toyokawa, Aichi, Japan.
+
+From the first frame, use a slightly wider fixed portrait with comfortable headroom, both eyes, whole mouth, visible chain and entire small pendant with clear margins. Preserve her original face, short dark bob, gray V-neck knit top, soft bright background and lighting. Keep exactly one tiny silver open-circle pendant made of rounded silver beads, with the same bead count, arrangement, open center, bail, fine chain, relative size and wearing position as the reference. Do not enlarge it, fill the center, add gemstones or extra jewelry. Hands remain outside the frame.
+
+She looks warmly into the camera with her original bright smile and says exactly once in natural conversational Japanese:
+君と笑ってる時間が好き。
+Use a cheerful, gently affectionate native Japanese voice, natural pitch accent and accurate lip sync. Finish by 4 seconds. Then she listens silently, her cheeks lift and her eyes gently crinkle into a delighted smile, followed by a relaxed warm expression and natural blinking and breathing through the final frame.
+
+Lock camera, framing, subject scale, background and lighting throughout. One clean dry close-miked female voice only. No echo, reverb, extra speech, ambient sound, music, captions, logos, new facial marks, zoom, cuts, freeze frames or loops.
+```
+
+## Gemini — v1
+
+```text
+Create ONE fresh standalone vertical 9:16 video from the attached original site image only, 10 seconds if supported. A single continuous fixed eye-level boyfriend-POV take in Toyokawa, Aichi, Japan, not an extension or edit.
+
+Start with a slightly wider portrait showing comfortable headroom, both eyes, whole mouth, visible chain and complete small pendant with margins. Preserve the same fictional adult Japanese woman's face, short dark bob, gray V-neck knit top, soft bright background and lighting. Preserve exactly one tiny silver bead-circle pendant, its original bead count and arrangement, open center, bail, fine chain, relative size and position. Never enlarge the pendant or add gemstones or other jewelry. Hands stay outside the frame.
+
+She meets the viewer's eyes with a bright smile and says exactly once in native conversational Japanese:
+君と笑ってる時間が好き。
+Cheerful, gently affectionate delivery, natural pitch accent and accurate lip sync, ending by 4 seconds. She then listens silently, her cheeks lift and eyes softly crinkle with delight, then relaxes into a warm smile. Natural blinks, breathing and subtle facial changes continue until the final frame or the end of the supported duration.
+
+Fixed camera, framing, scale, background and light throughout. Clear dry close-miked female voice only. No echo, reverb, extra words, background sound, music, captions, logos, new facial marks, zoom, cuts, still-frame padding or loops.
+```
+
+## QC and next action
+
+Generate Aichi episode 6 from unchanged v60 original using Ingredients or Gemini new chat only if wider initial composition retains full head, eyes, mouth, visible chain and whole tiny pendant with margins. Keep original bead count, open circle, scale and no added gemstones. Verify inferred crown/identity, official photo bead layout and count before publication, continuous natural smile and post-speech motion, audio and lip sync. Defer public release if fidelity unresolved; if framing fails refer to site AI. Next new episode from remaining seven Aichi products; preserve other statuses.
+
+Generation, inspection, audio, captions and publication unverified. No captions finalized before inspection.
