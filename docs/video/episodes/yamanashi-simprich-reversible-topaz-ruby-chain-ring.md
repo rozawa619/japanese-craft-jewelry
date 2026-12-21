@@ -9,7 +9,7 @@
 - 参考価格：36,300円（税込）、SP-503954-S01、K10ホワイトゴールド、ホワイトトパーズ・ルビー、1〜12号、トップ約5mm、受注生産
 - セリフ：「君の話、もっと聞きたいな。」
 - 英訳：I'd love to hear more of what you have to say.
-- 状態：generated_unreviewed / v1-ready
+- 状態：revision_needed / v1-ready（頭上の余白要改善、TikTok下書き済み）
 
 ## 選定・重複・販売経路・原本確認
 2026-12-20 JST: latest main handoff, production/SNS ledgers, Yamanashi product inventory and remaining five published product JSONs, spec v1.18/template v2.9 and affiliate management/Dec15 link inventory checked. Seven of 12 Yamanashi products started. Compared four exact original portraits: SIMPRICH topaz/ruby chain ring and agate hoop, TO LABO square necklace and crystal dome ring. Chose chain ring for official current made-to-order listing, both eyes and small ring visible, different accessory category from previous episode. Agate hoop is near-profile, one eye only; TO LABO square necklace and dome ring official STORES listings show SOLD OUT, HAKU gold variant also SOLD OUT, Shopify individual details not confirmed. Do not count these as permanently unavailable. Source 1536x1024 blob 7fd538df0421df3f86a3fe2681db1be08beebc42 visually inspected. Center 9:16 x480–1056 risks clipping screen-right eye; right-offset crop around x650–1226 includes eyes and ring but clips lower wrist/forearm; crown clipped already in source. Ingredients with wider fixed head-and-chest opening and ring-wearing hand/wrist required; actual preview unverified; no source edits. Distinct white collared blouse, dark updo, hand beside neck compared with recent portraits; full historic face audit incomplete. Product ID/asset/path absent from 93 production records and known SNS registry (14 old TikTok links, zero Instagram); live SNS post grid unverified. Recent eight dialogue records and repository search もっと聞きたいな (0 matches) checked; not exhaustive. Official https://shop.simprich.jp/products/503954 retrieved Dec20: SP-503954-S01, JPY36300 tax included, reversible square four white topaz/four ruby settings, K10 white gold, top 5mm, adjustable 1–12 Japanese sizes, made-to-order 1–4 weeks, domestic free shipping, add-to-cart text. Checkout not tested. Original visible pale four-stone face and delicate silver-colored chain retained; do not expose or invent reverse side. Official photos https://shop.simprich.jp/cdn/shop/files/0000s_0009_0503954_1.png?v=1696921554 and https://shop.simprich.jp/cdn/shop/files/0000s_0008_0503954_2.png?v=1696921555 inaccessible; exact image fidelity unverified, check before public posting. Limited exact name/SKU searches including Amazon/Rakuten/Creema/minne/BECOS/Discovery Japan did not establish matching alternate listings, not exhaustive. ZenMarket https://zenmarket.jp/ja/shipping.aspx and https://zen.group/zenmarket general proxy possible; direct overseas shipping, product/destination eligibility and jewelry delivery restrictions unverified. No affiliate eligibility, AI usage permission, tracking or payout verified; monetization paused. No site or affiliate settings changed.
@@ -108,4 +108,47 @@ Search for “SIMPRICH Topaz Ruby”.
 AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #甲府ジュエリー #YamanashiJapan #JapaneseJewelry #GemstoneJewelry
+```
+
+## 2026-12-21 TikTok動画検品・紹介文（下書き）
+
+2026-12-21 JST TikTok review: attached authenticated_video_0ffb5cf81a256be39f0a72b3929b2e3c5dc1012f5c87506a5f98fad33c27cdc9.mp4. ffprobe H264 512×910, 30 fps, 10.000 s; AAC stereo 48 kHz duration 9.981667 s. OpenCV decoded 300 frames; visual samples 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s. Compared latest production record and directly inspected v23 original blob 7fd538df0421df3f86a3fe2681db1be08beebc42. Dark updo, white collared shirt, hand by neck, beige background, one small pale cluster ring broadly match. Wider and more frontal composition than original. Crown extremely close to upper edge at start and later samples, insufficient comfortable headroom; complete crown clearance not assured. Both eyes, mouth, hand, visible fingertips, wrist and ring fit sampled frames; forearm extends to bottom edge. Hand moves slightly lower late, broadly natural, no obvious duplication or red-side flip in samples. Exact four-stone geometry, fine chain, scale and finger placement not fully established at video resolution. Background and light broadly stable; subtle late smile changes. Mean absolute grayscale consecutive-frame difference (0–255, later-frame timestamps, half-open intervals): 0–5 s 1.0033832608, 5–10 s 0.6712808637, 7–10 s 0.7406880533, final second 0.5967397837. Motion metric only, not proof of naturalness or continuous fidelity. Actual audio not auditioned, exact spoken line, timing, pronunciation, echo, repetition and lip sync unverified; continuous visual playback not performed. Caption uses recorded planned line and canonical product details; made-to-order, size range 1–12, natural gemstone color variation. No price, stock or shipping promises. Earlier official product image retrieval limitation remains unresolved. Search terms SIMPRICH チェーンリング / SIMPRICH Topaz match target bilingual product title tokens under latest search normalization; full catalog uniqueness and live site search unverified. Draft only, publication unverified. Preserve parallel Instagram work, prior histories and active episode.
+
+```text
+君の話、もっと聞きたいな。🤍
+
+山梨県・甲府で待ち合わせ。
+
+清潔感のある白いシャツに、指先でさりげなく輝く小さな宝石。
+
+今日のアクセサリーは、SIMPRICHの「K10 ホワイトトパーズ×ルビー チェーンリング」。
+
+透明感のあるホワイトトパーズと、華やかなルビーを表裏に配したリバーシブルデザイン。
+
+K10ホワイトゴールドの繊細なチェーンで、その日の気分や装いに合わせて楽しめるジュエリーです。
+
+ねえ、今日はあなたのこと、もっと教えて？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「SIMPRICH チェーンリング」で検索してね。
+
+I'd love to hear more of what you have to say. 🤍
+
+A romantic little date in Kofu, Yamanashi, Japan.
+
+An elegant white shirt paired with a delicate gemstone ring.
+
+Today's jewelry is the Reversible Topaz and Ruby K10 Chain Ring by SIMPRICH, a jewelry brand born in Kofu.
+
+Featuring white topaz and ruby on opposite sides, this delicate 10-karat white gold chain ring lets you enjoy two different gemstone colors depending on your mood and outfit.
+
+Which would you choose, white topaz or ruby? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “SIMPRICH Topaz”.
+
+※受注生産の商品です。対応サイズは日本サイズ1〜12号です。天然石の色合いには個体差があります。
+Made to order. Adjustable within Japanese ring sizes 1–12. Natural gemstones may vary in color.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #甲府ジュエリー #Yamanashi #JapaneseJewelry #GemstoneJewelry
 ```
