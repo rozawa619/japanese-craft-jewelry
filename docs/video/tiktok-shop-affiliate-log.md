@@ -133,3 +133,94 @@ AIによる着用イメージ｜AI-generated visual representation.
 - 制作案：東京・丸の内の冬のイルミネーション、架空の成人日本人女性、茶系のまとめ髪、ネイビーコートと白ニット。縦9:16、固定カメラ、10秒、恋人目線。セリフ「ねえ、耳元のキラキラ、気づいてくれた？」。0〜1秒笑顔、1〜4.5秒発話と微小な首の傾き、4.5〜7秒自然なチェーンの揺れ、7〜10秒自然な呼吸・瞬き・微笑み。無残響の近接音声、BGM・環境音・字幕なし。
 - AI着用画像を新規生成し、Flow/Gemini共用の指示文を用意。画像の正確な留め具・石の個数・寸法や既存SORAキャラクターとの同一性は未確認。動画生成・公開・リンク発行・成果は未確認。次は生成動画を検品し、日英投稿文とストーリーズ文を準備する。画像バイナリは本コミットに含まない。
 - 次の商品選定はAP0153/AP0576/AP0220を重複対象に含め、保留中の候補の品番を確認してから進める。通常の工芸動画・サイト本体・広告承認状態は変更しない。
+
+## 9. 2026-12-21 追記：AP0220 昼間の東京駅版・動画確認・紹介文
+
+- ユーザー指示：前回の神戸編と同じ印象になる夜景・イルミネーションの連続を避け、旅先、季節、時間帯、屋内外、風景・場面、髪型・衣装・表情にバリエーションを持たせる。
+- AP0220の背景を丸の内の昼間・青空・東京駅の赤レンガ広場に修正。ネイビーコート、白ニット、まとめ髪、シルバー色のピアス、セリフ案「ねえ、耳元のキラキラ、気づいてくれた？」を維持。修正版のAI画像・動画指示文を作成。
+- 添付動画は512×910、10.0秒、音声トラックあり。2秒間隔で抽出した5フレームを目視。東京駅風の背景、女性の顔と耳元が見え、後半に笑顔・瞬きが見える。音声の内容と全フレーム・商品細部の実物一致は未確認。公開・商品リンクの発行・成果・入金も未確認。
+- 状態：動画生成済み・部分目視確認・日英投稿文準備済み。実商品と照合し、広告・AI開示およびリンクを確認して投稿する。
+
+### TikTok紹介文（下書き）
+【PR・アフィリエイト広告】
+
+ねえ、耳元のキラキラ、気づいてくれた？🤍
+
+今日は東京駅で待ち合わせ。
+
+冬の青空の下、さりげなく輝くシルバーのピアス。
+繊細なストーンと揺れるチェーンが、大人のデートコーデを華やかに。
+
+💎 SHEIL accessory｜AP0220
+
+こんなアクセサリー、好き？
+気になった方は商品リンクからチェックしてね。
+
+Meet me in Tokyo, Japan. 🇯🇵
+Delicate silver-tone hoop earrings with sparkling stones and a gently swaying chain. A little elegance for your winter date.
+
+※AIによる着用イメージ
+Affiliate ad | AI-generated
+
+#SORA旅先で待ち合わせ #ピアス #TokyoJapan #JapaneseFashion #SilverEarrings
+
+### Instagram紹介文（下書き）
+【PR・アフィリエイト広告｜Affiliate ad】
+
+「ねえ、耳元のキラキラ、気づいてくれた？」🤍
+
+今日は東京駅で待ち合わせ。
+
+澄んだ冬の青空と、歴史を感じる赤レンガの駅舎。
+
+ネイビーのコートに合わせたのは、繊細なストーンが輝くシルバーのフープピアス。
+
+動くたびに揺れる華奢なチェーンが、耳元にさりげない華やかさを添えてくれる。
+
+普段のお出かけにも、ちょっと特別な日のデートにも。
+
+💎 SHEIL accessory｜AP0220
+カラー：シルバー
+
+あなたなら、どんなコーデに合わせたい？
+
+――――――
+
+Meet me in Tokyo, Japan. 🇯🇵
+
+A crisp winter morning, a clear blue sky, and the beautiful historic red-brick architecture of Tokyo Station.
+
+Today's accessory is a pair of elegant silver-tone hoop earrings from SHEIL accessory.
+
+Featuring sparkling clear stones and a delicate dangling chain, these earrings add a subtle touch of glamour to a classic winter outfit.
+
+Paired with a navy coat and an ivory knit sweater, they create a timeless and sophisticated look.
+
+✨ Delicate silver-tone hoop design
+✨ Beautiful sparkling accents
+✨ A gently swaying chain
+✨ Elegant styling for everyday outings and romantic dates
+
+Would you wear these on your next date in Japan?
+
+Let's explore Japan, one beautiful accessory at a time. 🤍
+
+※AIによる着用イメージです。
+AI-generated visual representation of the product.
+
+#SORA旅先で待ち合わせ #ピアス #TokyoJapan #JapaneseFashion #SilverEarrings
+
+### ストーリーズ用（下書き）
+今日のデートアクセサリー 🤍
+
+揺れるシルバーピアス
+SHEIL accessory｜AP0220
+
+A little sparkle for your winter date.
+Elegant silver-tone hoop earrings.
+
+PR・アフィリエイト広告｜Affiliate ad
+AIによる着用イメージ｜AI-generated
+
+リンクスタンプ表示名：ピアスを見る｜Shop now
+AP0220専用の成果計測リンクを運営者側で発行・確認する。実URLはGitに記録しない。
