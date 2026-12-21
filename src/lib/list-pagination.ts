@@ -13,7 +13,10 @@ export function createListPager(target:HTMLElement,key:string,locale:string){
  const render=(requested:number,write:'push'|'replace'|false=false)=>{
   const window=pageWindow(items.length,requested);current=window.page;
   const visible=new Set(items.slice(window.start,window.end));
-  for(const item of all)item.hidden=!visible.has(item);
+  for(const item of all){
+   const hidden=!visible.has(item);
+   if(item.hidden!==hidden)item.hidden=hidden;
+  }
   for(const control of controls){
    control.hidden=window.pages<=1;
    const previous=control.querySelector<HTMLButtonElement>('[data-page-prev]')!,next=control.querySelector<HTMLButtonElement>('[data-page-next]')!,jump=control.querySelector<HTMLSelectElement>('[data-page-jump]')!;

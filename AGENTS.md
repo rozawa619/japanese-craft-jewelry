@@ -68,6 +68,7 @@ ChatGPTで公開資料から現状を把握する場合は、[START_HERE.md](STA
 - MapsはPC330px/スマホ280pxの枠高を基本とし、Google帰属・fullscreen・公式/外部fallbackを保つ。maps-v17の地図設定と広告Privacy v14/広告CMPは別物である。
 - JSON-LD escape、HTTPS/host/locale gate、限定CSPを維持する。外部検査はsafe-outboundの各hop DNS/公開IP/接続pin/timeoutを使う。負例はmockにし、privateへ実接続しない。
 - Nodeとpnpmは[セットアップ](docs/setup.md)に従い、`package.json`の指定を使う。PUBLIC_は公開値であり秘密を入れない。.env・秘密・依存実体・生成物をGit/ZIPへ混ぜない。
+- 公開リポジトリのコミット、PR本文、添付、証跡には、Search Consoleの非公開集計、アクセス解析の詳細、認証情報、アカウント・個人情報、非公開の作業環境情報を掲載しない。内部分析の原本はリポジトリ外で管理し、公開する差分と本文には公開URLから再現できる検証結果を記録する。既存の公開履歴を変更する場合は運営者の承認を得る。
 - HTTPヘッダー、MFA/復旧/branch管理、契約・法令・許諾の未確認を完了扱いにしない。既知audit0と未知も含む全安全を混同しない。[外部条件](docs/remaining-task-audit-v17.md)は画像/UI検査で解消したとしない。
 
 ## 検証・公開・引継ぎ
