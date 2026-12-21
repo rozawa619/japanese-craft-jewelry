@@ -111,3 +111,45 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
 ```
+
+## 2026-12-22 TikTok動画検品・紹介文（下書き）
+
+2026-12-22 JST TikTok review: attached authenticated_video_fdbee982cacf2abb2cc9d9a56d89f3bd8027107817af687ec33d5da5cb14dcbf.mp4. ffprobe H264 512×910, 30 fps, 10.000 s, 300 frames; AAC audio duration 9.981667 s. OpenCV decoded all 300 frames; inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v53 original blob 9384e41e8e951d24454ae1c921947cafa9c25fe8. Shoulder-length wavy dark hair, beige knit top, pale wall and foliage, smiling face and blue rounded-square pendant with diagonal turquoise wave match reference broadly. Full crown, both eyes, mouth, both visible chain segments and single pendant fit all nine samples with margins; outer shoulders cropped normally. Single pendant remains visible, original color/pattern broadly recognizable; exact silver lines, wave contours, rim, chain and relative scale not fully resolved. No obvious additional jewelry. Background and lighting broadly stable in samples. Broad smile at start, mouth changes around 4 s, gentler closed-mouth expression at 5.5/7 s, broad smile again at 8.5 s and final frame. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp, half-open intervals): first 5 s 2.2685006413, last 5 s 1.4247508013, 7–10 s 0.9322584230, final second 0.7015368876. Motion metric only, not proof of continuous visual naturalness. Actual audio not auditioned; exact speech, timing, pronunciation, repetition, echo and lip sync unverified; continuous visual playback not performed. Caption uses planned line and current canonical product facts, handcrafted product detail caveat and AI disclosure; no price, inventory, shipping or affiliate promises. Prior official-photo retrieval limitation remains unresolved; exact actual product image fidelity must be verified before publication. Search terms 田村七宝 波 / Tamura Wave match target bilingual titles under current normalization/token matching; global uniqueness and live UI search unverified. TikTok draft only, actual publication unverified. Preserve parallel Instagram work, prior histories and active episode.
+
+```text
+今度は、君の好きな場所に行こうね。🤍
+
+愛知県・あま市で待ち合わせ。
+
+柔らかなベージュのニットに、海のように美しい青のネックレス。
+
+今日のアクセサリーは、田村七宝工芸の「七宝焼ネックレス《波》」。
+
+愛知県の伝統工芸、尾張七宝。
+純銀線で模様を描き、焼成と研磨を重ねることで生まれる、深みのある青と美しい波模様が魅力です。
+
+あなたと一緒に、まだ知らない日本の魅力を見つけたいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「田村七宝 波」で検索してね。
+
+Next time, let's go somewhere you love. 🤍
+
+A sweet little date in Ama, Aichi, Japan.
+
+A cozy beige knit sweater paired with a beautiful ocean-blue pendant.
+
+Today's jewelry is the Wave Cloisonné Necklace by Tamura Shippo.
+
+Owari cloisonné is a traditional Japanese craft from Aichi. Delicate silver wires, repeated firing and polishing create beautiful wave patterns and rich shades of blue.
+
+Would you discover more of Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Tamura Wave”.
+
+※手仕事による作品のため、実商品の色合いや細部は公式販売ページでご確認ください。
+Please check the maker's official listing for the actual colors and details of this handcrafted piece.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #尾張七宝 #Aichi #JapaneseJewelry #CloisonneJewelry
+```
