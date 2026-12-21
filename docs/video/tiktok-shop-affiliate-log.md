@@ -1,6 +1,6 @@
 # SORA｜TikTok Shop アフィリエイト制作・運用台帳
 
-更新: 2026-12-20 JST。根拠は同日のユーザー提供の商品一覧・商品詳細・Instagram編集画面とチャット内の制作記録。外部公開・成果・入金は未照合。
+更新: 2026-12-21 JST。根拠は12月20〜21日のユーザー提供の商品一覧・商品詳細・Instagram編集画面とチャット内の制作記録。外部公開・成果・入金は未照合。
 本記録は既存の地域工芸動画・サイトの広告承認とは別のSNS向け試験運用。サイトの商品カタログ、広告resolver、通常の制作台帳、既存サイト画像は変更しない。
 
 ## 1. 方針と再開位置
@@ -10,7 +10,7 @@
 - 試験として通常動画4本にShop動画1本程度を提案（固定ノルマではない）。適切な商品がないなら投稿しない。
 - 第1弾 #29 AP0153: AI着用画像生成、動画案・指示文、TikTok/Instagram下書き、Instagramストーリーズ編集画面まで確認。実動画の全編・音声・公開・成果報酬は未確認。
 - **次回の当初候補は一覧順位#35（揺れるドロップピアス＆イヤリング）**。12/20追記により第2弾はAP0576へ変更。商品詳細写真、色・品番・寸法・金具・販売者と報酬条件をユーザー提供画面で確認してから生成。#29を新作として重複提案しない。
-- 今後「次のアフィリエイト動画」はこの台帳の順を使う。通常の「次の工芸動画」は既存の production-status.json を優先する。
+- 現在の制作対象は第3弾 AP0220（シルバー）。最新の状態は末尾の追記を優先。今後「次のアフィリエイト動画」はこの台帳の順を使う。通常の「次の工芸動画」は既存の production-status.json を優先する。
 
 ## 2. 第1弾: SHEIL accessory AP0153
 |項目|記録|
@@ -124,3 +124,103 @@ AIによる着用イメージ｜AI-generated visual representation.
 - 制作案：神戸の冬のイルミネーション、成人日本人AI女性、ロングヘアを片側耳に掛け、アイボリーのニット、縦9:16、固定カメラ、10秒。セリフ「ねえ、このイヤーカフ、ちょっと大人っぽくない？」（5秒以内の発話に調整）。自然な揺れ・瞬き・微笑みを維持。実物未使用なので体験談は入れない。画像はAI着用イメージとして扱い、商品写真にない装飾を追加しない。
 - 状態：商品選定・制作案準備。画像/動画の品質・公開・成果・正確なリンクは未確認。ゴールドを制作候補とし、生成結果と実物形状の確認後に投稿。広告とAI着用イメージの開示を明示。
 - 次回の再開：AP0576の制作・検品を優先。完了後は保留中の#35または#3の詳細を確認。通常工芸動画の制作台帳・サイト本体は変更しない。
+
+## 8. 2026-12-21 追記：第3弾 AP0220（シルバー）
+
+- 第2弾 AP0576 は12/20にAI着用画像と動画を生成し、ユーザー添付動画の複数フレームを確認、日英TikTok/Instagram紹介文とストーリーズ文を準備した。全編・音声・厳密な商品一致・公開URL・成果・入金は未確認。無料サンプルは申請しない方針。
+- 第3弾はユーザー指定の SHEIL accessory AP0220。商品画面でシルバー、税込1,416円、1販売あたり報酬212円（約15%）、評価4.8（24件）、販売数233個、高評価ランキング第12位、無料サンプル表示、国内発送・送料無料表示を確認。いずれも12/21時点の画面表示。旧一覧順位との同一性は未確認。
+- 商品形状：小ぶりな銀色のフープ、前側に並ぶ透明色の石、フープ下の小さな装飾と短い細いチェーン、チェーン先端に小さな透明色のドロップ状装飾。素材・寸法・石の種類・アレルギー安全性・原産国は未確認。実物未使用。サンプル申請は実施していない。
+- 制作案：東京・丸の内の冬のイルミネーション、架空の成人日本人女性、茶系のまとめ髪、ネイビーコートと白ニット。縦9:16、固定カメラ、10秒、恋人目線。セリフ「ねえ、耳元のキラキラ、気づいてくれた？」。0〜1秒笑顔、1〜4.5秒発話と微小な首の傾き、4.5〜7秒自然なチェーンの揺れ、7〜10秒自然な呼吸・瞬き・微笑み。無残響の近接音声、BGM・環境音・字幕なし。
+- AI着用画像を新規生成し、Flow/Gemini共用の指示文を用意。画像の正確な留め具・石の個数・寸法や既存SORAキャラクターとの同一性は未確認。動画生成・公開・リンク発行・成果は未確認。次は生成動画を検品し、日英投稿文とストーリーズ文を準備する。画像バイナリは本コミットに含まない。
+- 次の商品選定はAP0153/AP0576/AP0220を重複対象に含め、保留中の候補の品番を確認してから進める。通常の工芸動画・サイト本体・広告承認状態は変更しない。
+
+## 9. 2026-12-21 追記：AP0220 昼間の東京駅版・動画確認・紹介文
+
+- ユーザー指示：前回の神戸編と同じ印象になる夜景・イルミネーションの連続を避け、旅先、季節、時間帯、屋内外、風景・場面、髪型・衣装・表情にバリエーションを持たせる。
+- AP0220の背景を丸の内の昼間・青空・東京駅の赤レンガ広場に修正。ネイビーコート、白ニット、まとめ髪、シルバー色のピアス、セリフ案「ねえ、耳元のキラキラ、気づいてくれた？」を維持。修正版のAI画像・動画指示文を作成。
+- 添付動画は512×910、10.0秒、音声トラックあり。2秒間隔で抽出した5フレームを目視。東京駅風の背景、女性の顔と耳元が見え、後半に笑顔・瞬きが見える。音声の内容と全フレーム・商品細部の実物一致は未確認。公開・商品リンクの発行・成果・入金も未確認。
+- 状態：動画生成済み・部分目視確認・日英投稿文準備済み。実商品と照合し、広告・AI開示およびリンクを確認して投稿する。
+
+### TikTok紹介文（下書き）
+【PR・アフィリエイト広告】
+
+ねえ、耳元のキラキラ、気づいてくれた？🤍
+
+今日は東京駅で待ち合わせ。
+
+冬の青空の下、さりげなく輝くシルバーのピアス。
+繊細なストーンと揺れるチェーンが、大人のデートコーデを華やかに。
+
+💎 SHEIL accessory｜AP0220
+
+こんなアクセサリー、好き？
+気になった方は商品リンクからチェックしてね。
+
+Meet me in Tokyo, Japan. 🇯🇵
+Delicate silver-tone hoop earrings with sparkling stones and a gently swaying chain. A little elegance for your winter date.
+
+※AIによる着用イメージ
+Affiliate ad | AI-generated
+
+#SORA旅先で待ち合わせ #ピアス #TokyoJapan #JapaneseFashion #SilverEarrings
+
+### Instagram紹介文（下書き）
+【PR・アフィリエイト広告｜Affiliate ad】
+
+「ねえ、耳元のキラキラ、気づいてくれた？」🤍
+
+今日は東京駅で待ち合わせ。
+
+澄んだ冬の青空と、歴史を感じる赤レンガの駅舎。
+
+ネイビーのコートに合わせたのは、繊細なストーンが輝くシルバーのフープピアス。
+
+動くたびに揺れる華奢なチェーンが、耳元にさりげない華やかさを添えてくれる。
+
+普段のお出かけにも、ちょっと特別な日のデートにも。
+
+💎 SHEIL accessory｜AP0220
+カラー：シルバー
+
+あなたなら、どんなコーデに合わせたい？
+
+――――――
+
+Meet me in Tokyo, Japan. 🇯🇵
+
+A crisp winter morning, a clear blue sky, and the beautiful historic red-brick architecture of Tokyo Station.
+
+Today's accessory is a pair of elegant silver-tone hoop earrings from SHEIL accessory.
+
+Featuring sparkling clear stones and a delicate dangling chain, these earrings add a subtle touch of glamour to a classic winter outfit.
+
+Paired with a navy coat and an ivory knit sweater, they create a timeless and sophisticated look.
+
+✨ Delicate silver-tone hoop design
+✨ Beautiful sparkling accents
+✨ A gently swaying chain
+✨ Elegant styling for everyday outings and romantic dates
+
+Would you wear these on your next date in Japan?
+
+Let's explore Japan, one beautiful accessory at a time. 🤍
+
+※AIによる着用イメージです。
+AI-generated visual representation of the product.
+
+#SORA旅先で待ち合わせ #ピアス #TokyoJapan #JapaneseFashion #SilverEarrings
+
+### ストーリーズ用（下書き）
+今日のデートアクセサリー 🤍
+
+揺れるシルバーピアス
+SHEIL accessory｜AP0220
+
+A little sparkle for your winter date.
+Elegant silver-tone hoop earrings.
+
+PR・アフィリエイト広告｜Affiliate ad
+AIによる着用イメージ｜AI-generated
+
+リンクスタンプ表示名：ピアスを見る｜Shop now
+AP0220専用の成果計測リンクを運営者側で発行・確認する。実URLはGitに記録しない。
