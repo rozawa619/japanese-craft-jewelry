@@ -9,7 +9,7 @@
 - 参考価格：33,000円（税込）、在庫1点表示、純銀・銀線・七宝釉薬・ステンレスチェーン
 - セリフ：「今度は、君の好きな場所に行こうね。」
 - 英訳：Next time, let's go somewhere you love.
-- 状態：prompt_ready / v1-ready
+- 状態：generated_unreviewed / v1-ready
 
 ## 選定・重複・販売経路・原本確認
 2026-12-20 JST: latest handoff, production/SNS ledgers, spec v1.18/template v2.9, affiliate management and Dec15 link inventory, region selection and remaining Yamanashi/Aichi product JSONs checked. Yamanashi 9/12 started; defer three TO LABO published items after recheck: https://tolabo.stores.jp/items/61f8c9d5e859266a8909e6e6 gold HAKU SOLD OUT (silver variant available but different item), https://tolabo.stores.jp/items/612b1733e494337af9341454 diamond dome SOLD OUT, https://tolabo.stores.jp/items 118 Matte&Clear Necklace Square SOLD OUT. Shopify individual product pages inaccessible; collections list prices 34100/48400/484000 but checkout unverified. Official https://tolabo.myshopify.com/pages/%E3%81%94%E6%B3%A8%E6%84%8F notes store inventory inquiry possible; not permanently unavailable. Advance Aichi rank 10, 13 published products, none started. Compared original Tamura wave, Kato navy pendant, Kato green earrings and Chugai duck pin. Choose Tamura wave for near-frontal smiling face, vertical original, strong blue pendant contrast, clear headroom, confirmed stock and item-specific international shipping; Kato BECOS candidate prioritized for research but product detail inaccessible and landscape originals with cropped crown; no exact affiliate route for Tamura. Original 1024x1536 blob 9384e41e8e951d24454ae1c921947cafa9c25fe8 inspected. Center 9:16 x80–944 retains head (crown y~90), both eyes, mouth, complete visible chain and pendant (approx x540–591 y1035–1090), shoulders/outer hair near sides, sufficient pendant and head margins. Frames candidate only if actual preview matches; otherwise Ingredients. No source edits. Distinct wavy shoulder-length dark hair, beige knit and bright smile compared with previous profile and candidate images; full historic face audit incomplete. Exact product/asset/path absent from 95 entries and known SNS registry (14 old TikTok links, zero Instagram); current SNS unverified. Last nine dialogues and repository search 君の好きな場所に行こう (0 matches) checked; not exhaustive. https://tamura.buyshop.jp/items/139420561 retrieved Dec20: JPY33000 tax included, inventory 1, add-to-cart, free domestic shipping above JPY10000, pure silver base/wires, enamel, approx eight firings and polish, seller describes medical-use stainless chain without alloy grade; dimensions/chain length unstated; checkout untested. Item-specific overseas shipping via FedEx Priority listed Asia JPY19000, Oceania 12000, North/Central America 14000, Europe 16000, other regions vary; duties/tax and remote surcharges additional, country-specific checkout unverified. International guide https://tamura.buyshop.jp/items/155723714. Exact seller photo retrieval attempted https://baseec-img-mng.akamaized.net/images/item/origin/092b8aa153c7b16aed979dde5233e5e7.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90 failed; original depicts single rounded square dark blue pendant with diagonal turquoise wave edged in silver, silver bail and fine silver-colored chain; exact product photograph comparison pending, no claim of exact identity. Limited exact name/item search across Amazon/Rakuten/Creema/minne/BECOS found no matching alternate; Discovery Japan and proxy item eligibility unverified. No individual affiliate eligibility, AI imagery permission, tracking or payout verified. Monetization paused. No site, ad or registration changes.
@@ -66,3 +66,48 @@ TikTok・Instagram紹介文は実動画確認後に作成。投稿未確認。�
 
 ## 次の作業
 Generate Aichi episode 1 from unchanged v53 original via Frames only if actual centered 9:16 preview fits head, eyes, mouth, visible chain and pendant with margins, otherwise Ingredients or Gemini new chat. Verify original square blue pendant and turquoise wave lines, size, count, chain, fixed background, direct eye contact and continuous post-speech movement; actual audio/lip sync. Confirm official photo fidelity before publication. Next select remaining 12 published unused Aichi products; revisit deferred Yamanashi TO LABO three and Nara Tenkawa when ordering confirmed.
+
+## Instagramリール紹介文
+
+2026-12-22 下書き。2026-12-22 JST: Instagram attachment authenticated_video_fdbee982cacf2abb2cc9d9a56d89f3bd8027107817af687ec33d5da5cb14dcbf(1).mp4; ffprobe 512×910, 30 fps, 300 video frames, 10.000 s, audio stream duration 9.981667 s. Five contact-sheet samples extracted at 2-second intervals with ffmpeg and visually inspected. Wavy shoulder-length dark hair, beige knit, pale wall, background foliage, fine silver-colored chain and small square dark blue pendant with diagonal turquoise wave broadly match recorded v53 reference features. Full crown, both eyes, mouth, visible chain and pendant fit sampled frames with top/bottom margins. Smile varies between samples; background broadly stable. Fine enamel pattern, exact chain and scale not fully resolved. Original and official seller photograph not directly compared this turn; prior official-photo limitation remains. Actual audio not auditioned, continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical product information; AI-inspired styling identified, no stock or delivery promises. Preserve current active episode.
+
+```text
+Meet me in Ama, Aichi, Japan. 💙
+
+Next time, let's go somewhere you love.
+
+A bright smile and a little piece of the ocean close to my heart.
+
+Today's look is inspired by the Wave cloisonné necklace by Tamura Shippo, a traditional enamel workshop in Aichi.
+
+Beautiful shades of blue and flowing silver lines capture the charm of Owari cloisonné, a traditional Japanese craft.
+
+A little piece of Japanese artistry to wear on our next adventure.
+
+Where would you like to go with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Tamura Wave”.
+
+愛知・あま市で待ち合わせ。
+
+今度は、君の好きな場所に行こうね。
+
+今日のアクセサリーは、田村七宝工芸の「七宝焼ネックレス《波》」をイメージ。
+
+深い青と鮮やかな青緑が織りなす、美しい波模様。
+
+愛知の伝統工芸「尾張七宝」の魅力を、胸元にさりげなく。
+
+優しいベージュのニットに、海を思わせる青の輝きを添えて。
+
+あなたと一緒に、まだ知らない景色を見に行きたいな。♡
+
+次はどこで待ち合わせしようか？
+
+プロフィールのリンクから「田村七宝 波」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
+```
