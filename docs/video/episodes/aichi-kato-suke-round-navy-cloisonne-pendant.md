@@ -91,3 +91,45 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
 ```
+
+## 2026-12-22 TikTok動画検品・紹介文（下書き）
+
+2026-12-22 JST TikTok review: attached 27456926_1797817723590808.mp4. ffprobe H264 512×910, 30 fps, 10.000 s, AAC audio stream 9.981667 s. OpenCV decoded all 300 frames; visually inspected 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97 s contact sheet. Compared latest production ledger and directly inspected v37 original blob d8365ed83d8d019e210c43b5703a2bf81a2493a5. Shoulder-length dark side-parted hair, beige knit, neutral background and single round deep-blue pendant with silver-colored rim/chain match reference broadly. Wider framing than source, full crown, both eyes, mouth, visible chain and complete pendant fit all nine samples; outer shoulders normally cropped. No obvious added jewelry or gross facial artifacts. Exact silver-backed sheen, rim, bail, scale and actual seller-photo fidelity unverified. Background and lighting broadly stable in samples. Blink at 0.5s, lowered gaze with smile at 5.5s, renewed eye contact by 7s and tooth-showing smile at 8.5s and last frame. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp): 0–5s 1.5621322352, 5–10s 1.1012738238, 7–10s 0.9625950330, final second 0.6750464314. Motion metric only, not proof of continuous visual naturalness. No continuous real-time visual playback or actual audio audition; exact line, timing, pronunciation, echo, repetition and lip sync unverified. Caption uses planned line and canonical silver-backed wireless enamel description, official listing caveat and AI disclosure. No price, stock, shipping or affiliate promises. Prior official photo retrieval and exact navy variant availability limitations unresolved. Search terms 加藤七宝 SUKE 紺 / Kato SUKE Navy match target bilingual titles under current normalization/token matching; full catalog uniqueness and live UI search unverified. TikTok draft only; publication unverified. Preserve parallel Instagram work, earlier histories and active episode.
+
+```text
+君の隣がいちばん落ち着く。🤍
+
+愛知県・名古屋で待ち合わせ。
+
+優しい色合いのニットに、胸元で輝く深い青のペンダント。
+
+今日のアクセサリーは、加藤七宝製作所の「尾張七宝 丸透SUKEペンダント 紺」。
+
+無線銀貼七宝の技法を用いた、透明感のある美しい青。
+銀の輝きとガラス質の釉薬が織りなす、シンプルながらも奥行きのあるジュエリーです。
+
+あなたの隣で過ごす、何気ない時間が好き。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「加藤七宝 SUKE 紺」で検索してね。
+
+I feel most at ease when I'm with you. 🤍
+
+A romantic little date in Nagoya, Aichi, Japan.
+
+A soft beige knit sweater paired with a beautifully deep-blue pendant.
+
+Today's jewelry is the Round SUKE Navy Cloisonné Pendant by Kato Shippo.
+
+Crafted using a traditional Japanese silver-backed wireless enameling technique, its rich blue color and delicate shimmer bring a timeless elegance to everyday styling.
+
+Would you spend a quiet, happy moment in Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Kato SUKE Navy”.
+
+※実商品の色合いや細部は公式販売ページでご確認ください。
+Please check the seller's official listing for the actual colors and details.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #尾張七宝 #Nagoya #JapaneseJewelry #CloisonneJewelry
+```
