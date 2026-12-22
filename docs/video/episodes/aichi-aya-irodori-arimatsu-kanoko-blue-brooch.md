@@ -96,3 +96,47 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #有松鳴海絞 #AichiJapan #JapaneseCraft #Shibori
 ```
+
+## 2026-12-22 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-22 JST TikTok internal motion-test review: attached authenticated_video_ec09a5df3e08047e4c5ad1c6afc7197ecf2872ee2b9f4dbd0102521dec86c203(1).mp4. ffprobe H264 512×910, 30 fps, 10.000 s, AAC duration 9.981667 s. OpenCV decoded all 300 frames; visually inspected samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest main production ledger and directly inspected v67 source blob af4321ceb7b1332fb76a9ae5233ef23659ff2788. Short side-parted dark bob, beige jacket over white top, pale blue-gray background and single navy oval brooch on screen-right lapel with straight diagonal rows of small white ring motifs broadly match. Full crown, both eyes, mouth and brooch fit all nine samples with good margins; normal shoulder crop. One visible brooch remains attached, no obvious duplication; fine motif counts and exact scale not established. Background and lighting broadly stable; smile at 5.5s, small head tilt at 7s, warm expression at ending. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp, half-open intervals): first 5s 1.089990533271259, last 5s 0.9270210479624541, 7–10s 0.7328105921855922, final second 0.795639380151099. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned, exact speech, timing, pronunciation, repetition, echo and lip sync unverified; continuous visual playback not performed. PRIOR PUBLICATION HOLD remains: recorded exact seller photo shows irregular curved rows of white ring motifs and distressed pale wooden rim, unlike v67 uniform diagonal rows and smooth thin rim; seller says pictured piece ships. No new seller-photo comparison performed. Do not publish current video or finalize caption before approved source correction and fidelity validation. User-requested bilingual TikTok text is INTERNAL draft only, using planned line and canonical cotton/wood/kanoko facts, explicit AI-vs-product discrepancy caveat. No stock, price, delivery or affiliate promises. Search terms 彩 鹿子絞り / Aya Irodori Kanoko checked against target titles using current normalization; global uniqueness/live site search unverified. Preserve prior holds, parallel Instagram work, existing history and current active episode.
+
+```text
+会うたびに、もっと好きになる。🤍
+
+愛知県・名古屋の有松で待ち合わせ。
+
+上品なベージュのジャケットに、日本の伝統を感じる青いブローチ。
+
+今日のアクセサリーは、彩 Aya Irodoriの「有松・鳴海絞 青の鹿子絞りブローチ」。
+
+布を細かくくくって染める鹿子絞り。
+美しい青の綿布と木の温もりを組み合わせた、日本の手仕事を楽しめるアクセサリーです。
+
+歴史ある有松の街を、あなたと一緒に歩きたいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「彩 鹿子絞り」で検索してね。
+
+Every time I see you, I fall for you a little more. 🤍
+
+A romantic little date in Arimatsu, Nagoya, Japan.
+
+An elegant beige jacket paired with a beautiful indigo-toned textile brooch.
+
+Today's accessory is the Blue Arimatsu Kanoko Shibori Brooch by Aya Irodori.
+
+Kanoko shibori is a traditional Japanese resist-dyeing technique in which small sections of fabric are tied before dyeing.
+
+Beautiful blue cotton and a wooden frame bring the warmth of Japanese craftsmanship to everyday fashion.
+
+Would you explore the historic streets of Arimatsu with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Aya Irodori Kanoko”.
+
+※布の柄の出方には個体差があり、AI着用イメージと実商品では模様や木枠の細部が異なります。実商品は販売元の写真をご確認ください。
+Fabric patterns vary, and the AI styling imagery differs from the actual product in pattern and wooden frame details. Please refer to the seller's photographs.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #有松鳴海絞 #Nagoya #JapaneseJewelry #Shibori
+```
