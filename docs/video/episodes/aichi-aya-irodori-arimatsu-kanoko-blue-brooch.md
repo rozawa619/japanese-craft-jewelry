@@ -1,6 +1,6 @@
 # SORA 愛知編第7話 — 彩 Aya Irodori 有松・鳴海絞 青の鹿子絞りブローチ
 
-2026-12-22 JST | prompt_ready / v1-ready | INTERNAL TEST ONLY — PUBLICATION HOLD (source fidelity)
+2026-12-22 JST | revision_needed / v1-ready | INTERNAL TEST ONLY — PUBLICATION HOLD (source fidelity)
 
 - Product: `aya-irodori-arimatsu-kanoko-blue-brooch`
 - Original: `ai-styling-jp-aya-irodori-arimatsu-kanoko-blue-brooch-v67` / `public/images/styling-jp-aya-irodori-arimatsu-kanoko-blue-brooch-v67.webp` (1536×1024)
@@ -46,3 +46,53 @@ Fixed camera, framing, scale, background and light. Clear dry close-miked female
 Aichi episode 7 internal motion test only from unchanged v67 source; Frames only if actual preview retains full head, face and complete brooch, else Ingredients. Preserve original pattern and placement, verify continuous post-speech movement and audio. HOLD public release until site AI reviews/corrects mismatched exact listed piece and new source is validated, then regenerate from updated official source if necessary. Do not publish or finalize captions while mismatch unresolved. Next new episode from remaining six Aichi products; revisit all fidelity flags, preserve earlier statuses.
 
 Generation, inspection, actual audio, captions and publication unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-22 仮下書き（公開保留・商品画像の修正後に再確認）。2026-12-22 JST: user attachment authenticated_video_ec09a5df3e08047e4c5ad1c6afc7197ecf2872ee2b9f4dbd0102521dec86c203.mp4 opened with OpenCV, 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s show short dark bob, beige jacket, white top, pale blue-gray backdrop and oval navy brooch on screen-right lapel, broadly consistent with documented v67 features. Full crown, eyes, mouth and brooch fit comfortably in all six samples. Slight head tilt and smile in later samples. Fine pattern and rim fidelity, original identity and direct original comparison not independently verified this turn. Previously documented exact seller photo mismatch (irregular curved rows and distressed wood rim vs AI straight diagonal rows and smooth rim) remains unresolved. PUBLICATION HOLD remains in force; requested Instagram caption is provisional internal draft only, explicitly discloses differences, not approved for posting. Actual audio, continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical product details. Preserve active episode.
+
+```text
+Meet me in Arimatsu, Nagoya, Japan. 💙
+
+Every time I see you, I fall for you a little more.
+
+A gentle smile and a little touch of Japanese tradition.
+
+Today's look is inspired by the blue kanoko-shibori brooch by Aya Irodori.
+
+Arimatsu-Narumi shibori is a traditional Japanese textile craft that creates beautiful patterns by tying fabric before dyeing.
+
+The deep blue and delicate white patterns add a touch of elegance to a simple beige jacket.
+
+I'd love to discover more of Japan's beautiful traditions with you.
+
+When can I see you again? ♡
+
+Discover the accessory via the link in my bio.
+Search for “Aya Irodori Kanoko”.
+
+愛知・有松で待ち合わせ。
+
+会うたびに、もっと好きになる。
+
+今日のアクセサリーは、彩 Aya Irodoriの「有松・鳴海絞 青の鹿子絞りブローチ」をイメージ。
+
+布を細かくくくって染め上げる、日本の伝統工芸「有松・鳴海絞」。
+
+深い青と繊細な白の模様が、ベージュのジャケットを上品に彩ります。
+
+日本の美しい手仕事を、普段の装いにさりげなく。
+
+あなたと一緒に、日本の素敵な文化をもっと見つけていきたいな。
+
+次はいつ会える？♡
+
+プロフィールのリンクから「Aya Irodori 鹿子絞り」で探してみてね。
+
+※AI着用イメージは実商品とは絞り模様の配置や木枠の形状・質感が異なります。
+The AI styling imagery differs from the actual product in pattern arrangement and frame details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #有松鳴海絞 #AichiJapan #JapaneseCraft #Shibori
+```
