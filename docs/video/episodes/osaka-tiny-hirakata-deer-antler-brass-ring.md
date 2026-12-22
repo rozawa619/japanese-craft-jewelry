@@ -1,0 +1,48 @@
+# SORA 大阪編第10話 — Tiny 森の記憶 鹿の角リング 真鍮
+
+2026-12-22 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
+
+- Product: `tiny-hirakata-deer-antler-brass-ring`
+- Original: `ai-styling-jp-tiny-hirakata-deer-antler-brass-ring-v59` / `public/images/styling-jp-tiny-hirakata-deer-antler-brass-ring-v59.webp` (1122×1402)
+- [Original](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-tiny-hirakata-deer-antler-brass-ring-v59.webp) · [SORA](https://soracraftjewelry.com/ja/objects/tiny-hirakata-deer-antler-brass-ring/) · [Maker Creema](https://www.creema.jp/item/18767135/detail) · [Authorized retailer](https://its12midnight.com/products/detail/7020)
+- Dialogue: 「君となら、寄り道も楽しそう。」
+- English: Even a little detour sounds fun when I'm with you.
+- 0–1s shift gaze to camera, smile; 1–4.5s dialogue; 4.5–7s silently listen, smile brightens; 7–10s amused smile, breathing and blinks. Hand stays in original pose.
+
+## Selection and verification
+
+2026-12-22 JST: latest production/SNS ledgers (108 entries), county directory, Flow v2.9, Dec15 affiliate inventory and region ranking checked. Seven unused Osaka products remain; re-fetched three current original portraits (Tiny, Leo, Hara); other four visually compared in recent episodes. Selected Tiny for varied outfit/hand composition, near-frontal face with both eyes visible, broad open antler design and multiple retail/overseas routes. Hara official photo https://image1.shopserve.jp/utsuwayayuuyuu.com/pic-labo/llimg/hh2110f.jpg?t=20210724132530 retrieved; bead color/order/shape mismatch compared to original; official JPY28600 stock 1. Azur and Tesoro official listings retrieved, thumbnails insufficient for exact unique stone/setting comparison; Studio Waza prior mismatch; Leo official direct page inaccessible, maker homepage lists JPY4950. Fujimura exact product URL/availability unknown. Tiny original 1122x1402 blob c06393933e54658e78c3365257bd73f104ce2bf0 checked at write. Center 9:16 x167–956 retains both eyes, mouth, ring and hand, but crown clipped at source top and wrist close to bottom boundary, outer hair near edge. Wider fixed Ingredients composition only; actual preview unverified, inference of crown/wrist may alter identity/anatomy. Eyes look screen-right; shift gaze gently toward camera within 1 sec, minimal head movement and no hand gestures. Seller photos from authorized retailer https://its12midnight.com/html/upload/save_image/0303/0303154241_69a682e14cd1c.jpg and https://its12midnight.com/html/upload/save_image/0303/0303154258_69a682f213ac3.jpg visually inspected: one open brass ring with two branching antler tips, general shape shared, but real antler tips are thicker/broader and curvier than AI, apparent gap and fine branches differ. Site AI review/approve or correct before spending credits, hold publication until fidelity resolved; no source edits. Exact product/asset/path absent from 108 prior episodes and known SNS registry (14 old TikTok links, 0 Instagram); live SNS and full historic facial audit incomplete. GitHub phrase search 君となら、寄り道も楽しそう returned zero matches, not exhaustive. Maker Creema https://www.creema.jp/item/18767135/detail indexed 2 months ago: brass, adjustable JP11–15, approx H12xW20xD20mm, ships from Osaka, overseas shipping available, domestic shipping JPY550; fresh direct access failed, current stock unverified. SORA county JSON JPY5500, Hirakata classification. Authorized retailer https://its12midnight.com/products/detail/7020 retrieved Dec22: JPY5500 tax incl, remaining 2, cart, free domestic shipping, exact brass variant, excludes silver version; checkout untested. International guide https://its12midnight.com/user_data/shipping: EMS via email order and PayPal, China/Korea/Taiwan JPY1450, other Asia 1900, Oceania/Canada/Mexico/Middle East/Europe 3150, US 3900, Central/South America except Mexico/Africa 3600; duties and country availability unverified. Rakuten brand category https://item.rakuten.co.jp/its12midnight/c/0000000361/ indexed today with brass variant listed; exact direct listing and stock unverified, silver link excluded. Pinkoi https://jp.pinkoi.com/product/tcpKPmTs indexed 3 weeks ago same maker/material/dimensions, remaining 3; final price and country checkout unverified. A8 Rakuten participation recorded and Creema LinkShare pending; no item-level eligibility, AI ad material permissions, tracking or payouts confirmed. Amazon/BECOS/Discovery/Yahoo/ZenMarket/minne exact-item routes not exhaustively checked; no ad links activated, monetization paused.
+
+## Flow — Ingredients / v1
+
+```text
+Use the supplied original site image as the sole visual reference. Vertical 9:16, 10 seconds if supported. One continuous fixed eye-level boyfriend-POV shot in Hirakata, Osaka, Japan.
+
+From the first frame, use a slightly wider portrait with comfortable headroom, both eyes, the whole mouth, the entire ring-wearing hand, fingertips, wrist and ring visible with clear margins. Preserve her face, short dark bob, taupe jacket, ivory knit top, linen curtain background and lighting. Keep her hand resting on the same lapel in the original pose throughout. Preserve exactly one small open brass antler ring on the original finger, its two branching tips, open gap, branch count, curves, thickness, color and relative size. Do not move or reshape the fingers or add jewelry.
+
+During the first second, gently shift her eyes toward the lens, with only a very slight head movement if needed, and let a warm smile emerge. She says exactly once in natural conversational Japanese:
+君となら、寄り道も楽しそう。
+Use a light, affectionate native Japanese voice, natural pitch accent and accurate lip sync. Finish by 4.5 seconds. She listens silently, her smile gradually brightens, and she gives a tiny amused smile with softly crinkling eyes. Keep warm eye contact, natural breathing, blinking and subtle facial changes through the final frame.
+
+Lock camera, framing, scale, background and lighting. One clean dry close-miked female voice only. No echo, reverb, extra speech, ambient sound, music, captions, logos, new facial marks, hand gestures, distorted fingers, zoom, cuts, freeze frames or loops.
+```
+
+## Gemini — v1
+
+```text
+Create ONE fresh standalone vertical 9:16 video from the attached original site still image only, 10 seconds if supported. One continuous fixed eye-level boyfriend-POV take in Hirakata, Osaka, Japan, not an extension or edit.
+
+Start with a wider portrait showing comfortable headroom, both eyes, whole mouth, the complete ring-wearing hand, fingertips, wrist and ring with margins. Preserve the same fictional adult Japanese woman's face, short dark bob, taupe jacket, ivory knit top, linen curtain background and lighting. Keep her hand resting on the same lapel in the original pose. Preserve exactly one open brass antler ring on the original finger, its two branching ends, open gap, original branch count, curves, thickness, color and relative size. No new jewelry, finger changes or hand gestures.
+
+Within the first second, gently shift her gaze toward the camera with minimal head movement and form a warm smile. She says exactly once in natural native Japanese:
+君となら、寄り道も楽しそう。
+Light, affectionate delivery, natural pitch accent and accurate lip sync, finishing by 4.5 seconds. She listens silently, her smile gradually brightens and her eyes softly crinkle with amusement. Continue natural breathing, blinking, warm eye contact and subtle facial changes until the final frame or the end of the supported duration.
+
+Fixed camera, framing, scale, background and lighting. Clear dry close-miked female voice only. No echo, reverb, extra words, background sound, music, captions, logos, new facial marks, distorted fingers, zoom, cuts, still-frame padding or loops.
+```
+
+## QC and next action
+
+Osaka episode 10: obtain site AI fidelity review or correction of antler thickness, branch shapes and open gap before paid generation. Use approved site source only, Ingredients or Gemini new chat, actual preview must show headroom, both eyes, mouth, entire ring-wearing hand, fingertips, wrist and ring. Shift gaze gently to lens within 1s, keep hand pose fixed, exact ring/finger anatomy, smile and post-speech motion. Verify actual audio/lip sync and official product fidelity before publication. Next select among six remaining Osaka published products, preserving other statuses.
+
+Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
