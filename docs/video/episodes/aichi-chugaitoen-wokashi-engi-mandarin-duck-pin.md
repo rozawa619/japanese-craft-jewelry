@@ -97,3 +97,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #瀬戸焼 #AichiJapan #JapaneseJewelry #PorcelainJewelry
 ```
+
+## 2026-12-22 TikTok動画検品・紹介文（下書き）
+
+2026-12-22 JST TikTok review: attached 247953449_1797896019339984.mp4; ffprobe H264 512×910, 30 fps, 10.000 s, AAC duration 9.981667 s. OpenCV decoded all 300 frames; visually inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected original v72 blob 0706d98be424bc5611bb8ed46f0c8e13caa71b30. Dark low updo with bangs, charcoal collared shirt, pale neutral background, one screen-right chest brooch with two overlapping white ducks and blue, turquoise, orange and gold-colored details broadly match. Crown intersects top frame edge throughout sampled frames; lateral hair margin tight, full eyes and mouth visible. Brooch remains fully visible in nine samples, no obvious duplication or independent bird movement in samples. Existing facial marks visible in original; no obvious new marks at contact sheet resolution. Exact brushwork, silhouettes, size, attachment and official product photograph fidelity remain unverified; prior seller-photo retrieval limitation unresolved. Background and light broadly stable; blink around 0.5 s, smile deepens around 7–8.5 s. Mean absolute grayscale consecutive-frame difference (0–255, later-frame timestamp): 0–5 s 2.154113979298805, 5–10 s 1.2198003233745423, 7–10 s 1.135141106723138, 9–10 s 0.9683829842032967. Motion metric only, not proof of naturalness or continuous fidelity. Actual audio not auditioned; speech timing, exact line, pronunciation, echo, repetition and lip sync unverified. No continuous real-time visual playback. Caption uses planned dialogue and canonical hand-painted porcelain, harmony motif and individual variation; AI disclosure included. No price, stock, shipping or affiliate promises. Search terms 中外陶園 おしどり / Chugai Toen Mandarin Duck match target bilingual titles under normalization/token matching; full catalog uniqueness/live UI search unverified. Draft only, publication unverified. Crown framing requires improvement under specification. Preserve parallel Instagram work, prior histories and active episode.
+
+```text
+これからも、仲良くいようね。🤍
+
+愛知県・瀬戸で待ち合わせ。
+
+落ち着いたチャコールカラーのシャツに、仲良く寄り添う二羽のおしどり。
+
+今日のアクセサリーは、中外陶園の「瀬戸焼のおしどりピンブローチ」。
+
+夫婦円満の象徴として親しまれているおしどりを、白い磁器と繊細な手彩色で表現した可愛らしいアクセサリーです。
+
+焼き物の街、瀬戸ならではの温かみを感じる一品。
+
+私たちも、このおしどりみたいに、ずっと仲良しでいられたらいいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「中外陶園 おしどり」で検索してね。
+
+Let's always stay close, okay? 🤍
+
+A romantic little date in Seto, Aichi, Japan.
+
+An elegant charcoal shirt adorned with two adorable mandarin ducks.
+
+Today's accessory is the Seto Porcelain Mandarin Duck Pin by Chugai Toen.
+
+In Japanese culture, mandarin ducks symbolize marital harmony and a loving relationship. This charming hand-painted porcelain brooch celebrates that beautiful tradition.
+
+Would you share a lifetime of happy memories with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Chugai Toen Mandarin Duck”.
+
+※手彩色のため、実商品の色や模様には個体差があります。
+Each hand-painted piece may vary slightly in color and pattern.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #瀬戸焼 #Aichi #JapaneseJewelry #PorcelainJewelry
+```
