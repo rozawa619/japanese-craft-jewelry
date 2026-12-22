@@ -1,6 +1,6 @@
 # SORA 愛知編第6話 — テトッチオ 豊川のつぶつぶシルバーネックレス
 
-2026-12-22 JST | prompt_ready / v1-ready
+2026-12-22 JST | revision_needed / v1-ready
 
 - Product: `tetoccio-toyokawa-tsubutsubu-silver-necklace`
 - Original: `ai-styling-jp-tetoccio-toyokawa-tsubutsubu-silver-necklace-v60` / `public/images/styling-jp-tetoccio-toyokawa-tsubutsubu-silver-necklace-v60.webp` (1122×1402)
@@ -47,3 +47,53 @@ Fixed camera, framing, scale, background and light throughout. Clear dry close-m
 Generate Aichi episode 6 from unchanged v60 original using Ingredients or Gemini new chat only if wider initial composition retains full head, eyes, mouth, visible chain and whole tiny pendant with margins. Keep original bead count, open circle, scale and no added gemstones. Verify inferred crown/identity, official photo bead layout and count before publication, continuous natural smile and post-speech motion, audio and lip sync. Defer public release if fidelity unresolved; if framing fails refer to site AI. Next new episode from remaining seven Aichi products; preserve other statuses.
 
 Generation, inspection, audio, captions and publication unverified. No captions finalized before inspection.
+
+## Instagramリール紹介文
+
+2026-12-22 下書き。2026-12-22 JST: Instagram attachment authenticated_video_dec82eecfd9cac130411607131578a6f89035f8216eacd3298317fa95e04fd3f.mp4 opened with OpenCV; 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s inspected: short dark bob, gray V-neck knit, bright neutral backdrop and small silver-colored open-circle pendant broadly match documented v60 reference features. Both eyes, mouth, crown, visible chain and pendant fit sampled frames; crown clearance very tight. Tooth-showing smile at 3 s, softer smile and blink at 7 s, eye contact at 9 s. Exact bead count/layout, bail, scale and facial identity not directly compared with original this turn. Existing official-photo comparison identified bead-spacing discrepancy; hold public product introduction pending source review and fidelity confirmation. Actual audio, full continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical product information, identifies AI-inspired styling and explicitly notes potential bead shape/arrangement differences. Preserve active episode.
+
+```text
+Meet me in Toyokawa, Aichi, Japan. 🤍
+
+I love the moments we spend laughing together.
+
+A gentle smile and a little circle of happiness.
+
+Today's look is inspired by the Tsubutsubu silver necklace by tetoccio, a jewelry studio in Toyokawa.
+
+Tiny rounded sterling silver beads form a delicate circle, bringing a subtle sparkle to everyday fashion.
+
+Paired with a simple gray knit, it creates a naturally elegant look.
+
+Even ordinary days feel special when I'm with you.
+
+Will you make me smile again tomorrow? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “tetoccio Tsubutsubu”.
+
+愛知・豊川で待ち合わせ。
+
+君と笑ってる時間が好き。
+
+今日のアクセサリーは、テトッチオの「豊川のつぶつぶシルバーネックレス」をイメージ。
+
+小さな銀の粒が織りなす、可愛らしい輪のモチーフ。
+
+手仕事ならではの温かみと、シルバー925の優しい輝き。
+
+シンプルなグレーのニットに合わせて、飾りすぎない上品な装いに。
+
+あなたと一緒なら、何気ない毎日も特別になるんだ。
+
+明日も私を笑顔にしてくれる？♡
+
+プロフィールのリンクから「テトッチオ つぶつぶ」で探してみてね。
+
+※AI着用イメージと実商品では、銀の粒の形や配列などが異なる場合があります。
+AI styling imagery may differ from the actual product in bead shape and arrangement.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #豊川ジュエリー #AichiJapan #JapaneseJewelry #SilverJewelry
+```
