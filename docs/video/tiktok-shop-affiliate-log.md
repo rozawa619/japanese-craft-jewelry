@@ -234,3 +234,96 @@ AP0220専用の成果計測リンクを運営者側で発行・確認する。�
 - 架空の贈り物デート設定。セリフ「ねえ、あなたがプレゼントしてくれたこのネックレス、すごく素敵。こういうデザイン、大好き。ありがとう。」 約1〜11秒で自然に一度だけ発話。2〜5秒で首元の手を自然に膝またはテーブルへ下ろす。5〜8秒で一瞬ネックレスを見て視線を戻す。8〜11秒に微笑みと感謝、11〜15秒は自然な呼吸・瞬き・微表情。全編で顔・ネックレス全体を見せ、手や髪で隠さない。音声は近接マイク風、無残響、BGM・環境音なし。
 - 広告にする場合はAIによる架空の演出・広告であることを明示し、実際の購入・贈答・試着・使用体験があったとの誤認を避ける。商品一致、規約、利用許諾、広告開示、計測リンクは公開前に確認する。
 - 状態：AI画像・15秒指示文準備済み。実動画生成・15秒対応の可否・検品・投稿文・公開・リンク・成果は未確認。次は動画検品と日英TikTok/Instagram/ストーリーズ文。AP0153/AP0576/AP0220/AP0461を重複防止対象にする。
+
+## 2026-12-22 追記：AP0461 15秒動画・SNS紹介文
+
+- 添付 675888402_1797928189169102.mp4 を確認。512×910、15.0秒、音声トラックあり。3秒間隔の5枚を目視し、冒頭付近で首元に手があり、以降の確認フレームでは手が下がり、表情・視線の変化と馬蹄チャームが確認できる。音声の内容・発話時間・全フレーム・実商品の厳密な寸法/石数/素材一致は未確認。
+- 状態：生成済み・部分目視確認・TikTok/Instagram/ストーリーズの日英投稿文準備済み。公開・計測リンク・成果・入金は未確認。贈り物はAIの架空のデート演出であり実購入・実使用体験として紹介しない。
+
+### TikTok（下書き）
+【PR・アフィリエイト広告】
+
+あなたからのプレゼント、大切にしたいな。🤍
+
+今日は金沢で待ち合わせ。
+
+首元に輝く、小さな馬蹄モチーフのネックレス。
+繊細なジルコニアと華奢なゴールドチェーンが、さりげない華やかさを演出。
+
+大切な人へのプレゼントにも、自分へのご褒美にも。🎁
+
+💎 SHEIL accessory｜AP0461
+
+あなたなら、誰にプレゼントしたい？
+気になった方は商品リンクからチェックしてね。
+
+Meet me in Kanazawa, Japan. 🇯🇵
+A delicate horseshoe necklace with sparkling cubic zirconia. A beautiful gift for someone special or a little treat for yourself.
+
+※AIによる架空のデートシーン・着用イメージです。
+Affiliate ad | AI-generated fictional scene.
+
+#SORA旅先で待ち合わせ #ネックレス #JapaneseFashion #HorseshoeNecklace #GiftIdeas
+
+### Instagram（下書き）
+【PR・アフィリエイト広告｜Affiliate ad】
+
+あなたからのプレゼント。🤍
+
+今日は金沢で待ち合わせ。
+
+柔らかな光が差し込む和カフェで、ふたりだけの穏やかな時間。
+
+首元を彩るのは、繊細なジルコニアが輝く馬蹄モチーフのネックレス。
+
+幸運の象徴として親しまれているホースシュー。
+華奢なチェーンと上品な輝きが、シンプルな装いに特別感を添えてくれる。
+
+大切な人への贈り物にも、自分への小さなご褒美にも。🎁
+
+💎 SHEIL accessory｜AP0461
+カラー：ゴールド・ピンクゴールド・シルバー
+
+あなたなら、どのカラーを選ぶ？
+
+Meet me in Kanazawa, Japan. 🇯🇵
+
+Soft afternoon sunlight, a peaceful traditional Japanese café, and a romantic moment shared with someone special.
+
+Today's featured accessory is a delicate horseshoe necklace from SHEIL accessory.
+
+The horseshoe, traditionally associated with good luck, is decorated with sparkling cubic zirconia and connected to a fine, elegant chain.
+
+Its understated design complements both everyday outfits and sophisticated date-night looks.
+
+✨ Elegant horseshoe motif
+✨ Sparkling cubic zirconia accents
+✨ Delicate, minimalist chain
+✨ Gold, rose gold and silver color options
+✨ A thoughtful gift for someone special
+
+Sometimes, the smallest gifts hold the most beautiful meanings.
+
+Which color would you choose for someone you love?
+
+Let's explore Japan, one beautiful accessory at a time. 🤍
+
+※AIによる架空のデートシーン・着用イメージです。
+AI-generated fictional romantic scene and product visualization.
+
+#SORA旅先で待ち合わせ #ネックレス #JapaneseFashion #HorseshoeNecklace #GiftIdeas
+
+### ストーリーズ（下書き）
+大切な人へのプレゼントに 🤍
+
+幸運を象徴する馬蹄ネックレス
+SHEIL accessory｜AP0461
+
+A little sparkle, a little luck.
+A beautiful gift for someone special.
+
+PR・アフィリエイト広告｜Affiliate ad
+AIによる演出・着用イメージ｜AI-generated
+
+リンクスタンプ：ネックレスを見る｜Shop now
+AP0461専用の報酬計測URLを本人が発行・確認。実URL・動画バイナリはGitに保存しない。公開前にAI演出である旨を動画でも明瞭に開示し、商品一致・広告表示・適用規約を確認。
