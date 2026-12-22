@@ -1,6 +1,6 @@
 # SORA 愛知編第8話 — 田村七宝工芸 ラ・フルール 紺の雫ネックレス
 
-2026-12-22 JST | prompt_ready / v1-ready | INTERNAL TEST ONLY — PUBLICATION HOLD (source fidelity)
+2026-12-22 JST | revision_needed / v1-ready | INTERNAL TEST ONLY — PUBLICATION HOLD (source fidelity)
 
 - Product: `tamura-owari-enamel-la-fleur-navy-drop-necklace-139420572`
 - Original: `ai-styling-jp-tamura-owari-enamel-la-fleur-navy-drop-necklace-139420572-v74` / `public/images/styling-jp-tamura-owari-enamel-la-fleur-navy-drop-necklace-139420572-v74.webp` (1122×1402)
@@ -46,3 +46,54 @@ Fixed camera, framing, scale, background and light. Clear dry close-miked female
 Aichi episode 8: recommend source correction before spending credits. If internal motion test desired, use unchanged v74 via Ingredients or Gemini new chat only with full head/eyes/mouth/chain/pendant margins. Keep source floral pattern and scale, verify inferred crown/identity, eye contact, natural post-speech movement and actual audio/lip sync. HOLD publication and final captions until site AI corrects original, validates against official photo and new video passes QC. Next review remaining five Aichi products and fidelity flags; preserve earlier statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-22 仮下書き（公開保留・商品画像修正後に再確認）。2026-12-22 JST: user attachment authenticated_video_e5e6d14254566468cadfe4eb119e8b5c3dfd6b494a5690b5fe1448e23c157eca(1).mp4 opened with OpenCV; 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s show dark updo, white V-neck knit, blue-gray backdrop and single narrow navy floral drop pendant, broadly consistent with documented v74 reference. Both eyes, mouth, visible chain and full pendant fit sampled frames; crown nearly touches upper edge. Downward gaze and smile at 5 s, camera gaze and smile at 7 s, closed eyes at 9 s sample. Original and seller photo not independently compared this turn; previously recorded mismatch in pendant outline, floral/circle/curl placement and color remains unresolved. PUBLICATION HOLD remains; requested Instagram text is provisional internal draft, explicitly discloses differences, not cleared for posting. Actual audio, continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical product details. Preserve active episode.
+
+```text
+Meet me in Ama, Aichi, Japan. 💙
+
+Seeing you made today a good day.
+
+A shy smile and a little flower close to my heart.
+
+Today's look is inspired by the La Fleur navy drop necklace by Tamura Shippo, a traditional cloisonné workshop in Aichi.
+
+A delicate floral motif, deep blue enamel and fine silver lines capture the beauty of Owari cloisonné, a traditional Japanese craft.
+
+Paired with a simple white knit, it adds a touch of timeless elegance.
+
+Just seeing your face makes my day a little brighter.
+
+When can we meet again? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Tamura La Fleur”.
+
+愛知・あま市で待ち合わせ。
+
+君に会えて、今日はいい日になった。
+
+今日のアクセサリーは、田村七宝工芸の「ラ・フルール 紺の雫ネックレス」をイメージ。
+
+深い紺色の七宝に咲く、淡い色の花。
+繊細な銀線が描く、優美な模様。
+
+愛知の伝統工芸「尾張七宝」の美しさを、胸元にさりげなく。
+
+白いニットに合わせて、清楚で上品な装いに。
+
+あなたに会えるだけで、何気ない一日が特別になるんだ。
+
+次はいつ会えるかな？♡
+
+プロフィールのリンクから「田村七宝 ラ・フルール」で探してみてね。
+
+※AI着用イメージは実商品とは雫の形状や花模様の配置などが異なります。
+The AI styling imagery differs from the actual product in pendant shape and floral pattern details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
+```
