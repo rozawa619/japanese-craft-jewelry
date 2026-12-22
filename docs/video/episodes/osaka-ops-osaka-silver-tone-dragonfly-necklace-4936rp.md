@@ -96,3 +96,47 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #大阪ジュエリー #OsakaJapan #JapaneseJewelry #DragonflyJewelry
 ```
+
+## 2026-12-22 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-22 JST TikTok internal review: attached authenticated_video_6c690cca78b4219a0868185ba303ee93feb2d26f60fb17d7d86477323437b06f(1).mp4. ffprobe H264 512x910, 30fps, 10.000s; AAC duration 9.981667s. OpenCV decoded all 300 frames; inspected nine samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared latest production ledger and directly inspected v56 original blob a37973bba23204b5fa944b600d1381e4dcb714b6. Dark half-up hairstyle, lavender square-neck top, curtain/window, vase and branches, single silver-colored dragonfly pendant broadly match. Wider portrait than source; full crown, both eyes, mouth, visible chain and entire pendant with comfortable margins in samples. Four wings and narrow tail recognizable; fine wing angles, texture, body, bail, chain and scale not fully resolved. No obvious extra jewelry or wing animation in sampled frames; not a continuous playback claim. Background and lighting broadly stable, gentle smile at 5.5s, eyes partly closed with open-mouth smile at 7s, slight head tilt and closed-mouth smile at 8.5s, relaxed smile at end. Mean absolute consecutive-frame grayscale difference (0–255, later-frame timestamp, half-open intervals): 0–5s 1.25688632492717, 5–10s 1.1672954870650183, 7–10s 1.1557029580662392, final second 0.8113796359890111. Motion metric only, not proof of naturalness. Actual audio not auditioned; speech timing, repetition, pronunciation, echo and lip sync unverified; continuous real-time playback not performed. Check mouth opening around 7s by audio audition. Existing source fidelity review/hold remains unresolved: prior official seller photo comparison documented differences in wing angles/texture, head/body and bail. No new seller photo comparison this turn. Internal TikTok draft uses planned line, catalog rhodium-plated tin alloy and silver-tone description, not sterling silver, explicit AI discrepancy disclosure. No price, stock, shipping or affiliate promises. Search terms checked against target bilingual title tokens; global uniqueness and live UI search unverified. Preserve prior hold, parallel Instagram records and active episode.
+
+```text
+ねえ、次はどんな思い出を作ろうか？🤍
+
+大阪で待ち合わせ。
+
+窓辺の柔らかな日差しと、ラベンダー色のブラウス。
+胸元には、そっと羽を広げる銀色のとんぼ。
+
+今日のアクセサリーは、オプス造形の「銀色のとんぼ ペンダント No.4936RP」。
+
+大阪・天王寺の工房が手がける、錫合金を使ったアクセサリー。
+
+ロジウムメッキによる美しい銀色の輝きと、繊細な羽の造形が魅力です。
+
+あなたと一緒に、まだ知らない景色を見に行きたいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「オプス造形 とんぼ」で検索してね。
+
+Hey, what kind of memories shall we make next? 🤍
+
+A romantic little date in Osaka, Japan.
+
+Soft sunlight, a lovely lavender blouse, and a delicate silver-colored dragonfly pendant.
+
+Today's jewelry is the Silver-Tone Dragonfly Pendant No. 4936RP by OPS Zoukei.
+
+Created by a workshop in Tennoji, Osaka, this rhodium-plated tin-alloy pendant captures the delicate beauty of a dragonfly with its four elegant wings.
+
+Where would you like to make your next memory with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “OPS Dragonfly”.
+
+※銀色は色合いを表しており、純銀製ではありません。AI着用イメージと実商品では羽や金具の細部が異なります。
+Silver-tone refers to the color, not the material. Wing and fitting details differ between the AI styling imagery and the actual product.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #金属工芸 #Osaka #JapaneseJewelry #DragonflyJewelry
+```
