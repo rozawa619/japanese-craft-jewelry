@@ -1,6 +1,6 @@
 # SORA 愛知編第3話 — 加藤七宝製作所 雫透 SUKE ピアス
 
-2026-12-21 JST | prompt_ready / v1-ready
+2026-12-22 JST | generated_unreviewed / v1-ready
 
 - Product: `kato-suke-drop-pierced-earrings`
 - Original: `ai-kato-green-cloisonne-styling-v9` / `public/images/kato-green-cloisonne-styling-v9.webp` (1536×1024)
@@ -46,4 +46,52 @@ Lock the camera, framing, background and light from start to finish. Clear dry c
 
 Generate Aichi episode 3 from unchanged v9 original using Ingredients or Gemini new chat only if wider composition retains full head, both eyes, mouth, full screen-left ear and earring with margins. Keep original near-frontal angle, hidden opposite ear, green/gold teardrop and titanium hook as depicted, no duplication, tiny nod only; verify official photo fidelity, identity, background, post-speech motion and actual audio/lip sync. If framing fails defer for site AI. Next new episode from remaining 10 Aichi products; do not rewind previous statuses.
 
-Generation, inspection, actual audio, caption finalization and individual post URLs unverified. No captions finalized before inspection.
+Generation and sampled visual inspection confirmed; actual audio, detailed fidelity and individual post URLs unverified. Instagram draft below.
+
+## Instagramリール紹介文
+
+2026-12-22 下書き。2026-12-22 JST: Instagram attachment 901328764_1797817750209342.mp4 opened with OpenCV; 30 fps, 300 frames (10 s). Six sampled frames at 0, 1, 3, 5, 7 and 9 s visually inspected. Dark side-parted bob, terracotta blouse, neutral backdrop, single visible green teardrop earring on screen-left with fine light-colored rim and hook broadly match documented v9 reference features. Crown, both eyes, mouth, visible ear and whole earring fit sampled frames; lateral hair tight at right edge. Smile develops after apparent speech. Exact enamel pattern, relative scale, fastening, original identity and seller photograph fidelity not directly compared this turn. Actual audio, continuous playback, live search and publication unverified. Caption uses planned dialogue, canonical product information including six listed colors and AI-inspired styling. No stock, delivery or affiliate promises. Preserve active episode.
+
+```text
+Meet me in Nagoya, Aichi, Japan. 💚
+
+Can I lean on you a little today?
+
+A gentle smile and a beautiful drop of green.
+
+Today's look is inspired by the SUKE cloisonné drop earrings by Kato Shippo, a jewelry workshop in Nagoya.
+
+The glossy green enamel captures the beautiful depth of Owari cloisonné, a traditional Japanese craft.
+
+Paired with a warm terracotta blouse, it adds a touch of sophisticated elegance.
+
+Which color would you choose for me?
+
+Can we spend a little more time together today? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Kato SUKE Drop”.
+
+愛知・名古屋で待ち合わせ。
+
+今日は君に甘えてもいい？
+
+今日のアクセサリーは、加藤七宝製作所の「雫透 SUKE ピアス」をイメージ。
+
+透明感のある深緑と、美しいしずくのフォルム。
+
+愛知の伝統工芸「尾張七宝」の魅力を、耳元にさりげなく。
+
+テラコッタ色のブラウスに合わせて、落ち着いた大人の装いに。
+
+全6色のカラーバリエーション。
+あなたなら、私に何色を選んでくれる？
+
+今日はもう少しだけ、一緒にいてね。♡
+
+プロフィールのリンクから「加藤七宝 雫透」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
+```
