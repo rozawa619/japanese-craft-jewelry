@@ -1,6 +1,6 @@
 # SORA 東京編第11話 — 八丈民芸やました 本場黄八丈ピアス（しずく型）
 
-2026-12-22 JST | prompt_ready / v1-ready | SOURCE VARIANT REVIEW REQUIRED BEFORE RELEASE
+2026-12-22 JST | generated_unreviewed / v1-ready | SOURCE VARIANT REVIEW REQUIRED BEFORE RELEASE
 
 - Product: `hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272`
 - Original: `ai-styling-jp-hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272-v61` / `public/images/styling-jp-hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272-v61.webp` (1122×1402)
@@ -46,3 +46,53 @@ Fixed camera, framing, scale, background and lighting throughout. Clear dry clos
 Tokyo episode 11: before paid generation, obtain site AI approval or correction of A/B woven pattern fidelity against seller photo. Use approved site source only, Ingredients or Gemini new chat, and verify actual preview shows full head, eyes, mouth, complete screen-left ear and earring. Preserve exact pattern and position, near-frontal gaze, continuous smile and actual audio/lip sync. Hold publication and final captions until exact variant fidelity resolved and video QC passes. Next select from four unused published Tokyo items or recheck corrected Aichi originals; preserve other statuses.
 
 Generation, inspection, audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-22 仮下書き（商品柄の照合後に再確認）。2026-12-22 JST: Instagram attachment authenticated_video_f2cb43d72fc76c1eca3a2d7212217aeab6e175b8ee590fa4c2a922163ca5067a(1).mp4 opened using OpenCV: 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7, 9 s inspected: dark shoulder-length bob, ivory textured top, warm beige background, visible screen-left yellow patterned teardrop earring consistent with documented v61 features. Crown, both eyes, mouth and complete visible earring fit all sampled frames; tooth-showing smile at 3, 7, 9 s. Exact weave, stud and rim fidelity against v61 and seller A/B variants not directly compared this turn. Existing source variant review remains required before release; caption is provisional draft with explicit AI difference notice. Audio not auditioned, continuous playback, live search and publication unverified. Caption uses planned line and canonical product details. Preserve active episode.
+
+```text
+Meet me on Hachijojima Island, Tokyo, Japan. 💛
+
+Being with you makes me smile without even trying.
+
+A sweet smile and a little touch of golden sunshine.
+
+Today's look is inspired by the Kihachijo silk teardrop earrings by Hachijo Mingei Yamashita.
+
+Kihachijo is a traditional Japanese silk textile, known for its beautiful colors created using natural plant dyes.
+
+The warm golden-yellow fabric adds a delicate touch of Japanese craftsmanship to a simple ivory blouse.
+
+I'd love to explore this beautiful island with you someday.
+
+Will you come with me? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Kihachijo Teardrop”.
+
+東京・八丈島で待ち合わせ。
+
+君といると、自然に笑顔になれる。
+
+今日のアクセサリーは、八丈民芸やましたの「本場黄八丈のしずくピアス」をイメージ。
+
+八丈島に受け継がれる伝統の絹織物「黄八丈」。
+
+植物染料が生み出す温かみのある黄色と、繊細な織り模様が魅力です。
+
+アイボリーのブラウスに合わせて、自然体で優しい装いに。
+
+いつかあなたと、八丈島の美しい景色を見に行きたいな。
+
+一緒に行ってくれる？♡
+
+プロフィールのリンクから「黄八丈 しずくピアス」で探してみてね。
+
+※AI着用イメージと実商品では、織り模様や金具の細部が異なる場合があります。
+AI styling imagery may differ from the actual product in textile patterns and fitting details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #黄八丈 #Hachijojima #JapaneseJewelry #Kihachijo
+```
