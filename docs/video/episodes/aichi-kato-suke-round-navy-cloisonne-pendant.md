@@ -1,6 +1,6 @@
 # SORA 愛知編第2話 — 加藤七宝製作所 丸透SUKEペンダント 紺
 
-2026-12-21 JST | prompt_ready / v1-ready
+2026-12-22 JST | generated_unreviewed / v1-ready
 
 - Product: `kato-suke-round-navy-cloisonne-pendant`
 - Original asset: `ai-styling-jp-kato-suke-round-navy-cloisonne-pendant-v37` / `public/images/styling-jp-kato-suke-round-navy-cloisonne-pendant-v37.webp` (1536×1024)
@@ -46,3 +46,48 @@ Fixed framing, camera, background and light throughout. Clear dry close-miked fe
 Generate Aichi episode 2 with unchanged Kato navy pendant v37 using Ingredients or Gemini new chat, only proceed if wider first framing shows headroom, both eyes, full mouth, visible chain and pendant. Verify inferred crown/identity, exact pendant color/shape/relative size against official photo, direct eye contact, fixed background, continuous post-speech motion, actual audio and lip sync. If framing fails stop and defer pending site AI. Next select from remaining 11 Aichi candidates, recheck availability and source fidelity; keep previous episode statuses.
 
 Generation, inspection, captions, individual post URLs and publication not yet confirmed. No captions finalized before video inspection.
+
+## Instagramリール紹介文
+
+2026-12-22 下書き。2026-12-22 JST: Instagram attachment 27456926_1797817723590808(1).mp4 opened with OpenCV; 512×910, 30 fps, 300 frames (10 s). Six sampled frames at 0, 2, 4, 6, 8, 9.9 s visually inspected. Shoulder-length dark hair, beige knit, plain neutral backdrop, single round deep-blue pendant and fine silver-colored chain broadly match documented episode 2 reference features. Crown, both eyes, mouth, visible chain and pendant fit all sampled frames. Downward glance at 6 s and renewed direct gaze with tooth-showing smile by 8 s. Exact enamel color, rim, relative size and facial fidelity against v37 original and official seller photograph not directly verified this turn; previous official-photo limitation remains. Audio not auditioned, continuous playback, actual speech timing, live search and publication unverified. Caption uses planned dialogue and canonical product details, AI-inspired styling disclosed. No stock/delivery promises, preserve active episode.
+
+```text
+Meet me in Nagoya, Aichi, Japan. 💙
+
+I feel most at ease when I'm with you.
+
+A gentle smile, a quiet moment, and a beautiful touch of deep blue.
+
+Today's look is inspired by the round SUKE pendant in navy by Kato Shippo, a cloisonné workshop in Nagoya.
+
+The rich blue enamel and subtle silver-backed shimmer reflect the beauty of Owari cloisonné, a traditional Japanese craft.
+
+Simple, elegant, and perfect for everyday moments.
+
+Can I stay by your side a little longer? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Kato SUKE Navy”.
+
+愛知・名古屋で待ち合わせ。
+
+君の隣がいちばん落ち着く。
+
+今日のアクセサリーは、加藤七宝製作所の「丸透SUKEペンダント 紺」をイメージ。
+
+深みのある紺色と、銀貼りの繊細なきらめき。
+
+愛知の伝統工芸「尾張七宝」の美しさを、普段の装いにさりげなく。
+
+優しいベージュのニットに、小さな青の輝きを添えて。
+
+あなたと過ごす何気ない時間が、私にとっては特別なんだ。
+
+もう少しだけ、隣にいてもいい？♡
+
+プロフィールのリンクから「加藤七宝 SUKE 紺」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
+```
