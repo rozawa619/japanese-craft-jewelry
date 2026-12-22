@@ -97,3 +97,48 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
 ```
+
+## 2026-12-22 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-22 JST TikTok internal motion-test review: authenticated_video_e5e6d14254566468cadfe4eb119e8b5c3dfd6b494a5690b5fe1448e23c157eca.mp4. ffprobe H264 512×910, 30 fps, 10.000 s, AAC duration 9.981667 s. OpenCV decoded all 300 frames and inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v74 original blob d9b53d7b2045868a48b468fec7a368dfe8a08ed3. Dark updo, white V-neck knit, blue-gray neutral background, single navy teardrop pendant with pale flower and fine chain broadly match. Wider portrait than source, both eyes, mouth, chain and whole pendant visible in samples; crown extremely close to top edge, insufficient comfortable headroom. No obvious extra jewelry; exact scale, silver-line pattern and attachment not fully established. Background/light broadly stable in samples; lowered gaze and smile around 5.5s, renewed eye contact and smile at 7s, gentle smile at end. Mean absolute grayscale consecutive-frame differences (0–255; later-frame timestamp, half-open intervals): 0–5s 1.094106687670551, 5–10s 0.9119556862408426, 7–10s 0.7341227153922467, 9–10s 0.7139983974358975. Motion metric only; not proof of continuous naturalness. Actual audio not auditioned; exact dialogue, timing, pronunciation, repetition, echo and lip sync unverified. Continuous real-time playback not performed. PRIOR PUBLICATION HOLD remains: recorded official product photo shows broader rounded triangular drop, pale blue flower, four green circular details and angular silver-line curls; AI source has elongated narrow drop and altered motif/color placement. No new seller-photo comparison this turn. Hold publication and final caption until approved source correction, validation and regenerated video QC. User-requested bilingual TikTok text is internal draft only, based on recorded dialogue and canonical pure silver/enamel facts, explicit shape/pattern discrepancy and AI disclosure. No stock, price, delivery, shipping or affiliate promises. Search terms checked against target titles under search normalization; full catalog uniqueness and live search unverified. Preserve existing Instagram work, earlier records, holds and active episode.
+
+```text
+君に会えて、今日はいい日になった。🤍
+
+愛知県・あま市で待ち合わせ。
+
+白いニットに、胸元で美しく輝く紺色の雫。
+
+今日のアクセサリーは、田村七宝工芸の「七宝焼ネックレス雫型《ラ・フルール:紺》」。
+
+愛知県の伝統工芸、尾張七宝。
+
+純銀の素地と繊細な銀線、焼き付けた釉薬が織りなす美しい花模様。深い紺色に咲く小さな花が、上品な装いを引き立ててくれます。
+
+あなたに会える日が、もっと増えたらいいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「田村七宝 ラ・フルール 紺」で検索してね。
+
+Seeing you made my day. 🤍
+
+A romantic little date in Ama, Aichi, Japan.
+
+A soft white knit top paired with an elegant navy floral pendant.
+
+Today's jewelry is the La Fleur Navy Drop Necklace by Tamura Shippo.
+
+Using pure silver, delicate silver wires and fired enamel glazes, this beautiful piece celebrates the artistry of traditional Owari cloisonné.
+
+A little flower blooming against a deep-blue background.
+
+Would you spend another lovely day in Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Tamura La Fleur Navy”.
+
+※AI着用イメージと実商品では、ペンダントの形状や花模様の細部が異なります。実商品は作り手の公式写真をご確認ください。
+The AI styling imagery differs from the actual product in pendant shape and floral details. Please refer to the maker's official photographs.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #尾張七宝 #Aichi #JapaneseJewelry #CloisonneJewelry
+```
