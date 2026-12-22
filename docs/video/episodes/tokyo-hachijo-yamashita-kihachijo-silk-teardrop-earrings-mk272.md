@@ -1,0 +1,48 @@
+# SORA 東京編第11話 — 八丈民芸やました 本場黄八丈ピアス（しずく型）
+
+2026-12-22 JST | prompt_ready / v1-ready | SOURCE VARIANT REVIEW REQUIRED BEFORE RELEASE
+
+- Product: `hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272`
+- Original: `ai-styling-jp-hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272-v61` / `public/images/styling-jp-hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272-v61.webp` (1122×1402)
+- [Original](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272-v61.webp) · [SORA](https://soracraftjewelry.com/ja/objects/hachijo-yamashita-kihachijo-silk-teardrop-earrings-mk272/) · [Seller](https://store.shopping.yahoo.co.jp/8jomingei/mk-272.html)
+- Dialogue: 「君といると、自然に笑顔になれる。」
+- English: Being with you makes me smile without even trying.
+- 0–1s bright eye contact; 1–4.5s dialogue; 4.5–7s listen and delighted smile; 7–10s relaxed warm smile, breathing and blinking.
+
+## Selection and verification
+
+2026-12-22 JST: checked latest production and SNS ledgers, Flow v2.9, Dec15 affiliate inventory and tourism region ranking. Aichi four remaining original-photo issues documented in previous episode, no approved correction established; temporarily defer Caravella, KOTORODROP, Omin and Tamura Kaisai without marking complete. Recounted directory IDs against episode product IDs for all tourism TOP10: unused raw files Tokyo 7 (5 published, 2 drafts), Osaka 9, Chiba 5, Kyoto 10, Fukuoka 2, Kanagawa 7, Nara 1, Yamanashi 3, Hokkaido 6, Aichi 4. Other than Tokyo, counts include possible drafts and are not confirmed published counts. Tokyo 10 already started / 15 published; examined all seven Tokyo unused JSONs and five published original images, excluded Hatakeyama two drafts. Selected Hachijo for bright direct smile, distinctive textile craft, affordable current listing with product-specific Yahoo affiliate introduction UI, and relatively favorable vertical framing. Compared Kens Session actual photo, V plate and garnet broad concept but contour and link differences; older indexed seller price differs from catalog. Kaname original oval vs octagonal listing, Alsomitra and Italu-ya hand framing risks. Original 1122x1402 blob 112bf12f883e7f1846e671e14055d4cb3722fef1 verified unchanged at write; center 9:16 approx x167–956 includes eyes, mouth and full screen-left earring, but outer hair near edges and only very small crown headroom. Ingredients wider initial composition recommended; actual preview unverified. Original earring yellow teardrop with dark diamond-like lattice, gold-color rim, stud and connector. Seller official image https://item-shopping.c.yimg.jp/i/n/8jomingei_mk-272 visually inspected: A and B are golden-yellow woven teardrops with gold-color studs/links and rims, diagonal woven stripes/checks; source differs in fine weave layout and rim detail, no exact A/B match claimed. Before paid generation, recommend site AI approve or correct source against selected A/B; before publication, resolve exact variant fidelity and regenerate if source changes. No source edits. Product/asset/path absent from 104 production episodes and SNS registry; 14 old TikTok, zero IG links. Live SNS and full historic visual face audit incomplete. Phrase search 君といると、自然に笑顔になれる zero matches, not exhaustive. Yahoo seller https://store.shopping.yahoo.co.jp/8jomingei/mk-272.html current crawl Dec22 JPY1800, domestic shipping JPY430, free over JPY10000, A/B choices, Dec24–28 dispatch displayed, cart button; old crawl JPY1600 not current, variant stock and checkout unverified. Product code mk-272, approx 30x10mm, silk fabric per county JSON and maker https://www.ki8jo.com/kihachijo/ describes plant-dyed handwoven silk; metal alloy unspecified. Official maker Hachijojima, Tokyo. Yahoo direct affiliate launched Jan26 2026 per https://www.lycorp.co.jp/ja/news/release/020041/ ; current product page displays affiliate introduction link, actual rate and account eligibility not verified. NAINS (former ValueCommerce) https://www.valuecommerce.ne.jp/pickup/yahoo_af/ already noted as candidate in management ledger; product Dec15 registry marks nains. Buyee https://media.buyee.jp/pr/addtobuyee-app-download/ja/ general Yahoo purchase proxy candidate, exact variant/country/fees/checkout unverified. Limited exact search did not establish Rakuten/Amazon/Creema/minne/BECOS same item; Discovery/ZenMarket eligibility and exhaustive market checks incomplete. No registrations, AI ad material permissions, item-level approved earnings, tracking or payouts verified. Site monetization remains paused; no site changes.
+
+## Flow — Ingredients / v1
+
+```text
+Use only the supplied original site image as the visual reference. Vertical 9:16, 10 seconds if supported, one continuous fixed eye-level boyfriend-POV shot in Hachijojima, Tokyo, Japan.
+
+From the first frame, use a slightly wider portrait with comfortable headroom, both eyes, the entire mouth, the visible screen-left ear and the full teardrop earring including its gold-colored stud and connecting ring, with clear margins. Preserve her original face, dark shoulder-length hair, ivory textured top, warm beige background and lighting. Keep the same yellow woven silk teardrop, dark woven lines, fine gold-colored rim, stud, connector, relative size and position exactly as in the supplied reference. Do not enlarge it, change its pattern, reveal or add jewelry on the hidden ear, or touch the earring. Hands stay outside the frame.
+
+She maintains the original near-frontal three-quarter head angle and looks warmly into the camera. She says exactly once in natural conversational Japanese:
+君といると、自然に笑顔になれる。
+Use a cheerful, gently affectionate native Japanese voice, natural pitch accent and accurate lip sync. Finish by 4.5 seconds. She silently listens, her eyes soften, her cheeks lift into a delighted smile around 6 seconds, then she relaxes into a warm natural smile. Continue natural breathing, blinking and subtle facial changes until the final frame.
+
+Lock camera, framing, scale, background and lighting. One clean dry close-miked female voice only. No echo, reverb, extra speech, ambient sound, music, captions, logos, new facial marks, zoom, cuts, freeze frames or loops.
+```
+
+## Gemini — v1
+
+```text
+Create ONE fresh standalone vertical 9:16 video from the attached original site still image only, 10 seconds if supported. A single fixed eye-level boyfriend-POV take in Hachijojima, Tokyo, Japan, not an extension or edit.
+
+Start with a slightly wider portrait showing comfortable headroom, both eyes, whole mouth, the visible screen-left ear and the complete yellow teardrop earring including its gold-colored stud and connector with margins. Preserve the same fictional adult Japanese woman's face, shoulder-length dark hair, ivory textured top, warm beige background and lighting. Preserve the exact yellow woven silk pattern, dark woven lines, gold-colored rim, stud, connector, relative size and wearing position. Keep the original near-frontal three-quarter angle and other ear concealed by hair. No new jewelry, enlargement or hand gestures.
+
+She meets the viewer's eyes with a bright smile and says exactly once in natural native Japanese:
+君といると、自然に笑顔になれる。
+Cheerful, gently affectionate delivery, natural pitch accent and accurate lip sync, finishing by 4.5 seconds. She listens silently, her eyes soften and cheeks lift into a delighted smile around 6 seconds, then relaxes into a warm natural smile. Keep natural blinking, breathing and subtle facial motion until the last frame or end of supported duration.
+
+Fixed camera, framing, scale, background and lighting throughout. Clear dry close-miked female voice only. No echo, reverb, extra words, background sound, music, captions, logos, new facial marks, zoom, cuts, still-frame padding or loops.
+```
+
+## QC and next action
+
+Tokyo episode 11: before paid generation, obtain site AI approval or correction of A/B woven pattern fidelity against seller photo. Use approved site source only, Ingredients or Gemini new chat, and verify actual preview shows full head, eyes, mouth, complete screen-left ear and earring. Preserve exact pattern and position, near-frontal gaze, continuous smile and actual audio/lip sync. Hold publication and final captions until exact variant fidelity resolved and video QC passes. Next select from four unused published Tokyo items or recheck corrected Aichi originals; preserve other statuses.
+
+Generation, inspection, audio, captions and individual publication URLs unverified. No captions finalized.
