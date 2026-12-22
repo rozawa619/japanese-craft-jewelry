@@ -90,3 +90,53 @@ AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
 
 #SORA旅先で待ち合わせ #尾張七宝 #Nagoya #JapaneseJewelry #CloisonneJewelry
 ```
+
+## Instagramリール紹介文
+
+2026-12-22 下書き。2026-12-22 JST: attachment authenticated_video_a6d1b79f6e4a3c6ed9695db30be3257076644ac99254e7ab9a4061056a878962(1).mp4 inspected at 0, 1, 3, 5, 7, 9 s. OpenCV reports 512×910, 30 fps, 300 frames. Ivory top, table-resting hand and round blue ring broadly match documented episode 5. Ring and fingertips visible, but crown, lateral head and wrist cropped. Smile deepens at 7 and 9 s. Original/seller photo comparison, exact fidelity, actual audio, continuous playback, live search and publication unverified. Caption uses planned line and canonical product information, AI-inspired styling and six color variants. Preserve active episode.
+
+```text
+Meet me in Nagoya, Aichi, Japan. 💙
+
+I wish moments like this could last forever.
+
+A sweet smile across the table and a little sparkle of deep blue.
+
+Today's look is inspired by the SUKE round cloisonné ring by Kato Shippo, a traditional enamel workshop in Nagoya.
+
+The glossy blue enamel and simple circular design capture the timeless beauty of Owari cloisonné.
+
+Paired with an ivory blouse, it adds an elegant touch of color to everyday fashion.
+
+Sometimes, just sitting across from you is enough to make me happy.
+
+Shall we stay here a little longer? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Kato SUKE Ring”.
+
+愛知・名古屋で待ち合わせ。
+
+こんな時間がずっと続いたらいいな。
+
+今日のアクセサリーは、加藤七宝製作所の「SUKE 丸透リング」をイメージ。
+
+吸い込まれそうな深い青と、つややかな七宝の輝き。
+
+愛知の伝統工芸「尾張七宝」の美しさを、指先にさりげなく。
+
+アイボリーのブラウスに合わせて、優しく上品な装いに。
+
+全6色のカラーバリエーション。
+あなたなら何色を選んでくれる？
+
+向かい合って笑っているだけで、幸せな気持ちになれるんだ。
+
+もう少しだけ、一緒にいようね。♡
+
+プロフィールのリンクから「加藤七宝 丸透リング」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
+```
