@@ -1,0 +1,48 @@
+# SORA 大阪編第11話 — azur.jewelry ソーラークォーツのネックレス／SV925
+
+2026-12-23 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE GENERATION AND RELEASE
+
+- Product: `azur-osaka-solar-quartz-teardrop-silver-necklace`
+- Original: `ai-styling-jp-azur-osaka-solar-quartz-teardrop-silver-necklace-v55` / `public/images/styling-jp-azur-osaka-solar-quartz-teardrop-silver-necklace-v55.webp` (1448×1086)
+- [Original](https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-azur-osaka-solar-quartz-teardrop-silver-necklace-v55.webp) · [SORA](https://soracraftjewelry.com/ja/objects/azur-osaka-solar-quartz-teardrop-silver-necklace/) · [Official](https://shop.azur-jewelry.com/items/141726364) · [Creema](https://www.creema.jp/item/20669599/detail) · [Pinkoi](https://en.pinkoi.com/product/gvVBfQSW)
+- Dialogue: 「君の笑顔を見ると、私も嬉しくなる。」
+- English: Seeing you smile makes me happy, too.
+- 0–1s gentle eye contact; 1–5s dialogue; 5–7s listen, eyes soften; 7–10s brighter natural smile, breathing and blinking.
+
+## Selection and verification
+
+2026-12-23 JST: latest main production/SNS ledgers, Flow v2.9, regional directory and Dec15 affiliate links checked. 109 episodes, Osaka 10/16 started before this entry; six unused items. Retrieved three current original portraits azur, Tesoro, Leo; other three compared recently. Selected azur for frontal eye contact, simple single pendant, official listing and newly found Creema/Pinkoi purchase routes. Tesoro official JPY14300 stock1, natural one-off stone and thin Y drop require fidelity review, crown clipped; Leo official product URL inaccessible, category JPY4950 stock2 in two-month-old crawl, hand framing risk. Current azur original 1448x1086 blob 4ea8ff3c8a7842a0a10c1a3c00d1d2712d1020d7 verified at write. Center 9:16 width ~611 x419–1030 includes both eyes, mouth, visible chain and pendant (near x700–765 y910–1035), but crown touches top and only ~51px below pendant, outer hair tight; Ingredients wider fixed composition, actual preview unverified. Seller thumbnail https://baseec-img-mng.akamaized.net/images/item/origin/12299c653ed992b04a96244c0a1b1be4.jpg?im=Resize%2Cwidth%3D146%2Ctype%3Dnormal&imformat=generic&q=90 and wearing thumbnail inspected: milky teardrop and silver setting broadly shared; original's triangular bail, stone inclusions, claws and chain detail not established as matching. Full-res photo retrieval failed; one-off piece requires source review/approval or correction before paid generation, hold publication until exact fidelity verified. No source edits. Exact product/asset/path absent from 109 prior records and known SNS registry (14 old TikTok, zero IG); full historical face audit/live SNS incomplete. GitHub phrase search 君の笑顔を見ると、私も嬉しくなる returned zero matches, not exhaustive. Official https://shop.azur-jewelry.com/items/141726364 retrieved Dec23 JPY35200 cart available, one-off, stone 15x25mm, motif 16x36mm, silver925 setting and 50cm chain, free domestic shipping; exact stock count and checkout unverified. Creema https://www.creema.jp/item/20669599/detail same name/maker/price, indexed three months ago remaining1, free domestic shipping, overseas Asia JPY2200, Oceania/Canada/Central America/Middle East/Europe JPY3600, South America/Africa JPY4100, USA JPY4400; direct fresh access failed, exact same stone, current stock, destination and fees unverified. Pinkoi https://en.pinkoi.com/product/gvVBfQSW proxy listing via iichi indexed three months ago; direct iichi item and same stone identity, live checkout and country eligibility unverified. Creema LinkShare pending, no approved item-level affiliate earnings. Limited searches did not establish matching Rakuten/Amazon/minne listings; BECOS, Discovery, Yahoo and ZenMarket exact eligibility not verified or exhaustively checked. No AI material authorization, tracking, payout or ad links. Monetization paused, no site changes.
+
+## Flow — Ingredients / v1
+
+```text
+Use the supplied site-approved original image as the sole visual reference. Vertical 9:16, 10 seconds if supported, one continuous fixed eye-level boyfriend-POV shot in Osaka, Japan.
+
+From the first frame, use a slightly wider portrait with comfortable headroom, both eyes, the whole mouth, the visible chain and entire teardrop pendant with generous space below its tip. Preserve her original face, dark updo, loose strands, ivory V-neck textured top, muted olive-gray background and lighting. Preserve exactly one milky translucent solar quartz teardrop, its natural internal markings, exact silhouette, silver setting, claws, bail, fine chain, relative size and wearing position as shown. No new stones, added jewelry, enlargement or pendant rotation. Hands remain outside the frame.
+
+She looks directly into the camera with her gentle smile and says exactly once in native conversational Japanese:
+君の笑顔を見ると、私も嬉しくなる。
+Use a warm, quietly affectionate voice, natural Japanese pitch accent and accurate lip sync. Finish by 5 seconds. She listens silently, her eyes soften and her cheeks lift into a natural, slightly tooth-showing smile. Continue warm eye contact, natural breathing, irregular blinking and subtle facial changes through the final frame.
+
+Lock the camera, framing, scale, background and lighting. One clean dry close-miked female voice only. No echo, reverb, extra speech, ambient sound, music, captions, logos, new facial marks, zoom, cuts, freeze frames or loops.
+```
+
+## Gemini — v1
+
+```text
+Create ONE fresh standalone vertical 9:16 video from the attached site-approved original image only, 10 seconds if supported. One continuous fixed eye-level boyfriend-POV take in Osaka, Japan, not an extension or edit.
+
+Start with a slightly wider portrait showing comfortable headroom, both eyes, whole mouth, visible chain and complete teardrop pendant, with space below its tip. Preserve the same fictional adult Japanese woman's face, dark updo, loose strands, ivory V-neck textured top, muted olive-gray background and lighting. Keep exactly one milky translucent solar quartz teardrop with its original natural internal markings, silhouette, silver setting, claws, bail, fine chain, relative size and wearing position. Do not enlarge, rotate or redesign the pendant, add stones or jewelry, or introduce hands.
+
+She meets the viewer's eyes and says exactly once in natural native Japanese:
+君の笑顔を見ると、私も嬉しくなる。
+Warm, quietly affectionate delivery, natural pitch accent and accurate lip sync, finishing by 5 seconds. She then listens silently, her eyes soften and cheeks lift into a naturally brighter smile showing a little of her teeth. Maintain warm eye contact, natural breathing, irregular blinking and subtle facial changes until the final frame or the end of the supported duration.
+
+Fixed camera, framing, scale, background and light. Clear dry close-miked female voice only. No echo, reverb, extra speech, background sound, music, captions, logos, new facial marks, zoom, cuts, still-frame padding or loops.
+```
+
+## QC and next action
+
+Osaka episode 11: obtain high-resolution official front/reverse photos and site AI approval or correction of one-off stone, silver setting, claws, bail and chain before paid generation. Update recorded asset if changed. Use approved site source only, Ingredients or Gemini new chat; actual preview must show headroom, full face, visible chain and pendant tip with margins. Keep exact stone and setting, direct gaze, natural smile and continuous post-speech motion. Verify actual audio/lip sync and source fidelity before release. Next assess five remaining Osaka published products, preserving other statuses.
+
+Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
