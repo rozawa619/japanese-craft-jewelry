@@ -1,6 +1,6 @@
 # SORA 愛知編第9話 — 田村七宝工芸 七宝焼ネックレス雫型《木の葉：紫黄》
 
-2026-12-22 JST | prompt_ready / v1-ready | CONDITIONAL DRAFT — GENERATION AND PUBLICATION HOLD
+2026-12-22 JST | revision_needed / v1-ready | CONDITIONAL DRAFT — GENERATION AND PUBLICATION HOLD
 
 - Product: `tamura-owari-enamel-leaf-purple-yellow-drop-necklace`
 - Current uncorrected original: `ai-styling-jp-tamura-owari-enamel-leaf-purple-yellow-drop-necklace-v37` / `public/images/styling-jp-tamura-owari-enamel-leaf-purple-yellow-drop-necklace-v37.webp` (1536×1024)
@@ -46,3 +46,53 @@ Fixed camera, framing, subject scale, background and light throughout. Retain ex
 Aichi episode 9 conditional draft: do not spend generation credits or publish using existing v37. Site AI to correct outline, asymmetrical purple/yellow/pale color fields and fine lines against official photo, retain identity and existing greenery, provide headroom and chest margin. Recheck current approved site asset, exact photo fidelity and actual 9:16 preview; update recorded asset ID/path if changed. Then use Ingredients or Gemini with approved source only. Verify complete pendant, gaze, natural nod, continued smile and actual audio/lip sync. Next assess four remaining Aichi products and consider pausing Aichi for site correction rather than producing further hold-only videos; preserve prior statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-22 仮下書き（公開保留・商品画像照合後に再確認）。2026-12-22 JST: user attachment authenticated_video_16a75cbf75432d7681fedca11b467aeb3fa24aecf5ae118afc6cc4dca6090d76(1).mp4 opened with OpenCV; 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s show shoulder-length wavy dark hair, ivory blouse, green foliage, pale wall, wood frame and purple/yellow pendant broadly consistent with documented episode 9. Head and pendant fully visible with ample margins throughout samples; gentle head tilt at 3 s and smile thereafter. Original and official seller photo not independently compared this turn; documented v37 mismatch in outline and color arrangement remains unresolved, and source version used for uploaded clip is unverified. PUBLICATION HOLD remains; requested Instagram text is provisional draft and explicitly discloses differences. Actual audio, full continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical product details. Preserve current active episode.
+
+```text
+Meet me in Ama, Aichi, Japan. 💜
+
+Let's take our time and stay together today.
+
+Soft sunlight, beautiful greenery, and a peaceful moment just for us.
+
+Today's look is inspired by the purple and yellow leaf-drop necklace by Tamura Shippo, a traditional cloisonné workshop in Aichi.
+
+The beautiful combination of purple and warm yellow captures the charm of Owari cloisonné, a traditional Japanese craft.
+
+Paired with a simple ivory blouse, it adds a little color and elegance to a relaxing day.
+
+There's no need to hurry when I'm with you.
+
+Shall we spend the whole day together? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Tamura Leaf”.
+
+愛知・あま市で待ち合わせ。
+
+今日はゆっくり、一緒にいようね。
+
+今日のアクセサリーは、田村七宝工芸の「尾張七宝 雫型ネックレス《木の葉：紫黄》」をイメージ。
+
+紫と優しい黄色が織りなす、木の葉を思わせる美しい色彩。
+
+愛知の伝統工芸「尾張七宝」の魅力を、胸元にさりげなく。
+
+白いブラウスに合わせて、自然体で上品な休日の装いに。
+
+緑に囲まれながら、あなたと過ごす穏やかな時間。
+
+今日は時間を忘れて、一緒にいようね。♡
+
+プロフィールのリンクから「田村七宝 木の葉」で探してみてね。
+
+※AI着用イメージは実商品とはペンダントの形状や色彩の配置などが異なります。
+The AI styling imagery differs from the actual product in pendant shape and color arrangement.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
+```
