@@ -1,6 +1,6 @@
 # SORA 愛知編第5話 — 加藤七宝製作所 SUKE 丸透リング
 
-2026-12-22 JST | prompt_ready / v1-ready
+2026-12-22 JST | revision_needed / v1-ready（TikTokサンプル検品・頭上と顔右側の余白要改善）
 
 - Product: `kato-suke-round-ring`
 - Original: `ai-kato-blue-round-enamel-ring-styling-v9` / `public/images/kato-blue-round-enamel-ring-styling-v9.webp` (1536×1024)
@@ -47,3 +47,46 @@ Lock framing, camera, scale, background and lighting throughout. Clear dry close
 Generate Aichi episode 5 from unchanged v9 original via Ingredients or Gemini new chat only if wider initial composition retains full head, both eyes, mouth, whole ring-wearing hand, fingertips, wrist and ring. Keep hands in original resting pose, no gestures, exact ring and finger position, verify crown/hand identity, eye contact and continuous post-speech movement, actual audio and official photo fidelity. If framing fails defer for site AI. Next select from remaining eight Aichi products, preserving earlier statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized before inspection.
+
+## 2026-12-22 TikTok動画検品・紹介文（下書き）
+
+2026-12-22 JST TikTok review: attached authenticated_video_a6d1b79f6e4a3c6ed9695db30be3257076644ac99254e7ab9a4061056a878962.mp4. ffprobe H264 512×910, 30 fps, 10.000 s, AAC duration 9.981667 s. OpenCV decoded all 300 frames; inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected original v9 blob 57294ee242f1ff12cfa74067b713327f9e43777e. Dark tied-back hair with bangs, ivory short-sleeve top, table, pale wall and single round deep-blue ring with silver-colored rim and band match broadly. Crown and screen-right outer face/hair cropped in sampled frames, composition biased to screen-right with unused left space; revision_needed under framing specification. Both eyes and mouth visible. Ring and fingertips visible in all sampled frames; wrist/forearm extend to right frame edge, complete hand/wrist margins not assured. Ring appears stable on original finger; no obvious new ring or gross finger distortion. Exact enamel texture, rim, band and relative scale not fully resolved, prior official seller-photo retrieval limitation unresolved. Background and lighting broadly stable in samples. Smile develops around 7–8.5s; mouth opens again at ending, check for repetition by actual audio audition rather than inferring dialogue from image. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamps, half-open intervals): first 5s 0.8770597049238514, last 5s 0.6914773923992673, 7–10s 0.5306866701007327, final second 0.439466789720696. Motion metric only, not proof of naturalness or continuous fidelity. Actual audio not auditioned; speech, timing, pronunciation, repetition, echo and lip sync unverified. Continuous real-time visual playback not performed. Caption uses planned dialogue and canonical product title/technique from originalTitle, six-color range and adjustable band; AI disclosure and official detail caveat, no stock/price/shipping/affiliate promises. Search terms 加藤七宝 丸透リング / Kato SUKE Round Ring match target bilingual titles under current normalization/token logic; full catalog uniqueness and live UI search unverified. Draft only; publication unverified. Preserve parallel Instagram work, earlier history and active episode.
+
+```text
+こんな時間がずっと続いたらいいな。🤍
+
+愛知県・名古屋で待ち合わせ。
+
+テーブル越しに見つめ合う、穏やかで幸せなひととき。
+
+今日のアクセサリーは、加藤七宝製作所の「SUKE 丸透リング」。
+
+尾張七宝の無線銀貼七宝という技法を用いた、深みのある美しい青。
+
+シンプルな丸いフォルムと、ガラス質の釉薬が生み出す艶やかな輝きが魅力的なジュエリーです。
+
+あなたと過ごす何気ない時間が、私にとっては特別なんだ。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「加藤七宝 丸透リング」で検索してね。
+
+I wish moments like this could last forever. 🤍
+
+A romantic little date in Nagoya, Aichi, Japan.
+
+A soft ivory blouse, a gentle smile, and a beautiful deep-blue ring.
+
+Today's jewelry is the SUKE Round Cloisonné Ring by Kato Shippo.
+
+Crafted using a traditional Japanese silver-backed wireless enameling technique, its simple circular shape highlights the rich color and glossy beauty of Owari cloisonné.
+
+Would you share a quiet, happy afternoon in Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Kato SUKE Round Ring”.
+
+※全6色展開のサイズ調整可能なリングです。実商品の色合いや細部は公式販売ページでご確認ください。
+Available in six colors with an adjustable band. Please check the official listing for actual colors and details.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #尾張七宝 #Nagoya #JapaneseJewelry #CloisonneJewelry
+```
