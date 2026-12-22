@@ -96,3 +96,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
 ```
+
+## 2026-12-22 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-22 JST TikTok internal review: attached authenticated_video_16a75cbf75432d7681fedca11b467aeb3fa24aecf5ae118afc6cc4dca6090d76.mp4; ffprobe H264 512×910, 30 fps, 10.000 s, AAC audio 9.981667 s. OpenCV decoded 300 frames; visually inspected nine samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v37 source blob ae76b890257178a6e18d31de63888d4af9de82fc. Shoulder-length wavy dark hair, ivory collared blouse, green foliage, pale wall, dark wood frame, single purple/yellow drop pendant broadly match. Wide centered upper-body portrait, ample crown and side clearance, both eyes, mouth and pendant visible in all samples. Pendant relatively small; fine color sections, dividing lines, scale and attachment not fully resolved. No obvious extra jewelry. Background and lighting broadly consistent, smile changes, blink around 7s, gentle smile at final sample. Mean absolute grayscale consecutive-frame difference (0–255; later-frame timestamp, half-open intervals): first 5s 0.8973316414604691, last 5s 0.7073422475961538, 7–10s 0.6010354901175213, final second 0.533964629120879. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned; speech, timing, pronunciation, echo, repetition and lip sync unverified; continuous real-time playback not performed. Existing generation/publication HOLD remains: recorded official photo shows broader rounded drop and asymmetric purple/yellow/pale sections with fine curved separators, unlike narrow symmetrical branching motif in current v37. No new official-photo comparison this turn. Received video recorded as internal review, not evidence of source approval. User-requested caption is internal draft only, uses planned dialogue and canonical enamel facts, explicit actual-product discrepancy and AI disclosure. No stock, price, shipping or affiliate promises. Search terms 田村七宝 木の葉 紫黄 / Tamura Leaf Purple Yellow checked against target title tokens; global uniqueness/live UI search unverified. Preserve all prior holds, Instagram work, historical notes and current active episode.
+
+```text
+今日はゆっくり、一緒にいようね。🤍
+
+愛知県・あま市で待ち合わせ。
+
+緑に囲まれた穏やかな時間。
+アイボリーのブラウスに、色鮮やかな七宝焼のネックレスを合わせて。
+
+今日のアクセサリーは、田村七宝工芸の「七宝焼ネックレス雫型《木の葉：紫黄》」。
+
+愛知県の伝統工芸、尾張七宝。
+紫と温かみのある黄色、淡い色を組み合わせた葉模様が美しい、手仕事の温もりを感じるジュエリーです。
+
+あなたと一緒なら、何気ない景色も特別に感じるね。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「田村七宝 木の葉 紫黄」で検索してね。
+
+Let's take our time and enjoy being together today. 🤍
+
+A peaceful little date in Ama, Aichi, Japan.
+
+Beautiful greenery, an elegant ivory blouse, and a colorful enamel pendant.
+
+Today's jewelry is the Purple and Yellow Leaf Drop Necklace by Tamura Shippo.
+
+Inspired by the beauty of leaves, its rich purple, warm yellow and delicate pale tones celebrate the artistry of traditional Owari cloisonné.
+
+Would you enjoy a peaceful afternoon in Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Tamura Leaf Purple Yellow”.
+
+※手作業による作品のため、色や柄には個体差があります。また、AI着用イメージと実商品では形状や模様が異なります。作り手の公式写真をご確認ください。
+Handcrafted pieces may vary in color and pattern. The AI styling imagery also differs from the actual product in shape and design. Please refer to the maker's official photographs.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #尾張七宝 #Aichi #JapaneseJewelry #CloisonneJewelry
+```
