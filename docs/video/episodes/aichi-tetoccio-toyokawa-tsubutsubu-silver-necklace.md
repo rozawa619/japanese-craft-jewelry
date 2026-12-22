@@ -97,3 +97,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #豊川ジュエリー #AichiJapan #JapaneseJewelry #SilverJewelry
 ```
+
+## 2026-12-22 TikTok動画検品・紹介文（下書き）
+
+2026-12-22 JST TikTok review: attached authenticated_video_dec82eecfd9cac130411607131578a6f89035f8216eacd3298317fa95e04fd3f(1).mp4. ffprobe H264 512×910, 30 fps, 10.000 s, AAC audio duration 9.981667 s. OpenCV decoded all 300 frames; visual contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest main production ledger and directly inspected v60 original blob 5e5aaa74a0d554cf6c35650dc00581f57e0035a9. Short dark bob, gray V-neck knit, soft bright background, near-frontal face and small silver open-circle pendant broadly match. Wider composition than original, eyes, mouth, visible chain and full single pendant visible in nine samples; crown extremely close to top edge, comfortable headroom not assured. No obvious added jewelry. Exact bead count, spacing, shape, bail, chain and relative scale not fully resolved. Prior official-photo comparison recorded closely contiguous beads versus AI more spaced; unresolved, hold product-introduction publication pending comparison and approved reference improvement if needed. No new seller-photo comparison this turn. Background and light broadly stable in samples, bright smile around 4 s, blink at 7 s, relaxed smile at ending. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp, half-open intervals): first 5s 2.1029406062163507, last 5s 1.2344412202380952, 7–10s 1.3244242931547618, final second 1.4144927598443224. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned, exact speech, timing, pronunciation, repetition, echo and lip sync unverified; continuous visual playback not performed. Caption uses planned dialogue and canonical silver925 and made-to-order facts, explicit AI-versus-product bead caveat. No stock, price, delivery, shipping or affiliate promises. Search terms テトッチオ つぶつぶ / tetoccio Tsubutsubu checked for target title token matching; global uniqueness/live UI search unverified. Draft only; publication unverified. Preserve parallel Instagram work, earlier histories and active episode.
+
+```text
+君と笑ってる時間が好き。🤍
+
+愛知県・豊川で待ち合わせ。
+
+柔らかなグレーのニットに、胸元でさりげなく輝く小さな銀の輪。
+
+今日のアクセサリーは、tetoccio（テトッチオ）の「つぶつぶネックレス【シルバー】」。
+
+丸みのある銀の粒を小さな輪に仕立てた、シルバー925のネックレス。
+
+愛知県豊川市の工房から生まれる、手仕事の温もりと繊細な美しさが魅力のジュエリーです。
+
+あなたと一緒なら、何気ない一日も特別になるね。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「テトッチオ つぶつぶ」で検索してね。
+
+I love the moments we spend laughing together. 🤍
+
+A sweet little date in Toyokawa, Aichi, Japan.
+
+A soft gray knit top paired with a delicate circle of silver.
+
+Today's jewelry is the Tsubutsubu Silver Necklace by tetoccio.
+
+A tiny wreath of rounded sterling silver beads captures the warmth and subtle beauty of handcrafted Japanese jewelry.
+
+Would you share a happy little moment in Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “tetoccio Tsubutsubu”.
+
+※受注制作の商品です。AI着用イメージと実商品では、銀の粒の形や配列などが異なる場合があります。
+Made to order. Silver bead shapes and arrangements may differ from the AI styling imagery.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #シルバーアクセサリー #Aichi #JapaneseJewelry #SilverJewelry
+```
