@@ -1,6 +1,6 @@
 # SORA 大阪編第8話 — オプス造形「銀色のとんぼ」ペンダント
 
-2026-12-22 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
+2026-12-22 JST | generated_unreviewed / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
 
 - Product: `ops-osaka-silver-tone-dragonfly-necklace-4936rp`
 - Original: `ai-styling-jp-ops-osaka-silver-tone-dragonfly-necklace-4936rp-v56` / `public/images/styling-jp-ops-osaka-silver-tone-dragonfly-necklace-4936rp-v56.webp` (1448×1086)
@@ -46,3 +46,53 @@ Fixed camera, framing, scale, background and light throughout. No new background
 Osaka episode 8: obtain site AI review of wing texture, angle and body/bail detail versus official photo before spending credits; correct source if needed and update asset record. Generate using approved site original only, Ingredients or Gemini new chat, if full head, eyes, mouth, chain and entire pendant visible with margins. Keep exactly four rigid wings and one tail, no flapping, preserve background/window/vase, direct gaze, continuous post-speech expression and actual audio/lip sync. Hold public release until product fidelity and QC pass. Next select among eight remaining Osaka published items; recheck Tokyo and Aichi corrected originals later. Preserve previous statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-22 仮下書き（商品形状の照合後に再確認）。2026-12-22 JST: user attachment authenticated_video_6c690cca78b4219a0868185ba303ee93feb2d26f60fb17d7d86477323437b06f.mp4 opened with OpenCV, 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s inspected: dark half-up hair, lavender square-neck top, light curtains/window and vase, silver-colored four-wing dragonfly pendant, consistent with documented v56 features. Full crown, eyes, mouth, visible chain and pendant fit all sampled frames. Smile changes, near-closed eyes at 7 s, open eyes at 9 s. Exact wing angles, texture, body and bail fidelity not independently compared against original and seller image this turn. Previously documented source fidelity review required before release remains. Caption uses planned dialogue and canonical rhodium-plated alloy product facts, explicitly notes potential AI design differences; not sterling silver. Morning light is creative scene framing, actual time unverified. Audio, continuous playback, live search and publication unverified. Preserve active episode.
+
+```text
+Meet me in Osaka, Japan. 💜
+
+Hey, what kind of memories shall we make next?
+
+A gentle smile, soft morning light, and a little silver-colored dragonfly.
+
+Today's look is inspired by the dragonfly pendant by OPS Zoukei, a jewelry workshop in Osaka.
+
+Four delicate wings and a beautiful silver-tone finish bring a little touch of nature to everyday fashion.
+
+Paired with a soft lavender top, it creates a naturally elegant and romantic look.
+
+There are still so many beautiful places I'd love to discover with you.
+
+Where shall we go on our next date? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “OPS Dragonfly”.
+
+大阪で待ち合わせ。
+
+ねえ、次はどんな思い出を作ろうか？
+
+今日のアクセサリーは、大阪・天王寺のオプス造形「銀色のとんぼ」ペンダントをイメージ。
+
+繊細な四枚の羽と、ロジウムメッキの上品な輝き。
+
+日本のものづくりの魅力を、胸元にさりげなく。
+
+ラベンダー色のトップスに合わせて、優しく女性らしい装いに。
+
+あなたと一緒に見たい景色が、まだまだたくさんあるんだ。
+
+次のデートはどこに行こうか？♡
+
+プロフィールのリンクから「オプス造形 とんぼ」で探してみてね。
+
+※AI着用イメージと実商品では、羽の形状や細部のデザインが異なる場合があります。
+AI styling imagery may differ from the actual product in wing shape and design details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #大阪ジュエリー #OsakaJapan #JapaneseJewelry #DragonflyJewelry
+```
