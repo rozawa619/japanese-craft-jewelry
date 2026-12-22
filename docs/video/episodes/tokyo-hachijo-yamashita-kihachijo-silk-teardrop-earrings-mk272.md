@@ -96,3 +96,48 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #黄八丈 #Hachijojima #JapaneseJewelry #Kihachijo
 ```
+
+## 2026-12-22 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-22 JST TikTok internal review: attached authenticated_video_f2cb43d72fc76c1eca3a2d7212217aeab6e175b8ee590fa4c2a922163ca5067a.mp4. ffprobe H264 512x910, 30fps, 10.000s; AAC duration 9.981667s. OpenCV decoded all 300 frames; visually inspected nine samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared v61 source blob 112bf12f883e7f1846e671e14055d4cb3722fef1: shoulder-length dark hair, ivory textured blouse, warm beige background and single visible yellow teardrop earring broadly match; crown, both eyes, mouth and visible earring fit sampled frames. One visible earring; no obvious extra jewelry. Fine weave, rim and fittings cannot be verified exactly. Background/light broadly stable in samples, expressive smile around 7–8.5s. Mean absolute consecutive-frame grayscale differences (0–255, later frame timestamp, half-open intervals): first 5s 1.8244767947, last 5s 1.3090179859, 7–10s 1.0332768859, final second 0.7555839343. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned; spoken words, timing, pronunciation, echo, repetition and lip sync unverified. Continuous real-time playback not performed. Existing seller photo A/B weave and rim fidelity review remains unresolved; no new seller-photo comparison. Hold publication/final captions until Pattern B source fidelity is validated and video QC passes. Caption is internal draft based on recorded dialogue and canonical product facts, explicit AI discrepancy and Pattern B note, no stock/price/shipping/affiliate promises. Preserve prior records, Instagram work and current active episode.
+
+```text
+君といると、自然に笑顔になれる。🤍
+
+東京都・八丈島で待ち合わせ。
+
+ナチュラルなアイボリーのブラウスに、耳元で揺れる黄金色のピアス。
+
+今日のアクセサリーは、八丈民芸やましたの「本場黄八丈ピアス（しずく型）」。
+
+八丈島に受け継がれる伝統工芸、黄八丈（きはちじょう）。
+
+植物染料で染めた絹糸を織り上げた、温かみのある色彩と美しい織り模様が魅力です。
+
+いつかあなたと、島の景色をゆっくり楽しみたいな。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「八丈民芸 黄八丈 ピアス」で検索してね。
+
+Being with you makes me smile without even trying. 🤍
+
+A romantic little date on Hachijojima Island, Tokyo, Japan.
+
+A natural ivory blouse paired with beautiful golden-yellow teardrop earrings.
+
+Today's jewelry is the Kihachijo Silk Teardrop Earrings by Hachijo Mingei Yamashita.
+
+Kihachijo is a traditional Japanese silk textile from Hachijojima Island, woven using naturally dyed silk threads.
+
+Its warm colors and delicate woven patterns bring the beauty of Japanese island craftsmanship to everyday fashion.
+
+Would you explore this beautiful island with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Hachijo Yamashita Kihachijo”.
+
+※掲載商品は柄Bです。AI着用イメージと実商品では織り模様や金具の細部が異なります。販売元の写真をご確認ください。
+The featured product is Pattern B. The AI styling imagery differs from the actual product in woven patterns and metal fitting details. Please refer to the seller's photographs.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #黄八丈 #Tokyo #JapaneseJewelry #TextileJewelry
+```
