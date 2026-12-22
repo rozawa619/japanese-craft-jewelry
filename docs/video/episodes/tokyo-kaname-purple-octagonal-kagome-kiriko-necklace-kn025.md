@@ -1,6 +1,6 @@
 # SORA 東京編第12話 — KANAME 切子 首飾【八角籠目】【紫】
 
-2026-12-22 JST | prompt_ready / v1-ready | CONDITIONAL DRAFT — GENERATION AND PUBLICATION HOLD
+2026-12-22 JST | revision_needed / v1-ready | CONDITIONAL DRAFT — GENERATION AND PUBLICATION HOLD
 
 - Product: `kaname-purple-octagonal-kagome-kiriko-necklace-kn025`
 - Current uncorrected original: `ai-styling-jp-kaname-purple-octagonal-kagome-kiriko-necklace-kn025-v49` / `public/images/styling-jp-kaname-purple-octagonal-kagome-kiriko-necklace-kn025-v49.webp` (1536×1024)
@@ -46,3 +46,52 @@ Fixed camera, framing, scale, background and light. Clear dry close-miked female
 Tokyo episode 12 conditional draft: hold paid generation and publication until site AI corrects dense octagonal kagome cut pattern against corporate official photos and validates revised approved original. Preserve oval shape, braided rim, violet glass, woman identity, clothing and background; ensure headroom. Update asset record if changed; then Ingredients or Gemini with approved source, actual preview and full pendant margins, gaze, natural nod, post-speech movement, actual audio/lip sync. Hold final captions until QC. Next consider remaining three Tokyo published products after fidelity review or next TOP10 region; preserve prior statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-22 仮下書き（公開保留・切子模様の照合後に再確認）。2026-12-22 JST: user attachment authenticated_video_91ff904203b13995350cf93cc8196238503224c18d045ed805950301eda30b23(1).mp4 opened with OpenCV; 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s inspected. Dark ponytail with bangs, navy square-neck garment, beige background, single oval violet pendant with silver-colored rim and sparse diagonal diamond lattice consistent with documented v49 features. Full crown, face, chain and pendant fit all samples; smile changes, narrowed eyes at 5 and 7 s and open eyes at 9 s. Previously documented official photo mismatch in cut pattern remains; exact source version and direct seller photo comparison not independently verified this turn. PUBLICATION HOLD remains; provisional Instagram draft explicitly discloses pattern difference. Audio, continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical product data. Preserve active episode.
+
+```text
+Meet me in Tokyo, Japan. 💜
+
+Next time, let me pick something that suits you.
+
+A sweet smile and a beautiful sparkle of violet.
+
+Today's look is inspired by KANAME's purple Kagome kiriko necklace.
+
+Japanese cut-glass craftsmanship meets sterling silver, creating a beautiful harmony of light, color and intricate patterns.
+
+Paired with a navy dress, it adds a touch of timeless elegance.
+
+I love choosing something special for someone I care about.
+
+Shall we go shopping together on our next date? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “KANAME Purple Kiriko”.
+
+東京で待ち合わせ。
+
+君に似合うもの、今度は私が選ぶね。
+
+今日のアクセサリーは、KANAME（金目）の「切子 首飾【八角籠目】【紫】」をイメージ。
+
+深い紫のガラスと、繊細な切子模様。
+シルバー925と組み合わせた、日本の美しい工芸ジュエリーです。
+
+ネイビーのワンピースに合わせて、少し特別な日の装いに。
+
+あなたに似合うものを考えている時間も、なんだか幸せ。
+
+次のデートは、一緒にお買い物しようね。♡
+
+プロフィールのリンクから「金目 八角籠目」で探してみてね。
+
+※AI着用イメージは実商品とは切子模様の細部が異なります。
+The AI styling imagery differs from the actual product in its cut-glass pattern.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #切子 #TokyoJapan #JapaneseJewelry #KirikoJewelry
+```
