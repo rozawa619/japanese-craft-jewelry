@@ -95,3 +95,46 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #尾張七宝 #AichiJapan #JapaneseJewelry #CloisonneJewelry
 ```
+
+## 2026-12-22 TikTok動画検品・紹介文（下書き）
+
+2026-12-22 JST TikTok review: attached 901328764_1797817750209342(1).mp4. ffprobe H264 512×910, 30 fps, 10.000 s; AAC audio stream 9.981667 s. OpenCV decoded 300 frames; visually inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v9 original blob 3c18fc5a9d059c7697601c0d532cda9a3bfb7ed3. Short dark side-parted bob, terracotta round-neck blouse, pale neutral background, both eyes and single visible screen-left green teardrop with pale metallic outline and golden color detail broadly match. Wider composition than source; full crown, both eyes, mouth, visible ear and complete earring with connector fit all nine sampled frames; lateral hair margins somewhat tight, shoulders naturally cropped. Other ear hidden by hair; no obvious extra jewelry. Exact enamel pattern, hook/connector geometry, rim, size and seller-photo match not established. Prior seller photo retrieval limitations and fitting-description discrepancy remain; do not assert exact fastening or hypoallergenic performance. Background and light broadly stable; blink-like half-closed eyes near 4 s, smile and slight head tilt around 7 s, mouth opens again in final sample; verify whether any repeated speech rather than inferring from mouth shape. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamp): 0–5 s 1.640598841175603, 5–10 s 1.3145854653159343, 7–10 s 1.3067980673840047, final second 1.0947896634615384. Motion metric only, not proof of naturalness or continuous fidelity. Actual audio not auditioned; exact speech, completion timing, pronunciation, echo, repetition and lip sync unverified. Continuous real-time playback not performed. Caption uses planned line, catalog product title and recorded silver-backed wireless enamel technique, six-color range, official detail caveat, AI disclosure. Emerald-green describes color only, not gemstone material. No price, stock, shipping or affiliate promises. Search terms 加藤七宝 雫透 / Kato SUKE Drop checked for target title/normalization match; global uniqueness and live UI search unverified. Draft only; publication unverified. Preserve parallel Instagram work, prior histories and active episode.
+
+```text
+今日は君に甘えてもいい？🤍
+
+愛知県・名古屋で待ち合わせ。
+
+温かみのあるテラコッタカラーのブラウスに、耳元で輝く美しい緑の雫。
+
+今日のアクセサリーは、加藤七宝製作所の「雫透 SUKE ピアス」。
+
+尾張七宝の無線銀貼七宝という技法を用いた、透明感と奥行きのある美しい色彩。
+
+シンプルな雫の形が、大人の女性の可愛らしさと上品さを引き立ててくれます。
+
+今日はもう少しだけ、あなたの隣にいてもいい？♡
+
+商品が気になったら、soracraftjewelry.com を開いて「加藤七宝 雫透」で検索してね。
+
+Can I lean on you a little today? 🤍
+
+A romantic little date in Nagoya, Aichi, Japan.
+
+A warm terracotta blouse paired with beautiful emerald-green teardrop earrings.
+
+Today's jewelry is the SUKE Cloisonné Drop Earrings by Kato Shippo.
+
+Crafted using a traditional Japanese silver-backed wireless enameling technique, the glossy colors and elegant teardrop shape capture the beauty of Owari cloisonné.
+
+Would you spend a little more time with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Kato SUKE Drop”.
+
+※全6色の展開です。実商品の色合いや細部は公式販売ページでご確認ください。
+Available in six colors. Please check the official listing for actual colors and details.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #尾張七宝 #Nagoya #JapaneseJewelry #CloisonneJewelry
+```
