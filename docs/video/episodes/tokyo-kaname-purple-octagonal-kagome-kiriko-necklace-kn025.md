@@ -95,3 +95,45 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #切子 #TokyoJapan #JapaneseJewelry #KirikoJewelry
 ```
+
+## 2026-12-22 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-22 JST TikTok internal review: attached authenticated_video_91ff904203b13995350cf93cc8196238503224c18d045ed805950301eda30b23.mp4. ffprobe H264 512x910, 30 fps, 10.000 s, AAC duration 9.981667 s. OpenCV decoded all 300 frames; visually inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97 s. Compared latest production ledger and directly inspected v49 original blob a4ccfb837649735006fc65334e98dccde85f05fb. Dark ponytail with bangs, navy square-neck outfit, beige background, single oval purple pendant with sparse diagonal lattice and silver-colored rim/chain broadly match. Wider centered framing; crown, both eyes, mouth, visible chain and full pendant fit all nine samples with margins; outer shoulders cropped normally. No obvious extra jewelry. Pendant remains visible; exact bail, braided rim, relative scale and fine glass cuts not fully resolved. Background and light broadly stable in samples; smile and mouth changes early, blink around 7 s, gentle smile at end. Mean absolute consecutive-frame grayscale differences (0–255, later-frame timestamp, half-open intervals): first 5s 1.5048648787244634, last 5s 0.5890305488782052, 7–10s 0.538115484775641, final second 0.4332979910714286. Later half approximately 39% of early half; lower motion but not frozen by metric. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned; exact dialogue, timing, pronunciation, echo, repetition and lip sync unverified; continuous real-time playback not performed. Existing GENERATION AND PUBLICATION HOLD remains: documented official product photo has dense octagonal/square cut cells versus sparse diagonal diamond lattice in v49; oval outline broadly correct. No new official-photo comparison this turn. User-requested bilingual TikTok caption is internal draft only, using planned dialogue and canonical product facts, explicit cut-pattern discrepancy and order-production caveat, no price, stock, delivery or affiliate promise. Search terms checked against target bilingual title tokens; global uniqueness/live search unverified. Preserve existing Instagram work, historical records, hold and current active episode.
+
+```text
+君に似合うもの、今度は私が選ぶね。🤍
+
+東京で待ち合わせ。
+
+上品なネイビーのワンピースに、胸元で美しく輝く紫色のネックレス。
+
+今日のアクセサリーは、KANAME（金目）の「切子 首飾【八角籠目】【紫】」。
+
+日本の伝統的なガラス工芸、切子。
+深みのある紫のガラスに刻まれた八角籠目の模様と、シルバー925の繊細な装飾が美しいジュエリーです。
+
+今度は二人で、お互いに似合うアクセサリーを探しに行こうね。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「金目 八角籠目」で検索してね。
+
+Next time, let me pick something that suits you. 🤍
+
+A romantic little date in Tokyo, Japan.
+
+An elegant navy dress paired with a beautiful violet pendant.
+
+Today's jewelry is the Purple Octagonal Kagome Kiriko Necklace by KANAME.
+
+Inspired by the beauty of traditional Japanese cut glass, its intricate basket-weave pattern and sterling silver setting create a timeless and elegant piece.
+
+Would you go jewelry shopping in Tokyo with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “KANAME Purple Kagome”.
+
+※在庫状況によっては注文後の制作となります。AI着用イメージと実商品では切子の模様に相違があります。作り手の公式写真をご確認ください。
+Production may begin after ordering, depending on availability. The AI styling imagery differs from the actual cut-glass pattern. Please refer to the maker's official photographs.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #切子 #Tokyo #JapaneseJewelry #KirikoJewelry
+```
