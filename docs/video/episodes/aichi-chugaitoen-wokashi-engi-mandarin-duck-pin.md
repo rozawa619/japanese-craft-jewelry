@@ -1,6 +1,6 @@
 # SORA 愛知編第4話 — 中外陶園 瀬戸焼のおしどりピンブローチ
 
-2026-12-21 JST | prompt_ready / v1-ready
+2026-12-22 JST | revision_needed / v1-ready
 
 - Product: `chugaitoen-wokashi-engi-mandarin-duck-pin`
 - Original: `ai-styling-jp-chugaitoen-wokashi-engi-mandarin-duck-pin-v72` / `public/images/styling-jp-chugaitoen-wokashi-engi-mandarin-duck-pin-v72.webp` (1122×1402)
@@ -51,3 +51,49 @@ Lock camera, framing, background and light. Clear dry close-miked female voice o
 Generate Aichi episode 4 from unchanged v72 original via Ingredients or Gemini new chat only if the wider initial composition retains headroom, both eyes, mouth and entire screen-right brooch. Keep two ducks rigid and attached as one pin; maintain colors, shape, scale and position, direct gaze, smile and continuous post-speech motion. Verify inferred crown/identity, official photo fidelity and actual audio/lip sync before publication. If framing fails defer for site AI. Next new episode from remaining nine Aichi products; preserve previous statuses.
 
 Generation, inspection, actual audio, captions and publication unverified. No captions finalized before inspection.
+
+## Instagramリール紹介文
+
+2026-12-22 下書き。2026-12-22 JST: Instagram attachment 247953449_1797896019339984(1).mp4 opened using OpenCV; 512×910, 30 fps, 300 frames (10 s). Six visual samples at 0, 1, 3, 5, 7 and 9 s inspected. Dark updo, charcoal collared shirt, neutral backdrop, single brooch with two overlapping white birds and small colored details on screen-right chest broadly match recorded v72 features. Both eyes, mouth and entire brooch visible in sampled frames, but crown clipped at upper edge. Smile deepens by 7 s and continues at 9 s. Exact bird shape, color, relative scale and identity not directly compared with original or seller photo this turn; earlier seller-photo limitation remains. Actual audio, continuous playback, live search and publication unverified. Caption uses planned dialogue and canonical hand-colored porcelain and marital-harmony motif, AI-inspired styling disclosed. Preserve active episode.
+
+```text
+Meet me in Seto, Aichi, Japan. 🤍
+
+Let's always stay close, okay?
+
+Two little birds, a gentle smile, and a wish for lasting happiness.
+
+Today's look is inspired by the Mandarin Duck porcelain brooch by Chugai Toen in Seto, Aichi.
+
+Beautifully hand-painted porcelain birds symbolize love and marital harmony in Japanese culture.
+
+A charming touch of traditional Japanese ceramics, paired with a simple charcoal shirt.
+
+A lovely little gift for someone special.
+
+Let's keep making happy memories together. ♡
+
+Discover the accessory via the link in my bio.
+Search for “Chugai Toen Mandarin Duck”.
+
+愛知・瀬戸で待ち合わせ。
+
+これからも、仲良くいようね。
+
+今日のアクセサリーは、中外陶園の「瀬戸焼のおしどりピンブローチ」をイメージ。
+
+仲良く寄り添う二羽のおしどり。
+一つひとつ手彩色された磁器の、優しく可愛らしい色合い。
+
+夫婦円満の願いが込められた、日本ならではの縁起物です。
+
+シンプルなシャツに、さりげない遊び心を添えて。
+
+何年経っても、こんなふうに二人で笑っていられたらいいな。♡
+
+プロフィールのリンクから「中外陶園 おしどり」で探してみてね。
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #瀬戸焼 #AichiJapan #JapaneseJewelry #PorcelainJewelry
+```
