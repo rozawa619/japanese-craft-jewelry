@@ -96,3 +96,47 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #真鍮リング #OsakaJapan #JapaneseJewelry #BrassJewelry
 ```
+
+## 2026-12-23 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-23 JST TikTok internal review: attached 222741873_1797981043833369.mp4. ffprobe H264 512x910, 30fps, 10.000s, 300 frames; AAC duration 9.981667s. OpenCV decoded all 300 frames; visually inspected samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared latest main ledger and directly inspected v59 original blob c06393933e54658e78c3365257bd73f104ce2bf0: short dark bob, taupe jacket, ivory knit top, pale linen curtain, hand resting on lapel, single open gold-colored antler ring broadly match. Gaze shifts toward camera by 1s, both eyes and mouth visible, smile develops by 7s. Crown is clipped at upper frame edge in samples, wrist margin tight toward lower edge. Ring and visible fingertips fit sampled frames; apparent same finger and two branching tips of one open ring, no obvious extra ring or gross digit distortion, but exact ring size, branch count, gap and finger anatomy not established. Hand pose broadly stable. Background/light broadly stable in samples. Mouth slightly parts near final sample; actual speech not verified. Mean absolute grayscale consecutive-frame difference (0–255, later-frame timestamps, half-open intervals): first 5s 2.246300010025629, last 5s 1.705608688186813, 7–10s 1.401587396978022, final second 1.0771685410943224. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned; exact speech, timing, pronunciation, repetition, echo and lip sync unverified; continuous real-time playback not performed. Existing source fidelity review/publication hold remains: prior authorized retailer photos show thicker, broader, curvier antler tips and different gap/fine branches versus AI source. No new seller-photo comparison this turn. Internal TikTok draft uses planned dialogue and canonical brass material, antler motif and recommended JP11–15 sizes, explicit AI discrepancy note. Motif is brass, not actual deer antler. No stock, price, shipping or affiliate promises. Search terms Tiny 鹿の角 / Tiny Deer Antler checked against target bilingual title tokens under current normalization; global uniqueness/live UI search unverified. Draft only, publication unverified. Preserve earlier records, parallel Instagram work and active episode.
+
+```text
+君となら、寄り道も楽しそう。🤍
+
+大阪府・枚方で待ち合わせ。
+
+落ち着いたベージュのジャケットに、指先で優しく輝くゴールドカラーのリング。
+
+今日のアクセサリーは、Tinyの「森の記憶 鹿の角リング 真鍮」。
+
+鹿の角をモチーフにした、繊細な枝分かれのデザイン。
+真鍮の温かみのある色合いと、自然の美しさを表現した造形が魅力のジュエリーです。
+
+あなたと一緒なら、目的地までの寄り道も素敵な思い出になりそう。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「Tiny 鹿の角」で検索してね。
+
+Even a little detour sounds fun when I'm with you. 🤍
+
+A romantic little date in Hirakata, Osaka, Japan.
+
+An elegant beige jacket paired with a delicate golden-toned ring inspired by nature.
+
+Today's jewelry is the Brass Deer Antler Ring by Tiny.
+
+Its beautifully branching antler motif and warm brass tones capture the quiet charm of nature and Japanese metal craftsmanship.
+
+A little piece of the forest to carry with you every day.
+
+Where would you like to explore with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Tiny Deer Antler”.
+
+※真鍮製のリングです。推奨サイズは日本サイズ11〜15号。AI着用イメージと実商品では角の太さや形状の細部が異なります。
+Made of brass. Recommended Japanese ring sizes: 11–15. Antler thickness and shape differ between the AI styling imagery and the actual product.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #真鍮アクセサリー #Osaka #JapaneseJewelry #BrassJewelry
+```
