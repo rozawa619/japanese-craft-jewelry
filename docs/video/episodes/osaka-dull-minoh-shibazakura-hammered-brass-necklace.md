@@ -96,3 +96,48 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #真鍮アクセサリー #OsakaJapan #JapaneseJewelry #BrassJewelry
 ```
+
+## 2026-12-23 TikTok内部検品・紹介文（下書きのみ・公開保留）
+
+2026-12-23 JST TikTok internal review: attached authenticated_video_cebb5b05c236c50ed98d4c9ccc5351bafb9027a1f845ef8b9a8cf2dee2fe0a3c(1).mp4. ffprobe H264 512x910, 30fps, 10.000s, AAC duration 9.981667s. OpenCV decoded all 300 frames; visually inspected nine samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared latest ledger and v59 original blob 23f5389d01c3de3db14e1ba7e6ebd98e28918ef0: short dark bob, ivory textured blouse, beige wall, single small horizontal golden bar on fine chain broadly match. Wider centered portrait, crown, both eyes, mouth, visible chain and bar fit all samples. Small cheek mark appears consistent with original. No obvious extra jewelry. Fine central twist, hammered texture, attachment holes, chain and scale not fully resolved. Background and lighting broadly stable; mouth changes early, playful closed-mouth smile around 5.5s, tooth-showing smile from 7s through last sample. Mean absolute consecutive-frame grayscale difference (0–255, later-frame timestamp, half-open intervals): first 5s 1.6674965515294269, last 5s 1.224776370764652, 7–10s 1.1109502346611722, final second 1.3021047247023811. Motion metric only, not proof of continuous naturalness. Actual audio not auditioned; exact words, speech timing, pronunciation, echo, repetition and lip sync unverified; continuous real-time playback not performed. Existing source fidelity review/hold remains: prior official product photo documents pronounced central twist and flattened hammered bar with end holes versus thinner straighter AI source. No new seller photo comparison this turn. Internal TikTok draft based on planned dialogue and canonical brass bar, 18K gold-plated sterling silver chain, handmade variation and AI discrepancy caveat. No price, stock, delivery or affiliate promises. Search terms checked against bilingual title tokens; global uniqueness/live UI search unverified. Preserve prior records, parallel Instagram work and active episode.
+
+```text
+ねえ、今日の私、ちょっと可愛いでしょ？🤍
+
+大阪府・箕面で待ち合わせ。
+
+ナチュラルなアイボリーのブラウスに、胸元でさりげなく輝くゴールドカラーのネックレス。
+
+今日のアクセサリーは、Dullの「しばざくら 真鍮ネックレス」。
+
+手仕事による槌目模様と、ひねりを加えた繊細な真鍮のバー。
+
+シルバー925に18金メッキを施したチェーンを組み合わせた、シンプルで温かみのあるアクセサリーです。
+
+あなたに可愛いって言ってもらえたら、今日はもっと幸せかも。♡
+
+商品が気になったら、soracraftjewelry.com を開いて「Dull しばざくら」で検索してね。
+
+Hey, don't I look a little cute today? 🤍
+
+A romantic little date in Minoh, Osaka, Japan.
+
+A natural ivory blouse paired with a delicate golden-toned necklace.
+
+Today's jewelry is the Shibazakura Hammered Brass Bar Necklace by Dull.
+
+A subtly twisted, hand-hammered brass bar paired with an 18-karat gold-plated sterling silver chain captures the understated beauty of Japanese metal craftsmanship.
+
+Simple, elegant, and full of handmade charm.
+
+Would you spend a lovely afternoon in Japan with her? ♡
+
+Discover the jewelry at soracraftjewelry.com and search for “Dull Shibazakura”.
+
+※手作業による作品のため、仕上がりには個体差があります。AI着用イメージと実商品では真鍮のひねりや槌目の細部が異なります。
+Each handcrafted piece may vary slightly. The twist and hammered texture may differ between the AI styling imagery and the actual product.
+
+AIで描いた旅と着用イメージ｜AI-generated travel & styling imagery
+
+#SORA旅先で待ち合わせ #真鍮アクセサリー #Osaka #JapaneseJewelry #BrassJewelry
+```
