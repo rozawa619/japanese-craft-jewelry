@@ -1,6 +1,6 @@
 # SORA 大阪編第10話 — Tiny 森の記憶 鹿の角リング 真鍮
 
-2026-12-22 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
+2026-12-23 JST | revision_needed / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
 
 - Product: `tiny-hirakata-deer-antler-brass-ring`
 - Original: `ai-styling-jp-tiny-hirakata-deer-antler-brass-ring-v59` / `public/images/styling-jp-tiny-hirakata-deer-antler-brass-ring-v59.webp` (1122×1402)
@@ -46,3 +46,53 @@ Fixed camera, framing, scale, background and lighting. Clear dry close-miked fem
 Osaka episode 10: obtain site AI fidelity review or correction of antler thickness, branch shapes and open gap before paid generation. Use approved site source only, Ingredients or Gemini new chat, actual preview must show headroom, both eyes, mouth, entire ring-wearing hand, fingertips, wrist and ring. Shift gaze gently to lens within 1s, keep hand pose fixed, exact ring/finger anatomy, smile and post-speech motion. Verify actual audio/lip sync and official product fidelity before publication. Next select among six remaining Osaka published products, preserving other statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-23 仮下書き（商品形状の照合後に再確認）。2026-12-23 JST: attachment 222741873_1797981043833369(1).mp4 opened using OpenCV; 512x910, 30 fps, 300 frames (10 s). Six visual samples at 0,1,3,5,7,9 s show short dark bob, taupe jacket, ivory knit, linen curtain, hand on lapel and small golden branching ring consistent with documented v59 reference features. Gaze shifts from screen-right to camera by 1 s; smiles at 3,7,9 s. Ring and fingers visible in six samples, crown clipped/tight at top, wrist near bottom edge; hand pose broadly stable across samples. Exact original, branch count, thickness and gap comparison against seller photos, continuous motion, actual audio and live search unverified. Earlier seller-photo discrepancy (thicker/curvier antler tips) remains unresolved; hold public release until reviewed. Caption uses planned dialogue and documented product information, explicitly identifies AI styling and potential design differences. Provisional draft only. Preserve active episode.
+
+```text
+Meet me in Hirakata, Osaka, Japan. 🤎
+
+Even a little detour sounds fun when I'm with you.
+
+A soft smile and a little piece of nature at my fingertips.
+
+Today's look is inspired by the brass deer antler ring by Tiny, a jewelry studio in Hirakata, Osaka.
+
+The delicate branching design and warm golden tones of brass bring the beauty of nature into everyday fashion.
+
+Paired with a taupe jacket and an ivory knit, it creates a naturally sophisticated look.
+
+Sometimes, the best memories happen when we wander without a plan.
+
+Shall we take the scenic route together? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Tiny Deer Antler”.
+
+大阪・枚方で待ち合わせ。
+
+君となら、寄り道も楽しそう。
+
+今日のアクセサリーは、Tinyの「鹿の角の真鍮リング」をイメージ。
+
+鹿の角をかたどった繊細なデザインと、真鍮ならではの温かみのある輝き。
+
+自然の美しさと日本の手仕事の魅力を、指先にさりげなく。
+
+落ち着いた色のジャケットに合わせて、大人の上品な装いに。
+
+あなたと一緒なら、目的地までの寄り道も素敵な思い出になりそう。
+
+今日は少し遠回りして帰ろうか？♡
+
+プロフィールのリンクから「Tiny 鹿の角」で探してみてね。
+
+※AI着用イメージと実商品では、鹿の角の形状や細部のデザインが異なる場合があります。
+AI styling imagery may differ from the actual product in antler shape and design details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #真鍮リング #OsakaJapan #JapaneseJewelry #BrassJewelry
+```
