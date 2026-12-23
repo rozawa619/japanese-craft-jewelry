@@ -1,6 +1,6 @@
 # SORA 大阪編第9話 — Dull; Shibazakura（しばざくら）真鍮ネックレス
 
-2026-12-22 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
+2026-12-23 JST | generated_unreviewed / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE RELEASE
 
 - Product: `dull-minoh-shibazakura-hammered-brass-necklace`
 - Original: `ai-styling-jp-dull-minoh-shibazakura-hammered-brass-necklace-v59` / `public/images/styling-jp-dull-minoh-shibazakura-hammered-brass-necklace-v59.webp` (1536×1024)
@@ -46,3 +46,53 @@ Fixed camera, framing, scale, background and lighting throughout. Clear dry clos
 Osaka episode 9: review original's central twist and end-hole details with site AI, correct if needed and update asset record before paid generation. Use approved site source only, Ingredients or Gemini new chat, actual preview must include full head, eyes, mouth, visible chain and complete brass bar. Preserve size, twist and position, playful direct gaze, natural smile and continuous post-speech motion, actual audio/lip sync. Hold public release until source fidelity and QC pass. Next select among seven remaining Osaka published items; preserve previous statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-23 仮下書き（商品形状の照合後に再確認）。2026-12-23 JST: attachment authenticated_video_cebb5b05c236c50ed98d4c9ccc5351bafb9027a1f845ef8b9a8cf2dee2fe0a3c.mp4 verified with ffprobe, 512×910, 30 fps, 10 s video, 9.981667 s audio stream. Five samples at two-second intervals viewed in ffmpeg contact sheet. Short dark bob, ivory textured top, beige wall, fine gold-colored chain and single thin horizontal bar broadly match documented v59. Entire crown, face, and pendant fit samples; smile develops, eyes appear closed or nearly closed in final two samples. Continuous movement, actual audio, original identity, fine twist/hammer texture/end-hole fidelity and live search unverified. Earlier seller-photo discrepancy (more pronounced central twist and wider bar) remains unresolved; hold public release until source fidelity reviewed. Caption uses planned dialogue and documented product facts, AI-inspired styling and explicit difference notice; provisional draft only. Preserve active episode.
+
+```text
+Meet me in Minoh, Osaka, Japan. 💛
+
+Hey, don't I look a little cute today?
+
+A playful smile and a little touch of golden warmth.
+
+Today's look is inspired by the Shibazakura hammered brass necklace by Dull, a jewelry maker based in Minoh, Osaka.
+
+The delicate texture of hand-hammered brass and the simple horizontal design bring understated elegance to everyday fashion.
+
+Paired with a natural ivory blouse, it creates a soft, effortlessly beautiful look.
+
+I wanted to look a little extra cute just for you today.
+
+Did you notice? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Dull Shibazakura”.
+
+大阪・箕面で待ち合わせ。
+
+ねえ、今日の私、ちょっと可愛いでしょ？
+
+今日のアクセサリーは、Dullの「しばざくら 槌目の真鍮バーネックレス」をイメージ。
+
+手打ちの槌目が生み出す繊細な表情と、真鍮ならではの温かみのある輝き。
+
+大阪・箕面のものづくりの魅力を、胸元にさりげなく。
+
+ナチュラルな白いブラウスに合わせて、飾りすぎない大人の可愛らしさを。
+
+今日はあなたに会えるから、ちょっとだけおしゃれしてきたんだ。
+
+気づいてくれた？♡
+
+プロフィールのリンクから「Dull しばざくら」で探してみてね。
+
+※AI着用イメージと実商品では、トップのひねりや形状などが異なる場合があります。
+AI styling imagery may differ from the actual product in twist and shape details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #真鍮アクセサリー #OsakaJapan #JapaneseJewelry #BrassJewelry
+```
