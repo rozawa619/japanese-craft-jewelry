@@ -98,3 +98,47 @@ AIで描いた旅のワンシーン｜AI-generated video
 
 #SORA旅先で待ち合わせ #天然石ジュエリー #OsakaJapan #JapaneseJewelry #SolarQuartz
 ```
+
+## 2026-12-24 TikTok内部検品・通常投稿向け紹介文（下書きのみ・公開保留）
+
+2026-12-24 JST TikTok internal review: attached authenticated_video_19165ad6aa1678e8be5bcd1a568724f686ce7fcbcbf8ea8b43d935103d71182b.mp4. ffprobe H264 512x910, 30fps, 10.000s, 300 frames; AAC duration 9.981667s. OpenCV decoded all 300 frames; visually inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared latest main and v55 original blob 4ea8ff3c8a7842a0a10c1a3c00d1d2712d1020d7: dark center-parted updo, ivory textured V-neck top, olive-gray backdrop and single milky teardrop pendant on fine silver-colored chain match broadly. Crown visible in samples with small headroom (approximately 7 pixels in half-size contact sheet); both eyes, mouth and whole pendant visible with sufficient lateral and lower clearance. No obvious extra jewelry. Fine stone inclusions, claw geometry, bail and chain are not exactly resolved; video connector appears less distinctly triangular than original. Background and lighting broadly stable in samples; gentle smile at start, mouth movements at 1-4s, closed-mouth smile at 5.5s, tooth-showing smile at 7s through ending. Mean absolute grayscale consecutive-frame difference (0–255, later-frame timestamp, half-open intervals): first 5s 1.253338491154399, last 5s 0.8966089600503663, 7–10s 0.8958695818070818, final second 1.0304125171703296. Motion metric only; not proof of naturalness or continuous fidelity. Actual audio not auditioned; speech timing, pronunciation, echo, repetition and lip sync unverified; continuous real-time playback not performed. Existing source fidelity hold remains: exact one-off natural stone markings, openwork setting, claws, bail and chain require high-resolution official front/reverse comparison and site asset approval; no new seller photo comparison this turn. Caption is internal draft for ordinary TikTok editorial use, NOT TikTok Shop sales material, based on planned dialogue and canonical product facts with explicit fictional AI model and exact-product caveat; no price, stock, shipping or affiliate claims. User-reported Dec23 TikTok Shop posting restriction through Dec30 and repetitive AI content concerns: do not post while fidelity hold remains; respect applicable platform restriction and review differentiation, factual value and AI label before any eventual ordinary post. No live account restriction check or publication performed. Search terms azur ソーラークォーツ / azur Solar Quartz checked against bilingual title tokens; global uniqueness and live UI search unverified. Preserve existing Instagram work, prior records and current active episode.
+
+```text
+君の笑顔を見ると、私も嬉しくなる。🤍
+
+大阪府・住之江で待ち合わせ。
+
+柔らかなアイボリーの装いに、胸元で優しく輝く乳白色の宝石。
+
+今日のアクセサリーは、azur.jewelryの「ソーラークォーツのネックレス／SV925」。
+
+自然が生み出した美しい模様を持つソーラークォーツと、繊細なシルバー925の石枠。
+
+ペンダントの裏側にも透かし細工が施された、表からも裏からも楽しめる一点物のジュエリーです。
+
+あなたは、どんな天然石のアクセサリーが好き？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「azur ソーラークォーツ」で検索してね。
+
+Seeing you smile makes me happy, too. 🤍
+
+A peaceful little date in Suminoe, Osaka, Japan.
+
+An elegant ivory blouse paired with a beautiful milky-white gemstone.
+
+Today's jewelry is the Solar Quartz Necklace by azur.jewelry.
+
+A unique solar quartz stone framed in sterling silver, with delicate openwork on the reverse, celebrates the beauty of nature and Japanese metal craftsmanship.
+
+What kind of gemstone jewelry do you love? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “azur Solar Quartz”.
+
+※天然石を使用した一点物です。AI着用イメージは実商品の石の模様や金具の細部を正確に再現したものではありません。作り手の公式写真をご確認ください。
+
+This is a one-of-a-kind natural gemstone piece. The AI styling imagery does not reproduce its exact stone markings or setting details. Please refer to the maker's official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #天然石アクセサリー #Osaka #JapaneseJewelry #SolarQuartz
+```
