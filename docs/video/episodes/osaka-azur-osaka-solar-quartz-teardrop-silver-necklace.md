@@ -1,6 +1,6 @@
 # SORA 大阪編第11話 — azur.jewelry ソーラークォーツのネックレス／SV925
 
-2026-12-23 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE GENERATION AND RELEASE
+2026-12-24 JST | generated_unreviewed / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE GENERATION AND RELEASE
 
 - Product: `azur-osaka-solar-quartz-teardrop-silver-necklace`
 - Original: `ai-styling-jp-azur-osaka-solar-quartz-teardrop-silver-necklace-v55` / `public/images/styling-jp-azur-osaka-solar-quartz-teardrop-silver-necklace-v55.webp` (1448×1086)
@@ -46,3 +46,55 @@ Fixed camera, framing, scale, background and light. Clear dry close-miked female
 Osaka episode 11: obtain high-resolution official front/reverse photos and site AI approval or correction of one-off stone, silver setting, claws, bail and chain before paid generation. Update recorded asset if changed. Use approved site source only, Ingredients or Gemini new chat; actual preview must show headroom, full face, visible chain and pendant tip with margins. Keep exact stone and setting, direct gaze, natural smile and continuous post-speech motion. Verify actual audio/lip sync and source fidelity before release. Next assess five remaining Osaka published products, preserving other statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-24 仮下書き（実商品の天然石・銀枠照合後に再確認）。2026-12-24 JST: attachment authenticated_video_19165ad6aa1678e8be5bcd1a568724f686ce7fcbcbf8ea8b43d935103d71182b(1).mp4 verified by ffprobe (512x910, 30 fps, 10 s, audio stream 9.981667 s). Five samples at two-second intervals viewed in ffmpeg contact sheet. Dark updo, loose strands, ivory V-neck textured top, muted olive-gray background, milky teardrop pendant and silver-colored chain broadly match documented v55 reference features. Entire crown, eyes, mouth, chain and pendant fit in samples; headroom modest; expression changes from speech-like mouth shape to closed-mouth and tooth-showing smiles. Actual dialogue/audio, continuous playback, exact natural stone markings, claws, bail and reverse silver openwork, direct original/official photo comparison and live search unverified this turn. Previous exact one-off source fidelity review required before release remains. Caption uses planned dialogue and documented product facts, explicitly identifies AI styling and potential differences. Provisional draft only, no claim of current availability. Preserve active episode.
+
+```text
+Meet me in Suminoe, Osaka, Japan. 🤍
+
+Seeing you smile makes me happy, too.
+
+A gentle smile and a little drop of natural beauty.
+
+Today's look is inspired by the solar quartz necklace by azur.jewelry, a jewelry studio in Osaka.
+
+Milky translucent quartz and delicate sterling silver craftsmanship create a beautifully understated piece of jewelry.
+
+Each natural stone has its own unique character, making this one-of-a-kind design even more special.
+
+Paired with a soft ivory top, it brings a touch of elegance to everyday moments.
+
+I hope we can keep smiling together for a long time.
+
+Will you smile for me again tomorrow? ♡
+
+Discover the jewelry via the link in my bio.
+Search for “azur Solar Quartz”.
+
+大阪・住之江で待ち合わせ。
+
+君の笑顔を見ると、私も嬉しくなる。
+
+今日のアクセサリーは、azur.jewelryの「ソーラークォーツのネックレス／SV925」をイメージ。
+
+優しい乳白色の天然石と、繊細なシルバー925の銀細工。
+
+自然が生み出す石の表情を活かした、一点物のジュエリーです。
+
+アイボリーのトップスに合わせて、飾りすぎない上品な装いに。
+
+あなたが笑ってくれると、私まで幸せな気持ちになるんだ。
+
+明日も、その笑顔を見せてね。♡
+
+プロフィールのリンクから「azur ソーラークォーツ」で探してみてね。
+
+※AI着用イメージと実商品では、天然石の模様や銀枠の細部が異なる場合があります。
+AI styling imagery may differ from the actual product in natural stone markings and silver setting details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #天然石ジュエリー #OsakaJapan #JapaneseJewelry #SolarQuartz
+```
