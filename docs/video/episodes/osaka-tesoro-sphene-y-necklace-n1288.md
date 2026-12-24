@@ -1,6 +1,6 @@
 # SORA 大阪編第12話 — テソロ スフェーン原石のY字ネックレス N-1288
 
-2026-12-23 JST | prompt_ready / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE GENERATION AND RELEASE
+2026-12-24 JST | revision_needed / v1-ready | SOURCE FIDELITY REVIEW REQUIRED BEFORE GENERATION AND RELEASE
 
 - Product: `tesoro-sphene-y-necklace-n1288`
 - Original: `ai-styling-jp-tesoro-sphene-y-necklace-n1288-v59` / `public/images/styling-jp-tesoro-sphene-y-necklace-n1288-v59.webp` (1122×1402)
@@ -46,3 +46,53 @@ Fixed camera, framing, scale, background and lighting throughout. Clear dry clos
 Osaka episode 12: obtain full-resolution official photos and verify or correct one-off sphene stone outline, wire wrapping, chain and original headroom with site AI before paid generation. Update asset record if changed. Use approved site image only, Ingredients or Gemini new chat; actual preview must show full head, eyes, mouth and entire Y-shaped chain including lowest tip with margins. Preserve direct gaze, natural nod, continuous post-speech expression and actual audio/lip sync. Hold publication and final captions until fidelity and QC pass. Next assess four remaining Osaka items; preserve prior statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## Instagramリール紹介文
+
+2026-12-24 仮下書き（実商品の原石・ワイヤー照合と構図修正後に再確認）。2026-12-24 JST: attachment 1035458007_1798083442358458.mp4 verified with ffprobe: 512x910, 30 fps, 10 seconds, audio stream 9.981667 seconds. Five frames at two-second intervals visually inspected in ffmpeg contact sheet. Dark updo, loose strands, sage-green V-neck top, beige background and small gold-olive stone with fine Y drop broadly match documented episode reference. Crown and upper hair clipped in all five samples; eyes, mouth, stone and vertical drop visible. Speech-like mouth changes followed by closed-mouth and warmer smile; full continuous motion and actual audio not independently verified. Exact one-off stone outline, inclusions, wire geometry, chain and original/official photo fidelity not independently compared this turn. Existing source review and public-release hold retained. Caption uses planned dialogue, canonical product facts and explicit AI styling difference notice. Provisional draft only; live search, current availability and publication unverified. Preserve active episode.
+
+```text
+Meet me in Takatsuki, Osaka, Japan. 💚
+
+When you're tired, think of me, okay?
+
+A gentle smile and a little warmth for your heart.
+
+Today's look is inspired by the rough sphene Y-necklace by Tesoro, a jewelry studio in Takatsuki, Osaka.
+
+A beautiful natural sphene stone wrapped in delicate 14K gold-filled wire, preserving the unique beauty of its unpolished shape.
+
+Paired with a sage-green top, the elegant Y-shaped necklace adds a subtle touch of sophistication.
+
+You've been working hard today, haven't you?
+
+I hope my smile makes your day a little brighter. ♡
+
+Discover the jewelry via the link in my bio.
+Search for “Tesoro Sphene”.
+
+大阪・高槻で待ち合わせ。
+
+疲れたときは、私のこと思い出してね。
+
+今日のアクセサリーは、テソロの「スフェーン原石のY字ネックレス」をイメージ。
+
+天然石の自然な形を活かし、14Kゴールドフィルドのワイヤーで繊細に包んだ一点物のジュエリー。
+
+華奢なY字のシルエットが、胸元を上品に彩ります。
+
+セージグリーンのトップスに合わせて、落ち着いた大人の装いに。
+
+今日も一日、お疲れさま。
+
+私の笑顔で、少しでも元気になってくれたら嬉しいな。♡
+
+プロフィールのリンクから「テソロ スフェーン」で探してみてね。
+
+※AI着用イメージと実商品では、天然石の形状やワイヤーの細部が異なる場合があります。
+AI styling imagery may differ from the actual product in natural stone shape and wire details.
+
+AIで描いた旅のワンシーン｜AI-generated video
+
+#SORA旅先で待ち合わせ #天然石ジュエリー #OsakaJapan #JapaneseJewelry #Sphene
+```
