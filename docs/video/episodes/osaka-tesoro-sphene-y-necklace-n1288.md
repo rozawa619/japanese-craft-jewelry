@@ -144,3 +144,55 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 
 #SORA旅先で待ち合わせ #ワイヤージュエリー #Osaka #JapaneseJewelry #Sphene
 ```
+
+## 2026-12-25 Instagram紹介文・別案
+
+2026-12-25 JST: alternate Instagram editorial draft, not Shop sales copy, public release hold retained. Attachment 1035458007_1798083442358458(3).mp4 read by ffprobe and ffmpeg: 512x910, 30 fps, 10 s video, 9.981667 s audio stream. Five samples at two-second intervals visually reviewed: sage-green V-neck top, dark updo with loose strands, small golden olive stone and fine Y drop; crown clipped in all samples, necklace visible, gentle smile after speech-like mouth movements. Same episode as previous Instagram draft; binary identity not verified. Actual audio, continuous playback, exact one-off stone and wire fidelity, official full-resolution photographs, live search, current availability and publication not verified this turn. Caption uses planned line and canonical product facts, emphasizes craft and a question inviting comments, explicitly distinguishes fictional AI styling from actual item. Preserve prior Instagram and TikTok drafts, existing revision_needed status and active episode. No site edits.
+
+```text
+Meet me in Takatsuki, Osaka, Japan. 💚
+
+When you're tired, think of me, okay?
+
+Beauty doesn't always have to be perfect.
+
+Today's look is inspired by the rough sphene Y-necklace by Tesoro.
+
+Jewelry artist Emiko Morita preserves the natural shape of an unpolished gemstone using delicate 14K gold-filled wire.
+
+A one-of-a-kind creation that celebrates the beauty of nature.
+
+The subtle golden tones complement a soft sage-green top.
+
+Which do you prefer — polished gemstones or natural rough stones?
+
+Tell me what you like. ♡
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Tesoro Sphene”.
+
+大阪・高槻で待ち合わせ。
+
+疲れたときは、私のこと思い出してね。
+
+今日のアクセサリーは、テソロの「スフェーン原石のY字ネックレス」をモチーフに。
+
+ジュエリー作家・森田江美子さんが、原石の自然な形を活かして仕立てた一点物の作品。
+
+14Kゴールドフィルドの繊細なワイヤーと、天然石ならではの個性が魅力です。
+
+セージグリーンのトップスに合わせて、自然体で上品な装いに。
+
+あなたは、磨かれた宝石と自然な原石、どちらが好き？
+
+今度、あなたの好みも教えてね。♡
+
+プロフィールのリンクから「テソロ スフェーン」で探してみてね。
+
+※AI着用イメージは実商品の原石やワイヤーの細部を正確に再現したものではありません。実商品は作り手の公式写真をご確認ください。
+Please refer to the maker's official photographs for exact gemstone and wire details.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #ワイヤージュエリー #OsakaJapan #JapaneseJewelry #Sphene
+```
