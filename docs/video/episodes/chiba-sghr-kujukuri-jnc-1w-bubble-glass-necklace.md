@@ -93,3 +93,54 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 
 #SORA旅先で待ち合わせ #ガラス工芸 #ChibaJapan #JapaneseJewelry #GlassJewelry
 ```
+
+## 2026-12-25 TikTok内部検品・通常投稿向け紹介文（下書きのみ・最終検品待ち）
+
+2026-12-25 JST TikTok internal sample review: attached 86726842_1798162892924836(1).mp4, 5555340 bytes. ffprobe H264 512x910, 30fps, 10.000s, 300 video frames; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames; visually inspected contact sheet at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared latest production/SNS ledgers, product JSON and directly inspected v56 source blob 5d34ba88f566e88af534e6d2c61f5d7de0d9ecf0. Short dark bob with bangs, gray boat-neck top, warm beige wall with existing window light, single clear round pendant and fine silver-colored chain broadly match; wider and more frontal framing than source. Crown appears inside sample frames but upper margin narrow; both eyes, mouth, visible chain and complete pendant fit nine samples. No obvious extra jewelry. Exact internal bubble contour, attachment ring and scale not resolved at contact sheet resolution; prior official-photo comparison noted slight differences, not newly compared this turn. Background/light broadly stable in samples; gaze turns toward screen-left around 4s, returns toward camera at 5.5s, open-mouth smile at 7s, tooth-showing smile and eyes closed at 8.5s, softened expression at ending. Check late mouth opening for repeated/extra speech by actual audio audition, not inference from image. Mean absolute grayscale consecutive-frame differences (0–255, later-frame timestamps, half-open intervals): first 5s 1.099191539636957, last 5s 1.2199481742216116, 7–10s 0.9616033749236875, final second 0.8813567422161172. Motion metric only, not proof of naturalness or full continuity. Actual audio not auditioned; exact dialogue, timing, pronunciation, echo, repetition and lip sync unverified. Continuous real-time playback not performed. Ordinary editorial TikTok internal draft only, not Shop sales material. Caption based on planned line and canonical product details: JNC-1W clear glass motif approx15mm, rhodium-plated K10 white gold chain, handmade bubble variation, fictional AI disclosure; no price, stock, shipping or affiliate claims. Existing pre-release source/preview review remains, hold actual publication until exact bubble/attachment/scale and audio checked. Respect applicable account restriction, check AI label and avoid repetitive posting. No live account/publication check. Search terms checked for target title matching; full catalog uniqueness and live UI search unverified. Preserve prior records, parallel Instagram work and active episode.
+
+```text
+ねえ、ガラスの中に、小さな泡があるの。🤍
+
+千葉県・九十九里で待ち合わせ。
+
+窓辺から差し込む柔らかな光。
+グレーのブラウスに、透明なガラスのネックレスを合わせて。
+
+今日のアクセサリーは、Sghr 菅原工芸硝子の「チレッジ：ネックレス JNC-1W」。
+
+約15mmの透明なガラスの中に閉じ込められた、小さな泡。
+
+光の当たり方や見る角度によって、泡の表情が変わる美しいガラス工芸です。
+
+繊細なチェーンには、ロジウムメッキを施したK10ホワイトゴールドが使われています。
+
+九十九里の工房から生まれる、小さなガラスの芸術。
+
+あなたは、こんな透明感のあるアクセサリーは好き？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「Sghr チレッジ」で検索してね。
+
+Look, there's a tiny bubble inside the glass. 🤍
+
+A peaceful little date in Kujukuri, Chiba, Japan.
+
+Soft sunlight, an elegant gray blouse, and a delicate glass necklace.
+
+Today's jewelry is the Clear Bubble Glass Necklace JNC-1W by Sghr Sugahara.
+
+A tiny air bubble captured inside a handcrafted 15 mm glass pendant creates beautiful expressions of light and transparency.
+
+Paired with a rhodium-plated 10K white gold chain, this piece celebrates the delicate artistry of Japanese glassmaking.
+
+Do you love the simple beauty of clear glass jewelry? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Sghr JNC-1W”.
+
+※手作りのガラス作品のため、泡の形には個体差があります。AI着用イメージと実商品では細部が異なる場合があります。
+
+Each handcrafted glass piece has its own unique bubble shape. The AI styling imagery may differ from the actual product.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #ガラス工芸 #Chiba #JapaneseJewelry #GlassJewelry
+```
