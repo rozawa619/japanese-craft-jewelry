@@ -196,3 +196,51 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 
 #SORA旅先で待ち合わせ #ワイヤージュエリー #OsakaJapan #JapaneseJewelry #Sphene
 ```
+
+## 2026-12-25 TikTok再添付検品・通常投稿向け改訂紹介文（下書きのみ・公開保留）
+
+2026-12-25 JST TikTok repeat-attachment internal review: 1035458007_1798083442358458(2).mp4, 5526434 bytes, SHA256 c92137e0157a302afd03e5239063bd90e487acfc2de729c6da9de57410b7b3d4. ffprobe H264 512x910, 30fps, 10.000s, 300 frames, AAC duration 9.981667s. OpenCV decoded all 300 frames; visually inspected 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5, 9.97s. Latest main and v59 original blob df19e65b32a9adcffdc0388048194a649ced88b6 re-fetched and compared: dark updo, sage-green V-neck top, beige background, olive-gold stone and Y-shaped drop chain broadly match. Crown clipped throughout samples; lateral hair tight, both eyes, mouth and full visible necklace including lowest drop tip fit samples. No obvious extra jewelry. Blink at 0.5s, mouth movements 1–4s, closed-mouth smile 5.5s, slight smile change at 7s and similar pose through final sample. Background/light broadly stable. Mean absolute grayscale frame differences (0–255, later-frame timestamps, half-open intervals): 0–5s 1.5157828316293604, 5–10s 0.6356397951007325, 7–10s 0.445985600770757, 9–10s 0.4384053771749084. Nearly identical to Dec24 (1) review, likely same or re-encoded clip, not established byte-identical because prior file hash not compared. Do not count as new episode or post duplicate. Motion metric only, not proof of naturalness or continuity. Actual audio and continuous real-time playback not verified; dialogue based on planned line. Existing one-off stone/wire fidelity hold remains; no new seller-photo comparison. Revised internal ordinary TikTok editorial caption emphasizes canonical approximately 6x8mm stone size and wire technique, explicit fictional AI imagery and exact-product caveat; NOT Shop sales material. Search terms match canonical bilingual title tokens under current search normalization, global uniqueness and live search unverified. Respect applicable user-reported Shop restriction through Dec30, do not duplicate post, maintain public-release hold pending source approval and QC. No stock, price, shipping, affiliate claims or actual publication. Preserve prior captions, Instagram work, and active episode.
+
+```text
+疲れたときは、私のこと思い出してね。🤍
+
+大阪府・高槻で待ち合わせ。
+
+優しいセージグリーンのブラウスに、胸元で輝く小さな天然石。
+
+今日のアクセサリーは、Tesoro（テソロ）の「スフェーン原石のY字ネックレス N-1288」。
+
+高槻のジュエリー作家、森田江美子さんが手がけるワイヤージュエリー。
+
+約6×8mmのスフェーン原石を、14Kゴールドフィルドのワイヤーで繊細に包み込んだ一点物です。
+
+石を磨かず、自然が生み出した形をそのまま楽しむ美しさ。
+
+あなたは、磨かれた宝石と自然な原石、どちらが好き？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「テソロ スフェーン」で検索してね。
+
+When you're tired, think of me, okay? 🤍
+
+A peaceful little date in Takatsuki, Osaka, Japan.
+
+A soft sage-green blouse paired with a delicate natural gemstone.
+
+Today's jewelry is the Rough Sphene Y-Necklace N-1288 by Tesoro.
+
+Japanese jewelry artist Emiko Morita wraps a small, unpolished sphene stone in delicate 14K gold-filled wire, preserving its natural shape.
+
+A one-of-a-kind piece celebrating the beauty of nature and Japanese craftsmanship.
+
+Which do you prefer, polished gemstones or natural rough crystals? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Tesoro Sphene”.
+
+※天然石を使用した一点物です。AI着用イメージは実商品の原石の形やワイヤーの細部を正確に再現したものではありません。作り手の公式写真をご確認ください。
+
+This is a one-of-a-kind natural gemstone piece. The AI styling imagery does not reproduce its exact stone shape or wire details. Please refer to the maker's official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #ワイヤージュエリー #Osaka #JapaneseJewelry #Sphene
+```
