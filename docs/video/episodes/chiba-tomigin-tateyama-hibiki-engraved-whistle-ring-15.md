@@ -93,3 +93,49 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 
 #SORA旅先で待ち合わせ #彫金 #Chiba #JapaneseJewelry #SilverJewelry
 ```
+
+## Instagramリール紹介文
+
+2026-12-26 仮下書き（公開保留・実商品の彫り模様と笛の構造の照合後に再確認）。2026-12-26 JST: attachment 419441539_1798244114393555(1).mp4 inspected via ffprobe (512x910, 30fps, 10s video, 9.981667s audio stream) and five sampled frames in ffmpeg contact sheet. White shirt, straight dark shoulder-length hair, blue-gray background, hand at chin and rectangular silver-tone ring agree with Tomigin episode and existing TikTok review of similarly named attachment; binary identity not established. Crown, eyes, mouth, hand/wrist and ring fit samples; smile develops, eyes closed in last sampled frame. Prior TikTok review notes possible mirrored hand/pose and unresolved exact engraving/whistle opening; no independent original or seller photo comparison this turn. Actual audio, whistle function, full continuous playback, current stock, live search and publication unverified. Caption uses planned dialogue and canonical product facts, no claimed actual whistle demo or safety efficacy, explicitly identifies AI imagery and exact-product limitations. Internal ordinary Instagram editorial draft, not Shop sales material. Maintain revision_needed and existing public-release hold; preserve parallel TikTok records and active Ryuzu episode.
+
+```text
+Meet me in Tateyama, Chiba, Japan. 🤍
+
+This ring is actually a whistle, too.
+
+A little secret hidden inside a piece of jewelry.
+
+Today's look is inspired by the Hibiki hand-engraved sterling silver whistle ring by Tomigin, a metalworking studio in Tateyama.
+
+Its geometric engravings and ingenious whistle design bring together traditional metalworking skills and a playful sense of creativity.
+
+Paired with a simple white shirt, the silver ring adds a distinctive touch to an everyday outfit.
+
+Did you expect a ring to have such a secret? ♡
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Tomigin Hibiki”.
+
+千葉・館山で待ち合わせ。
+
+この指輪、実は笛にもなるんだよ。
+
+今日のアクセサリーは、彫金工房「冨銀」の「響輝 手彫りの銀の笛リング」をモチーフに。
+
+シルバー925の印台に施された繊細な手彫りの模様と、笛の仕掛け。
+
+職人の技術と遊び心が詰まった、ちょっと珍しいジュエリーです。
+
+シンプルな白いシャツに合わせて、指先にさりげない個性を。
+
+こんな秘密が隠された指輪、あなたも気になる？♡
+
+プロフィールのリンクから「冨銀 響輝」で探してみてね。
+
+※AI着用イメージは実商品の彫り模様や笛の構造を正確に再現したものではありません。実商品の仕様は作り手の公式情報をご確認ください。
+AI styling imagery does not reproduce the exact engravings or whistle mechanism. Please refer to the maker's product information.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #彫金ジュエリー #ChibaJapan #JapaneseJewelry #SilverJewelry
+```
