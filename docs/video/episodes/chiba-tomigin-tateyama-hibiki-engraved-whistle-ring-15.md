@@ -1,6 +1,6 @@
 # SORA 千葉編第9話 — 彫金工房「冨銀」銀の笛・手彫りの印台リング
 
-2026-12-25 JST | prompt_ready / v1-ready | CONDITIONAL DRAFT — GENERATION AND PUBLICATION HOLD
+2026-12-25 JST | revision_needed / v1-ready | CONDITIONAL DRAFT — GENERATION AND PUBLICATION HOLD
 
 - Product: `tomigin-tateyama-hibiki-engraved-whistle-ring-15`
 - Original: `ai-styling-jp-tomigin-tateyama-hibiki-engraved-whistle-ring-15-v55` / `public/images/styling-jp-tomigin-tateyama-hibiki-engraved-whistle-ring-15-v55.webp` (1448×1086)
@@ -45,3 +45,51 @@ Fixed camera, framing, scale and lighting. Clean dry voice only. No actual whist
 Chiba episode 9 conditional draft: before paid generation obtain exact Creema seller photographs, confirm current availability and have site AI approve/correct ring opening, engraving, shape and scale. Update asset record if changed. Use approved site original only, Ingredients default or Frames if actual preview retains full head, face, ring-wearing hand and wrist with margins. Verify gaze shift, stable ring and fingers, playful expression and continued motion, actual Japanese audio/lip sync. No fabricated whistle sound or demonstration. Hold public release until fidelity/QC passes; normal editorial, not Shop. Next reassess three remaining Chiba published products; preserve earlier statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+## 2026-12-26 TikTok内部検品・通常投稿向け紹介文（下書きのみ・公開保留）
+
+2026-12-26 JST TikTok internal sample review: attached 419441539_1798244114393555.mp4, 5225348 bytes. ffprobe H264 512x910, 30fps, 10.000s, 300 frames; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames; inspected nine samples at 0, 0.5, 1, 2.5, 4, 5.5, 7, 8.5 and 9.97s. Compared latest main production/SNS ledgers and both recent Chiba candidate source images; matched Tomigin v55 blob 1a70271b2030f51ea8f0f6d31de0db8f54c6b558 rather than active Ryuzu episode. Shoulder-length straight dark hair, white collared shirt, blue-gray background, hand by chin and rectangular silver signet ring broadly match. Crown, both eyes, mouth, entire visible ring and ring-wearing hand/wrist fit sampled frames with margins; no obvious extra jewelry or gross finger deformation in samples. Source hand enters screen-right while clip hand enters screen-left; possible horizontal mirror or changed wearing hand/pose. Do not assert exact finger, side or global mirror without verification. Ring face becomes brighter at later times; exact engraved lines, whistle opening, thickness and relative scale unresolved. No simulated blowing in samples; no actual whistle function verified. Background/light broadly stable in samples. Side glance at start, blink at 0.5s, camera gaze at 1s, speech-like mouth movement 2.5–4s, broad smile at 5.5–7s, eyes closed at 8.5s, slight side glance at end. Mean absolute grayscale consecutive-frame difference (0–255, later-frame timestamp, half-open intervals): first 5s 1.0061795469107235, last 5s 0.7220272578983516, 7–10s 0.5429450215583027, final second 0.42715337396978015. Motion metric only, not proof of continuous naturalness or fidelity. Actual audio not auditioned; actual words, speech timing, pronunciation, echo, repetition, whistle sounds and lip sync unverified. Continuous real-time playback not performed. Existing GENERATION AND PUBLICATION HOLD remains: exact seller photo unavailable in prior record, source approval and ring mechanism/engraving/shape/scale review required; no new seller photo comparison or live stock check this turn. Internal ordinary TikTok editorial draft only, not Shop sales material; planned dialogue and canonical silver925, size15, hand engraving and whistle design, explicit AI discrepancy notice, no safety efficacy or actual use demonstration, price/stock/shipping/affiliate claim. Respect applicable user-reported Shop restrictions and AI label; no actual publication. Search terms checked against target bilingual title tokens; full catalog uniqueness/live UI search unverified. Preserve parallel Instagram work, earlier records and active Ryuzu episode.
+
+```text
+この指輪、実は笛にもなるんだよ。🤍
+
+千葉県・館山で待ち合わせ。
+
+清潔感のある白いシャツに、指先で輝くシルバーリング。
+
+今日のアクセサリーは、彫金工房「冨銀（とみぎん）」の「銀の笛 彫りの指輪」。
+
+一見すると上品な印台リングですが、実は小さな笛の仕組みが組み込まれています。
+
+シルバー925の表面に施された、階段のような繊細な手彫りの模様。
+
+館山の工房から生まれた、職人の技術と遊び心が詰まったアクセサリーです。
+
+ねえ、こんな秘密のある指輪って素敵だと思わない？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「冨銀 銀の笛」で検索してね。
+
+This ring is actually a whistle, too. 🤍
+
+A sweet little date in Tateyama, Chiba, Japan.
+
+An elegant white shirt paired with a distinctive silver signet ring.
+
+Today's jewelry is the Hibiki Hand-Engraved Silver Whistle Ring by Tomigin.
+
+This unique sterling silver ring combines delicate hand-engraved geometric patterns with a built-in whistle.
+
+A fascinating blend of Japanese metal craftsmanship, creativity and playful design.
+
+Would you wear a ring with a little secret like this? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Tomigin Hibiki”.
+
+※掲載商品は日本サイズ15号です。AI着用イメージは実商品の彫り模様や笛の構造を正確に再現したものではありません。作り手の販売ページをご確認ください。
+
+The featured ring is Japanese size 15. The AI styling imagery does not reproduce the exact engraved patterns or whistle mechanism. Please refer to the maker's listing.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #彫金 #Chiba #JapaneseJewelry #SilverJewelry
+```
