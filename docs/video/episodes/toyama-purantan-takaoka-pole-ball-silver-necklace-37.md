@@ -45,3 +45,60 @@ TikTok: ねえ、帰る前にもう少し寄り道しない？ 富山・高岡�
 Instagram: Meet me in Takaoka. A quiet sparkle from Purantan / this: a 37 cm sterling silver necklace with alternating elongated and round beads. Where would you go for one more stop? Find the details via the profile link. 高岡で待ち合わせ。Purantan / thisのポール＆ボール シルバーネックレス。銀の粒がつくる繊細なリズムが魅力。帰る前にどこへ寄り道したい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #高岡アクセサリー #Toyama #JapaneseJewelry #SilverJewelry
 
 Append approved bilingual gift-support text when finalizing normal posts, not PR. Actual video, search UI, UTM, disclosures and post URLs pending.
+
+
+## TikTok紹介文（2026-12-27・下書き）
+
+2026-12-27 TikTok QC: attached 284627130_1798368478978030(2).mp4, OpenCV decoded 300 frames, 512x910, 30fps, 10s. Nine sampled frames 0,.5,1,2.5,4,5.5,7,8.5,9.97s compared with freshly retrieved v55 original. Face, tied hair, charcoal knit, gray background and collarbone necklace broadly match; full crown and visible necklace fit samples, late head tilt and smile. Grayscale consecutive mean absolute difference first 149 pairs 1.96781, remaining 150 pairs 1.39501, last 30 pairs 1.52440; ratio 70.9%. Final mouth opens, audio and repetition unverified. Exact bead count, thickness, clasp and scale unresolved; prior seller comparison found slimmer AI beads; seller photos not newly retrieved. Publication hold pending fidelity/audio. Planned dialogue used. Canonical product and prior seller record support caption; live search uniqueness, checkout, current price and overseas route not rechecked. Ordinary editorial with voluntary gift message. No post URL.
+
+```text
+「ねえ、帰る前にもう少し寄り道しない？」🤍
+
+富山県・高岡で待ち合わせ。
+
+楽しい時間って、あっという間。
+今日はもう少しだけ、君と一緒にいたいな。
+
+今日のアクセサリーは、高岡の工房 Purantan / this の「ポール＆ボール シルバーネックレス」をモチーフに。
+
+細長い銀の粒と、小さな丸い粒が交互に並ぶ繊細なデザイン。
+
+シルバー925の上品な輝きが、鎖骨に沿って美しい光のラインを描きます。
+
+シンプルなチャコールグレーのニットにも、さりげない華やかさを。
+
+君なら、帰る前にどこへ寄り道したい？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「Purantan ポール」で検索してね。
+
+“Hey, shall we make one more stop before heading home?” 🤍
+
+Meet me in Takaoka, Toyama, Japan.
+
+Time flies when we're together.
+I wish we could stay a little longer today.
+
+Today's jewelry is inspired by the Pole & Ball necklace from Purantan / this, a jewelry workshop in Takaoka.
+
+Alternating elongated and round sterling silver beads create a delicate rhythm of light along the collarbone.
+
+Understated elegance that beautifully complements a simple charcoal knit.
+
+Where would you take me for one more stop before heading home? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Purantan Pole Ball”.
+
+※受注制作の商品です。納期は販売元へご確認ください。AI着用イメージは実商品の銀の粒の形状や細部と異なる場合があります。
+
+Made to order. Please confirm production times with the maker. AI styling imagery may differ from the actual jewelry in bead shape and fine details.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #ToyamaJapan #JapaneseJewelry #SilverJewelry
+```
