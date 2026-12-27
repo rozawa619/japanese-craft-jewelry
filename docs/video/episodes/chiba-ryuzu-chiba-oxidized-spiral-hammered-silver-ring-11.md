@@ -51,3 +51,54 @@ Fixed camera, framing, scale, lighting and background. Clear dry female voice al
 Chiba episode 10 conditional draft: verify/correct oxidized dark recesses, spiral marks, 3mm band and head/hand margins with site AI before paid generation; update asset record if changed. Use approved original only. Ingredients default, actual preview must retain head, eyes, mouth, ring, full ring-wearing hand/fingertips/wrist and natural two-arm anatomy. Keep hands resting, slight shoulder lean only if ring remains visible. Verify exact jewelry, gaze, continued smile, actual audio/lip sync. Hold publication until fidelity/QC pass; normal editorial, not Shop. Next reassess two remaining Chiba products or next TOP10 region if unresolved. Preserve prior statuses.
 
 Generation, inspection, actual audio, captions and individual publication URLs unverified. No captions finalized.
+
+
+## 2026-12-27 TikTok internal caption and QC — revision_needed / HOLD
+
+2026-12-27 JST TikTok internal draft QC: 105088938_1798277855119947.mp4, 5651623 bytes, SHA256 6fe9197f13127cec24af8481de712e3564bdb2df7d31483737fc83d18051960e. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC 9.981667s. OpenCV decoded all 300; nine samples 0,0.5,1,2.5,4,5.5,7,8.5,9.97s visually inspected, plus enlarged ring at 4s. Directly fetched and visually compared v49 original; bob, beige knit, cafe, resting hands and single ring on foreground hand broadly match; head and ring-wearing fingertips visible with improved margins, no obvious extra jewelry or gross finger deformation in samples. Background broadly stable though foreground cup at right differs from original background cup. Downward gaze early, returns to lens, smiles and blinks through ending; mouth opens late, actual audio not auditioned, dialogue/repetition/lip sync unverified. Grayscale consecutive-frame mean absolute difference 0–255, later-frame timestamp half-open intervals: 0–5s 1.3038501, 5–10s 1.2849941, 7–10s 1.1643893, 9–10s 1.1005305; latter/first 98.55%. Motion metric only; continuous playback not visually reviewed. Ring appears bright with small dark repeated marks; exact spiral geometry, dark oxidation and 3mm scale unresolved; seller photo not newly retrieved, prior source fidelity hold remains. No source approval evidence; revision_needed, retain generation/publication hold. Full ledger checked for filename/product, no matching filename found; historical video binary/hash comparison incomplete. Search terms 龍頭 R-276 and Ryuzu R-276 match canonical bilingual titles under normalization; full catalog uniqueness and live search unverified. Made-to-order based on Dec26 episode record, current availability not rechecked. Normal editorial only, no Shop or affiliate claims. Planned dialogue used, not verified audio. No publication URL or live account check.
+
+```text
+「この模様、一つずつ金槌で作るんだって。」🤍
+
+千葉県・千葉市で待ち合わせ。
+
+柔らかな日差しが差し込むカフェで、君とゆっくり過ごすひととき。
+
+ベージュのニットに、さりげない銀のリングを合わせて。
+
+今日のアクセサリーは、龍頭の「3mm幅 渦鎚目リング 燻し加工 R-276」をモチーフに。
+
+幅約3mmのシルバー950に、職人が金槌で一つずつ施す小さな渦模様。
+
+燻し加工によって生まれる深い陰影と、銀本来の輝きのコントラストが魅力です。
+
+使い込むほどに変化していく銀の表情も素敵。
+
+君は、輝くシルバーと味わい深い燻し銀、どっちが好き？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「龍頭 R-276」で検索してね。
+
+“Each little pattern is made by hand with a hammer.” 🤍
+
+Meet me in Chiba City, Japan.
+
+Soft sunlight, a cozy beige knit, and a quiet café date with you.
+
+Today's jewelry is inspired by the Oxidized Spiral-Hammered Silver Ring R-276 by Ryuzu.
+
+Crafted from 950 silver, this delicate 3 mm band features hand-hammered spiral patterns.
+
+The oxidized finish creates a beautiful contrast between dark recesses and bright silver edges, developing its own character over time.
+
+Which do you prefer: bright polished silver or the timeless character of oxidized silver? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Ryuzu R-276”.
+
+※受注制作の商品です。納期は販売元へご確認ください。AI着用イメージは実商品の渦模様や燻し加工を正確に再現したものではありません。
+
+Made to order. Please confirm production times with the maker. The AI styling imagery does not reproduce the exact spiral patterns or oxidized finish.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #銀細工 #ChibaJapan #JapaneseJewelry #SilverJewelry
+```
