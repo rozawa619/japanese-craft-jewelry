@@ -186,6 +186,15 @@ for (const [file, page] of pages) {
     const evidence=product?purchaseEvidenceFor(product.id):undefined;
     const editorialOnly=isEditorialOnly(evidence?.kind);
     const intro=tags.find(tag=>'data-product-intro' in tag.attrs);
+    const background=tags.filter(tag=>'data-piece-background' in tag.attrs);
+    if(background.length!==1||background[0].attrs['aria-labelledby']!=='piece-background-title'
+      ||!tags.some(tag=>'data-piece-craft' in tag.attrs)||!tags.some(tag=>'data-piece-maker' in tag.attrs)
+      ||(product?.materialIds.length>0&&!tags.some(tag=>'data-piece-materials' in tag.attrs)))fail(file,'localized craft, maker and material background is incomplete');
+    for(const {attrs} of tags.filter(tag=>'data-related-piece' in tag.attrs)){
+      const related=catalog.products.find(item=>item.id===attrs['data-related-piece']&&item.publishStatus==='published');
+      if(!product||!related||related.id===product.id||!(related.makerId===product.makerId&&!product.makerId.includes('unidentified')
+        ||['craftIds','materialIds','prefectureIds','productType'].some(key=>product[key].some(id=>related[key].includes(id)))))fail(file,'related piece lacks a verified selection basis');
+    }
     const price=tags.find(tag=>'data-product-price' in tag.attrs);
     const primary=tags.find(tag=>'data-product-primary-cta' in tag.attrs);
     const details=tags.find(tag=>'data-product-details' in tag.attrs);

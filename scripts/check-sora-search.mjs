@@ -279,6 +279,7 @@ async function checkCatalogSearch(page, locale, row) {
   await openPage(page, catalogUrl);
   const input = page.locator('#catalog-query');
   const submit = page.locator('#object-filters button[type="submit"]');
+  const resultsJump = page.locator('#catalog-results-link');
   const visibleCards = page.locator('#object-results > [data-product-card]:visible');
   await expect(input).toBeVisible();
   const inputArea = await input.boundingBox(), submitArea = await submit.boundingBox();
@@ -291,6 +292,9 @@ async function checkCatalogSearch(page, locale, row) {
   await submit.click();
   await expect(page.locator('#result-count')).toHaveText(locale === 'ja' ? '1点' : '1 piece');
   await expect(visibleCards).toHaveCount(1);
+  await expect(page.locator('#catalog-search-status')).toHaveText(locale === 'ja' ? '1点' : '1 piece');
+  await expect(resultsJump).toBeVisible();
+  await expect(resultsJump).toHaveAttribute('href', '#object-results');
   await expect(visibleCards.first()).toHaveAttribute('data-product-id', example.id);
   assert.equal(new URL(page.url()).searchParams.get('q'), query);
   assert.equal(indexRequests.length, 1);
@@ -301,6 +305,7 @@ async function checkCatalogSearch(page, locale, row) {
   await prefecture.selectOption('kyoto');
   await expect(page.locator('#empty-state')).toBeVisible();
   await expect(visibleCards).toHaveCount(0);
+  await expect(resultsJump).toBeHidden();
   await prefecture.selectOption('tokyo');
   await expect(visibleCards.first()).toHaveAttribute('data-product-id', example.id);
   row.stage = 'reload';

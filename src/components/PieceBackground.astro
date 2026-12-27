@@ -1,0 +1,60 @@
+---
+import {pagePath} from '../config/site';
+import {t, type Locale} from '../lib/i18n';
+import type {Catalog} from '../lib/schema';
+
+interface NavItem { name: string; route: string }
+interface Props {
+  locale: Locale;
+  maker: Catalog['makers'][number];
+  classification: string;
+  crafts: NavItem[];
+  technique?: string;
+  regions: NavItem[];
+  materials: NavItem[];
+  materialGuideLinks: NavItem[];
+}
+const {locale, maker, classification, crafts, technique, regions, materials, materialGuideLinks} = Astro.props;
+const href = (route: string) => pagePath(route, locale);
+---
+<section class="piece-background" data-piece-background aria-labelledby="piece-background-title">
+  <header>
+    <p class="eyebrow">{t(locale, 'CRAFT & PLACE', '技法と土地')}</p>
+    <h2 id="piece-background-title">{t(locale, 'The craft behind this piece', '作品の背景を知る')}</h2>
+    <p>{classification}</p>
+  </header>
+  <div class="background-grid">
+    <section data-piece-craft>
+      <h3>{t(locale, 'Technique', '工芸技法')}</h3>
+      {technique && <p>{technique}</p>}
+      <ul>{crafts.map(craft => <li><a href={href(craft.route)}>{craft.name}</a></li>)}</ul>
+    </section>
+    <section data-piece-maker>
+      <h3>{t(locale, 'Maker & region', '作り手と関連産地')}</h3>
+      <a href={href('makers/' + maker.id + '/')}>{maker.name}</a>
+      <p>{maker.productionNote}</p>
+      {regions.length > 0 && <ul>{regions.map(region => <li><a href={href(region.route)}>{region.name}</a></li>)}</ul>}
+    </section>
+    {materials.length > 0 && <section data-piece-materials>
+      <h3>{t(locale, 'Materials', '素材')}</h3>
+      <ul>{materials.map(material => <li><a href={href(material.route)}>{material.name}</a></li>)}</ul>
+      {materialGuideLinks.length > 0 && <nav data-product-material-guides aria-label={t(locale, 'Compare materials', '素材の特徴を知る')}>
+        <ul>{materialGuideLinks.map(guide => <li><a href={href(guide.route)}>{guide.name}</a></li>)}</ul>
+      </nav>}
+    </section>}
+  </div>
+</section>
+
+<style>
+  .piece-background{margin-block:clamp(2rem,5vw,4.5rem);padding:clamp(1.15rem,3vw,2.6rem);background:#eeeee5;border-block:1px solid var(--line)}
+  .piece-background header{max-width:78ch;margin-bottom:1.35rem}
+  .piece-background h2{margin:.2rem 0 .65rem}
+  .piece-background p{margin:0;font-size:.9rem;overflow-wrap:anywhere}
+  .piece-background .eyebrow{font-size:.72rem}
+  .background-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:clamp(.8rem,2vw,1.75rem)}
+  .background-grid section{padding-top:.9rem;border-top:1px solid var(--line);min-width:0}
+  .background-grid h3{font-size:1.35rem;margin-bottom:.55rem}
+  .background-grid ul{padding:0;margin:.35rem 0 0;list-style:none;display:flex;flex-wrap:wrap;gap:0 .9rem}
+  .background-grid nav{border-top:1px solid var(--line);margin-top:.3rem}
+  .background-grid a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;overflow-wrap:anywhere}
+</style>
