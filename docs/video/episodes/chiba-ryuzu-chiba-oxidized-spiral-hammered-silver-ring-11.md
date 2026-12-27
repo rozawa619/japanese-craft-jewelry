@@ -102,3 +102,53 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 
 #SORA旅先で待ち合わせ #銀細工 #ChibaJapan #JapaneseJewelry #SilverJewelry
 ```
+
+## Instagramリール紹介文（2026-12-27・下書き／公開保留）
+
+2026-12-27 JST: Instagram draft prepared after independent inspection of attached 105088938_1798277855119947(1).mp4 (512×910, 10.0 s, 30 fps, audio track). Sampled 0, 0.5, 1, 2, 4, 6, 8 and 9.97 s; visually matched site original at latest main, bob haircut, beige knit, cafe, resting hands and ring. Head, eyes, mouth, ring and ring-wearing hand visible; smile/blinks vary through late samples, no obvious extra jewelry or background changes. Enlarged ring looks brighter than official dark oxidized R-276 photo and exact spiral, 3 mm width/1.7 mm thickness unverified. Official product page rechecked: JPY9350 tax inclusive, 950 silver, approx 3 mm width, handmade hammering in Chiba; seller closed Dec27–Jan7, orders handled Jan8 onward. Actual dialogue/audio/lip sync and continuous visual playback unverified; planned line used. Search terms Ryuzu R-276 / 龍頭 R-276 based on canonical product; live search inaccessible/unverified. Keep revision_needed/publication hold, no post URL. Normal editorial, not Shop or affiliate ad.
+
+```text
+Meet me in Chiba City, Japan. 🤍
+
+“Each little pattern is made with a hammer, one strike at a time.”
+
+Soft sunlight, a cozy beige knit, and a quiet café date with you.
+
+Today’s look is inspired by the Oxidized Spiral-Hammered Silver Ring R-276 by RYUZU, a jewelry workshop in Chiba.
+
+On a slim, 3 mm band of 950 silver, the artisan hammers tiny spiral patterns by hand. The oxidized recesses contrast with the brighter silver edges, bringing depth to a simple design.
+
+A subtle silver accent for a soft knit and an everyday outfit.
+
+Which would you choose: bright polished silver or oxidized silver with a little more character?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Ryuzu R-276”.
+
+――――――
+
+千葉県・千葉市で待ち合わせ。🤍
+
+「この模様、一つずつ金槌で作るんだって。」
+
+柔らかな光が差し込むカフェで、君と過ごす穏やかなひととき。
+
+今日のアクセサリーは、千葉市の工房「龍頭」の3mm幅 渦鎚目リング 燻し加工 R-276をモチーフに。
+
+幅約3mmのシルバー950に、職人が金鎚で一点ずつ打ち込む小さな渦模様。
+
+燻し加工で生まれる深い陰影と、銀の輝きとのコントラストが魅力です。
+
+ベージュのニットに、さりげなく銀細工のアクセントを。
+
+君は、明るく輝くシルバーと、味わい深い燻し銀、どっちが好き？
+
+プロフィールのリンクから「龍頭 R-276」で探してみてね。
+
+※AI着用イメージは実商品の渦模様・燻し加工を正確に再現したものではありません。実商品は作り手の公式写真をご確認ください。
+The AI styling imagery does not reproduce the exact spiral pattern or oxidized finish. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+#SORA旅先で待ち合わせ #銀細工 #ChibaJapan #JapaneseJewelry #SilverJewelry
+```
