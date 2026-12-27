@@ -102,3 +102,57 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #銀細工 #ToyamaJapan #JapaneseJewelry #SilverJewelry
 ```
+
+## Instagramリール紹介文（2026-12-27・下書き／公開保留）
+
+2026-12-27 JST: independently inspected latest attachment 284627130_1798368478978030(1).mp4, not assumed identical to earlier similarly named file. ffprobe 512×910, 10.0s, 30fps/300 frames, AAC audio 9.981667s. OpenCV sampled 0, 0.5, 1, 2, 4, 6, 8 and 9.97 seconds, enlarged initial necklace crop. Tied hair, charcoal knit, face, neutral backdrop, short alternating elongated/round silver elements broadly match v55 site original. Crown, both eyes, mouth and front visible necklace remain inside sample frames; natural-looking blinks and small head tilt/smile changes, no obvious extra jewelry or background change. Mouth open again at final sample: actual speech timing/repetition not verified. Official item page and two wearing photographs rechecked 2026-12-27: JPY16500, silver925, 37cm, made-to-order shipping approx one week; photo shows relatively more prominent rounded beads and shorter elongated pieces than video, exact bead count/scale/clasp and dimensions unresolved. Close-up seller URL not retrieved this time. Hold publication pending source fidelity review/correction and actual audio/lip sync/full continuous QC. No actual audio listening, no claim actual line matches planned line. Search terms Purantan Pole Ball / Purantan ポール based on canonical title/prior drafts, live search untested. Ordinary editorial not affiliate ad; standard gift support included. No actual post URL.
+
+```text
+Meet me in Takaoka, Toyama, Japan. 🤍
+
+“Hey, shall we make one more stop before heading home?”
+
+Some days, you just wish the time together could last a little longer.
+
+Today’s look is inspired by the Pole & Ball sterling silver necklace from Purantan / this, a jewelry workshop in Takaoka.
+
+Slender silver beads alternate with tiny round ones, creating a delicate rhythm of light along the neckline.
+
+Made individually from sterling silver, the 37 cm necklace adds a subtle sparkle to a simple charcoal knit.
+
+If we had a little more time together, would you choose a cozy café or a quiet evening walk?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Purantan Pole Ball”.
+
+――――――
+
+富山・高岡で待ち合わせ。🤍
+
+「ねえ、帰る前にもう少し寄り道しない？」
+
+君と過ごす時間が、あと少しだけ続いたらいいのに。
+
+今日のアクセサリーは、高岡の工房 Purantan / this のポール＆ボール シルバーネックレスをモチーフに。
+
+細長い銀の粒と小さな丸い粒が交互に並び、首元に繊細な光のリズムを描くデザイン。
+
+一つずつ仕立てられるシルバー925のネックレス。全長37cmのすっきりとしたデザインが、チャコールグレーのニットにもよく合います。
+
+君なら、帰る前にカフェに寄る？ それとも、ふたりで夕暮れの街を歩く？
+
+プロフィールのリンクから「Purantan ポール」で探してみてね。
+
+※AI着用イメージは実商品の銀の粒の形状や大きさを正確に再現したものではありません。実商品は作り手の公式写真をご確認ください。
+The AI styling imagery may differ from the actual necklace in bead shape and size. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #ToyamaJapan #JapaneseJewelry #SilverJewelry
+```
