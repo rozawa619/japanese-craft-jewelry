@@ -52,3 +52,60 @@ TikTok: こうして会える時間が、いちばん好き。富山・高岡の
 Instagram: Meet me in Toyama. Discover Nousaku's Yui Flower tin pendant and its interwoven design. What moments do you treasure? Find details via the profile link. 富山で待ち合わせ。高岡・能作の「Yui 花」。錫を結んだような花形が魅力。あなたはどんな時間が好き？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video; AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #高岡鋳物 #Toyama #JapaneseJewelry #TinCraft
 
 Draft only; verify actual clip, search uniqueness, current profile links, UTM mapping, disclosure and publication URLs before use.
+
+## Instagramリール紹介文（2026-12-27・下書き／公開保留）
+
+2026-12-27 JST: inspected attached 409715282_1798345123620859(2).mp4 with OpenCV/ffprobe: 512×910, 10.0 s, 30 fps, 300 frames, AAC audio. Visually sampled 0, 0.5, 1, 2, 4, 6, 8, 9.97 s. Face, tied hair, white blouse, light background with plant, four-loop pendant and chain match v53 site original broadly. Crown, both eyes, mouth and pendant remain in frame; smile/expression changes in late samples, no obvious extra jewelry or scene change. Official wearing photo re-opened and visually compared: broad four-loop structure matches, but AI loops are more symmetrical, smooth and regular than actual irregular textured loops; center crossing and attachment details differ or remain unresolved, exact 43 mm scale and 60 cm chain not verified. Keep publication hold and mark revision_needed; site source correction/review before release. Audio track exists, actual words/pronunciation/lip sync/repetition and continuous visual playback unverified; planned dialogue used only. Official item page rechecked today: 13,750 JPY tax inclusive, 100% tin pendant, rhodium-plated silver 925 chain, 43×43×5mm, adjustable 600mm, design RicoRisa; direct shipping domestic only, checkout/overseas proxy untested. Search terms NOUSAKU Yui Hana / 能作 Yui 花 based on canonical names, live search and uniqueness unverified. Normal editorial not PR/affiliate, optional standard gift support message included per user's Dec27 instruction. No actual post URL.
+
+```text
+Meet me in Takaoka, Toyama, Japan. 🤍
+
+“Being together like this is my favorite part of the day.”
+
+A gentle smile, a simple white blouse, and a little flower at her neckline.
+
+Today’s look is inspired by Yui Hana, a tin pendant from NOUSAKU, a renowned metalworking maker in Takaoka.
+
+Four flowing loops form a delicate flower, as if the metal itself were tied into a knot.
+
+The pendant is made of pure tin, paired with a rhodium-plated sterling silver chain. Its softly flowing form brings a touch of Japanese craftsmanship to a simple outfit, and also complements traditional Japanese clothing.
+
+Would you style this flower with a white blouse or a kimono?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “NOUSAKU Yui Hana”.
+
+――――――
+
+富山・高岡で待ち合わせ。🤍
+
+「こうして会える時間が、いちばん好き。」
+
+白いブラウスと優しい笑顔。
+胸元には、四つの輪が結ばれたような小さな花。
+
+今日のアクセサリーは、高岡の鋳物メーカー「能作」の錫のペンダント Yui 花をモチーフに。
+
+錫100%の花形モチーフと、ロジウムメッキを施したシルバー925のチェーン。
+
+金属でありながら、柔らかな曲線を描く錫ならではの美しさが魅力です。
+
+シンプルな洋服にはもちろん、着物にも合わせてみたくなるデザイン。
+
+君なら、白いブラウスと着物、どちらに合わせたい？
+
+プロフィールのリンクから「能作 Yui 花」で探してみてね。
+
+※AI着用イメージは実商品の輪の形状、表面の質感や金具の細部と異なります。実商品は作り手の公式写真をご確認ください。
+The AI styling imagery differs from the actual pendant in loop shape, surface texture and attachment details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #高岡鋳物 #ToyamaJapan #JapaneseJewelry #TinJewelry
+```
