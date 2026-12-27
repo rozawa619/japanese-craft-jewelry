@@ -35,6 +35,14 @@ test('Astro SVG processing uses a patched css-what on both dependency paths', ()
   assert.ok(major > 8 || (major === 8 && minor >= 1), `Vulnerable css-what version: ${version}`);
 });
 
+test('Astro SVG selectors use a patched domutils', () => {
+  const entry = selectRequire.resolve('domutils');
+  const version = packageVersion(entry, 'domutils');
+  assert.match(version, /^\d+\.\d+\.\d+$/);
+  const [major, minor] = version.split('.').map(Number);
+  assert.ok(major > 4 || (major === 4 && minor >= 1), `Vulnerable domutils version: ${version}`);
+});
+
 test('selector parsing and serialization preserve escaped delimiters and work at bounded nesting depth', () => {
   const escaped = '.scope\\{\\} body';
   const serialized = cssWhat.stringify(cssWhat.parse(escaped));
