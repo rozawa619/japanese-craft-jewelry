@@ -109,3 +109,59 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #高岡鋳物 #ToyamaJapan #JapaneseJewelry #TinJewelry
 ```
+
+
+## 2026-12-27 TikTok internal draft and QC
+
+2026-12-27 JST TikTok: attached 409715282_1798345123620859(1).mp4, SHA256 a33b9e698d667756135e1b14670c84679b1d4a46784bf191b103c2d0c2a20de6, 5672111 bytes. H264 512x910 30fps 10s 300 frames decoded; AAC 9.981667s. Nine samples 0,.5,1,2.5,4,5.5,7,8.5,9.97s visually compared to v53 and newly retrieved official wearing photo. Full crown, eyes, mouth, chain and four-loop pendant visible; expression changes and no obvious added jewelry/background change. Actual irregular textured loop contours differ from smoother AI; crossing, bail and exact dimensions unresolved. Retain revision_needed/publication hold consistent with Instagram review. Grayscale consecutive mean absolute difference (0–255) first5 1.2839549, last5 .7602412, 7–10 .7447801, final1 .5694483; ratio 59.2%. Final mouth opens; audio/repeated speech/lip sync and continuous playback unverified. Planned dialogue used. Official 600203 13750 JPY, pure tin main, rhodium plated silver925 chain, domestic shipping only, handmade variation reverified; stock/checkout and proxy untested. Search terms match canonical names, live uniqueness unverified. Current SNS and historical binary duplication unverified. Standard voluntary gift copy included, ordinary editorial only. Internal draft; before release correct source or add explicit AI-vs-real caveat after fidelity review. Preserve Instagram draft.
+
+```text
+「こうして会える時間が、いちばん好き。」🤍
+
+富山県・高岡で待ち合わせ。
+
+君と過ごす、何気ない時間。
+そんなひとときが、いつか大切な思い出になるのかも。
+
+今日のアクセサリーは、高岡の鋳物メーカー・能作の「Yui 花」。
+
+錫（すず）100%で作られた、四つの輪が花のように重なるペンダント。
+
+錫ならではの柔らかな質感と、結び目を思わせる美しいデザイン。
+
+日本のものづくりの魅力を、日常の装いに。
+
+君は、どんな時間を一緒に過ごしたい？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「能作 Yui 花」で検索してね。
+
+“The time we spend together is my favorite.” 🤍
+
+Meet me in Takaoka, Toyama, Japan.
+
+Sometimes, the simplest moments together become our most precious memories.
+
+Today's jewelry is inspired by NOUSAKU's Yui Hana pendant.
+
+Made from pure tin, its four intertwined loops create an elegant floral silhouette.
+
+A beautiful expression of Japanese craftsmanship, designed to complement everyday life.
+
+What kind of moments would you love to share together? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Nousaku Yui Hana”.
+
+※手仕事による個体差があります。公式オンラインショップは日本国内配送のみです。
+
+Each handcrafted piece may vary slightly. The official online store ships within Japan only.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #高岡鋳物 #ToyamaJapan #JapaneseJewelry #JapaneseCraft
+```
