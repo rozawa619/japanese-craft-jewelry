@@ -104,3 +104,62 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #尾鷲ヒノキ #MieJapan #JapaneseJewelry #WoodJewelry
 ```
+
+
+## TikTok紹介文（2026-12-28・下書き／公開保留）
+
+2026-12-28 JST TikTok QC: independently opened authenticated_video_0b683c19d17b7a7e05567dfe37e31a3c5138a074d7a776a689250d26a0fe01d0(1).mp4, 5756112 bytes, SHA256 309237c6c32ce4c0c8092d2fa53dfbc1c9bae4a483b3ec3f762233871729f304. H264 512x910, 30fps, 10.0s, AAC 9.981667s; decoded all 300 frames, visually inspected nine samples 0,.5,1,2.5,4,5.5,7,8.5,9.9667s against freshly retrieved v61 original. Short dark hair, navy blouse, beige backdrop, two six-point pale wooden stars, one pale-blue bead per side broadly match. Both eyes, mouth and complete stars visible across samples; crown/top flyaways touch or nearly touch upper border, hair near lateral edge at 2.5/7s. Bright smile, blinking and head tilt continue in latter half; no obvious new jewelry or scene change in samples. Grayscale consecutive-frame mean absolute difference (0–255, later-frame timestamp): first5 3.0777927425971674, last5 1.6076354452838828, 7–10 1.1301377680479243, final1 1.0880684809981684; ratio 52.2%. Metric not proof of naturalness. Audio track exists but speech not auditioned; actual pronunciation, timing, repetition, lip sync, full continuous visual playback unverified; planned dialogue used. Previous same-day seller photo comparison in Instagram record found simpler straight inner spokes/darker edges vs doubled complex AI inner lines; broad star outline and blue bead match but exact inner geometry, wood tone, fittings and scale unresolved. Seller listing/photo not independently re-fetched in this TikTok turn; price/specs based on canonical and same-day seller record, checkout/stock and live search uniqueness unverified. Explicit AI-vs-real discrepancy and official photo direction in caption; ordinary editorial, no Shop/PR/affiliate claim, standard gift message. Retain existing revision_needed and publication hold pending material discrepancy review; no automatic regeneration under current efficiency priority. Preserve Instagram draft, currentEpisodeId and existing publication data.
+
+```text
+「ねえ、これ、ヒノキでできてるんだよ。」🤍
+
+三重県・尾鷲で待ち合わせ。
+
+君に見せたかった、ちょっと珍しい木のアクセサリー。
+
+今日のアクセサリーは、三重県尾鷲市の木工作家「えびすや」の透かし星イヤリングをモチーフに。
+
+尾鷲ヒノキで作られた六つの頂点を持つ星と、淡いブルーのビーズを組み合わせたデザイン。
+
+繊細な透かし模様と、天然木ならではの優しい風合いが魅力です。
+
+ネイビーのブラウスに、木の温もりと爽やかな青を添えて。
+
+日本の自然とものづくりの美しさを、耳元に。
+
+君は、木でできたアクセサリーって好き？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「えびすや 星」で検索してね。
+
+“Hey, these are actually made of Japanese cypress.” 🤍
+
+Meet me in Owase, Mie, Japan.
+
+A little wooden treasure I wanted to share with you.
+
+Today's jewelry is inspired by Ebisuya's openwork star earrings.
+
+Six-pointed stars made from locally grown Owase hinoki, Japanese cypress, are paired with delicate pale-blue beads.
+
+Intricate openwork and the natural warmth of wood create a beautiful expression of Japanese craftsmanship.
+
+A lovely accent to a simple navy blouse.
+
+Would you try jewelry made from natural wood? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Ebisuya star”.
+
+※天然木には木目や色味の個体差があります。AI着用イメージは実商品の透かし模様や金具の細部と異なります。実商品は作り手の公式写真をご確認ください。
+
+Natural wood varies in grain and color. AI styling imagery differs from the actual jewelry in its openwork pattern and fitting details. Please refer to the maker's official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #尾鷲ヒノキ #MieJapan #JapaneseJewelry #WoodJewelry
+```
