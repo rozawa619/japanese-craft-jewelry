@@ -1,0 +1,29 @@
+---
+import {t,type Locale} from '../lib/i18n';
+import {travelRoot} from '../lib/sister-travel';
+import {pagePath} from '../config/site';
+import {sources} from '../lib/catalog';
+interface Props{locale:Locale;makerId:string}
+const {locale, makerId}=Astro.props;
+const showen=makerId==='showen-kumihimo';
+const kitayama=makerId==='keiichi-kitayama';
+---
+{(showen||kitayama)&&<section data-maker-choice aria-labelledby="maker-choice">
+  <h2 id="maker-choice">{showen?t(locale,'Buying in Uji or braiding in Kyoto?','宇治で選ぶ？ 京都市内で組んでみる？'):t(locale,'A fish pendant or a lacquer class?','お魚のペンダントを探す方と、漆を体験したい方へ')}</h2>
+  {showen?<Fragment>
+    <p>{t(locale,'For the blue double-wrap bracelet, ask for #9 in Edo-uchi silk. The small round knot, called an odamaki, catches the loop to fasten the bracelet. The listed length measures the entire cord, so compare it with a bracelet you can wrap twice.','青い二重巻きなら、宇治本店に「正絹の江戸打ち、9番の青」と伝えて在庫を確認。丸い小田巻に輪を引っ掛けて留めます。表示の全長は紐全体の長さなので、手元にある二重巻きのブレスレットを伸ばして比べてみてください。')}</p>
+    <a href={sources.find(s=>s.id==='showen-uji-store-v11')!.url} target="_blank" rel="noopener noreferrer">{t(locale,'SHOWEN Uji shop and station access','昇苑くみひも 宇治本店と最寄り駅')} ↗</a>
+    <p>{t(locale,'To make a braid yourself, plan a separate stop at the Adachi Kumihimo Museum in Kyoto City. Check what you can make before choosing a session.','自分で組んでみたい方は、京都市内の安達くみひも館へ。宇治本店とは別の会場です。作れる品を確認してから、旅程に組み込みましょう。')}</p>
+    <a href={travelRoot(locale)+'item/kyoto-kyo-kumihimo'}>{t(locale,'Plan a Kyoto braiding experience on Miorizora Japan','Miorizora Japanで京くみひもの体験を調べる')} ↗</a>
+  </Fragment>:<Fragment>
+    <p>{t(locale,'Look for option C, the wooden fish, on the seller’s page. The rectangular pendant and the carp streamer are other options. Ask the seller for the fish’s width and the drop of the cord before choosing it for a particular neckline.','販売元の選択肢では、木製の「C：お魚」が掲載品です。短冊や鯉幟も並ぶので、まず形を確認しましょう。合わせたい襟元があるなら、魚の横幅と、首から下げたときのコードの長さを販売元に尋ねると選びやすくなります。')}</p>
+    <p>{t(locale,'For lacquer or kintsugi classes, check the Takamatsu workshop’s own program. The pendant is a finished piece. The class may use different materials and shapes.','高松で漆塗りや金継ぎを体験したい方は、工房公式の教室案内へ。お魚のペンダントは完成品として紹介しています。教室で作れるものは別にご確認ください。')}</p>
+    <a href={pagePath('crafts/kagawa-urushi-jewelry/',locale)}>{t(locale,'Compare Kagawa lacquer jewelry','香川の漆のアクセサリーを見比べる')} →</a>
+  </Fragment>}
+</section>}
+<style>
+ section{max-width:70ch;margin:1.5rem 0 2.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+ h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.5;text-wrap:balance}
+ p{line-height:1.9}
+ a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em}
+</style>

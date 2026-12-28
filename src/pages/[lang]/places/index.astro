@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import RegionSelection from '../../../components/RegionSelection.astro';
+import CatalogComparison from '../../../components/CatalogComparison.astro';
 import {pagePath} from '../../../config/site';
 import {travelRegions} from '../../../config/travel-areas';
 import {catalogFor} from '../../../lib/catalog';
@@ -19,13 +20,14 @@ const shopRegions=travelRegions.flatMap(region=>{
  return guides.length?[{...region,guides}]:[];
 });
 ---
-<Base title={t(locale,'Where to Buy Japanese Craft Jewelry by Region','日本の工芸アクセサリーはどこで買う？ 産地・店舗ガイド')} description={t(locale,'Find Japanese craft jewelry by prefecture, with shop guides for Kyoto, Tokyo and other destinations. Check where to ask about a piece before you visit.','京都・東京ほか、日本各地の工芸アクセサリーを産地から探す。店舗案内のある商品、来店前に確認したいこと、販売元の公式情報を紹介します。')} locale={locale}>
+<Base title={t(locale,'Where to Buy Japanese Craft Jewelry by Region','日本の工芸アクセサリーはどこで買う？ 産地・店舗ガイド')} description={t(locale,'Explore craft jewelry by prefecture, find shops in Kyoto and Tokyo, and compare five types of Japanese souvenirs on a ¥5,000 budget.','京都・東京ほか、旅先で工芸アクセサリーを探せる産地・店舗ガイド。予算5,000円のお土産選びに、髪飾りやブローチなど5種類の国内参考価格を比べました。')} locale={locale}>
  <div class="wrap page-bottom">
   <header class="page-heading">
    <p class="eyebrow">{t(locale,'JEWELRY BY REGION','産地別の商品セレクト')}</p>
    <h1>{t(locale,'A place in Japan.','旅先で出会う、')}<br/><em>{t(locale,'A piece to remember.','好きなかたち。')}</em></h1>
    <p>{t(locale,'Choose a prefecture or town to see its jewelry and find visit information where a shop is listed.','都道府県や街を選ぶと、その土地のジュエリーを探せます。確認できた訪問先は商品ページでご案内します。')}</p>
    <a class="text-link destination-jump" href="#travel-finder">{t(locale,'Find jewelry near your destination','旅先の都道府県・街から探す')} <span aria-hidden="true">↓</span></a>
+   <div><a class="text-link" href="#catalog-comparison">{t(locale,'Compare five gifts by budget','予算で選ぶ、5種類のお土産の比較')} ↓</a></div>
   </header>
   {highlightedGuides.length>0&&<section class="featured-visit-guides" aria-labelledby="featured-visit-title">
    <h2 id="featured-visit-title">{t(locale,'Looking for a shop on your trip?','旅先でお店を探している方へ')}</h2>
@@ -43,6 +45,7 @@ const shopRegions=travelRegions.flatMap(region=>{
    </div>
   </details>}
   <RegionSelection locale={locale}/>
+  <CatalogComparison {locale}/>
  </div>
 </Base>
 <style>

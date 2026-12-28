@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[105 旅先での予算比較と作り手案内](105-catalog-comparison/requirements.md) · [設計](105-catalog-comparison/design.md) · [作業](105-catalog-comparison/tasks.md) · [検証](105-catalog-comparison/validation.md)
+
 [097 姉妹サイト切り替え・検索](097-service-switch/requirements.md) · [設計](097-service-switch/design.md) · [検証](097-service-switch/validation.md)
 
 [096 姉妹サイト連携](096-sister-travel/requirements.md) · [実測・保留](096-sister-travel/validation.md)

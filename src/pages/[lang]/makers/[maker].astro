@@ -1,5 +1,6 @@
 ---
 import SisterTravel from '../../../components/SisterTravel.astro';
+import MakerVisitNotes from '../../../components/MakerVisitNotes.astro';
 import {travelArea} from '../../../lib/sister-travel';
 import {pagePath} from '../../../config/site';
 import Base from '../../../layouts/Base.astro';
@@ -12,18 +13,24 @@ import {locales,t} from '../../../lib/i18n';
 export function getStaticPaths(){return locales.flatMap(locale=>catalogFor(locale).makers.filter(m=>productsFor(locale).some(p=>p.makerId===m.id)).map(maker=>({params:{lang:locale,maker:maker.id},props:{maker,locale}})))}
 const {maker,locale}=Astro.props;const items=productsFor(locale).filter(p=>p.makerId===maker.id);
 const sharesName=catalogFor(locale).makers.some(m=>m.id!==maker.id && m.name===maker.name);
-const title=sharesName ? maker.name+' — '+items[0].title : maker.name;
+const title=maker.id==='showen-kumihimo'?t(locale,'SHOWEN Kumihimo in Uji | Silk bracelets and shop access','昇苑くみひも｜宇治本店と正絹の二重巻きブレスレット')
+ : maker.id==='keiichi-kitayama'?t(locale,'Urushi Kobo Kitayama in Takamatsu | Lacquer fish pendant','漆工房 北山｜高松の北山圭一とお魚のペンダント')
+ : (sharesName ? maker.name+' — '+items[0].title : maker.name)+t(locale,' | Maker guide','｜作り手の紹介');
+const description=maker.id==='showen-kumihimo'?t(locale,'Find SHOWEN’s shop in Uji and see how the blue silk bracelet fastens. Plan a separate braiding experience in Kyoto City.','宇治本店で探す昇苑くみひもの青いブレスレット。小田巻の留め方、サイズの比べ方、別会場である京都市内の組紐体験を案内します。')
+ :maker.id==='keiichi-kitayama'?t(locale,'Identify Keiichi Kitayama’s wooden fish pendant, check sizing with the seller and find the Takamatsu workshop’s lacquer classes.','香川県高松市の漆工房北山。木製ペンダントの選択肢でお魚を見分ける方法、販売元へのサイズの尋ね方、漆塗りや金継ぎの教室案内へ。')
+ :maker.productionNote;
 const counterpart=maker.id==='ozaki-kogei' ? 'ozaki-kogei-ishii' : maker.id==='ozaki-kogei-ishii' ? 'ozaki-kogei' : null;
 const compareLabel=counterpart==='ozaki-kogei-ishii'
   ? t(locale,'Compare Rin, with silver-tone rings between indigo beads','藍の木玉に銀色の輪を合わせた「凛」と比べる')
   : t(locale,'Compare Its, with five graduated wooden beads on a cord','紐に大小の木玉を五つ並べた「イッツ」と比べる');
 ---
-<Base travelIds={travelArea("makers",maker.id)} title={title+t(locale,' | Maker guide','｜作り手の紹介')} description={maker.productionNote} locale={locale}>
+<Base travelIds={travelArea("makers",maker.id)} title={title} description={description} locale={locale}>
   <div class="wrap page-bottom">
     <CollectionPhotoIntro {locale} title={maker.name} description={maker.productionNote} representative={items[0]}
       action={{href:'#collection-pieces',label:t(locale,'See the pieces','掲載商品を見る')}}>
       {counterpart&&<a slot="actions" class="text-link" data-related-craft-link href={pagePath('makers/'+counterpart+'/',locale)}>{compareLabel} <span aria-hidden="true">↗</span></a>}
     </CollectionPhotoIntro>
+    <MakerVisitNotes makerId={maker.id} {locale}/>
     <div class="section-heading" id="collection-pieces" tabindex="-1"><h2>{t(locale,'Featured jewelry','掲載商品')}</h2></div>
     <Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
     <PaginatedProductGrid items={items} locale={locale} id="collection-jewelry-grid" pageKey="page"/>
