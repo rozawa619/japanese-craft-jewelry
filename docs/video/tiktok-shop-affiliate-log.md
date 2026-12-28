@@ -504,3 +504,9 @@ AP0461専用の報酬計測URLを本人が発行・確認。実URL・動画バ�
 - 米国版同一モデル候補 https://shop.tiktok.com/us/pdp/tom-and-jerry-hoodie-graffiti-print-lightweight-fleece-unisex/1732881193012138651 を再調査。別販売者 Bold Canvas B の類似商品1732842904699245211、SHEINの類似品576085150も確認したが、同じ図柄とは確認できず素材に不採用。赤色正面の高解像度写真、袖の全原版は未取得。CDN画像リンクの取得も失敗。
 - 既存の顔アップと正面全身の胸元の欠けたJを黒色商品写真のフード文字から抽出して補い、既存ロゴの残像を布色で補間し、文字をソフトマスク合成。白紐を維持。出力 SORA_hoodie_01_close_cleaned.png、SORA_hoodie_03_front_cleaned.png、比較 SORA_hoodie_three_scene_updated_review.jpg。背面 SORA_hoodie_02_back_refined.png は変更なし。前面は黒色低解像度参考を用いた暫定再構成で、文字の細部（and等）、境目、素材の質感、袖の書体の完全一致は未確認。拡大時の合成跡も残る。
 - 判定：背面とフードは既存の目視採用候補、正面の修正は改善だが商用最終合格ではない。袖の完全原版、赤色正面、広告利用許諾、実寸、動画での図柄維持が未確認。広告公開保留。画像バイナリは保存しない。
+
+## 2026-12-28 The Film Vault 赤パーカー・残作業の追加資料調査と公式規約確認
+
+- 米国版同一モデル候補 https://shop.tiktok.com/us/pdp/tom-and-jerry-hoodie-graffiti-print-lightweight-fleece-unisex/1732881193012138651 を商品ID・正式英語名・画像検索で再調査。別販売者 Bold Canvas B の1732842904699245211、米国版関連商品一覧 https://shop.tiktok.com/us/k/jerryco-clothing も確認。赤色正面・両袖の鮮明な同一商品画像は新規取得できず、類似品の素材転用はしない。
+- 日本向けTikTok Shop AIGC公式ガイドライン https://seller-jp.tiktok.com/university/essay?knowledge_id=6860523157653265&lang=ja-JP およびクリエイター知的財産権案内 https://seller-jp.tiktok.com/university/essay?knowledge_id=2727550621599504&lang=en を確認。実在商品の画像・販売者素材に基づく生成、商品情報との一致、AIラベル、権利者の許諾が重要。販売者の公式ライセンス表記は当方の広告素材利用許諾を確認するものではない。
+- 既存3シーンは変更せず、背面・フードは目視採用候補、正面・袖は暫定。必要な追加資料は赤色正面全体と袖左右の鮮明な写真、販促用素材のAI加工・SNS公開利用許諾。販売者へは未連絡。画像・動画の商用最終合格および公開は保留。追加生成は行わない。
