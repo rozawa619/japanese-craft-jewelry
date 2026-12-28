@@ -1,0 +1,47 @@
+# SORA 三重編第1話 — 大山真珠店 K18アコヤ真珠ペンダント㉟
+
+2026-12-28 JST | prompt_ready / v1-ready | ordinary editorial
+- Product: oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35
+- Asset: ai-styling-jp-oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-v55, public/images/styling-jp-oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-v55.webp, 1448×1086
+- Original: https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35-v55.webp
+- SORA: https://soracraftjewelry.com/ja/objects/oyama-ise-akoya-baby-pearl-triangle-k18-necklace-35/
+- Seller: https://oyamapearl.theshop.jp/items/107800557
+- 70,000円、K18、アコヤ4.0mm、ダイヤ0.005ct、約40cm。
+
+## Preflight
+2026-12-28 JST. Initial main 5d7bd7de6c2de84b0d4c810dc1b73bdbd09126bb; latest 823ee89b673e7e1e71e763f52aa357a8d1b7e57b, preserve concurrent changes. Handoff, spec v1.18, Flow v2.9 and image display block registry checked. No selected source change in diff. Compared six new originals in Gifu, Mie, Okayama and previous Nagano candidates. Nagano Tsurukusa official broad scroll differs from source, Beak OZR-004 substantially thicker than source, Yumeya exact photos and black kanro Rod variant inaccessible. Oyama selected for matching triangle geometry, pearl/diamond placement and new maker; Aoki Karen crown tight. Source 1448×1086 blob c8771e49299af29da15f4abaea9c30ed685f9194; central 9:16 x419–1029 includes crown y~60, eyes, mouth and pendant y~975, hair side tips close to edges. Actual preview pending, Ingredients recommended. Official photos https://baseec-img-mng.akamaized.net/images/item/origin/1a07d48a8b19133e6ba5850d41a5ec2b.jpg and https://baseec-img-mng.akamaized.net/images/item/origin/e6cfbde90a40d8bc2c94b9610f7ffe62.jpg visually compared: inverted triangle, pearl viewer right, tiny diamond left, upper corner chain attachment broadly match. Exact frame thickness, stone dimensions and pearl color not established. Official https://oyamapearl.theshop.jp/items/107800557 JPY70000, last one displayed, cart button, free domestic shipping, earliest Jan4 displayed, checkout untested. No35, Ise-Shima Akoya 4.0mm, diamond .005ct, K18, chain 40cm. Same seller exact title/spec Creema https://www.creema.jp/item/19320831/detail and inframe https://oyamapearl.shop-inframe.jp/items/804101 indexed JPY60000, older records, current price/checkout unverified. Rakuten pk18yg18 same size but exact triangle not established; not a confirmed match. Dec15 affiliate TSV direct only; Creema LinkShare candidate, approval and item eligibility unverified; Creema Buyee potential, exact destination/fees/import/checkout unverified. Rakuten store states no direct overseas shipping. No affiliate activation. Product/asset/dialogue absent from initial ledger and known SNS registry; live SNS and historical face/dialogue audit incomplete. Mie 15 directory JSONs, published denominator not fully recounted due to tool limit; no prior Mie records. TOP10 denominators not fully recounted.
+
+## Dialogue
+「今度は、伊勢志摩の海を一緒に見たいな。」
+Next time, I'd love to see the sea in Ise-Shima with you.
+0–1s eye contact; 1–5s utterance; 5–7s slight glance aside; 7–10s return gaze and happy smile. Spec v1.18 / Flow v2.9.
+
+## Flow v1
+```text
+Create one continuous vertical 9:16 video, 10 seconds if supported, from the single attached site original. Fixed eye-level boyfriend POV. Keep her full crown, both eyes, mouth, visible chain and entire pendant inside the frame with comfortable margins. Preserve the original adult Japanese woman, medium-length hair, white square-neck blouse, background and light. Preserve the small inverted open gold triangle, one Akoya pearl on the viewer's right and one tiny diamond on the viewer's left, chain attached at both upper corners, original proportions, placement and shine. Do not mirror the jewelry. Hands remain out of frame.
+
+0–1s: gentle eye contact.
+1–5s: say once in warm native Japanese: 「今度は、伊勢志摩の海を一緒に見たいな。」
+5–7s: briefly glance slightly aside as if imagining the sea, keeping her face almost frontal.
+7–10s: return her gaze to the viewer and brighten into a naturally happy smile. Continue subtle breathing and blinking until the final frame.
+
+Clear close-miked Japanese voice, natural pitch accent, synchronized lips. One fixed shot, continuous natural motion. No camera movement, cuts, freeze, loops, extra jewelry, added skin marks, captions, logos, music, ambient sound, echo or repeated speech.
+```
+
+## Gemini v1
+```text
+Animate the single attached site original into one new vertical 9:16 boyfriend-POV video, 10 seconds if supported, otherwise native duration. Fixed eye-level framing with full crown, both eyes, mouth, chain and entire pendant visible. Preserve her original face, hair, white square-neck blouse, background and lighting. Keep the tiny inverted gold triangle, one pearl on viewer's right, one diamond on viewer's left and chain attached at both upper corners. Preserve scale and position; no mirroring. Hands stay out of frame.
+
+She says once in natural Japanese within five seconds: 「今度は、伊勢志摩の海を一緒に見たいな。」
+After speaking, she briefly glances slightly aside, returns eye contact and gives a happy affectionate smile. Continue natural breathing and blinking to the end. Clear native Japanese voice and lip sync only. No zoom, cuts, freeze, loops, extra jewelry, captions, logos or other audio. Do not extend or join clips.
+```
+
+## QC / next
+Use Ingredients unless actual Frames preview retains full crown, both eyes, mouth, visible chain and pendant with margins. Check triangle, pearl/diamond positions, proportions and no mirroring before paid generation. Verify continuous motion, audio and product fidelity before ordinary editorial release. No Shop/PR use.
+
+## SNS drafts (not published)
+TikTok: 今度は、伊勢志摩の海を一緒に見たいな。三重・伊勢の大山真珠店「K18アコヤ真珠ペンダント㉟」。小さなアコヤ真珠とダイヤが三角形の金枠に輝きます。次はどんな海を見に行きたい？ SORAで「大山真珠店 トライアングル」を検索。 / Next time, let's see the sea in Ise-Shima. Discover Oyama's 18K gold triangle pendant with a tiny Akoya pearl and diamond. Where would you go next? Search “Oyama triangle” at soracraftjewelry.com. AIで描いた旅のワンシーン｜AI-generated video. AI styling may differ from the real item. #SORA旅先で待ち合わせ #伊勢志摩 #IseShima #JapaneseJewelry #AkoyaPearl
+
+Instagram: Meet me in Ise. A tiny Ise-Shima Akoya pearl and diamond in an open 18K gold triangle by Oyama Pearl. Where would you travel together next? Find details via the profile link. 伊勢で待ち合わせ。大山真珠店のK18アコヤ真珠ペンダント㉟。三角形の金枠に小さな真珠とダイヤが輝きます。次はどこへ旅したい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #伊勢志摩 #IseShima #JapaneseJewelry #AkoyaPearl
+
+Append owner-approved bilingual gift-support text for normal posts, not PR. Verify actual clip, search UI, UTM, disclosures and post URLs.
