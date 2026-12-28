@@ -1,4 +1,5 @@
 import './lib/site-data-ready.mjs';
+import {productImageCaption} from '../src/lib/editorial-images.ts';
 import {contact} from '../src/config/contact.ts';
 import {measurementPolicy,measurementFor} from './lib/web-analytics-policy.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
@@ -302,10 +303,11 @@ for (const [file, page] of pages) {
     if (robots.split(/[\s,]+/).includes('noindex')) fail(file, 'public content unexpectedly noindex');
   }
   for(const figure of html.matchAll(/<figure\b((?:"[^"]*"|'[^']*'|[^'">])*)>([\s\S]*?)<\/figure>/gi)){
-    if(!Object.hasOwn(attributes(figure[1]),'data-editorial-asset'))continue;
+    const figureAttrs=attributes(figure[1]);
+    if(!Object.hasOwn(figureAttrs,'data-editorial-asset'))continue;
     const caption=figure[2].match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1].replace(/<[^>]*>/g,'').trim();
     const locale=tags.find(tag=>tag.name==='html')?.attrs.lang;
-    if(caption!==(locale==='ja'?'AIイメージ':'AI image'))fail(file,'editorial imagery must use exactly the requested short AI image caption');
+    if(caption!==productImageCaption({presentation:figureAttrs['data-image-presentation']},locale))fail(file,'editorial imagery needs the disclosure matching its display role');
   }
   const ogImage=getMeta('property','og:image');
   if(ogImage){const target=ogImage.startsWith(searchRoot)&&internalTarget(file,origin+base+ogImage.slice(searchRoot.length));if(!target||!publicMode)fail(file,'social image must use a local public asset in a public build')}

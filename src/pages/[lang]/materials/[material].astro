@@ -21,7 +21,7 @@ const copy = collection.copy[locale];
 const items = productsFor(locale).filter(product => matchesMaterialCollection(product,collection));
 const representative = items.find(product => {
   const image = productImageFor(product.id);
-  return image && !image.underReview;
+  return image && !image.presentation;
 });
 const selectionLabel = t(locale, 'The selection', '商品セレクト');
 const selectionPath = pagePath('objects/', locale);

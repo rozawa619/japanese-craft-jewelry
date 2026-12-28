@@ -15,8 +15,8 @@ interface Props{locale:Locale}
 const{locale}=Astro.props;
 const products=productsFor(locale),catalog=catalogFor(locale);
 const notes=(await contentFor('places',locale)).filter(note=>note.body?.trim());
-const preferred=products.find(product=>product.id===selection.heroProductId&&!productImageFor(product.id)?.underReview)
- ||products.find(product=>!productImageFor(product.id)?.underReview);
+const preferred=products.find(product=>product.id===selection.heroProductId&&!productImageFor(product.id)?.presentation)
+ ||products.find(product=>!productImageFor(product.id)?.presentation);
 if(!preferred)throw new Error('The regional hero requires a published product');
 const firstRegion=preferred.prefectureIds.find(id=>notes.some(note=>note.data.prefectureId===id));
 const regions=geometry.prefectures.flatMap(prefecture=>{
@@ -24,7 +24,7 @@ const regions=geometry.prefectures.flatMap(prefecture=>{
  const note=notes.find(item=>item.data.prefectureId===prefecture.id);
  const local=products.filter(product=>product.prefectureIds.includes(prefecture.id));
  if(!region||!note||!local.length)return[];
- const visible=local.filter(product=>!productImageFor(product.id)?.underReview);
+ const visible=local.filter(product=>!productImageFor(product.id)?.presentation);
  const representative=(region.id===firstRegion?visible.find(product=>product.id===preferred.id):undefined)||visible.find(product=>product.id===regionalRepresentatives[region.id])||visible[0];
  const image=representative&&productImageFor(representative.id);
  if(!representative||!image)throw new Error('A regional hero destination needs its sourced styling image: '+region.id);

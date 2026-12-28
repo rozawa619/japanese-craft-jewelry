@@ -1,4 +1,5 @@
 import './lib/site-data-ready.mjs';
+import {productImageCaption} from '../src/lib/editorial-images.ts';
 import {chromium} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import {assertVisitGuide} from './visit-assertions.mjs';
@@ -84,8 +85,10 @@ async function switchTo(page,locale,path,keyboard=false){
  assert.equal(await page.locator('html').getAttribute('lang'),locale);
 }
 function expectedCount(filters){return published.filter(product=>(!filters.type||product.productType.includes(filters.type))&&(!filters.prefecture||product.prefectureIds.includes(filters.prefecture))&&(!filters.material||product.materialIds.includes(filters.material))&&(!filters.craft||product.craftIds.includes(filters.craft))).length}
-function assertStylingDisclosure(caption,locale){
- assert.equal(caption.trim(),locale==='ja'?'AIイメージ':'AI image','The user requested a short, exact AI image label.');
+async function assertStylingDisclosure(figure,locale){
+ const presentation=await figure.getAttribute('data-image-presentation');
+ const caption=await figure.locator('figcaption').innerText();
+ assert.equal(caption.trim(),productImageCaption({presentation},locale),'The picture disclosure must match its editorial role.');
 }
 async function assertStickyPurchaseAction(page,primary){
  const sticky=page.locator('[data-product-sticky-cta]').first();
@@ -205,13 +208,13 @@ try{
      assert.equal(await page.locator('footer a[href$="/'+locale+'/contact/"]').count(),1);
      if(kind==='about'||kind==='privacy')assert.equal(await page.locator('main a[href$="contact/"]').count(),1);
      if(kind==='home'){
-      for(const figure of await page.locator('figure[data-editorial-asset]').all())assertStylingDisclosure(await figure.locator('figcaption').innerText(),locale);
+      for(const figure of await page.locator('figure[data-editorial-asset]').all())await assertStylingDisclosure(figure,locale);
      }
      if(['home','objects','regions'].includes(kind)){await assertRegionSelection(page,locale,catalog,editorialImages);await assertPageStylingFigures(page,locale,editorialImages);}
      if(kind.startsWith('feature')&&editorialImages[featuredByKind[kind].id]){
       const figure=page.locator('figure[data-editorial-asset]').first();
       assert.equal(await figure.count(),1);
-      assert.equal(await figure.locator('figcaption').isVisible(),true,'AI image label must remain visible.');assertStylingDisclosure(await figure.locator('figcaption').innerText(),locale);
+      assert.equal(await figure.locator('figcaption').isVisible(),true,'AI image label must remain visible.');await assertStylingDisclosure(figure,locale);
       const image=figure.locator('img');
       const asset=editorialImages[featuredByKind[kind].id];
       assert.ok(new URL(await image.getAttribute('src'),page.url()).pathname.endsWith('/'+asset.path));
@@ -270,7 +273,7 @@ try{
      if(kind==='objects'){
       const images=page.locator('[data-product-card] figure[data-editorial-asset]');
       assert.equal(await images.count(),published.filter(product=>editorialImages[product.id]).length,'Only source-registered published styling images should appear on cards.');
-      for(const figure of await images.all()){assertStylingDisclosure(await figure.locator('figcaption').innerText(),locale);}
+      for(const figure of await images.all()){await assertStylingDisclosure(figure,locale);}
      }
      const measured=['home','objects','product'].includes(kind)||kind.startsWith('feature')||kind.startsWith('productAdditional')||!!regionByKind[kind];
      let axe=null;

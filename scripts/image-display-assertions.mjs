@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {productImageCaption,productImageFor,visibleDetailFor} from '../src/lib/editorial-images.ts';
 
 /** Verify displayed source, accessible description and full-frame geometry.
  * This cannot identify a person or establish jewelry reproduction accuracy. */
@@ -17,15 +18,16 @@ export async function assertStylingFigure(figure,expected,locale,pageUrl){
   assert.equal(await figure.getAttribute('data-preserve-ratio'),'true');
   assert.ok(Math.abs(actual.width/actual.height-expected.width/expected.height)<0.025,'A full-frame composition was cropped or distorted by its parent layout: '+JSON.stringify(actual));
  }
- const caption=figure.locator('figcaption');assert.equal((await caption.innerText()).trim(),locale==='ja'?'AIイメージ':'AI image');assert.equal(await caption.isVisible(),true);
+ const caption=figure.locator('figcaption');assert.equal((await caption.innerText()).trim(),productImageCaption(expected,locale));assert.equal(await caption.isVisible(),true);
  return {assetId:expected.assetId,path:expected.path,fullFrame:expected.preserveRatio===true,...actual};
 }
 
 export async function assertPageStylingFigures(page,locale,registry){
  const records=[];
+ const visible=Object.keys(registry).flatMap(id=>[productImageFor(id),visibleDetailFor(id)]).filter(Boolean);
  for(const figure of await page.locator('figure[data-editorial-asset]').all()){
   const assetId=await figure.getAttribute('data-editorial-asset'),alt=await figure.locator('img').getAttribute('alt');
-  const candidates=Object.values(registry).filter(image=>image.assetId===assetId&&image.alt[locale]===alt);
+  const candidates=visible.filter(image=>image.assetId===assetId&&image.alt[locale]===alt);
   assert.ok(candidates.length,'Rendered styling image must match reviewed asset/locale metadata: '+assetId);
   if(!await figure.isVisible()){
    const navigation=await figure.evaluate(node=>{const card=node.closest('[data-product-card]');const grid=card?.parentElement;if(!card||!grid?.id||!card.hidden)return null;return {target:grid.id,page:Math.floor([...grid.children].indexOf(card)/8)+1}});

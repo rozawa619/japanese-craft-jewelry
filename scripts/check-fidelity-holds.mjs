@@ -2,38 +2,40 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {join} from 'node:path';
+import {productImageCaption,productImageFor,socialEditorialImage,visibleDetailFor} from '../src/lib/editorial-images.ts';
 const read=path=>JSON.parse(fs.readFileSync(path,'utf8'));
-const holds=read('src/data/product-image-holds.json');
+const {blocked}=read('src/data/product-image-display.json');
+const history=read('src/data/product-image-holds.json');
 const styling=read('src/data/editorial-images.json');
 const detail=read('src/data/product-detail-images.json');
 const products=read('src/data/catalog.json').products.filter(p=>p.publishStatus==='published');
-const hidden=new Set(Object.values(holds).flat());
+const hidden=new Set(Object.values(blocked).flat());
 const standalone=new Set(hidden);
 for(const p of products)for(const index of [styling,detail]){
  const path=index[p.id]?.path;
- if(path&&!holds[p.id]?.includes(path))standalone.delete(path);
+ if(path&&!blocked[p.id]?.includes(path))standalone.delete(path);
 }
 let pages=0,controlled=0;
 for(const path of fs.readdirSync('dist',{recursive:true})){
  if(!path.endsWith('.html'))continue;
  pages++;
  const html=fs.readFileSync(join('dist',path),'utf8');
+ assert.ok(!html.includes('image-review.png')&&!html.includes('Image under review')&&!html.includes('画像確認中'),path+' reintroduced the old placeholder');
  for(const s of html.match(/images\/[a-z0-9-]+\.webp/g)??[])assert.ok(!standalone.has(s),path+' still exposes '+s);
 }
 for(const p of products)for(const lang of ['ja','en']){
  const html=fs.readFileSync(join('dist',lang,'objects',p.slug,'index.html'),'utf8');
  const og=html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
- const held=holds[p.id]??[];
- const B=styling[p.id].path;
- if(process.env.PUBLIC_PUBLISH_MODE==='public'||og)assert.ok(og?.endsWith('/'+(held.includes(B)?'image-review.png':B)),p.id+' social image');
- if(held.length){
+ const image=productImageFor(p.id);
+ const solo=visibleDetailFor(p.id);
+ assert.ok(image,p.id+' missing a primary visual');
+ if(process.env.PUBLIC_PUBLISH_MODE==='public'||og)assert.ok(og?.endsWith('/'+socialEditorialImage(image).path),p.id+' social image');
+ if(history[p.id]?.length){
   controlled++;
-  assert.ok(html.includes(lang==='ja'?'画像確認中':'Image under review'),p.id);
-  assert.ok(html.includes('data-product-details')&&html.includes('https://'),p.id);
+  assert.ok(html.includes(productImageCaption(image,lang)),p.id+' picture disclosure');
+  assert.ok(html.includes('data-product-details')&&html.includes('data-official-visual-url'),p.id+' official product link');
  }
- for(const file of [B,detail[p.id]?.path].filter(Boolean)){
-  if(!held.includes(file))assert.ok(html.includes('/'+file),p.id+' missing '+file);
-  else assert.ok(!html.includes('/'+file),p.id+' still exposes '+file);
- }
+ for(const file of new Set([image.path,solo?.path].filter(Boolean)))assert.ok(html.includes('/'+file),p.id+' missing '+file);
+ for(const file of blocked[p.id]??[])assert.ok(!html.includes('/'+file),p.id+' still exposes '+file);
 }
 console.log({pages,controlled,hiddenPaths:hidden.size,entirelyHidden:standalone.size});

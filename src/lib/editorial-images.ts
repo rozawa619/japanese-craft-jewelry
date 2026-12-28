@@ -1,5 +1,7 @@
-import holds from '../data/product-image-holds.json' with {type:'json'};
 import registry from '../data/editorial-images.json' with {type:'json'};
+import detailRegistry from '../data/product-detail-images.json' with {type:'json'};
+import display from '../data/product-image-display.json' with {type:'json'};
+import {allowsStylingOnly,isSoloImagePath} from './product-image-policy.ts';
 import type {Locale} from './i18n';
 
 export interface EditorialImage {
@@ -8,7 +10,7 @@ export interface EditorialImage {
   width: number;
   height: number;
   preserveRatio?: boolean;
-  underReview?: true;
+  presentation?: 'craft-reference'|'styling-context';
   alt: Record<Locale,string>;
 }
 
@@ -60,15 +62,47 @@ export function registeredStylingFor(productId: string): EditorialImage | undefi
   return image;
 }
 
-/** Preserve the original ledger and video bindings. Never substitute another product. */
-export function displayImage(productId:string,image:EditorialImage):EditorialImage {
-  const paths:Record<string,string[]>=holds;
-  if(!Object.hasOwn(paths,productId)||!paths[productId].includes(image.path))return image;
-  return {assetId:'sora-review',path:'image-review.png',underReview:true,width:1200,height:1200,
-    alt:{ja:'SORA 商品画像を確認中です',en:'SORA product image under review'}};
+const craftReference:EditorialImage={
+  assetId:'sora-abstract-craft-reference',path:'images/sora-abstract-craft-reference.png',
+  width:720,height:720,presentation:'craft-reference',
+  alt:{ja:'工芸の参考図柄。実際の商品は描いていません。',en:'Abstract craft pattern. Does not depict the actual piece.'},
+};
+
+function isListed(paths:Record<string,string[]>,productId:string,path:string):boolean{
+  return Object.hasOwn(paths,productId)&&paths[productId].includes(path);
+}
+
+export function productImageCaption(image:EditorialImage,locale:Locale):string{
+  if(image.presentation==='craft-reference')return locale==='ja'?'工芸の参考図柄（商品画像ではありません）':'Craft pattern reference (does not depict the piece)';
+  if(image.presentation==='styling-context')return locale==='ja'?'装いのAIイメージ（実物の形や色は公式情報へ）':'AI styling idea (see the seller for the actual shape and color)';
+  return locale==='ja'?'AIイメージ':'AI image';
+}
+
+export function socialEditorialImage(image:EditorialImage):EditorialImage{
+  return image.presentation==='styling-context'?craftReference:image;
+}
+
+export function registeredDetailFor(productId:string):EditorialImage|undefined{
+  const image=Object.hasOwn(detailRegistry,productId)?(detailRegistry as Record<string,EditorialImage>)[productId]:undefined;
+  if(!image&&allowsStylingOnly(productId))return undefined;
+  if(!image||!isSoloImagePath(image.path))throw new Error('Published product needs its registered AI detail image: '+productId);
+  return image;
+}
+
+export function visibleDetailFor(productId:string):EditorialImage|undefined{
+  const image=registeredDetailFor(productId);
+  return image&&!isListed(display.blocked,productId,image.path)?image:undefined;
 }
 
 export function productImageFor(productId:string):EditorialImage|undefined {
   const image=registeredStylingFor(productId);
-  return image && displayImage(productId,image);
+  if(!image)return undefined;
+  if(isListed(display.stylingContext,productId,image.path)){
+    return {...image,presentation:'styling-context',alt:{
+      ja:'服装と装着位置のAIイメージ。実物の仕様は公式情報をご確認ください。',
+      en:'AI styling example showing the outfit and placement. See the seller for the actual specifications.',
+    }};
+  }
+  if(!isListed(display.blocked,productId,image.path))return image;
+  return visibleDetailFor(productId)??craftReference;
 }

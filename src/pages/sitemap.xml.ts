@@ -23,7 +23,7 @@ export async function GET(){
   for(const product of products){
    const images=new Set<string>();
    for(const image of [productImageFor(product.id),productDetailImageFor(product.id)]){
-    if(image&&!image.underReview)images.add(searchUrl(path(image.path)));
+    if(image&&!image.presentation)images.add(searchUrl(path(image.path)));
    }
    urls.push(entry(searchUrl(pagePath(`objects/${product.slug}/`,locale)),[...images]));
   }
