@@ -534,3 +534,43 @@ AP0461専用の報酬計測URLを本人が発行・確認。実URL・動画バ�
 - ① authenticated_video_81184863f618e592200c68c222b5f5063f7186238363e643e73a3fb2d103b830.mp4、② authenticated_video_f771d0b094ed2f712b1f0a827f837c39e4cba6f06f56cba3e3df2f23cbf9d055.mp4、③最新版 authenticated_video_9f14d18d2e30f9d6d8e3c67d24a5313a0b759ae1a836816e02e01ca0b77bc102.mp4。各512×910、30fps、300フレーム（10秒）。各0〜9秒の1秒間隔および9.7秒、計33フレームを目視比較し、赤色商品写真IMG_1761.webpと黒色参考IMG_1770.webpも再確認。
 - ①顔アップは赤地と白紐を維持、胸元ロゴは画角外。②背面の主図柄はキャラクター、衣装、赤い裂け目の構成を概ね維持。髪によるフードロゴの部分遮蔽、遠距離・解像度による細部照合の限界あり。③最新版は全身から上半身へ自然に近づき、白紐、ポケット、ルーズフィットを維持。胸元中央の文字は黒色参考に基づく暫定再構成で、赤色実物正面は未確認。袖の文字・配色・かすれの完全一致は未確認。人物・服装は概ね統一。
 - 判定：①②③を30秒の試作編集へ進めてよい。広告公開の最終合格ではない。正面・袖の実商品照合、素材利用許諾、広告・AI表示、結合後の画質・音声・図柄の最終検品が必要。音声の聞き取りと全フレームの完全一致、実寸・素材は独立検証していない。公開・成果未確認。動画バイナリは保存しない。
+
+## 2026-12-28 The Film Vault 赤パーカー・30秒結合版とSNS投稿案
+
+- DC91F9D5-AD42-49B3-934E-86FC32141200.mp4：30秒、512×910、30fps、音声トラックあり。0〜28秒の2秒間隔15フレームを目視確認。顔アップ→背面散歩→正面全身から上半身への接近が自然につながり、赤色・白紐・ルーズフィット・背面の主要図柄は概ね維持。音声の聞き取りと全フレームの完全一致は独立検証していない。赤色実物正面、袖の細部、実寸、広告素材利用許諾は未確認。
+- status: draft（映像制作完了、広告公開保留）。日本版の商品リンク・商品ID・公開URL・成果は未確認。米国版候補を日本向けアフィリエイトリンクとして使用しない。投稿前に商品照合、利用許諾、PR/AIラベル、当日の投稿枠を確認。実体験・正規ライセンス・性能・現在価格を断定しない。動画バイナリは保存しない。
+
+### TikTok紹介文（公開条件確認後の下書き）
+
+【PR｜AI着用イメージ】
+今日は丸の内で、ちょっとカジュアルなデート❤️
+赤いトムとジェリーのパーカーを主役に、ゆるっとした休日コーデ。背中の大胆なグラフィティ風プリントがポイント。
+The Film Vault｜トムとジェリー パーカー
+商品詳細は動画の商品リンクから。
+※AIによる架空のモデル・着用イメージです。実物の色・柄・サイズは商品ページでご確認ください。
+
+A casual date in Marunouchi, Tokyo. ❤️
+An oversized red Tom and Jerry hoodie with a bold graffiti-style back print.
+AI-generated styling concept. Please check the product listing for actual details.
+
+#PR #トムとジェリー #TomAndJerry #TokyoFashion #OversizedHoodie
+
+### Instagramリール紹介文（公開条件確認後の下書き）
+
+【PR / Affiliate｜AI-generated】
+Meet me in Marunouchi, Tokyo. ❤️
+A relaxed date in an oversized red Tom and Jerry hoodie, black wide-leg pants and white sneakers.
+The bold graffiti-style back print is the highlight of this playful streetwear look.
+The Film Vault｜Tom and Jerry hoodie
+Would you wear this on a casual date?
+
+今日は東京・丸の内で待ち合わせ。
+赤いトムとジェリーのパーカーを主役に、ゆるっとした休日のストリートコーデ。
+背中のグラフィティ風プリントがアクセントに。
+こんなカジュアルなデートコーデも好きですか？
+商品情報はTikTok @ayanosesora の対象動画をご覧ください。
+
+※AIによる架空のモデル・着用イメージです。実物の色・柄・サイズは販売ページをご確認ください。
+AI-generated fictional model and styling concept. Please refer to the seller's listing for actual product details.
+
+#PR #トムとジェリー #TokyoFashion #TomAndJerry #OversizedHoodie
