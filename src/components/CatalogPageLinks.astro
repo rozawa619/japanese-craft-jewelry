@@ -1,0 +1,28 @@
+---
+import {t,type Locale} from '../lib/i18n';
+import type {pageWindow} from '../lib/list-pagination';
+interface Props {
+ locale:Locale;
+ resultsPage:(page:number)=>string;
+ window:ReturnType<typeof pageWindow>;
+ pageNumbers:number[];
+ position:'top'|'bottom';
+}
+const {locale,resultsPage,window,pageNumbers,position}=Astro.props;
+---
+{window.pages>1&&<nav data-static-catalog-pages={position} aria-label={t(locale,position==='top'?'Catalog pages (top)':'Catalog pages (bottom)',position==='top'?'一覧のページ（上）':'一覧のページ（下）')}>
+ <p>{t(locale,`Page ${window.page} of ${window.pages}`,`${window.pages}ページ中 ${window.page}ページ目`)}</p>
+ <ul>
+  {window.page>1&&<li><a rel="prev" href={resultsPage(window.page-1)}>{t(locale,'← Previous','← 前へ')}</a></li>}
+  {pageNumbers.map(n=><li>{n===window.page?<span aria-current="page">{n}</span>:<a href={resultsPage(n)} aria-label={t(locale,'Page '+n,n+'ページ目')}>{n}</a>}</li>)}
+  {window.page<window.pages&&<li><a rel="next" href={resultsPage(window.page+1)}>{t(locale,'Next →','次へ →')}</a></li>}
+ </ul>
+</nav>}
+<style>
+ nav{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap;margin:1rem 0 1.5rem;font:13px/1.5 var(--sans)}
+ p{margin:0;color:var(--muted);font-family:inherit}
+ ul{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;list-style:none;padding:0;margin:0}
+ a,li span{min-width:44px;min-height:44px;padding:.4rem .55rem;display:grid;place-content:center;border:1px solid var(--line)}
+ a{background:var(--paper)}
+ li span{background:var(--forest);color:var(--paper)}
+</style>

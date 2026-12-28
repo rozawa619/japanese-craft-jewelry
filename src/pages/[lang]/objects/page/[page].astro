@@ -1,0 +1,10 @@
+---
+import CatalogList from '../../../../components/CatalogList.astro';
+import {productsFor} from '../../../../lib/catalog';
+import {locales} from '../../../../lib/i18n';
+import {additionalCatalogPages} from '../../../../lib/catalog-pages';
+export function getStaticPaths(){
+ return locales.flatMap(locale=>additionalCatalogPages(productsFor(locale).length).map(page=>({params:{lang:locale,page:String(page)},props:{locale,page}})));
+}
+---
+<CatalogList {...Astro.props}/>
