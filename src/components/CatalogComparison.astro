@@ -1,0 +1,69 @@
+---
+import {pagePath} from '../config/site';
+import {t,type Locale} from '../lib/i18n';
+import {productsFor,labels,byId} from '../lib/catalog';
+import {comparison,budget} from '../lib/catalog-comparison';
+import {productThumbnailFor} from '../lib/product-detail-images';
+import TypeChoiceImage from './TypeChoiceImage.astro';
+interface Props{locale:Locale}
+const {locale}=Astro.props;
+const s=comparison();
+const items=productsFor(locale);
+const yen=(n:number)=>t(locale,'¥'+n.toLocaleString('en-US'),n.toLocaleString('ja-JP')+'円');
+const [hair,brooch,,necklace]=s.rows;
+---
+<section id="catalog-comparison" aria-labelledby="compare-title">
+  <p class="eyebrow">{t(locale,'SORA · A gift from Japan','SORA 掲載品の価格調査')}</p>
+  <h2 id="compare-title">{locale==='ja'?<><span class="phrase">予算{yen(budget)}で選ぶ、</span>旅のお土産</>:`Japanese gifts on a ${yen(budget)} budget`}</h2>
+  <p>{t(locale,
+    `Of ${s.sample} pieces with comparable prices, ${s.within} were within budget. Necklaces offered the most choices (${necklace.within}). Hair ornaments had the highest share (${hair.within} of ${hair.sample}). For a gift that needs no ring size, consider a brooch. ${brooch.within} were within budget.`,
+    `同じ条件で価格を比べられた${s.sample}点のうち、予算に収まるのは${s.within}点。選択肢の数ではネックレスが${necklace.within}点で最多です。割合では${hair.sample}点中${hair.within}点の髪飾りが一番。贈る相手の指のサイズがわからないときは、${brooch.within}点から選べるブローチも候補です。`)}</p>
+  <ol>
+    {s.rows.map(row=>{
+      const item=byId(items,row.exampleId);
+      return <li>
+        <a href={pagePath('objects/'+item.slug+'/',locale)} data-budget-example={row.type}>
+          <TypeChoiceImage image={productThumbnailFor(item.id)} productId={item.id} {locale}/>
+          <div>
+            <h3>{labels('productTypes',[row.type],locale)}</h3>
+            <p class="share">{t(locale,`${row.within} of ${row.sample} within budget`,`${row.sample}点中${row.within}点が予算内`)}</p>
+            <meter aria-label={t(locale,'Share within budget','予算内の割合')} min="0" max={row.sample} value={row.within}/>
+            <p>{t(locale,'Median ','中央値 ')}{yen(row.median)}</p>
+          </div>
+          <span>{item.title} ↗</span>
+        </a>
+      </li>;
+    })}
+  </ol>
+  <p class="scope">{t(locale,
+    `SORA catalog, 29 Dec 2026. Japan online reference prices recorded ${s.from} to ${s.to}. This selection does not represent the Japanese market. Check prices, shipping and availability with the seller.`,
+    `2026年12月29日集計。SORA掲載品の国内通販参考価格（確認期間 ${s.from} 〜 ${s.to}）です。日本市場全体を代表する統計ではありません。最新の価格・送料・在庫は販売元でご確認ください。`)}</p>
+  <details>
+    <summary>{t(locale,'What we counted and excluded','調査対象と集計方法')}</summary>
+    <p>{t(locale,
+      `We counted each published product ID once across all prefectures. Of ${s.all} listings, ${s.selected} fell into these five categories. We left out ear jewelry, where pairs and singles are common. Within the five categories, ${s.missing} had no usable dated Japan price and ${s.otherUnit} more lacked an explicit single-item unit. We kept sold-out listings with eligible reference prices. Each median is the middle price, or the mean of the two middle prices. No currency conversion.`,
+      `全都道府県の公開商品${s.all}点を商品IDごとに1回数え、片耳・両耳などの違いがある耳飾りを除く5分類${s.selected}点を抽出。確認日付きの国内参考価格を使えない${s.missing}点と、1点単位の明記がない${s.otherUnit}点を除きました。条件を満たす欠品商品を含み、外貨換算はしていません。中央値は金額順の中央の値で、偶数件では中央2値の平均です。`)}</p>
+  </details>
+</section>
+<style>
+ section{margin:3rem 0;padding:2.5rem 0;border-block:1px solid var(--line);scroll-margin-top:8rem}
+ h2{margin:.8rem 0 1.2rem;font-size:clamp(1.55rem,3.3vw,2.65rem);line-height:1.35;text-wrap:balance}
+ p{max-width:72ch;line-height:1.85}
+ ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;padding:0;list-style:none;margin:1.75rem 0}
+ li{border-top:1px solid var(--line)}
+ a{display:grid;gap:.55rem;align-content:start;text-decoration:none;padding:.85rem 0;--type-choice-image-size:100%}
+ a:focus-visible{outline:2px solid var(--forest);outline-offset:4px}
+ h3{font-size:1.17rem;line-height:1.45;margin:.35rem 0}
+ a p,span,.scope,details{font: .86rem/1.7 var(--sans);margin:0}
+ a span{text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}
+ h2 .phrase{display:inline-block;font:inherit}
+ .share{font-weight:600}
+ meter{display:block;width:100%;height:.65rem;margin:.4rem 0;appearance:none;background:#dddcd2;border:none}
+ meter::-webkit-meter-bar{background:#dddcd2;border:0;border-radius:0}
+ meter::-webkit-meter-optimum-value{background:var(--forest)}
+ meter::-moz-meter-bar{background:var(--forest)}
+ details{margin-top:.65rem;max-width:78ch}
+ summary{padding:.7rem 0;min-height:44px}
+ @media(max-width:940px){ol{grid-template-columns:repeat(2,minmax(0,1fr))}a{grid-template-columns:35% 1fr;align-items:center;gap:.6rem}span{grid-column:1/-1}}
+ @media(max-width:660px){ol{grid-template-columns:1fr;gap:.3rem}a{grid-template-columns:minmax(85px,32%) 1fr}h3{font-size:1.05rem}}
+</style>
