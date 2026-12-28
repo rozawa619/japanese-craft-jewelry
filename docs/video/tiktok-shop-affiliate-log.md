@@ -498,3 +498,9 @@ AP0461専用の報酬計測URLを本人が発行・確認。実URL・動画バ�
 - 正面は従来SORAの顔アップ・全身画像を使用し、IMG_1770.webp の黒色商品正面小画像から胸元文字を抽出・合成、白紐を維持。袖は同様の色調補正。出力 SORA_hoodie_01_close_provisional.png、SORA_hoodie_03_front_provisional.png、比較 SORA_hoodie_three_scene_review.jpg。赤色正面の鮮明な写真は未取得、黒色参考は低解像度かつ紐の重なりで一部文字欠落あり。正面は暫定版で商用合格ではない。
 - 米国版同一モデル候補 https://shop.tiktok.com/us/pdp/tom-and-jerry-hoodie-graffiti-print-lightweight-fleece-unisex/1732881193012138651 を再確認。追加の画像取得はできなかった。袖完全原版・実寸・広告素材利用許諾・動画での図柄維持は未確認。
 - 判定：背面メインとフードは目視採用候補、正面と袖は要確認。広告公開保留。画像バイナリは保存しない。
+
+## 2026-12-28 The Film Vault 赤パーカー・正面文字欠損の補修と追加調査
+
+- 米国版同一モデル候補 https://shop.tiktok.com/us/pdp/tom-and-jerry-hoodie-graffiti-print-lightweight-fleece-unisex/1732881193012138651 を再調査。別販売者 Bold Canvas B の類似商品1732842904699245211、SHEINの類似品576085150も確認したが、同じ図柄とは確認できず素材に不採用。赤色正面の高解像度写真、袖の全原版は未取得。CDN画像リンクの取得も失敗。
+- 既存の顔アップと正面全身の胸元の欠けたJを黒色商品写真のフード文字から抽出して補い、既存ロゴの残像を布色で補間し、文字をソフトマスク合成。白紐を維持。出力 SORA_hoodie_01_close_cleaned.png、SORA_hoodie_03_front_cleaned.png、比較 SORA_hoodie_three_scene_updated_review.jpg。背面 SORA_hoodie_02_back_refined.png は変更なし。前面は黒色低解像度参考を用いた暫定再構成で、文字の細部（and等）、境目、素材の質感、袖の書体の完全一致は未確認。拡大時の合成跡も残る。
+- 判定：背面とフードは既存の目視採用候補、正面の修正は改善だが商用最終合格ではない。袖の完全原版、赤色正面、広告利用許諾、実寸、動画での図柄維持が未確認。広告公開保留。画像バイナリは保存しない。
