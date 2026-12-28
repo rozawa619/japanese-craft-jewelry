@@ -1,5 +1,6 @@
 import './lib/site-data-ready.mjs';
 import {productImageFor} from '../src/lib/editorial-images.ts';
+import {orderSelection} from '../src/config/selection.ts';
 import {chromium} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
@@ -42,8 +43,8 @@ try{
     assert.equal((await page.goto(route(locale,path),{waitUntil:'load'})).status(),200);
     const figures=await assertPageStylingFigures(page,locale,registry);assert.ok(figures.length);report.imageChecks+=figures.length;
     if(kind==='catalog'){
-     const cards=page.locator('#object-results [data-product-card]');assert.equal(await cards.count(),published.length);
-     for(const product of published){
+     const cards=page.locator('#object-results [data-product-card]');assert.equal(await cards.count(),Math.min(published.length,8));
+     for(const product of orderSelection(published).slice(0,8)){
       const card=page.locator('#object-results [data-product-id="'+product.id+'"]');
       assert.equal(await card.count(),1);assert.equal(await card.locator('[data-official-preview]').count(),0);
       assert.equal(await card.locator('figure[data-editorial-asset]').getAttribute('data-editorial-asset'),productImageFor(product.id).assetId);

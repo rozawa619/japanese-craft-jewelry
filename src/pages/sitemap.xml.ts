@@ -6,6 +6,7 @@ import {materialCollections} from '../lib/material-collections';
 import {featureCollections} from '../lib/feature-collections';
 import {productImageFor} from '../lib/editorial-images';
 import {productDetailImageFor} from '../lib/product-detail-images';
+import {additionalCatalogPages,catalogPagePath} from '../lib/catalog-pages';
 
 const escapeXml=(value:string)=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const entry=(url:string,images:readonly string[]=[])=>`<url><loc>${escapeXml(url)}</loc>${images.map(url=>`<image:image><image:loc>${escapeXml(url)}</image:loc></image:image>`).join('')}</url>`;
@@ -19,6 +20,7 @@ export async function GET(){
   const routes=['','sora/','objects/','places/',...catalog.makers.filter(m=>products.some(p=>p.makerId===m.id)).map(m=>`makers/${m.id}/`),...places.map(n=>`places/${contentSlug(n)}/`),...crafts.map(n=>`crafts/${contentSlug(n)}/`),...(await contentFor('policies',locale)).map(n=>`${contentSlug(n)}/`)];
   routes.push(...materialCollections.map(collection=>collection.route));
   routes.push(...featureCollections.map(feature=>feature.route));
+  routes.push(...additionalCatalogPages(products.length).map(catalogPagePath));
   urls.push(...routes.map(route=>entry(searchUrl(pagePath(route,locale)))));
   for(const product of products){
    const images=new Set<string>();

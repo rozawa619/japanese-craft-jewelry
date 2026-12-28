@@ -2,13 +2,17 @@ import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
 import {chromium,devices,webkit} from '@playwright/test';
 import {readFileSync} from 'node:fs';
+import {marketPricesFor} from '../src/lib/market-prices.ts';
+import {compareJapanPrices} from '../src/lib/shopping-filters.ts';
+import {orderSelection} from '../src/config/selection.ts';
 const catalog=JSON.parse(readFileSync('src/data/catalog.json','utf8'));
 const published=catalog.products.filter(p=>p.publishStatus==='published');
 const origin=process.env.CHECK_BASE_URL||'http://127.0.0.1:4328';
 const base=process.env.PUBLIC_BASE_PATH||'/japanese-craft-jewelry/';
 const engine=process.env.CHECK_PAGINATION_ENGINE||'chrome';
 assert.ok(['chrome','webkit'].includes(engine));
-const browser=await (engine==='webkit'?webkit.launch():chromium.launch({channel:'chrome',headless:true}));
+const chromeOptions=process.env.GITHUB_ACTIONS==='true'?{channel:'chrome'}:{};
+const browser=await (engine==='webkit'?webkit.launch():chromium.launch(chromeOptions));
 const viewportFor=width=>({...width<500?devices['iPhone 15']:{},viewport:{width,height:844},reducedMotion:'reduce'});
 async function activate(target,touch=false,clickOptions){
  await target.scrollIntoViewIfNeeded();
@@ -55,35 +59,36 @@ try{
    await page.goto(route(locale,'objects/#all-jewelry'));
    await page.locator(list+'[data-current-page="1"]').waitFor();
    assert.equal(await cards(page).count(),size);
-   assert.equal(await page.locator(list+' > [data-product-card]').count(),published.length);
+   assert.equal(await page.locator(list+' > [data-product-card]').count(),size);
    const initial=await ids(cards(page));
-   await checkControlSizes(page.locator(top('object-results')));
-   await checkControlSizes(page.locator(bottom('object-results')));
-   assert.equal(await page.locator(top('object-results')+' [data-page-prev]').isDisabled(),true);
-   assert.equal(await page.locator(bottom('object-results')+' [data-page-next]').isVisible(),true);
-   await activate(page.locator(bottom('object-results')+' [data-page-next]'),width<500);
-   await page.waitForURL(url=>url.searchParams.get('page')==='2');
+   const nativeTop=page.locator('[data-static-catalog-pages=top]');
+   assert.equal(await nativeTop.locator('a[rel=prev]').count(),0);
+   await activate(nativeTop.locator('a[rel=next]'),width<500);
+   await page.waitForURL(route(locale,'objects/page/2/#all-jewelry'));
    assert.equal(await cards(page).count(),size);
-   assert.equal((await ids(cards(page))).some(id=>initial.includes(id)),false);
+   assert.ok((await ids(cards(page))).every(id=>!initial.includes(id)));
    await page.goBack();await page.locator(list+'[data-current-page="1"]').waitFor();
    assert.deepEqual(await ids(cards(page)),initial);
    await page.goForward();await page.locator(list+'[data-current-page="2"]').waitFor();
    const last=Math.ceil(published.length/size);
-   await page.locator(top('object-results')+' [data-page-jump]').selectOption(String(last));
+   await activate(nativeTop.locator('a').filter({hasText:new RegExp('^'+last+'$')}),width<500);
+   await page.waitForURL(route(locale,'objects/page/'+last+'/#all-jewelry'));
    assert.equal(await cards(page).count(),published.length-(last-1)*size);
-   assert.equal(await page.locator(top('object-results')+' [data-page-next]').isDisabled(),true);
+   assert.equal(await nativeTop.locator('a[rel=next]').count(),0);
    await page.reload();await page.locator(list+'[data-current-page="'+last+'"]').waitFor();
-   assert.equal(await cards(page).count(),published.length-(last-1)*size);
    await page.locator('select[name="type"]').selectOption('pierced-earrings');
+   await page.locator('[data-static-catalog-pages=top]').waitFor({state:'hidden'});
    const matched=published.filter(p=>p.productType.includes('pierced-earrings'));
    assert.equal(await page.locator(list).getAttribute('data-total-results'),String(matched.length));
    assert.equal(await page.locator(list).getAttribute('data-current-page'),'1');
    assert.equal(new URL(page.url()).searchParams.has('page'),false);
    assert.ok((await ids(cards(page))).every(id=>matched.some(p=>p.id===id)));
    await page.locator('#price-sort').selectOption('price-asc');
-   const all=await page.locator(list+' > [data-product-card]').evaluateAll(nodes=>nodes.filter(n=>n.dataset.type.split(' ').includes('pierced-earrings')).map(n=>({id:n.dataset.productId,price:n.dataset.japanPrice===undefined?Infinity:Number(n.dataset.japanPrice)})));
+   await page.waitForFunction(()=>new URL(location.href).searchParams.get('sort')==='price-asc');
+   const all=orderSelection(published).map((product,order)=>({id:product.id,order,
+    amount:marketPricesFor(product.id).japan?.amount??null,type:product.productType
+   })).filter(row=>row.type.includes('pierced-earrings')).sort((a,b)=>compareJapanPrices(a,b,'price-asc'));
    assert.deepEqual(await ids(cards(page)),all.slice(0,size).map(n=>n.id));
-   assert.ok(all.every((n,i)=>i===0||n.price>=all[i-1].price));
    const language=page.locator('.language-switch');
    const otherLocale=locale==='ja'?'en':'ja';
    const translatedUrl=()=>route(otherLocale,'objects/'+new URL(page.url()).search+'#all-jewelry');
@@ -106,6 +111,7 @@ try{
    assert.equal(new URL(page.url()).searchParams.get('sort'),'price-asc');
    assert.deepEqual(await ids(cards(page)),all.slice(size,2*size).map(n=>n.id));
    await activate(page.locator('#object-filters button[type="reset"]'),width<500);
+   await page.locator('[data-static-catalog-pages=top]').waitFor({state:'visible'});
    assert.equal(await cards(page).count(),size);
    assert.equal(await page.locator(list).getAttribute('data-total-results'),String(published.length));
    assert.equal(await page.locator('.comparison-fold').evaluate(n=>n.open),false);
@@ -137,7 +143,7 @@ try{
    }
   }finally{await page.close()}
   const context=await browser.newContext({javaScriptEnabled:false});const pageNoJs=await context.newPage();
-  try{await pageNoJs.goto(route(locale));assert.equal(await cards(pageNoJs).count(),published.length);assert.equal(await pageNoJs.locator(top('object-results')).isVisible(),false);checks.push({locale,kind:'no-js',total:published.length})}finally{await context.close()}
+  try{await pageNoJs.goto(route(locale));assert.equal(await cards(pageNoJs).count(),size);await pageNoJs.locator('[data-static-catalog-pages=top] a[rel=next]').click();await pageNoJs.waitForURL(route(locale,'objects/page/2/#all-jewelry'));assert.equal(await cards(pageNoJs).count(),size);checks.push({locale,kind:'no-js',total:published.length})}finally{await context.close()}
  }
  console.log(JSON.stringify({engine,checks:checks.length,failures:0,details:checks},null,2));
 }finally{await browser.close()}

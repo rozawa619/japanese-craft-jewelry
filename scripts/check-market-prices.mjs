@@ -165,8 +165,8 @@ try{
     await assertNoOverflow(page,viewport.width);await scanAxe(page,viewport.name+' '+locale+' home');
     return {representatives:await rows.count(),heroProduct:heroProduct.id};
    });
-   await check(viewport.name+' '+locale+' all product cards keep Japan market pricing',async()=>{
-    await page.goto(route(locale,'objects/#all-jewelry'),{waitUntil:'load'});const cards=page.locator('[data-product-card]');assert.equal(await cards.count(),published.length);
+   await check(viewport.name+' '+locale+' initial product cards keep Japan market pricing',async()=>{
+    await page.goto(route(locale,'objects/#all-jewelry'),{waitUntil:'load'});const cards=page.locator('[data-product-card]');assert.equal(await cards.count(),Math.min(published.length,8));
     for(const card of await cards.all()){
      const href=await card.locator('h3 a').getAttribute('href');const product=published.find(item=>href.endsWith('/objects/'+item.slug+'/'));assert.ok(product);await assertDomesticContextPrice(card,product,locale);
      await assertMarketLinks(card,product,'japan');
