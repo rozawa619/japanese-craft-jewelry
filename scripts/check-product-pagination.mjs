@@ -4,13 +4,14 @@ import {chromium,devices,webkit} from '@playwright/test';
 import {readFileSync} from 'node:fs';
 import {marketPricesFor} from '../src/lib/market-prices.ts';
 import {compareJapanPrices} from '../src/lib/shopping-filters.ts';
+import {orderSelection} from '../src/config/selection.ts';
 const catalog=JSON.parse(readFileSync('src/data/catalog.json','utf8'));
 const published=catalog.products.filter(p=>p.publishStatus==='published');
 const origin=process.env.CHECK_BASE_URL||'http://127.0.0.1:4328';
 const base=process.env.PUBLIC_BASE_PATH||'/japanese-craft-jewelry/';
 const engine=process.env.CHECK_PAGINATION_ENGINE||'chrome';
 assert.ok(['chrome','webkit'].includes(engine));
-const browser=await (engine==='webkit'?webkit.launch():chromium.launch({channel:'chrome',headless:true}));
+const browser=await (engine==='webkit'?webkit.launch():chromium.launch());
 const viewportFor=width=>({...width<500?devices['iPhone 15']:{},viewport:{width,height:844},reducedMotion:'reduce'});
 async function activate(target,touch=false,clickOptions){
  await target.scrollIntoViewIfNeeded();
@@ -83,7 +84,7 @@ try{
    assert.ok((await ids(cards(page))).every(id=>matched.some(p=>p.id===id)));
    await page.locator('#price-sort').selectOption('price-asc');
    await page.waitForFunction(()=>new URL(location.href).searchParams.get('sort')==='price-asc');
-   const all=published.map((product,order)=>({id:product.id,order,
+   const all=orderSelection(published).map((product,order)=>({id:product.id,order,
     amount:marketPricesFor(product.id).japan?.amount??null,type:product.productType
    })).filter(row=>row.type.includes('pierced-earrings')).sort((a,b)=>compareJapanPrices(a,b,'price-asc'));
    assert.deepEqual(await ids(cards(page)),all.slice(0,size).map(n=>n.id));

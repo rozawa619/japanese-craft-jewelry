@@ -4,16 +4,15 @@ import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {additionalCatalogPages,catalogPagePath} from '../src/lib/catalog-pages.ts';
 import {pageWindow} from '../src/lib/list-pagination.ts';
+import {productsFor} from '../src/lib/catalog.ts';
 
 const dist=process.env.CHECK_DIST_DIR||'dist';
 const base=process.env.PUBLIC_BASE_PATH||'/';
 const origin=process.env.PUBLIC_SITE_URL==='https://rozawa619.github.io'?'https://soracraftjewelry.com':process.env.PUBLIC_SITE_URL;
-const catalog=JSON.parse(readFileSync('src/data/catalog.json','utf8'));
-const published=catalog.products.filter(product=>product.publishStatus==='published');
-const japanese=JSON.parse(readFileSync('src/data/translations/ja.json','utf8'));
 const sitemap=readFileSync(join(dist,'sitemap.xml'),'utf8');
-const pages=[1,...additionalCatalogPages(published.length)];
+const pages=[1,...additionalCatalogPages(productsFor('en').length)];
 for(const locale of ['ja','en']){
+ const published=productsFor(locale);
  const seen=new Set();
  for(const page of pages){
   const route=locale+'/'+catalogPagePath(page);
@@ -30,10 +29,10 @@ for(const locale of ['ja','en']){
    assert.ok(sitemap.includes('<loc>'+canonical+'</loc>'),route);
    assert.ok(html.includes('rel="canonical" href="'+canonical+'"'),route);
    const schema=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
-    .map(match=>JSON.parse(match[1])).find(item=>item['@type']==='ItemList');
+    .flatMap(match=>JSON.parse(match[1])['@graph']||[]).find(item=>item['@type']==='ItemList');
    assert.equal(schema?.numberOfItems,ids.length,route);
    assert.deepEqual(schema.itemListElement,expected.map((product,index)=>({'@type':'ListItem',position:index+1,
-    name:locale==='ja'?japanese.products[product.id].title:product.title,
+    name:product.title,
     url:new URL(locale+'/objects/'+product.slug+'/',origin).href,
    })),route);
   }

@@ -28,7 +28,8 @@ export function languageEntryUrl(published:boolean,origin:string,base:string){
 
 export type SearchBreadcrumb={name:string;url:string};
 export type SearchImage={url:string;width:number;height:number;description:string};
-export type PageSearchData={canonical:string;title:string;description:string;locale:Locale;updatedAt?:string;article?:boolean;image?:SearchImage;breadcrumbs?:SearchBreadcrumb[];subjectName?:string};
+export type SearchListItem={name:string;url:string};
+export type PageSearchData={canonical:string;title:string;description:string;locale:Locale;updatedAt?:string;article?:boolean;image?:SearchImage;breadcrumbs?:SearchBreadcrumb[];subjectName?:string;listItems?:readonly SearchListItem[]};
 
 /** Describes this editorial page and its AI styling image, never a product
  * offer, hands-on review or aggregate rating. */
@@ -55,6 +56,14 @@ export function pageSearchData(input:PageSearchData){
   for(const crumb of input.breadcrumbs){if(!crumb.name.trim()||new URL(crumb.url).origin!==origin)throw new Error('Breadcrumb names and same-site canonical destinations are required.');}
   page.breadcrumb={'@id':id};
   graph.push({'@type':'BreadcrumbList','@id':id,itemListElement:input.breadcrumbs.map((crumb,index)=>({'@type':'ListItem',position:index+1,name:crumb.name,item:crumb.url}))});
+ }
+ if(input.listItems?.length){
+  for(const item of input.listItems){
+   const destination=new URL(item.url);
+   if(!item.name.trim()||destination.origin!==origin||destination.search||destination.hash)throw new Error('Catalog items need a name and a same-site canonical URL.');
+  }
+  graph.push({'@type':'ItemList','@id':input.canonical+'#selection',numberOfItems:input.listItems.length,
+   itemListElement:input.listItems.map((item,index)=>({'@type':'ListItem',position:index+1,name:item.name,url:item.url}))});
  }
  return {'@context':'https://schema.org','@graph':graph};
 }
