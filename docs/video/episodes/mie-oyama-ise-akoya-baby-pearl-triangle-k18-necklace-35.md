@@ -45,3 +45,62 @@ TikTok: 今度は、伊勢志摩の海を一緒に見たいな。三重・伊勢
 Instagram: Meet me in Ise. A tiny Ise-Shima Akoya pearl and diamond in an open 18K gold triangle by Oyama Pearl. Where would you travel together next? Find details via the profile link. 伊勢で待ち合わせ。大山真珠店のK18アコヤ真珠ペンダント㉟。三角形の金枠に小さな真珠とダイヤが輝きます。次はどこへ旅したい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #伊勢志摩 #IseShima #JapaneseJewelry #AkoyaPearl
 
 Append owner-approved bilingual gift-support text for normal posts, not PR. Verify actual clip, search UI, UTM, disclosures and post URLs.
+
+## Instagramリール紹介文（2026-12-28・下書き）
+
+2026-12-28 JST Instagram: independently inspected actual attachment 766208502_1798424364978524.mp4. ffprobe 512×910, 30fps, 300 frames, 10.0s, audio stream 9.981667s. OpenCV visual samples 0,.5,1,2,4,6,8,9.9667s and enlarged pendant crops at 0,2,6,9.9667s. Medium-length dark hair, white square-neck blouse, neutral background, face and gold triangle pendant broadly match fetched v55 original. Crown, eyes, mouth and visible necklace fit sampled frames; late glance upward and return gaze with smile, blinking, no obvious extra jewelry or background change. Enlarged samples show inverted open triangle, small bright element on viewer left and larger pearl on viewer right, chain from upper corners; position and basic shape stable, no obvious mirroring versus original. Exact diamond identification from pixels, frame thickness, pearl/stone scale, surface and color unverified. Seller photos re-fetch failed; earlier preflight broad geometry match only, not newly visually compared. Official product page https://oyamapearl.theshop.jp/items/107800557 retrieved Dec28: JPY70000, Ise-Shima Akoya 4.0mm, K18, diamond .005ct, chain approx40cm, last one displayed, free domestic shipping; checkout not tested. Final sampled mouth slightly open; actual speech timing, repetition, pronunciation and lip sync unverified because audio not listened to. Planned dialogue used. Continuous visual playback and live site search unverified; search terms based on canonical titles and previous draft. Ordinary editorial not affiliate ad; approved gift-support text included. Final publication QC pending; preserve currentEpisodeId and concurrent updates.
+
+```text
+Meet me in Ise, Mie, Japan. 🤍
+
+“Next time, I’d love to see the sea in Ise-Shima with you.”
+
+A gentle smile, a white blouse, and a little treasure inspired by the sea.
+
+Today’s look is inspired by the Ise-Shima Akoya pearl triangle pendant No. 35 from Oyama Pearl.
+
+A delicate 4 mm Japanese Akoya pearl and a tiny 0.005 ct diamond are set within an open 18K gold triangle.
+
+The contrast between the round pearl and the geometric gold frame gives this piece a modern elegance, while each natural pearl has its own subtle character.
+
+A beautiful accent for everyday outfits and special occasions alike.
+
+If we traveled to Ise-Shima together, would you choose a seaside walk or a sunset overlooking the bay?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Oyama triangle”.
+
+――――――
+
+三重・伊勢で待ち合わせ。🤍
+
+「今度は、伊勢志摩の海を一緒に見たいな。」
+
+白いブラウスと優しい笑顔。
+胸元には、伊勢志摩の海を思わせる小さな真珠。
+
+今日のアクセサリーは、大山真珠店の「K18アコヤ真珠ペンダント㉟」をモチーフに。
+
+伊勢志摩産の4mmのアコヤ真珠と、0.005カラットのダイヤモンドを、18金のトライアングルに配したデザインです。
+
+真珠の柔らかな丸みと、金の直線が織りなす上品なコントラスト。
+
+一粒ずつ色や形に個性がある真珠の美しさを、普段のおしゃれにも特別な日にも。
+
+君と伊勢志摩を旅するなら、海辺の散歩と湾に沈む夕日、どちらを楽しみたい？
+
+プロフィールのリンクから「大山真珠店 トライアングル」で探してみてね。
+
+※AI着用イメージは実商品の真珠の色味や金枠、ダイヤモンドの細部と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery may differ from the actual jewelry in pearl color, gold frame and diamond details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #伊勢志摩 #IseShima #JapaneseJewelry #AkoyaPearl
+```
