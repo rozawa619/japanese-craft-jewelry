@@ -45,3 +45,62 @@ TikTok: ねえ、これ、ヒノキでできてるんだよ。三重・尾鷲の
 Instagram: Meet me in Owase. Discover Ebisuya's openwork six-point stars made from Owase hinoki, paired with blue beads. Would you wear wooden jewelry? Find details via the profile link. 尾鷲で待ち合わせ。えびすや「星」木のアクセサリー。尾鷲ヒノキの透かし模様と青いビーズが魅力。木のアクセサリー、着けてみたい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #尾鷲ヒノキ #Mie #JapaneseJewelry #WoodJewelry
 
 Append approved bilingual gift-support text for normal posts, not PR. Confirm actual video, search UI, UTM, disclosures and post URL before publication.
+
+## Instagramリール紹介文（2026-12-28・下書き／公開保留）
+
+2026-12-28 JST Instagram: actual attachment authenticated_video_0b683c19d17b7a7e05567dfe37e31a3c5138a074d7a776a689250d26a0fe01d0.mp4 opened; ffprobe 512×910, 30fps, 300 frames, 10.0s, audio duration 9.981667s. OpenCV sampled 0,.5,1,2,4,6,8,9.9667s and visually compared to freshly fetched v61 original: short dark hair, navy blouse, plain beige background, two pale six-point stars and one pale-blue bead above each broadly match. Both eyes, mouth and both stars remain in frame; crown has virtually no margin and some top flyaways meet frame edge; no obvious additional jewelry or scene changes in samples, smiles/blinking and slight head tilt visible through final frame. At 2s viewer-right hair approaches side edge. Exact official listing https://minne.com/items/14805874 and first two seller photos retrieved and visually compared today: actual openwork uses thin straight radial spokes and darker cut edges, whereas AI has doubled interior lines/more intricate closed motifs and paler wood appearance. Broad six-point outline and ribbed blue beads match, but actual internal geometry, resin fitting, gold links and scale are not exact/fully verified. Maintain publication hold and revision_needed; no automatic regeneration or source edits, review significance before release. Seller lists JPY2500, in stock, uncoated Owase hinoki 47×40×3mm, blue bead 10mm, total 65mm, non-pierced resin clip option with gold-color links, domestic Click Post free and dispatch estimate 3 days; checkout and option availability untested. Seller prohibits imitation of works; no reuse of seller images in caption or manufacturing, advertising/AI permission not verified; review permission before release. Ordinary editorial only, not Shop/affiliate advertising. Audio not listened to, planned dialogue used; pronunciation, timing, lip sync and continuous viewing unverified. Search terms from canonical title/prior record, live site search untested. Standard voluntary gift support included. No post URL. Preserve concurrent updates and currentEpisodeId.
+
+```text
+Meet me in Owase, Mie, Japan. 🤍
+
+“Hey, these are actually made of Japanese cypress.”
+
+A cheerful smile, short hair, and little wooden stars that sway beside her face.
+
+Today’s look is inspired by the openwork star clip-on earrings from Ebisuya, a woodcraft maker in Owase.
+
+Made from uncoated Owase hinoki, a Japanese cypress grown in Mie, the six-pointed stars are paired with soft blue beads.
+
+The airy openwork and natural wood grain bring a different kind of beauty to jewelry. Over time, the wood gradually takes on a warmer amber tone.
+
+The pale wood stands out against a navy blouse and would look lovely with a Japanese yukata, too.
+
+Have you ever worn jewelry made from wood?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Ebisuya star”.
+
+――――――
+
+三重・尾鷲で待ち合わせ。🤍
+
+「ねえ、これ、ヒノキでできてるんだよ。」
+
+ショートヘアに明るい笑顔。
+耳元で揺れる、木でできた星のイヤリング。
+
+今日のアクセサリーは、三重県尾鷲市の木工作家「えびすや」の透かし星イヤリングをモチーフに。
+
+無塗装の尾鷲ヒノキを使った六つの頂点を持つ星に、淡い青のビーズを組み合わせたデザインです。
+
+繊細な透かし模様と、一つずつ異なる天然木の木目。時間とともに飴色へと変化していく風合いも魅力です。
+
+ネイビーのブラウスにはもちろん、浴衣にも合わせてみたくなるアクセサリー。
+
+君は、木でできたアクセサリーを着けてみたい？
+
+プロフィールのリンクから「えびすや 星」で探してみてね。
+
+※AI着用イメージは実商品の星の内側の透かし模様、木の色味や金具の細部を正確に再現したものではありません。実商品は作り手の公式写真をご確認ください。
+AI styling imagery does not reproduce the exact inner openwork pattern, wood tone or fitting details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #尾鷲ヒノキ #MieJapan #JapaneseJewelry #WoodJewelry
+```
