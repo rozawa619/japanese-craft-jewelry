@@ -16,3 +16,9 @@
 旧ホスト向けの配信物を同じPCで配信し、Pixel 7相当のChromiumでネットワーク条件をそろえて各5回測定した。LCPの中央値は日本語652 → 220 ms、英語300 → 120 ms。実ユーザー計測の代用にはしない。
 
 Chrome相当の一覧では日英とも初回の検索用ファイルの要求は0件。「HARIO」の検索では該当カードのファイルを3件取得した。商品一覧を対象としたaxeの自動検査で違反は0件。旧ホスト向けWebKitも20画面幅・6操作が通過した。
+
+## 公開確認
+
+v0.45.22、アプリ `a9118520f6c95b281c7f455eb37ab678b437a3d8`。独自ドメインと旧GitHub Pagesの配信ジョブ・検証に成功。日英のPC Chromiumとモバイル相当WebKitの8通りで、8商品、2ページ目、戻る操作、自由入力検索を実際の公開環境で確認した。旧ホスト向けの配信成果物4,016ファイルのSHA-256を記録した。
+
+[実装PR #48](https://github.com/rozawa619/japanese-craft-jewelry/pull/48) · [公開確認の証跡](../../docs/delivery-proofs/static-catalog-a911852-live.json) · [配信ファイル台帳](../../docs/delivery-proofs/pages-a911852-sha256.json)
