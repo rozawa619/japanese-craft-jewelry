@@ -103,3 +103,62 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #銀細工 #NaganoJapan #JapaneseJewelry #SilverRing
 ```
+
+
+## TikTok紹介文（2026-12-28・下書き）
+
+2026-12-28 JST TikTok QC: 1011745887_1798422129370312(1).mp4, OpenCV decoded 300 frames at 30fps, 10s. Nine samples 0,.5,1,2.5,4,5.5,7,8.5,9.97s visually compared to freshly retrieved v47 original. Ponytail, charcoal shirt, beige wall, hand pose and single silver band broadly match. Crown, face, fingertips and ring visible; wrist meets sleeve, no obvious gross hand deformation or extra ring in samples. Late tooth-showing smile. Grayscale consecutive mean absolute difference first149 pairs 1.058648, remaining150 .912836, final30 .835205; ratio 86.2%. Exact two hammer textures, band thickness and scale unresolved; seller photos not newly retrieved, prior preflight broad match only. Actual audio, lip sync, repetition and continuous playback unverified; planned dialogue used. No material mismatch apparent in samples; no automatic regeneration recommended under editorial priority, retain final QC pending. Price from canonical record; current stock, search UI/uniqueness and SNS duplication unverified. Ordinary editorial with gift support, no publication URL. Preserve current episode and Instagram records.
+
+```text
+「おそろいにしたら、もっと嬉しいな。」🤍
+
+長野県・佐久で待ち合わせ。
+
+離れている時間も、同じ指輪を身につけていたら、少しだけ近くに感じられるのかな。
+
+今日のアクセサリーは、長野県佐久市の工房浮草が手がける「Bark」をモチーフに。
+
+シルバー925のリングに施された、二種類の鎚目（つちめ）。
+
+金槌で生み出される表面の模様が、光の当たり方によって豊かな表情を見せてくれます。
+
+チャコールグレーのシャツに、さりげなく輝く銀の指輪を合わせて。
+
+シンプルなデザインだからこそ、長く大切にしたくなるアクセサリー。
+
+君も、おそろいの指輪にしてみない？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「工房浮草 Bark」で検索してね。
+
+“I'd be even happier if we had matching rings.” 🤍
+
+Meet me in Saku, Nagano, Japan.
+
+Even when we're apart, matching rings might make us feel a little closer.
+
+Today's jewelry is inspired by Bark, a sterling silver ring from Kobo Uki-Kusa.
+
+Two distinct hammered textures give this silver band a beautiful character that changes with the light.
+
+Its understated elegance complements a simple charcoal shirt.
+
+A timeless expression of contemporary Japanese silver craftsmanship.
+
+Would you wear matching rings with me? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Kobo Uki-Kusa Bark”.
+
+※在庫のないサイズは受注制作です。納期は販売元へご確認ください。AI着用イメージは実商品の鎚目や細部と異なる場合があります。
+
+Unavailable sizes are made to order. Please confirm production times with the maker. AI styling imagery may differ from the actual ring in texture and fine details.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #NaganoJapan #JapaneseJewelry #SilverRing
+```
