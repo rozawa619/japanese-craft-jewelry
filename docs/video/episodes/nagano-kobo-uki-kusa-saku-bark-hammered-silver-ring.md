@@ -45,3 +45,61 @@ TikTok: おそろいにしたら、もっと嬉しいな。長野・佐久の工
 Instagram: Meet me in Nagano. Discover Bark by Kobo Uki-Kusa in Saku, a sterling silver ring with two kinds of hammer marks. Would you choose matching rings? Find details via the profile link. 長野で待ち合わせ。佐久の工房浮草「Bark」。2種類の鎚目が銀の表情を変えるリング。おそろいの指輪、選んでみたい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #長野アクセサリー #Nagano #JapaneseJewelry #SilverRing
 
 Append approved bilingual gift-support text for normal posts, not PR. Confirm actual video, search UI, UTM, disclosures and post URL before publication.
+
+## Instagramリール紹介文（2026-12-28・下書き）
+
+2026-12-28 JST Instagram: opened actual attachment 1011745887_1798422129370312.mp4; ffprobe 512×910, 30fps, 300 frames, 10.0s; audio stream duration 9.981667s. OpenCV visually sampled 0, 0.5, 1, 2, 4, 6, 8, 9.97s; enlarged ring/hand crops at 0, 2, 6, 9.97s. Tied-back hair, charcoal shirt, beige wall and light, hand at chest and single silver band broadly match fetched v47 original. Crown, eyes, mouth, visible ring-wearing hand, fingertips and wrist at sleeve remain in sampled frames. Hand shifts slightly, smile develops with visible teeth at 8s; no obvious extra jewelry, major finger deformation or scene change in samples. Official product page https://ukikusa.base.shop/items/51378295 and two exact official product photos re-opened and compared Dec28. Actual band has rounded and linear hammered areas; video shows one bright broad silver band with some texture but two distinct hammer styles, exact width and thickness cannot be resolved at video resolution. No obvious material shape mismatch in samples, not an exact match or final pass. Official page JPY9900, SV925, 4–27 Japanese sizes in increments of one, maker recommends matching rings, in-stock dispatch within two business days or unstocked sizes made to order about seven business days; holiday dispatch/inquiries paused Dec26–Jan7. Individual size availability and checkout untested. Actual audio not listened to, planned dialogue used; pronunciation, lip sync, repetition and continuous visual playback unverified. Live site search untested; search terms based on canonical name. Normal editorial, no affiliate claim, voluntary standard gift message. Preserve currentEpisodeId and other episodes; keep final publication QC pending. Do not clear existing revision_needed if present.
+
+```text
+Meet me in Saku, Nagano, Japan. 🤍
+
+“I’d be even happier if we had matching rings.”
+
+Two rings, two different lives, and a little something to share.
+
+Today’s look is inspired by Bark, a sterling silver ring from Kobo Uki-Kusa in Saku.
+
+Two distinct hammered textures run around the silver band, one with rounded impressions and the other with fine linear marks. Turn the ring slightly and a different texture catches the light.
+
+Its understated design pairs beautifully with a charcoal shirt and makes a lovely choice for matching rings.
+
+Would you choose matching rings with someone special?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Kobo Uki-Kusa Bark”.
+
+――――――
+
+長野・佐久で待ち合わせ。🤍
+
+「おそろいにしたら、もっと嬉しいな。」
+
+ふたりで選んだ指輪が、日常の小さな思い出になったら素敵だね。
+
+今日のアクセサリーは、長野県佐久市の工房浮草が手がけるシルバーリング「Bark」をモチーフに。
+
+シルバー925のリングを一周する、二種類の鎚目。
+
+丸みのある打ち跡と、細い線状の打ち跡。指輪を少し回すだけで、銀の表情が変わるのが魅力です。
+
+チャコールグレーのシャツに、さりげない銀の輝きを。
+
+性別を問わず合わせやすく、ペアリングにも素敵なデザインです。
+
+君なら、大切な人とおそろいの指輪を選んでみたい？
+
+プロフィールのリンクから「工房浮草 Bark」で探してみてね。
+
+※AI着用イメージは実商品の鎚目や形状の細部と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery may differ from the actual ring in hammered texture and shape. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #NaganoJapan #JapaneseJewelry #SilverRing
+```
