@@ -1,5 +1,6 @@
 import {assertContact} from './contact-assertions.mjs';
 import './lib/site-data-ready.mjs';
+import {productImageCaption} from '../src/lib/editorial-images.ts';
 import {chromium} from '@playwright/test';
 import {assertVisitGuide} from './visit-assertions.mjs';
 import {assertRegionSelection} from './region-selection-assertions.mjs';
@@ -60,7 +61,10 @@ try{
     for(const lang of ['en','ja','x-default'])assert.equal(links.find(link=>link.hreflang===lang)?.href,localLinks.find(link=>link.hreflang===lang)?.href,location+' '+lang);
     const english=location.replace('/ja/','/en/');assert.ok(links.some(link=>link.hreflang==='x-default'&&link.href===english),'Missing matching English x-default');
     const locale=location.includes('/ja/')?'ja':'en';
-    for(const caption of [...html.matchAll(/<figure\b[^>]*data-editorial-asset[^>]*>([\s\S]*?)<\/figure>/gi)].map(match=>match[1].match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1].replace(/<[^>]+>/g,'').trim()))assert.equal(caption,locale==='ja'?'AIイメージ':'AI image');
+    for(const figure of html.matchAll(/<figure\b([^>]*data-editorial-asset[^>]*)>([\s\S]*?)<\/figure>/gi)){
+     const caption=figure[2].match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1].replace(/<[^>]+>/g,'').trim();
+     assert.equal(caption,productImageCaption({presentation:attrs(figure[1])['data-image-presentation']},locale));
+    }
     const csp=metas.find(m=>m['http-equiv']?.toLowerCase()==='content-security-policy')?.content||'';
     const directives=csp.split(';').map(value=>value.trim());
     for(const directive of ["default-src 'self'","object-src 'none'","base-uri 'none'","form-action 'none'","frame-src https://www.google.com/maps/embed","connect-src 'none'"])assert.ok(directives.includes(directive),location+' '+directive);

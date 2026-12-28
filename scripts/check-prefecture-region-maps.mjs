@@ -1,5 +1,6 @@
 import './lib/site-data-ready.mjs';
 import assert from 'node:assert/strict';
+import {productImageCaption,productImageFor,registeredStylingFor} from '../src/lib/editorial-images.ts';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
 import {chromium,devices,webkit} from '@playwright/test';
@@ -8,8 +9,6 @@ const readJson=async file=>JSON.parse(await readFile(file,'utf8'));
 const regions={...await readJson('src/data/prefecture-regions-east.json'),...await readJson('src/data/prefecture-regions-west.json')};
 const catalog=(await readJson('src/data/catalog.json')).products.filter(product=>product.publishStatus==='published');
 const expansion=(await readJson('docs/research/empty-area-jewelry-2026-12-09.json')).products;
-const holds=await readJson('src/data/product-image-holds.json');
-const images=await readJson('src/data/editorial-images.json');
 const locations=await readJson('src/data/prefecture-map-locations.json');
 const storesByProduct=new Map((await readJson('src/data/visits.json')).products.map(visit=>[visit.productId,visit.storeIds]));
 const origin=new URL(process.env.CHECK_BASE_URL||'http://127.0.0.1:4328').origin;
@@ -194,13 +193,14 @@ async function verifyEveryArea(page){
   assert.equal(state.count,state.expectedCount,state.expected);
   for(const photo of state.thumbnails){
    assert.ok(photo.width>=80&&Math.abs(photo.width-photo.height)<=1,state.expected+' thumbnail size for '+photo.id);
-   if(images[photo.id]){
-    assert.equal(photo.kind,'styling',state.expected+' should show the wearing image for '+photo.id);
-    const original=images[photo.id];
-    const held=holds[photo.id]?.includes(original.path);
-    assert.equal(photo.asset,held?'sora-review':original.assetId);
-    assert.equal(new URL(photo.src,base).href,new URL(held?'image-review.png':original.path,base).href);
-    if(held)assert.equal(photo.caption,photo.lang==='ja'?'画像確認中':'Image under review');
+   const selected=productImageFor(photo.id);
+   if(selected){
+    const styling=registeredStylingFor(photo.id);
+    const kind=selected.presentation==='craft-reference'?'reference':selected.path===styling?.path?'styling':'detail';
+    assert.equal(photo.kind,kind);
+    assert.equal(photo.asset,selected.assetId);
+    assert.equal(new URL(photo.src,base).href,new URL(selected.path,base).href);
+    assert.equal(photo.caption,productImageCaption(selected,photo.lang));
    }
   }
   assert.equal(state.fullVisible,false,state.expected);
@@ -313,7 +313,7 @@ try{
    const sennanPhoto=result(page,'sennan').locator('[data-prefecture-region-product] img');
    await sennanPhoto.scrollIntoViewIfNeeded();
    await page.waitForFunction(img=>img.complete&&img.naturalWidth>0,await sennanPhoto.elementHandle());
-   assert.equal(await sennanPhoto.locator('..').getAttribute('data-type-choice-asset'),images['hisako-hara-kishiwada-tombodama-necklace-hh2110'].assetId);
+   assert.equal(await sennanPhoto.locator('..').getAttribute('data-type-choice-asset'),productImageFor('hisako-hara-kishiwada-tombodama-necklace-hh2110').assetId);
    await page.goBack();
    await expectRegion(page,'senboku',{checkScroll:false});
    await page.goBack();

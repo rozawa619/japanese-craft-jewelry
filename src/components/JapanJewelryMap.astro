@@ -19,7 +19,7 @@ const regions=geometry.prefectures.flatMap(prefecture=>{
  const note=notes.find(item=>item.data.prefectureId===prefecture.id);
  if(!items.length||!region||!note)return [];
  const configured=regionalRepresentatives[region.id];
- const visible=items.filter(item=>!productThumbnailFor(item.id).underReview);
+ const visible=items.filter(item=>!productThumbnailFor(item.id).presentation);
  const representative=visible.find(item=>item.id===configured)||visible[0];
  if(!representative)throw new Error('No visible map thumbnail for '+region.id);
  const image=productThumbnailFor(representative.id);

@@ -6,6 +6,8 @@ import {loadEnvFile} from 'node:process';
 import {productSearchBrand,productSearchMetadata} from '../src/lib/seo.ts';
 import {productDetailImageFor} from '../src/lib/product-detail-images.ts';
 
+import {productImageFor,productImageCaption,socialEditorialImage} from '../src/lib/editorial-images.ts';
+
 // Inspect generated public HTML, not Search Console or Google indexing.
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 for(const name of ['.env.production.local','.env.production','.env.local','.env'])if(existsSync(resolve(root,name)))loadEnvFile(resolve(root,name));
@@ -28,11 +30,9 @@ const entryAllowed=!mirror&&origin==='https://soracraftjewelry.com'&&base==='/'&
 const reportPath=resolve(root,process.env.SEO_REPORT_PATH||'docs/visual-mobile-stage-seo-results.json');
 const catalog=JSON.parse(readFileSync(resolve(root,'src/data/catalog.json'),'utf8'));
 const ja=JSON.parse(readFileSync(resolve(root,'src/data/translations/ja.json'),'utf8'));
-const holds=JSON.parse(readFileSync(resolve(root,'src/data/product-image-holds.json'),'utf8'));
-const registry=JSON.parse(readFileSync(resolve(root,'src/data/editorial-images.json'),'utf8'));
 const products=catalog.products.filter(product=>product.publishStatus==='published');
 const errors=[];
-const report={checkedAt:new Date().toISOString(),method:'Read-only inspection of final local public HTML, sitemap, robots and local image files; not a Google indexing, ranking or traffic measurement.',dist:relative(root,dist).replaceAll(sep,'/'),origin,base,canonicalPages:0,noindexPages:0,productPages:0,productImages:0,reviewNotices:0,checks:[],errors};
+const report={checkedAt:new Date().toISOString(),method:'Read-only inspection of final local public HTML, sitemap, robots and local image files; not a Google indexing, ranking or traffic measurement.',dist:relative(root,dist).replaceAll(sep,'/'),origin,base,canonicalPages:0,noindexPages:0,productPages:0,productImages:0,illustrativeAlternatives:0,checks:[],errors};
 const fail=(route,message)=>errors.push(route+': '+message);
 const requireCondition=(condition,route,message)=>{if(!condition)fail(route,message);};
 const decode=value=>value.replace(/&(?:amp|quot|apos|lt|gt|#\d+|#x[\da-f]+);/gi,entity=>{
@@ -47,7 +47,7 @@ const tagsIn=html=>[...html.matchAll(/<([a-z][\w:-]*)\b((?:"[^"]*"|'[^']*'|[^'">
 const meta=(tags,name,value)=>tags.filter(tag=>tag.name==='meta'&&tag.attrs[name]?.toLowerCase()===value).map(tag=>tag.attrs.content||'');
 function structuredTypes(value,found=[]){if(!value||typeof value!=='object')return found;if(Array.isArray(value)){for(const entry of value)structuredTypes(entry,found);return found;}if(value['@type'])found.push(...[value['@type']].flat());for(const entry of Object.values(value))structuredTypes(entry,found);return found;}
 function fileForUrl(value){const url=new URL(value);if(url.origin!==origin||!url.pathname.startsWith(base))return undefined;const pathname=decodeURIComponent(url.pathname.slice(base.length));const file=resolve(dist,pathname,pathname.endsWith('/')||!extname(pathname)?'index.html':'');return file===dist||file.startsWith(dist+sep)?file:undefined;}
-function finish(){report.status=errors.length?'failed':'passed';mkdirSync(dirname(reportPath),{recursive:true});writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log(`PASS ${report.canonicalPages} canonical pages; reciprocal hreflang, metadata, JSON-LD and sitemap; ${report.productPages} product pages / ${report.productImages} AI page images, ${report.reviewNotices} review notices; ${report.noindexPages} noindex pages. Google index/ranking/traffic unverified.`);}
+function finish(){report.status=errors.length?'failed':'passed';mkdirSync(dirname(reportPath),{recursive:true});writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log(`PASS ${report.canonicalPages} canonical pages; reciprocal hreflang, metadata, JSON-LD and sitemap; ${report.productPages} product pages / ${report.productImages} AI page images, ${report.illustrativeAlternatives} illustrative alternatives; ${report.noindexPages} noindex pages. Google index/ranking/traffic unverified.`);}
 
 if(process.env.PUBLIC_PUBLISH_MODE!=='public'||!origin.startsWith('https://'))fail('configuration','A real public-mode build with configured HTTPS origin/base is required.');
 if(!existsSync(dist))fail('build','No generated directory. Build the final site before running this checker.');
@@ -127,29 +127,25 @@ if(errors.length){finish();}else{
   const breadcrumbs=entry.graph.find(node=>node['@type']==='BreadcrumbList');
   const items=breadcrumbs?.itemListElement;
   requireCondition(entry.page?.breadcrumb?.['@id']===breadcrumbs?.['@id']&&items?.length===2&&items[0].position===1&&items[0].name===(locale==='ja'?'商品セレクト':'The selection')&&items[0].item===new URL(base+locale+'/objects/',origin).href&&items[1].position===2&&items[1].name===local.title&&items[1].item===canonical,route,'Visible selection/product breadcrumb hierarchy is incomplete.');
-  const image=registry[product.id],primary=entry.page?.primaryImageOfPage;
-  requireCondition(!!image,route,'Published product lacks a registered styling image.');
-  if(image && holds[product.id]?.includes(image.path)){
-   const mark=new URL(base+'image-review.png',origin).href;
-   const alt=locale==='ja'?'SORA 商品画像を確認中です':'SORA product image under review';
-   requireCondition(!primary&&!entry.html.includes('/'+image.path),route,'Held styling image or primary product metadata leaked.');
-   requireCondition(meta(entry.tags,'property','og:image')[0]===mark&&meta(entry.tags,'property','og:image:alt')[0]===alt,route,'Expected localized review Open Graph card.');
-   requireCondition(entry.tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,canonical)===mark&&tag.attrs.alt===alt)&&entry.html.includes(locale==='ja'?'画像確認中':'Image under review'),route,'Missing visible review notice.');
-   report.reviewNotices++;
-  }else if(image){
-   const expectedImage=new URL(base+image.path,origin).href;
-   requireCondition(primary?.contentUrl===expectedImage&&primary?.width===image.width&&primary?.height===image.height&&primary?.description===image.alt[locale],route,'AI page image differs from the reviewed image registry.');
-   requireCondition(meta(entry.tags,'property','og:image')[0]===expectedImage&&meta(entry.tags,'property','og:image:alt')[0]===image.alt[locale],route,'Localized Open Graph image/alt differs from the registry.');
-   requireCondition(entry.tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,canonical)===expectedImage&&tag.attrs.alt===image.alt[locale]),route,'Visible product image and localized alt differ from metadata.');
-   const imageFile=fileForUrl(expectedImage);
-   requireCondition(!!imageFile&&existsSync(imageFile),route,'Primary image is not present in generated files.');
-   const caption=locale==='ja'?'AIイメージ':'AI image';
-   requireCondition([...entry.html.matchAll(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/gi)].some(match=>decode(match[1].replace(/<[^>]+>/g,'')).trim()===caption),route,'Visible AI image caption missing.');
-   if(primary?.contentUrl===expectedImage)report.productImages++;
+  const image=productImageFor(product.id),primary=entry.page?.primaryImageOfPage;
+  requireCondition(!!image,route,'Published product lacks a visible image.');
+  if(!image)continue;
+  const displayedImage=new URL(base+image.path,origin).href;
+  const share=socialEditorialImage(image),shareUrl=new URL(base+share.path,origin).href;
+  requireCondition(meta(entry.tags,'property','og:image')[0]===shareUrl&&meta(entry.tags,'property','og:image:alt')[0]===share.alt[locale],route,'Localized Open Graph image/alt differs from the display policy.');
+  requireCondition(entry.tags.some(tag=>tag.name==='img'&&displayedURL(tag.attrs.src,canonical)===displayedImage&&tag.attrs.alt===image.alt[locale]),route,'Visible image and localized alt differ from the display policy.');
+  for(const url of new Set([displayedImage,shareUrl])){const file=fileForUrl(url);requireCondition(!!file&&existsSync(file),route,'Expected public image is missing.');}
+  requireCondition(entry.html.includes(productImageCaption(image,locale)),route,'Visible picture disclosure is missing.');
+  if(image.presentation){
+   requireCondition(!primary,route,'A craft reference or approximate styling example cannot be marked as the primary product image.');
+   report.illustrativeAlternatives++;
+  }else{
+   requireCondition(primary?.contentUrl===displayedImage&&primary?.width===image.width&&primary?.height===image.height&&primary?.description===image.alt[locale],route,'AI page image differs from the selected image.');
+   report.productImages++;
   }
  }
  for(const locale of ['en','ja'])requireCondition(new Set(descriptionsByLocale[locale]).size===products.length,locale,'Localized published product descriptions must be distinct and complete.');
- requireCondition(report.productPages===products.length*2&&report.productImages+report.reviewNotices===products.length*2,'products','All published products need both localized page/image records.');
+ requireCondition(report.productPages===products.length*2&&report.productImages+report.illustrativeAlternatives===products.length*2,'products','All published products need both localized page/image records.');
  const sitemapFile=resolve(dist,'sitemap.xml');
  if(!existsSync(sitemapFile))fail('sitemap','Missing sitemap.xml.');else{
   const xml=readFileSync(sitemapFile,'utf8');
@@ -167,9 +163,9 @@ if(errors.length){finish();}else{
    const product=productByPage.get(url);
    const expected=new Set();
    if(product){
-    const styling=registry[product.id],detail=productDetailImageFor(product.id);
-    if(styling&&!holds[product.id]?.includes(styling.path))expected.add(new URL(base+styling.path,origin).href);
-    if(detail&&!detail.underReview)expected.add(new URL(base+detail.path,origin).href);
+    const styling=productImageFor(product.id),detail=productDetailImageFor(product.id);
+    if(styling&&!styling.presentation)expected.add(new URL(base+styling.path,origin).href);
+    if(detail&&!detail.presentation)expected.add(new URL(base+detail.path,origin).href);
    }
    requireCondition(images.length===expected.size&&new Set(images).size===expected.size&&images.every(image=>expected.has(image)),url,'Sitemap image references differ from current non-held product images.');
    for(const image of images){

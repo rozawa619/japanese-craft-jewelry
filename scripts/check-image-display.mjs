@@ -1,4 +1,5 @@
 import './lib/site-data-ready.mjs';
+import {productImageFor} from '../src/lib/editorial-images.ts';
 import {chromium} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
@@ -45,7 +46,7 @@ try{
      for(const product of published){
       const card=page.locator('#object-results [data-product-id="'+product.id+'"]');
       assert.equal(await card.count(),1);assert.equal(await card.locator('[data-official-preview]').count(),0);
-      assert.equal(await card.locator('figure[data-editorial-asset]').getAttribute('data-editorial-asset'),registry[product.id].assetId);
+      assert.equal(await card.locator('figure[data-editorial-asset]').getAttribute('data-editorial-asset'),productImageFor(product.id).assetId);
      }
     }
     const dimensions=await measure(page,width);await axe(page,locale+' '+width+' '+kind);
@@ -54,7 +55,7 @@ try{
    for(const product of published)await check(locale+' '+width+' detail '+product.id,async()=>{
     assert.equal((await page.goto(route(locale,'objects/'+product.slug+'/'),{waitUntil:'load'})).status(),200);
     const visual=page.locator('.purchase-visual'),figure=visual.locator('figure[data-editorial-asset]');
-    const image=await assertStylingFigure(figure,registry[product.id],locale,page.url());report.imageChecks++;report.detailChecks++;
+    const image=await assertStylingFigure(figure,productImageFor(product.id),locale,page.url());report.imageChecks++;report.detailChecks++;
     assert.equal(await visual.locator('[data-official-preview]').count(),0,'An image-complete product must not fall back to a text placeholder.');
     const official=visual.locator('[data-official-visual-url]');assert.equal(await official.count(),1);assert.equal(await official.getAttribute('target'),'_blank');
     const expected=catalog.links.filter(link=>link.productId===product.id&&link.officialProductUrl).map(link=>new URL(link.officialProductUrl).href);assert.ok(expected.includes(new URL(await official.getAttribute('href'),page.url()).href));
