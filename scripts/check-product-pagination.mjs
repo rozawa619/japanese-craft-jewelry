@@ -11,7 +11,8 @@ const origin=process.env.CHECK_BASE_URL||'http://127.0.0.1:4328';
 const base=process.env.PUBLIC_BASE_PATH||'/japanese-craft-jewelry/';
 const engine=process.env.CHECK_PAGINATION_ENGINE||'chrome';
 assert.ok(['chrome','webkit'].includes(engine));
-const browser=await (engine==='webkit'?webkit.launch():chromium.launch());
+const chromeOptions=process.env.GITHUB_ACTIONS==='true'?{channel:'chrome'}:{};
+const browser=await (engine==='webkit'?webkit.launch():chromium.launch(chromeOptions));
 const viewportFor=width=>({...width<500?devices['iPhone 15']:{},viewport:{width,height:844},reducedMotion:'reduce'});
 async function activate(target,touch=false,clickOptions){
  await target.scrollIntoViewIfNeeded();
