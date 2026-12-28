@@ -104,3 +104,61 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #銀細工 #NaganoJapan #JapaneseJewelry #SilverJewelry
 ```
+
+## Instagramリール紹介文（2026-12-28・下書き）
+
+2026-12-28 JST Instagram: independently opened attached 891429460_1798415961835903(1).mp4; ffprobe 512×910, 30fps, 300 frames, 10.0s; AAC stereo audio 9.981667s. OpenCV sampled 0, .5, 1, 2, 4, 6, 8, 9.9667s; visually compared with freshly retrieved v47 original. Half-up wavy hair, blue V-neck, beige background, small silver drop and chain broadly match. Crown, eyes, mouth and pendant fit all samples; blinks and late tooth-showing smile visible, no obvious additional jewelry or background change. Small pendant details, curved tip, Venetian chain and exact scale unresolved; prior preflight seller photos broad match, not newly inspected. No material mismatch apparent in samples; keep existing generated_unreviewed and publication QC pending (do not mark published). Actual audio not listened to, planned dialogue used; pronunciation, lip sync, repetition and continuous visual playback unverified. Official product page https://ukikusa.base.shop/items/67592680 rechecked Dec28: JPY5500, silver925, approx 10mm, wearing example 40cm, one remaining displayed (not confirmed checkout), dispatch/inquiry holiday Dec26–Jan7. Creema page inaccessible this time. Live site search untested; search terms based on canonical title. Ordinary editorial, no affiliate claim, gift support included. Preserve currentEpisodeId and other entries.
+
+```text
+Meet me in Saku, Nagano, Japan. 🤍
+
+“Are you cold? Stay close to me a little longer.”
+
+Even on a cold winter day, a smile can make the world feel a little warmer.
+
+Today’s look is inspired by amekichi, a sterling silver droplet necklace from Kobo Uki-Kusa in Saku.
+
+A tiny drop of silver, approximately 10 mm long, with a softly rounded, organic shape that catches the light.
+
+Its understated shine complements a soft blue V-neck and lets the simple beauty of Japanese studio silverwork speak for itself.
+
+Where would you take me on a winter date in Japan?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “amekichi”.
+
+――――――
+
+長野・佐久で待ち合わせ。🤍
+
+「寒くない？ もう少し、そばにいてね。」
+
+寒い季節も、君と一緒なら少し暖かく感じるね。
+
+今日のアクセサリーは、長野県佐久市の工房浮草が手がける、銀のしずく「amekichi」をモチーフに。
+
+シルバー925で作られた、約10mmの小さなしずく。
+
+柔らかな曲線と、光を受けて輝く銀の表情が魅力です。
+
+淡いブルーのVネックに、さりげない輝きを添えて。
+
+シンプルだからこそ伝わる、日本の銀細工の美しさ。
+
+君と冬のデートに行くなら、どこがいいかな？
+
+プロフィールのリンクから「工房浮草 amekichi」で探してみてね。
+
+※AI着用イメージは実商品の形状や金具の細部と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery may differ from the actual jewelry in shape and attachment details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #NaganoJapan #JapaneseJewelry #SilverJewelry
+```
