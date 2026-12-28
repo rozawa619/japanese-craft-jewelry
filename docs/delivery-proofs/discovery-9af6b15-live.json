@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "applicationCommit": "9af6b15aa7bdbb2da77e7cd7413b04494ab427f0",
+  "version": "0.45.23",
+  "checkedAt": "2026-12-28T08:21:33.334Z",
+  "pullRequest": 50,
+  "localValidation": {
+    "unitTests": 220,
+    "htmlPagesPerProfile": 2508,
+    "staticCatalogPages": 156,
+    "focusedBrowserCases": 24,
+    "addedSitemapUrls": 4,
+    "missingCheckedImages": 0,
+    "labLcp": {
+      "method": "Loopback Chromium, Pixel 7 emulation, fresh context, traffic blocked to external origins, five trials",
+      "summary": {
+        "ja": {
+          "baselineMs": 220,
+          "candidateMs": 204
+        },
+        "en": {
+          "baselineMs": 120,
+          "candidateMs": 120
+        }
+      }
+    }
+  },
+  "production": {
+    "checkedAt": "2026-12-28T08:21:33.334Z",
+    "method": "Public HTTP responses and sitemap plus Chromium desktop and WebKit mobile viewport journeys.",
+    "results": [
+      {
+        "name": "customDomain",
+        "base": "https://soracraftjewelry.com/",
+        "guideResponses": [
+          {
+            "url": "https://soracraftjewelry.com/ja/jewelry/kanzashi-hair-accessories/",
+            "canonical": "https://soracraftjewelry.com/ja/jewelry/kanzashi-hair-accessories/",
+            "status": 200
+          },
+          {
+            "url": "https://soracraftjewelry.com/ja/materials/pearl/",
+            "canonical": "https://soracraftjewelry.com/ja/materials/pearl/",
+            "status": 200
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/jewelry/kanzashi-hair-accessories/",
+            "canonical": "https://soracraftjewelry.com/en/jewelry/kanzashi-hair-accessories/",
+            "status": 200
+          },
+          {
+            "url": "https://soracraftjewelry.com/en/materials/pearl/",
+            "canonical": "https://soracraftjewelry.com/en/materials/pearl/",
+            "status": 200
+          }
+        ],
+        "journeys": [
+          {
+            "engine": "chromium",
+            "viewport": {
+              "width": 1440,
+              "height": 920
+            },
+            "locale": "ja",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          },
+          {
+            "engine": "chromium",
+            "viewport": {
+              "width": 1440,
+              "height": 920
+            },
+            "locale": "en",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          },
+          {
+            "engine": "webkit",
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "locale": "ja",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          },
+          {
+            "engine": "webkit",
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "locale": "en",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          }
+        ],
+        "sitemapCanonicalUrls": 2493,
+        "sitemapImageReferences": 2402
+      },
+      {
+        "name": "githubPages",
+        "base": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "guideResponses": [
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/jewelry/kanzashi-hair-accessories/",
+            "canonical": "https://soracraftjewelry.com/ja/jewelry/kanzashi-hair-accessories/",
+            "status": 200
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/ja/materials/pearl/",
+            "canonical": "https://soracraftjewelry.com/ja/materials/pearl/",
+            "status": 200
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/jewelry/kanzashi-hair-accessories/",
+            "canonical": "https://soracraftjewelry.com/en/jewelry/kanzashi-hair-accessories/",
+            "status": 200
+          },
+          {
+            "url": "https://rozawa619.github.io/japanese-craft-jewelry/en/materials/pearl/",
+            "canonical": "https://soracraftjewelry.com/en/materials/pearl/",
+            "status": 200
+          }
+        ],
+        "journeys": [
+          {
+            "engine": "chromium",
+            "viewport": {
+              "width": 1440,
+              "height": 920
+            },
+            "locale": "ja",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          },
+          {
+            "engine": "chromium",
+            "viewport": {
+              "width": 1440,
+              "height": 920
+            },
+            "locale": "en",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          },
+          {
+            "engine": "webkit",
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "locale": "ja",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          },
+          {
+            "engine": "webkit",
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "locale": "en",
+            "initialProductCards": 8,
+            "comparisonImage": "decoded",
+            "outcome": "passed"
+          }
+        ],
+        "sitemapCanonicalUrls": 2492,
+        "sitemapImageReferences": 2402
+      }
+    ]
+  }
+}
