@@ -104,3 +104,62 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #伊勢志摩 #IseShima #JapaneseJewelry #AkoyaPearl
 ```
+
+
+## TikTok紹介文（2026-12-28・下書き）
+
+2026-12-28 JST TikTok QC: attached 766208502_1798424364978524(1).mp4, 5952910 bytes, SHA256 edd1600b6abaec125b90d8e0976cc4ab9b61204c418472ee1d57783e7c57b6d2. H264 512x910, 30fps, 10s; AAC 9.981667s. All 300 frames decoded, nine samples 0,.5,1,2.5,4,5.5,7,8.5,9.97s visually compared with freshly fetched v55 original. Medium-length dark hair, white square-neck blouse, neutral wall, tiny inverted triangular pendant and chain broadly match. Full crown, eyes, mouth and pendant visible in samples. Larger pearl appears viewer-right; tiny diamond identity, precise attachment, frame thickness and scale unverified. No obvious extra jewelry or major shape changes in samples. Glance aside around 5.5s, return gaze and smile around 8.5s; final mouth opens again, check repeated speech. Grayscale consecutive frame mean absolute difference (0–255), first149 pairs 1.8829943, remaining150 1.5777271, 7–10s 1.3416375, final30 1.3084786; ratio 83.8%. Metric does not establish naturalness alone. Actual speech, lip sync and continuous playback not verified; planned line used. Official seller photos not re-fetched; previous preflight comparison only. Canonical product data and previous seller record support price/specs, live stock, checkout, site search behavior/uniqueness and live SNS duplicate check unverified. Ordinary editorial with standard voluntary gift support and AI caveat, no Shop/PR or affiliate claim. No obvious material discrepancy in sampled views; final QC pending, no automatic regeneration recommended. Preserve Instagram and currentEpisodeId; no publication URL.
+
+```text
+「今度は、伊勢志摩の海を一緒に見たいな。」🤍
+
+三重県・伊勢で待ち合わせ。
+
+穏やかな海を眺めながら、君とゆっくり歩いてみたいな。
+
+今日のアクセサリーは、伊勢の大山真珠店が手がける「K18アコヤ真珠ペンダント㉟」をモチーフに。
+
+伊勢志摩産の約4mmのアコヤ真珠と、小さなダイヤモンドを18金の三角形に合わせた繊細なデザイン。
+
+真珠の柔らかな輝きと、ゴールドの華奢なラインが美しく調和します。
+
+白いスクエアネックのブラウスに、上品な輝きを添えて。
+
+日本の海が育む真珠の美しさを、日常の装いに。
+
+君と伊勢志摩を旅するなら、どんな景色を見に行こうか？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「大山真珠店 トライアングル」で検索してね。
+
+“Next time, I'd love to see the sea in Ise-Shima with you.” 🤍
+
+Meet me in Ise, Mie, Japan.
+
+Imagine taking a quiet walk together beside the beautiful waters of Ise-Shima.
+
+Today's jewelry is inspired by an elegant Akoya pearl pendant from Oyama Pearl.
+
+A delicate 18K gold triangle frames a tiny 4 mm Akoya pearl from Ise-Shima and a sparkling diamond.
+
+The soft luster of the pearl beautifully complements the fine geometric lines of gold.
+
+A little piece of Japan's coastal beauty, paired with a simple white blouse.
+
+What beautiful scenery would you like to discover together in Ise-Shima? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Oyama triangle”.
+
+※真珠には色味や形の個体差があります。AI着用イメージは実商品の形状や細部と異なる場合があります。
+
+Natural pearls vary in color and shape. AI styling imagery may differ from the actual jewelry in shape and fine details.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #伊勢志摩 #IseShima #JapaneseJewelry #AkoyaPearl
+```
