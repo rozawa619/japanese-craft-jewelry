@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {featureCollections,featureItems} from '../src/lib/feature-collections.ts';
+import {materialCollections} from '../src/lib/material-collections.ts';
 import {cityBuyingGuideFor,cityBuyingGuideIds} from '../src/lib/city-buying-guides.ts';
 import {storeIsInPrefecture} from '../src/lib/prefecture-regions.ts';
 import {visitStoreAnchor} from '../src/lib/visits.ts';
@@ -9,13 +10,15 @@ import {visitStoreAnchor} from '../src/lib/visits.ts';
 const dist = process.env.CHECK_DIST_DIR || 'dist';
 const base = process.env.PUBLIC_BASE_PATH || '/';
 const origin = process.env.PUBLIC_SITE_URL;
+const searchPrefix = origin==='https://rozawa619.github.io' && base==='/japanese-craft-jewelry/'
+  ? 'https://soracraftjewelry.com/' : origin+base;
 const preview = process.env.PUBLIC_PUBLISH_MODE !== 'public';
 const locales = ['ja','en'];
 const load = route => readFileSync(join(dist,route,'index.html'),'utf8');
 const sitemap = readFileSync(join(dist,'sitemap.xml'),'utf8');
 const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1].replaceAll('&amp;','&'));
 const urls = new Set(locations(sitemap));
-const featureUrls = featureCollections.flatMap(feature=>locales.map(locale=>origin+base+locale+'/'+feature.route));
+const guideUrls = [...featureCollections,...materialCollections].flatMap(guide=>locales.map(locale=>searchPrefix+locale+'/'+guide.route));
 const originalCities = new Set(['kyoto','tokyo','osaka']);
 const attribute = (tag,name) => new RegExp(`\\s${name}="([^"]*)"`).exec(tag)?.[1]?.replaceAll('&amp;','&');
 const markedLinks = (html,marker) => [...html.matchAll(/<a\b[^>]*>/g)].map(([tag])=>tag)
@@ -50,7 +53,7 @@ for (const locale of locales) {
     assert.equal(html.includes('rel="canonical"'),!preview,route);
     if (preview) assert.match(html,/<meta name="robots" content="noindex, nofollow"/);
     else {
-      assert.ok(urls.has(origin+base+route),route+' missing from sitemap');
+      assert.ok(urls.has(searchPrefix+route),route+' missing from sitemap');
       assert.ok(html.includes('BreadcrumbList'),route+' missing structured breadcrumb');
       assert.ok(load(locale+'/').includes(href(feature.route)),route+' orphaned from home');
       assert.ok(load(locale+'/objects/').includes(href(feature.route)),route+' missing from list');
@@ -77,7 +80,7 @@ for (const locale of locales) {
     assert.equal([...html.matchAll(/\sid="shops-and-pieces"/g)].length,1,route+' needs one guide anchor');
     assert.deepEqual(hrefs(html,'data-city-guide-jump'),['#shops-and-pieces'],route+' city guide jump');
     assert.ok(html.includes('data-city-shop-phrase'),route+' missing in-store phrase');
-    if(!preview) assert.ok(urls.has(origin+base+route),route+' must use an existing prefecture URL');
+    if(!preview) assert.ok(urls.has(searchPrefix+route),route+' must use an existing prefecture URL');
     const cards=[...html.matchAll(/<article\b([^>]*\bdata-city-guide-product="[^"\s]+"[^>]*)>([\s\S]*?)<\/article>/g)];
     assert.equal(cards.length,guide.picks.length,route+' city guide cards');
     for (const [index,{product,store,visit,sourceUrl,checkedOn}] of guide.picks.entries()) {
@@ -123,7 +126,7 @@ if (preview) assert.equal(urls.size,0);
 if (!preview && process.env.CHECK_BASELINE_SITEMAP) {
   const baseline = new Set(locations(readFileSync(process.env.CHECK_BASELINE_SITEMAP,'utf8')));
   assert.deepEqual([...baseline].filter(url=>!urls.has(url)),[],'Existing public sitemap URLs are missing');
-  const expectedAdditions=featureUrls.filter(url=>!baseline.has(url)).sort();
+  const expectedAdditions=guideUrls.filter(url=>!baseline.has(url)).sort();
   assert.deepEqual([...urls].filter(url=>!baseline.has(url)).sort(),expectedAdditions,'Unexpected sitemap additions');
   console.log('Sitemap: '+baseline.size+' retained, '+expectedAdditions.length+' added, '+urls.size+' total');
 }

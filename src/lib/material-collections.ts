@@ -14,17 +14,19 @@ const materialCopy = {
   glass: {
     ja: {
       label: 'ガラスのジュエリー',
-      title: '日本のガラスジュエリー',
-      description: '薩摩切子や琉球ガラスなど、ガラスを使ったピアスやイヤリング、ペンダントを国内参考価格とともに紹介します。',
-      guide: 'ガラスの模様や形を見比べてみてください。薩摩切子にはカット模様のペンダント、琉球ガラスにはハート型のピアスがあります。耳飾りはピアス、イヤリング、イヤーカフで着け方が異なるので、サイズと留め具を商品詳細で確認できます。',
-      comparison: '透明なガラスでは、背景の色や光の向きでも模様の見え方が変わります。木の作品と迷ったら、色の透け方を楽しみたいか、木目や彫りの陰影を楽しみたいかを考えてみてください。耳飾りなら、素材名とあわせて片耳の重さや金具を確認すると選びやすくなります。',
+      title: '日本のガラスジュエリー｜切子・琉球ガラス・とんぼ玉',
+      description: '江戸切子・薩摩切子・琉球ガラス・ホタルガラスの指輪や耳飾り、ペンダントを、光の見え方と金具から選ぶガイド。',
+      guide: '江戸切子のKikkaリングは透明な面から裏側の菊模様をのぞき込むデザイン。薩摩切子のペンダントでは色の境目とカット面に目が向きます。琉球ガラス片を使った花笠ハートは色の組み合わせ、ホタルガラスの耳飾りは玉の内側の銀箔が返す光を楽しめます。',
+      comparison: '指輪は号数に加えて飾りが指からどれだけ出るか、ネックレスはチェーンの長さも確認してください。耳飾りはピアス・イヤリングの区別と全長を確認し、重さの記載があれば片耳か一組かを見て比べます。旅先から持ち帰るときは、販売元が案内する包装や扱い方が参考になります。',
+      sources: [{name:'島津薩摩切子｜技法と色（英語）',url:'https://satsumakiriko.co.jp/pages/en-about'}],
     },
     en: {
       label: 'Glass jewelry',
-      title: 'Japanese Glass Jewelry',
-      description: 'Compare Japanese glass earrings, clip-ons and pendants, including Satsuma kiriko and Ryukyu glass, with reference prices in Japan.',
-      guide: 'Compare the cut pattern of a Satsuma kiriko pendant with the heart shape of a pair of Ryukyu glass earrings. If you are choosing earrings or an ear cuff, check the dimensions and fastening on the item page.',
-      comparison: 'The color behind transparent glass and the direction of light can change how its pattern reads. If you are also considering wood, decide whether you prefer light passing through color or depth created by grain and carving. Check the published per-ear weight and fastening as well as the material.',
+      title: 'Japanese Glass Jewelry: Kiriko, Ryukyu Glass and Lampwork',
+      description: 'Compare Japanese glass rings, earrings and pendants in Edo and Satsuma kiriko, Ryukyu glass and hotaru glass by shape, light and fastening.',
+      guide: 'Look through the clear face of the Edo kiriko Kikka ring to see the chrysanthemum cut beneath it. On a Satsuma kiriko pendant, notice where the colors meet the facets. The Hanagasa heart brings differently colored fragments of Ryukyu glass together, while the silver leaf inside a lampworked hotaru bead reflects the light.',
+      comparison: 'Check how high the glass sits above the finger as well as the ring size, or where a pendant will fall given its chain length. Compare earrings by fastening and length, and check whether a stated weight is for one piece or a pair. If you are taking a piece home from a trip, check the seller’s packing and care advice.',
+      sources: [{name:'Shimadzu on Satsuma kiriko color and technique',url:'https://satsumakiriko.co.jp/pages/en-about'}],
     },
   },
   wood: {
@@ -77,18 +79,34 @@ const materialCopy = {
   },
   porcelain: {
     ja: {
-      label: '陶磁器のジュエリー', title: '日本の陶磁器アクセサリー｜有田焼や美濃焼',
-      description: '有田焼や美濃焼などの陶磁器を使った耳飾りとペンダントを、釉薬、模様、形、金具で比較します。',
-      guide: '有田焼では、染付の青と白や、釉薬の上から多色を重ねる色絵を見比べられます。焼き物を使ったアクセサリー全体では、絵付けと、釉薬の濃淡・貫入・光沢など、どこに表情が出ているかも選ぶ手がかりになります。',
-      comparison: '同じ円形でも厚さと側面の形で見え方が変わります。耳飾りでは厚さと片耳の重さ、ペンダントでは大きさと吊り方を確認してください。表面の個体差やお手入れについては作り手の案内を優先してください。',
+      label: '陶磁器のジュエリー', title: '日本の陶磁器アクセサリー｜有田焼・波佐見焼・美濃焼',
+      description: '有田焼、波佐見焼、美濃焼などの指輪・イヤリング・ペンダントを、釉薬、横から見た形、金具で比較します。',
+      guide: '有田焼を知る入口には、白地と青の染付や多色の色絵があります。身に着ける作品を選ぶなら、有田焼のスクエアリングは指に乗る飾りの厚み、波佐見焼の結晶青イヤリングは陶磁器の円の大きさと全長、嬉野吉田焼の瑠璃色ペンダントは立体的な面とチェーンの長さに注目できます。',
+      comparison: '同じ円形でも、厚みや側面の形で着けたときの見え方が変わります。耳飾りは金具の種類を確認し、重さの記載があれば片耳か一組かを見て比べてください。金具や接着部の手入れも必要なので、食器と同じ方法で洗う前に作り手の案内を確かめましょう。',
       sources: [{name:'有田観光協会｜有田焼の歴史と絵付け',url:'https://www.arita.jp/aritaware/'}],
     },
     en: {
-      label: 'Ceramic and porcelain jewelry', title: 'Japanese Ceramic Jewelry: Arita Porcelain and Mino Ware',
-      description: 'Explore Japanese ceramic earrings and pendants with attention to glaze, shape, pattern and fastening.',
-      guide: 'Arita ware offers a starting point for comparing blue-and-white underglaze decoration and multicolored overglaze painting. On ceramic accessories, look at where the detail sits: painted lines, a change in glaze density, a glossy surface or the glaze’s fine crackle.',
-      comparison: 'Two round pieces can look quite different in profile. Check thickness and per-ear weight for earrings, or the dimensions and way the pendant hangs. Use the maker’s guidance for care and variation between pieces.',
+      label: 'Ceramic and porcelain jewelry', title: 'Japanese Ceramic Jewelry: Arita, Hasami and Mino Ware',
+      description: 'Compare Japanese porcelain and ceramic rings, clip-ons and pendants from Arita, Hasami, Mino and other craft regions by glaze, profile and hardware.',
+      guide: 'Arita ware offers a starting point for comparing blue-and-white underglaze decoration and multicolored overglaze painting. When choosing a piece to wear, compare how far an Arita square ring rises from the finger, the size of the porcelain discs and the full drop on Hasami crystal-blue clip-ons, or the faceted form and chain length of a deep-blue Ureshino Yoshida pendant.',
+      comparison: 'Thickness and profile change how similarly shaped pieces look when worn. Check the earring fastening and whether a published weight is for one piece or a pair. Follow the maker’s care guidance for the whole piece, including its metal fittings and adhesives, before washing it as you would tableware.',
       sources: [{name:'Arita Tourism Association on porcelain and decoration (Japanese)',url:'https://www.arita.jp/aritaware/'}],
+    },
+  },
+  pearl: {
+    ja: {
+      label: '真珠のジュエリー', title: '日本の真珠ジュエリー｜アコヤ・淡水・マベ真珠',
+      description: '宇和島のアコヤ、奄美のマベ、びわ湖の淡水真珠などを、珠の種類・形・色の処理・金具から見比べます。',
+      guide: '一粒のびわ湖真珠リングでは珠を支える細い輪、宇和島のアコヤ5珠ネックレスでは珠の大きさの並び、奄美のマベ真珠のペンダントでは半球のような横からの形が見どころです。種類、養殖地、販売元の所在地はそれぞれ確認してください。養殖地や真珠の種類が分からない作品は、商品ごとの表記を確かめられます。',
+      comparison: 'アコヤ・淡水・マベ真珠の表記と、貝パールや綿で作るコットンパールの表記は区別してください。色が気になるときは染色などの処理、金具は見た目の色に加えて地金と留め具を販売元に確認できます。光沢や表面の状態も選ぶ手がかりです。鑑別書が必要な場合は、付属するかと記載内容を確かめてください。',
+      sources: [{name:'GIA｜真珠を選ぶときの確認項目（英語）',url:'https://www.gia.edu/pearl/buyers-guide'}],
+    },
+    en: {
+      label: 'Pearl jewelry', title: 'Japanese Pearl Jewelry: Akoya, Freshwater and Mabe Pearls',
+      description: 'Compare Uwajima Akoya, Amami mabe and Lake Biwa freshwater pearl jewelry by type, shape, color treatment and setting.',
+      guide: 'Look at the slender setting of the Lake Biwa solitaire ring, the way five Akoya pearls sit in a row on the Uwajima necklace, or the domed profile of the Amami mabe pendant. Check the pearl type, where it was grown and where the seller is based separately. The item page gives the details available for each piece.',
+      comparison: 'Read the material label to distinguish Akoya, freshwater and mabe pearls from shell pearls and cotton pearls. Check whether color treatment is disclosed, what metal is used in the setting and clasp, and the condition and luster of the actual pearls. If an identification report matters to you, ask the seller whether one is included and what it covers.',
+      sources: [{name:'GIA’s pearl buyer’s guide',url:'https://www.gia.edu/pearl/buyers-guide'}],
     },
   },
   'enamel-glaze': {
@@ -113,6 +131,7 @@ const materialGroups:Record<string,readonly string[]>={
   silver:['silver','silver-925','silver-950','silver-970','silver-1000'],
   cotton:['cotton','textile'],
   porcelain:['porcelain','ceramic'],
+  pearl:['pearl','akoya-pearl','freshwater-pearl','mabe-pearl','indigo-dyed-pearl'],
 };
 
 export const materialCollections = Object.entries<Record<Locale,CollectionCopy>>(materialCopy)
