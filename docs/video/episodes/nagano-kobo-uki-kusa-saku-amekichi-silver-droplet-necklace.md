@@ -45,3 +45,62 @@ TikTok: 寒くない？ もう少し、そばにいてね。長野・佐久の�
 Instagram: Meet me in Nagano. A little silver droplet from Kobo Uki-Kusa in Saku: amekichi, a sterling silver necklace with a gentle organic curve. Where would you go on a winter date? Find details via the profile link. 長野で待ち合わせ。佐久の工房浮草「amekichi」。銀のしずくが胸元に小さな光を添えます。冬のデート、どこへ行きたい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #長野アクセサリー #Nagano #JapaneseJewelry #SilverJewelry
 
 Append approved bilingual gift-support text for ordinary posts, not PR. Actual video, search UI, UTM, disclosures, post URLs pending.
+
+
+## TikTok紹介文（2026-12-28・下書き）
+
+2026-12-28 JST TikTok: 891429460_1798415961835903.mp4 decoded 300 frames at 30fps (10s); nine samples 0,.5,1,2.5,4,5.5,7,8.5,9.97s compared visually to freshly fetched v47 original. Half-up wavy hair, blue V-neck, beige wall, single small silver drop and chain broadly match. Crown, face and pendant visible in samples; no obvious extra jewelry or scene change; late tooth-showing smile. Consecutive grayscale mean absolute difference first149 pairs 1.50997, remaining150 .95832, final30 1.02099; ratio 63.5%. Exact tip/chain/scale and audio/lip sync unverified; planned dialogue used. Seller photos not newly fetched; prior preflight broad match only. Price from canonical record, live stock/search uniqueness untested. Ordinary editorial with gift message; no material mismatch apparent in samples, further QC pending; no publication claim. Preserve current episode and Instagram draft.
+
+```text
+「寒くない？ もう少し、そばにいてね。」🤍
+
+長野県・佐久で待ち合わせ。
+
+寒い季節も、君と一緒なら少し暖かく感じるね。
+
+今日のアクセサリーは、長野県佐久市の工房浮草が手がける「amekichi」をモチーフに。
+
+シルバー925で作られた、小さな銀のしずく。
+
+約10mmの繊細なモチーフは、柔らかな曲線と上品な銀の輝きが魅力です。
+
+淡いブルーのVネックに、さりげない輝きを添えて。
+
+シンプルだからこそ感じられる、日本の銀細工の美しさ。
+
+君と冬のデートに行くなら、どこがいいかな？♡
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「工房浮草 amekichi」で検索してね。
+
+“Are you cold? Stay close to me a little longer.” 🤍
+
+Meet me in Saku, Nagano, Japan.
+
+Even on a cold winter day, being together makes everything feel a little warmer.
+
+Today's jewelry is inspired by amekichi, a delicate sterling silver necklace from Kobo Uki-Kusa.
+
+A tiny silver droplet, approximately 10 mm long, with soft organic curves and an elegant shine.
+
+Its understated beauty perfectly complements a soft blue V-neck outfit.
+
+A little piece of contemporary Japanese silver craftsmanship.
+
+Where would you take me on a winter date? ♡
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “amekichi”.
+
+※AI着用イメージは実商品の形状や細部と異なる場合があります。チェーンの仕様や在庫は販売元へご確認ください。
+
+AI styling imagery may differ from the actual jewelry. Please confirm chain options and availability with the maker.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #NaganoJapan #JapaneseJewelry #SilverJewelry
+```
