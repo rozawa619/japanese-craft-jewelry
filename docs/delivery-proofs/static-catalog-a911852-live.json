@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "applicationCommit": "a9118520f6c95b281c7f455eb37ab678b437a3d8",
+  "version": "0.45.22",
+  "checkedAt": "2026-12-28T00:45:26.851Z",
+  "pullRequest": 48,
+  "localValidation": {
+    "unitTests": 220,
+    "htmlPagesPerProfile": 2504,
+    "staticCatalogPages": 156,
+    "focusedBrowserCases": 32,
+    "initialCatalogData": [
+      {
+        "lang": "ja",
+        "firstPageCards": 8,
+        "initialDataRequests": 0,
+        "filteredCardChunks": 3,
+        "accessibilityViolations": 0
+      },
+      {
+        "lang": "en",
+        "firstPageCards": 8,
+        "initialDataRequests": 0,
+        "filteredCardChunks": 3,
+        "accessibilityViolations": 0
+      }
+    ],
+    "labLcp": {
+      "method": "Loopback Chromium, Pixel 7 emulation, fresh context, traffic blocked to external origins, five trials",
+      "summary": {
+        "ja": {
+          "baselineMs": 652,
+          "candidateMs": 220
+        },
+        "en": {
+          "baselineMs": 300,
+          "candidateMs": 120
+        }
+      }
+    }
+  },
+  "production": {
+    "checkedAt": "2026-12-28T00:45:26.851Z",
+    "sitemapCounts": [
+      {
+        "host": "custom",
+        "count": 2489
+      },
+      {
+        "host": "legacy",
+        "count": 2488
+      }
+    ],
+    "evidence": [
+      {
+        "host": "custom",
+        "engine": "chromium",
+        "locale": "ja",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "custom",
+        "engine": "chromium",
+        "locale": "en",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "custom",
+        "engine": "webkit",
+        "locale": "ja",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "custom",
+        "engine": "webkit",
+        "locale": "en",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "chromium",
+        "locale": "ja",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "chromium",
+        "locale": "en",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "webkit",
+        "locale": "ja",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "webkit",
+        "locale": "en",
+        "initialCards": 8,
+        "secondPageCards": 8,
+        "search": "passed",
+        "back": "passed"
+      }
+    ]
+  }
+}
