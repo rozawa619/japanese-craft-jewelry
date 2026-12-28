@@ -69,6 +69,7 @@ SORAでは仕様駆動開発（SDD）として、依頼の完成条件を決め�
 | 商品一覧の検索・素材ガイド・画像サイトマップ | [100](100-discovery-integration/requirements.md) · [検証](100-discovery-integration/validation.md) |
 | 商品の工芸・素材・産地の案内と比較 | [101](101-piece-context/requirements.md) · [検証](101-piece-context/validation.md) |
 | 日英の商品一覧の静的ページ分割と遅延検索 | [102](102-static-catalog/requirements.md) · [検証](102-static-catalog/validation.md) |
+| 日英の工芸比較・旅先での買い物・髪飾りと真珠 | [103](103-bilingual-seo-discovery/requirements.md) · [検証](103-bilingual-seo-discovery/validation.md) |
 | 欠品と掲載・購入案内 | [068](068-stable-catalog-availability/spec.md) · [069](069-purchase-availability-followup/spec.md) |
 | 都道府県ごとに15点を目指す追加調査 | [072](072-prefecture-fifteen-catalog/requirements.md) |
 | 少ない県と県内未掲載エリアを優先した追加 | [074](074-catalog-depth-second-wave/requirements.md) · [073](073-catalog-depth-followup/requirements.md) |

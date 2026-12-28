@@ -1,6 +1,7 @@
 import {z} from 'zod';
 import clipOn from '../data/features/clip-on-earrings.json' with {type:'json'};
 import souvenirs from '../data/features/japanese-souvenirs.json' with {type:'json'};
+import hairAccessories from '../data/features/kanzashi-hair-accessories.json' with {type:'json'};
 import {safeHttps} from './affiliate.ts';
 import {catalogFor, products} from './catalog.ts';
 import type {Locale} from './i18n.ts';
@@ -31,9 +32,10 @@ const featurePick = z.object({
 const routeByKind = {
   'clip-on':'jewelry/clip-on-earrings/',
   budget:'gifts/japanese-souvenirs/',
+  'hair-ornament':'jewelry/kanzashi-hair-accessories/',
 } as const;
 const collectionSchema = z.object({
-  route:z.enum(Object.values(routeByKind)), kind:z.enum(['clip-on','budget']),
+  route:z.enum(Object.values(routeByKind)), kind:z.enum(['clip-on','budget','hair-ornament']),
   copy:z.object({ja:editorialCopy,en:editorialCopy}).strict(), picks:z.array(featurePick).min(1),
   relatedCraftIds:z.array(featureId), relatedPlaceIds:z.array(featureId),
 }).strict().superRefine((collection, context) => {
@@ -65,11 +67,12 @@ export function budgetGroup(price:Pick<MarketPrice,'amount'|'currency'>|null) {
 
 export function eligibleFeaturePick(kind:FeatureCollection['kind'], pick:FeatureCollection['picks'][number], facts:PickFacts) {
   if (kind === 'clip-on') return facts.productType.includes('clip-on-earrings');
+  if (kind === 'hair-ornament') return facts.productType.includes('hair-ornament');
   return facts.availability === pick.recordedAvailability && facts.canOrder &&
     !!facts.japan && facts.japan.amount === pick.verifiedPriceJpy && budgetGroup(facts.japan) === pick.group;
 }
 
-export const featureCollections = [clipOn,souvenirs].map(input => collectionSchema.parse(input));
+export const featureCollections = [clipOn,souvenirs,hairAccessories].map(input => collectionSchema.parse(input));
 
 const published = new Map(products.map(product => [product.id, product]));
 function eligiblePick(feature:FeatureCollection, pick:FeatureCollection['picks'][number]) {

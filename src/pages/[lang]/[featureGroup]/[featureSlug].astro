@@ -29,6 +29,7 @@ const breadcrumbs=site.url?[
   {name:copy.label,url:new URL(href(feature.route),site.url).href},
 ]:undefined;
 const budget=feature.kind==='budget';
+const hairAccessories=feature.kind==='hair-ornament';
 const groups=budget?[
   {title:t(locale,'Up to ¥3,000','3,000円以下'),rows:rows.filter(row=>row.group==='up-to-3000')},
   {title:t(locale,'¥3,001–¥5,000','3,001〜5,000円'),rows:rows.filter(row=>row.group==='3001-to-5000')},
@@ -36,7 +37,9 @@ const groups=budget?[
 const catalog=catalogFor(locale);
 const relatedPlaces=(await contentFor('places',locale)).filter(note=>feature.relatedPlaceIds.includes(note.data.prefectureId));
 const relatedCrafts=(await contentFor('craftNotes',locale)).filter(note=>feature.relatedCraftIds.includes(note.data.craftId));
-const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':'objects/?type=clip-on-earrings#all-jewelry';
+const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':`objects/?type=${hairAccessories?'hair-ornament':'clip-on-earrings'}#all-jewelry`;
+const quickHeading=budget?t(locale,'Choose for the person you’re giving to','贈る相手に合わせて選ぶ'):
+  hairAccessories?t(locale,'Choose by fastening','留め方から選ぶ'):t(locale,'Start with the clasp','留め具から選ぶ');
 ---
 <Base title={copy.title} description={copy.description} locale={locale} socialImage={firstImage||false} breadcrumbs={breadcrumbs}>
 <div class="wrap page-bottom feature-page" data-feature-kind={feature.kind}>
@@ -44,7 +47,7 @@ const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':'objects/?type
     <nav class="breadcrumbs" aria-label={t(locale,'Breadcrumb','パンくずリスト')}>
       <a href={href('objects/')}>{selection}</a><span aria-hidden="true">/</span><span aria-current="page">{copy.label}</span>
     </nav>
-    <h1>{budget?copy.label:t(locale,'Japanese craft clip-ons','日本の工芸イヤリング')}</h1>
+    <h1>{feature.kind==='clip-on'?t(locale,'Japanese craft clip-ons','日本の工芸イヤリング'):copy.label}</h1>
     <p>{copy.intro}</p>
     <div class="feature-jumps">
       <a class="text-link" href="#feature-comparison">{t(locale,'Compare the pieces','商品を比べる')} <span aria-hidden="true">↓</span></a>
@@ -52,7 +55,7 @@ const browseRoute=budget?'objects/?budget=up-to-5000#all-jewelry':'objects/?type
     </div>
   </header>
   {quickChoices.length>0&&<nav class="feature-quick-choices" aria-labelledby="feature-quick-title">
-    <h2 id="feature-quick-title">{budget?t(locale,'Choose for the person you’re giving to','贈る相手に合わせて選ぶ'):t(locale,'Start with the clasp','留め具から選ぶ')}</h2>
+    <h2 id="feature-quick-title">{quickHeading}</h2>
     <ul>
       {quickChoices.map(choice=><li><a class="feature-quick-link" data-feature-quick-choice href={`#${pieceAnchor(choice.id)}`} aria-labelledby={`quick-label-${choice.id}`} aria-describedby={`quick-detail-${choice.id}`}>
         {choice.image&&<div class="feature-quick-thumb"><EditorialImage image={choice.image} locale={locale} compact uniformFrame/></div>}

@@ -29,7 +29,7 @@ const materials=[
  return representative?[{id,label,representative,image:productThumbnailFor(representative.id)}]:[];
 });
 ---
-<Base title={t(locale,'SORA Craft Jewelry | Japanese Craft Jewelry by Region','SORA｜日本の工芸ジュエリーと旅先で出会うアクセサリー')} description={t(locale,'Explore Japanese craft jewellery: earrings, clip-ons, rings and necklaces in glass, silver, porcelain and textile. Compare designs, Japan prices and official shops.','ガラス、陶磁器、銀、布、七宝、木。日本各地の工芸ジュエリーを、デザインと装いのヒントから紹介。ピアスやイヤリング、ネックレスを素材から選べます。')} locale={locale}>
+<Base title={t(locale,'SORA Craft Jewelry | Japanese Craft Jewelry by Region','SORA｜日本の工芸ジュエリーと旅先で出会うアクセサリー')} description={t(locale,'Explore Japanese craft jewelry by material, fastening, or destination. Compare earrings, clip-ons, rings and necklaces, then find the maker or an official shop.','日本各地の工芸アクセサリーを素材・金具・産地から比較。ガラスや陶磁器のピアス、イヤリング、ネックレスを探し、作り手や公式販売先を確認できます。')} locale={locale}>
 <RegionHero locale={locale}/>
 <div class="wrap section-space"><RegionSelection locale={locale} id="selected-pieces"/></div>
 <section class="wrap selection-categories"><div class="section-heading"><h2>{t(locale,'Find your kind.','種類から選ぶ。')}</h2></div><div class="type-links type-links-four kind-choices">{kinds.map(group=><a href={href('objects/?type='+group.type+'#all-jewelry')} data-home-type-choice={group.type}>
@@ -37,6 +37,17 @@ const materials=[
  <span class="kind-label">{group.label}<small>{t(locale,group.items.length+' selected pieces',group.items.length+'点を掲載')}</small></span><span class="kind-arrow" aria-hidden="true">↗</span>
 </a>)}</div></section>
 <div class="wrap"><FeatureLinks features={featureCollections} locale={locale}/></div>
+<section class="wrap section-space" aria-labelledby="craft-shopping-title">
+ <div class="section-heading">
+  <h2 id="craft-shopping-title">{t(locale,'What to look for in Japanese craft jewelry','日本の工芸ジュエリーを選ぶとき')}</h2>
+  <p>{t(locale,'Start with a detail you will notice when you wear the piece: light through cut glass, the glaze on porcelain, or the way an earring fastens. If you want to shop during a trip, look up the destination and check the exact design with the seller before visiting.','切子に透ける光、陶磁器の釉薬、耳飾りの留め方。身に着けたときに気になるところから選べます。旅先で探すなら、産地別の案内から、希望の型や色を訪問前にお店へ確認してください。')}</p>
+ </div>
+ <div class="discovery-links">
+  <a class="text-link" href={href('materials/glass/')}>{t(locale,'Compare glass jewelry','ガラスのアクセサリーを比べる')}</a>
+  <a class="text-link" href={href('materials/porcelain/')}>{t(locale,'Compare ceramic jewelry','陶磁器のアクセサリーを比べる')}</a>
+  <a class="text-link" href={href('places/')}>{t(locale,'Find shops by destination','旅先で探す')}</a>
+ </div>
+</section>
 {materials.length>0&&<section class="wrap selection-categories section-space"><div class="section-heading"><h2>{t(locale,'Follow the material.','素材から選ぶ。')}</h2></div><div class="type-links material-choices">{materials.map(({id,label,representative,image})=><a href={href('objects/?material='+id+'#all-jewelry')} data-home-material-choice={id}>
  <TypeChoiceImage {image} productId={representative.id} locale={locale}/><span>{label}</span><span aria-hidden="true">↗</span>
 </a>)}</div></section>}
@@ -46,6 +57,8 @@ const materials=[
 <SisterTravel {locale} mode="home"/>
  </Base>
 <style>
+ .discovery-links{display:flex;flex-wrap:wrap;column-gap:1rem}
+ .discovery-links a{display:inline-flex;align-items:center;min-height:44px}
  .selection-categories .kind-choices{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;border:0}
  .selection-categories .kind-choices>a{--type-choice-image-size:100px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:11px;min-width:0;min-height:190px;padding:17px 12px;border:1px solid var(--line);text-align:center}
  .selection-categories .kind-choices>a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}

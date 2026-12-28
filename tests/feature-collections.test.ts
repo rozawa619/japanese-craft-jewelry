@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readdirSync} from 'node:fs';
 import {test} from 'node:test';
-import {budgetGroup, eligibleFeaturePick, featureCollections, unverifiedFeaturePicks} from '../src/lib/feature-collections.ts';
+import {budgetGroup, eligibleFeaturePick, featureCollections, featureItems, unverifiedFeaturePicks} from '../src/lib/feature-collections.ts';
 import {citiesForProduct,cityBuyingGuideFor,cityBuyingGuideIds,unresolvedCityPicks} from '../src/lib/city-buying-guides.ts';
 import {storeIsInPrefecture} from '../src/lib/prefecture-regions.ts';
 import {visitGuideForProduct} from '../src/lib/visits.ts';
@@ -28,8 +28,19 @@ test('Comparison eligibility rejects the wrong type or a changed price or order 
   assert.equal(eligibleFeaturePick('clip-on',pick,{...available,productType:['clip-on-earrings']}),true);
 });
 
-test('The production sitemap is limited to the initial four localized feature routes', () => {
-  assert.deepEqual(featureCollections.map(feature=>feature.route),['jewelry/clip-on-earrings/','gifts/japanese-souvenirs/']);
+test('The production sitemap uses one route per comparison, with matching hair accessories in both languages', () => {
+  assert.deepEqual(featureCollections.map(feature=>feature.route),[
+    'jewelry/clip-on-earrings/',
+    'gifts/japanese-souvenirs/',
+    'jewelry/kanzashi-hair-accessories/',
+  ]);
+  const hair = featureCollections.find(feature=>feature.kind==='hair-ornament')!;
+  const english = featureItems(hair,'en').map(({product})=>product.id);
+  assert.equal(english.length,5);
+  assert.deepEqual(featureItems(hair,'ja').map(({product})=>product.id),english);
+  const facts = {availability:'sold_out',canOrder:false,japan:null,productType:['hair-ornament']};
+  assert.equal(eligibleFeaturePick(hair.kind,hair.picks[0],facts),true);
+  assert.equal(eligibleFeaturePick(hair.kind,hair.picks[0],{...facts,productType:['hair-accessory']}),false);
 });
 
 test('Selected feature products and city stores still resolve to publishable catalog evidence', () => {
