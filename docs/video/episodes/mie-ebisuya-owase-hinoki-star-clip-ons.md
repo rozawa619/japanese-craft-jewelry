@@ -1,0 +1,47 @@
+# SORA 三重編第2話 — えびすや 尾鷲ヒノキの透かし星イヤリング
+
+2026-12-28 JST | prompt_ready / v1-ready (conditional preflight) | ordinary editorial
+- Product: ebisuya-owase-hinoki-star-clip-ons
+- Asset: ai-styling-jp-ebisuya-owase-hinoki-star-clip-ons-v61, public/images/styling-jp-ebisuya-owase-hinoki-star-clip-ons-v61.webp, 1122×1402
+- Original: https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-ebisuya-owase-hinoki-star-clip-ons-v61.webp
+- SORA: https://soracraftjewelry.com/ja/objects/ebisuya-owase-hinoki-star-clip-ons/
+- Seller: https://minne.com/items/14805874
+- 2,500円、尾鷲ヒノキ、木部47×40×3mm、青ビーズ10mm、全長65mm、樹脂ノンホール。
+
+## Preflight
+2026-12-28 JST. Initial main dc1cb7904a5540a0268f483be78951e6d484e6e8; latest d2ded3dc3a8a3bf36b49a8bb2e596e61684f5b45. Handoff, spec v1.18, Flow v2.9, image display registry checked; no selected image block. Compared 13 exact Mie site originals this turn; previous Hirai monkey and Oyama checked on prior unchanged product snapshot. Hamaco 305343 actual three pearls in a curved row with clip, AI flower cluster; exclude. Hamaco 296584 actual thick curved openwork leaf veins and loop stem vs simplified thin source, defer. Hamaco 305534 link now titled 306493, exact item identity unresolved. Hirai three mini Odamaki actual includes gold-tone spacer rings between knots, source not clear and crown clipped; defer. Other candidates tight/clipped crown, wrist or unique item risk. Ebisuya selected for different material, distinct short hair and joyful expression, exact seller availability and broad six-point-star composition. Source 1122×1402, blob 9c09fc86ee620e3e42694b8f76992536f2dd592e, center 9:16 width ~789 x166–956 fits both eyes, mouth and earrings (stars approximately x300–910), crown flyaways reach top edge; actual preview unverified, no guarantee full crown. Ingredients only initially; if preview cannot provide full head and both earrings margins without inventing features, stop. Official minne https://minne.com/items/14805874 current JPY2500 in_stock, cart displayed, free domestic click post, dispatch estimate 3 days, exact option checkout untested. Choose non-hole resin clip-on with gold-colored jump rings, not resin hook variant (silver-colored jump rings). Unpainted Owase hinoki 47×40×3mm, pumpkin-shaped blue bead 10mm, overall 65mm. Actual seller detail and wearing photos visually inspected via listing: https://image.minne.com/minne/mobile_app_product/680x680cq85/3cf75d0867a387008e92aaeb8857a78e2faf74f7.jpeg/productimages/85310994/w1600xh1600/47cdf5955140961ee24ef8d2c1652d723a818cf7.jpeg?1581331465= ; https://image.minne.com/minne/mobile_app_product/680x680cq85/e32a2ce721a62867c4432960414083c6dbe6563a.jpeg/productimages/75139614/w1600xh1600/66829adf69d09928904bbd9f31ab73a7100558da.jpeg?1562412114= . Six-point outline, one ribbed blue bead each, transparent fittings and gold links broadly match; actual single straight radial spokes and dark cut edges vs AI extra inner lines/complex pattern, exact scale and wood finish not established. Conditional prompt only: confirm difference is not materially misleading before paid generation; if not acceptable, hold and refer source to site AI. No source image changes. Ordinary editorial, explicit AI illustration, not Shop or affiliate ad; seller listing prohibits imitation of works, so do not reproduce product for manufacture or reuse official photos in output, advertising permission unverified. Dec15 TSV ebisuya-owase-hinoki-star-clip-ons	ebisuya-owase-hinoki-star-clip-ons-official	minne.com	in_stock	200	200	redirected	minne-unverified. No exact alternate marketplace or confirmed purchase commission in limited search. minne official overseas proxy help https://help.minne.com/hc/ja/articles/4402120813203 supports overseas purchase services; WorldShopping/Neokyo/Bibian region-dependent, exact item/option, country, fees, wood import rules and checkout unverified. Product/asset/phrase absent from production ledger and known SNS registry; full historical face/dialogue/live SNS audit incomplete. Mie 15 published JSONs based on this and prior same-source checks, 1 prior episode; 1 availability unknown ring, not a cleared production candidate. TOP10 denominators not fully recounted.
+
+## Dialogue
+「ねえ、これ、ヒノキでできてるんだよ。」
+Hey, these are actually made of Japanese cypress.
+0–1s bright eye contact; 1–5s utterance; 5–7s very slight head tilt; 7–10s delighted smile, slight realistic earring sway and natural motion. Spec v1.18 / Flow v2.9.
+
+## Flow v1
+```text
+Create one continuous vertical 9:16 video, 10 seconds if supported, using only the attached site original. Fixed eye-level boyfriend POV. Frame her full head with space above the crown, both eyes, mouth and both earrings with comfortable side and lower margins. Preserve her original adult Japanese face, short hair, navy blouse, background and lighting. Preserve the two pale wooden six-point openwork stars, one pale-blue ribbed bead above each, transparent non-pierced fittings, gold-colored connecting rings, original size and placement. Do not change the openwork pattern or add jewelry. Hands stay out of frame.
+
+0–1s: bright smile and direct eye contact.
+1–5s: say once in cheerful, natural Japanese: 「ねえ、これ、ヒノキでできてるんだよ。」
+5–7s: a very small head tilt, with both earrings fully visible.
+7–10s: a delighted natural smile, slight physically plausible earring sway, blinking and breathing through the final frame.
+
+Clear close-miked native Japanese voice, natural pitch accent and synchronized lips. No camera movement, cuts, freeze, loop, exaggerated swinging, added skin marks, captions, logos, music, ambient sound, echo or repeated speech.
+```
+
+## Gemini v1
+```text
+Animate the single attached site original into one new vertical 9:16 boyfriend-POV video, 10 seconds if supported, otherwise native duration. Fixed camera. Keep the full crown, eyes, mouth and both complete earrings with margins. Preserve the original face, short hair, navy blouse and background. Maintain two wooden six-point openwork stars, each with one pale-blue ribbed bead, transparent non-pierced fitting and gold-colored links. Keep pattern, size and placement unchanged.
+
+She smiles and says once within five seconds in natural Japanese: 「ねえ、これ、ヒノキでできてるんだよ。」
+Then she makes a tiny head tilt and smiles happily; the earrings sway very slightly and naturally. Keep breathing, blinking and eye contact to the end. Clear native Japanese voice and lip sync only. No zoom, cuts, freeze, looping, added jewelry, subtitles, logos or other audio. Do not extend or join clips.
+```
+
+## QC / next
+Conditional prompt: compare inner spokes and wood finish to official photo, confirm no material discrepancy before spending credits; use Ingredients and stop if full crown and both earrings lack safe margins. Preserve original two earrings, star geometry, one bead each, resin fittings, gold links, scale, slight realistic sway, no extra jewelry. Verify product fidelity, continuous motion and actual audio before ordinary editorial release. No Shop/PR.
+
+## SNS drafts (not published)
+TikTok: ねえ、これ、ヒノキでできてるんだよ。三重・尾鷲のえびすや「星」木のアクセサリー。尾鷲ヒノキの透かし六芒星と青いビーズが耳元を彩ります。木のアクセサリー、着けてみたい？ SORAで「えびすや 星」を検索。 / These are made of Japanese cypress. Discover Ebisuya's openwork wooden star earrings from Owase, Mie. Would you try wooden jewelry? Search “Ebisuya star” at soracraftjewelry.com. AIで描いた旅のワンシーン｜AI-generated video. AI styling may differ from the real item. #SORA旅先で待ち合わせ #尾鷲ヒノキ #Mie #JapaneseJewelry #WoodJewelry
+
+Instagram: Meet me in Owase. Discover Ebisuya's openwork six-point stars made from Owase hinoki, paired with blue beads. Would you wear wooden jewelry? Find details via the profile link. 尾鷲で待ち合わせ。えびすや「星」木のアクセサリー。尾鷲ヒノキの透かし模様と青いビーズが魅力。木のアクセサリー、着けてみたい？ プロフィールのリンクから商品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #尾鷲ヒノキ #Mie #JapaneseJewelry #WoodJewelry
+
+Append approved bilingual gift-support text for normal posts, not PR. Confirm actual video, search UI, UTM, disclosures and post URL before publication.
