@@ -510,3 +510,9 @@ AP0461専用の報酬計測URLを本人が発行・確認。実URL・動画バ�
 - 米国版同一モデル候補 https://shop.tiktok.com/us/pdp/tom-and-jerry-hoodie-graffiti-print-lightweight-fleece-unisex/1732881193012138651 を商品ID・正式英語名・画像検索で再調査。別販売者 Bold Canvas B の1732842904699245211、米国版関連商品一覧 https://shop.tiktok.com/us/k/jerryco-clothing も確認。赤色正面・両袖の鮮明な同一商品画像は新規取得できず、類似品の素材転用はしない。
 - 日本向けTikTok Shop AIGC公式ガイドライン https://seller-jp.tiktok.com/university/essay?knowledge_id=6860523157653265&lang=ja-JP およびクリエイター知的財産権案内 https://seller-jp.tiktok.com/university/essay?knowledge_id=2727550621599504&lang=en を確認。実在商品の画像・販売者素材に基づく生成、商品情報との一致、AIラベル、権利者の許諾が重要。販売者の公式ライセンス表記は当方の広告素材利用許諾を確認するものではない。
 - 既存3シーンは変更せず、背面・フードは目視採用候補、正面・袖は暫定。必要な追加資料は赤色正面全体と袖左右の鮮明な写真、販促用素材のAI加工・SNS公開利用許諾。販売者へは未連絡。画像・動画の商用最終合格および公開は保留。追加生成は行わない。
+
+## 2026-12-28 The Film Vault 赤パーカー・追加画像探索と代替構成
+
+- 米国版商品1732881193012138651を再検索。画像配信元p16-oec-general.ttcdn-us.comの記載を確認したが、画像リンク解決失敗、直接HTTP取得もDNS解決失敗。別販売者の1732842919846122139、1732842904699245211等は同一図柄を確認できず不採用。赤色正面・袖原版は新規取得なし。
+- 既存顔アップSORA_hoodie_01_close_cleaned.pngを9:16にクロップし未確認胸元ロゴを画角外にしたSORA_hoodie_face_crop_review.png（945×1680）を作成・目視確認。背面SORA_hoodie_02_back_refined.pngは変更なし。第三カットを許諾取得後の販売者商品写真にする代替構成を提案。既存正面全身案は残す。
+- 判定：顔アップ画角は制作候補、背面は既存目視採用候補、正面全身・袖・実寸・広告利用許諾は未確認。商用最終合格や公開を認定しない。画像バイナリは保存しない。
