@@ -16,8 +16,13 @@ const [hair,brooch,,necklace]=s.rows;
   <p class="eyebrow">{t(locale,'SORA · A gift from Japan','SORA 掲載品の価格調査')}</p>
   <h2 id="compare-title">{locale==='ja'?<><span class="phrase">予算{yen(budget)}で選ぶ、</span>旅のお土産</>:`Japanese gifts on a ${yen(budget)} budget`}</h2>
   <p>{t(locale,
-    `Of ${s.sample} pieces with comparable prices, ${s.within} were within budget. Necklaces offered the most choices (${necklace.within}). Hair ornaments had the highest share (${hair.within} of ${hair.sample}). For a gift that needs no ring size, consider a brooch. ${brooch.within} were within budget.`,
-    `同じ条件で価格を比べられた${s.sample}点のうち、予算に収まるのは${s.within}点。選択肢の数ではネックレスが${necklace.within}点で最多です。割合では${hair.sample}点中${hair.within}点の髪飾りが一番。贈る相手の指のサイズがわからないときは、${brooch.within}点から選べるブローチも候補です。`)}</p>
+    `Of ${s.sample} comparable listings, ${s.upTo3000} cost ¥3,000 or less and ${s.within-s.upTo3000} fell between ¥3,001 and ¥5,000. Necklaces led by count (${necklace.within} within budget), hair ornaments by share (${hair.within} of ${hair.sample}). For a gift without a known ring size, look at brooches (${brooch.within} within budget).`,
+    `同じ条件で比べた${s.sample}点のうち、3,000円以下は${s.upTo3000}点、3,001〜5,000円は${s.within-s.upTo3000}点でした。5,000円以内の点数ではネックレスが${necklace.within}点で最多。割合では${hair.sample}点中${hair.within}点の髪飾りが一番です。指のサイズを聞けない贈り物には、予算内に${brooch.within}点あったブローチも候補です。`)}</p>
+  <p class="scope">{s.soldOutWithin===0?t(locale,
+    `These ${s.within} records compare prices only. Confirm availability with the seller.`,
+    `予算内の${s.within}点は価格をもとに集計しました。現在の在庫は販売元でご確認ください。`):t(locale,
+    `These ${s.within} price records include ${s.soldOutWithin} marked out of stock. Check availability with the seller.`,
+    `予算内の${s.within}点には、確認時に欠品していた${s.soldOutWithin}点も含みます。現在の在庫は販売元でご確認ください。`)}</p>
   <ol>
     {s.rows.map(row=>{
       const item=byId(items,row.exampleId);
@@ -27,6 +32,7 @@ const [hair,brooch,,necklace]=s.rows;
           <div>
             <h3>{labels('productTypes',[row.type],locale)}</h3>
             <p class="share">{t(locale,`${row.within} of ${row.sample} within budget`,`${row.sample}点中${row.within}点が予算内`)}</p>
+            <p data-price-bands>{t(locale,`Up to ¥3,000 · ${row.upTo3000} / ¥3,001–5,000 · ${row.within-row.upTo3000}`,`3,000円以下 ${row.upTo3000}点／3,001〜5,000円 ${row.within-row.upTo3000}点`)}</p>
             <meter aria-label={t(locale,'Share within budget','予算内の割合')} min="0" max={row.sample} value={row.within}/>
             <p>{t(locale,'Median ','中央値 ')}{yen(row.median)}</p>
           </div>
@@ -35,6 +41,7 @@ const [hair,brooch,,necklace]=s.rows;
       </li>;
     })}
   </ol>
+  <a class="compare-gifts" href={pagePath('gifts/japanese-souvenirs/',locale)}>{t(locale,'Compare souvenir ideas by recipient','贈る相手に合わせてお土産を比べる')} →</a>
   <p class="scope">{t(locale,
     `SORA catalog, 29 Dec 2026. Japan online reference prices recorded ${s.from} to ${s.to}. This selection does not represent the Japanese market. Check prices, shipping and availability with the seller.`,
     `2026年12月29日集計。SORA掲載品の国内通販参考価格（確認期間 ${s.from} 〜 ${s.to}）です。日本市場全体を代表する統計ではありません。最新の価格・送料・在庫は販売元でご確認ください。`)}</p>
@@ -52,6 +59,7 @@ const [hair,brooch,,necklace]=s.rows;
  ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;padding:0;list-style:none;margin:1.75rem 0}
  li{border-top:1px solid var(--line)}
  a{display:grid;gap:.55rem;align-content:start;text-decoration:none;padding:.85rem 0;--type-choice-image-size:100%}
+ a.compare-gifts{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;color:var(--forest)}
  a:focus-visible{outline:2px solid var(--forest);outline-offset:4px}
  h3{font-size:1.17rem;line-height:1.45;margin:.35rem 0}
  a p,span,.scope,details{font: .86rem/1.7 var(--sans);margin:0}

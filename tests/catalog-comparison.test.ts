@@ -22,3 +22,12 @@ test('published budget sample and exclusions reconcile to the dated survey',()=>
     assert.ok(price?.unit==='one-item' && price.amount>0 && price.amount<=budget);
   }
 });
+
+test('the lower tier and stock note count eligible items only',()=>{
+  const s=comparison();
+  const priced=productsFor('ja').filter(p=>s.rows.some(r=>p.productType.includes(r.type))).map(p=>({p,price:marketPricesFor(p.id).japan})).filter(({price:v})=>v&&v.unit==='one-item'&&v.checkedAt&&v.amount>0&&v.amount<=budget);
+  assert.equal(priced.length,s.within);
+  assert.equal(priced.filter(({price})=>price!.amount<=3000).length,s.upTo3000);
+  assert.equal(priced.filter(({p})=>p.availability==='out_of_stock').length,s.soldOutWithin);
+  for(const r of s.rows)assert.ok(r.upTo3000<=r.within&&r.soldOutWithin<=r.within);
+});

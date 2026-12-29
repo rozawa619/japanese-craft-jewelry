@@ -3,7 +3,7 @@ title: "プライバシーについて"
 description: "現在の閲覧情報の扱いと、Google広告を導入する場合の情報利用・設定方法について。"
 locale: "ja"
 publishStatus: "published"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-29"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
@@ -18,7 +18,7 @@ Japanese Craft Jewelry（運営：SORA）の、閲覧情報と広告に関する
 
 ## アクセス解析について
 
-**Google アナリティクス（GA4）の利用は任意です。** soracraftjewelry.com で「解析を許可する」を選んだ後に限り、Google のタグを読み込みます。ページ下部の「Google アナリティクスのCookie設定」でいつでも拒否・撤回できます。旧GitHub PagesではGA4を使いません。地図・広告の設定やCloudflareの地域除外とは別です。
+**Google アナリティクス（GA4）の利用は任意です。** soracraftjewelry.com で「解析を許可する」を選んだ後に限り、Google のタグを読み込みます。ページ上部またはフッターの「Google アナリティクスのCookie設定」でいつでも拒否・撤回できます。旧GitHub PagesではGA4を使いません。地図・広告の設定やCloudflareの地域除外とは別です。
 
 ページや商品を見つけやすくするため、Google LLC にページの正規URL・タイトル、閲覧言語、商品ID・産地・技法、サイト内検索の利用、販売先リンクのクリック、指定形式のSNS流入情報を送ります。検索語、任意のURLパラメータ、外部リンク先のURLをイベント項目には含めません。クリックは購入成立を示しません。Google は通信時のIPアドレスからおおよその地域を推定し、端末・ブラウザ・言語やCookie識別子を処理します。広告向けのデータ利用は許可しません。
 

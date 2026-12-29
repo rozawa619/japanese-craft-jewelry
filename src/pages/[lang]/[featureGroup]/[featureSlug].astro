@@ -50,6 +50,7 @@ const quickHeading=budget?t(locale,'Choose for the person you’re giving to','�
     <h1>{feature.kind==='clip-on'?t(locale,'Japanese craft clip-ons','日本の工芸イヤリング'):copy.label}</h1>
     <p>{copy.intro}</p>
     <div class="feature-jumps">
+      {budget&&<a class="text-link" href={href('places/#catalog-comparison')}>{t(locale,'Compare five types by budget','予算別に5種類の価格を比べる')} →</a>}
       <a class="text-link" href="#feature-comparison">{t(locale,'Compare the pieces','商品を比べる')} <span aria-hidden="true">↓</span></a>
       <a class="text-link" href="#feature-how">{t(locale,'How to choose','選び方')} <span aria-hidden="true">↓</span></a>
     </div>

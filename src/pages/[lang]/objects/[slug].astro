@@ -94,9 +94,14 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
 ---
 <Base travelIds={p.prefectureIds} title={search.title} titleBrand={productSearchBrand} description={search.description} locale={locale} socialImage={image||false} breadcrumbs={searchBreadcrumbs} subjectName={p.title}>
 <div class="wrap product-shopping-page" data-product-page>
- <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a><span>/</span><span>{p.title}</span></div>
+ <div class="breadcrumbs purchase-breadcrumbs"><a href={href('objects/')}>{t(locale,'The selection','商品セレクト')}</a>{regions[0]&&<><span>/</span><a href={href(regions[0].route)}>{regions[0].name}</a></>}</div>
  <section class="purchase-hero" data-product-intro data-object-id={p.id} data-object-prefecture={p.prefectureIds[0]} data-object-craft={p.craftIds[0]}>
-  <header class="purchase-intro"><p class="eyebrow">{labels('crafts',p.craftIds,locale)} / {labels('productTypes',p.productType,locale)}</p><p class="purchase-product-name">{p.title}</p><h1>{story.headline}</h1></header>
+  <header class="purchase-intro"><p class="eyebrow">{labels('crafts',p.craftIds,locale)} / {labels('productTypes',p.productType,locale)}</p><p class="purchase-product-name">{p.title}</p><h1>{story.headline}</h1>
+   <div data-piece-facts>
+    <a href="#piece-offer">{!editorialOnly&&markets.japan?t(locale,'Price in Japan','国内参考価格'):t(locale,'Buying information','購入情報')} <span aria-hidden="true">↓</span></a>
+    <a href="#piece-specs">{t(locale,'Materials, size & fittings','素材・サイズ・金具')} <span aria-hidden="true">↓</span></a>
+   </div>
+  </header>
   <div class="purchase-visual">
    {image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}
    <nav class="piece-shortcuts" data-piece-shortcuts aria-label={t(locale,'Piece details and places to visit','作品と訪問先を詳しく見る')}>
@@ -112,7 +117,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
   </div>
   <div class="purchase-buy"><p class="purchase-standfirst">{story.standfirst}</p>
    <Disclosure productIds={[p.id,...related.map(({product})=>product.id)]} locale={locale} linkIds={visibleMarketLinkIds} compact/>
-   <div class="purchase-market-block" data-market-section="japan">
+   <div class="purchase-market-block" id="piece-offer" tabindex="-1" data-market-section="japan">
     <MarketPrice productId={p.id} locale={locale} variant="detail" primary/>
     <p class="purchase-market-note">{purchaseNotes[purchaseEvidence.kind]}</p>
     <PurchaseEvidence productId={p.id} locale={locale}/>
@@ -142,7 +147,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  <VisitGuide productId={p.id} locale={locale}/>
  {hasDestination&&<section class="purchase-next"><div><h2>{editorialOnly?t(locale,'Explore this piece','作品を詳しく見る'):t(locale,'Found a detail you love?','気になったら、お店で。')}</h2><ProductImageNote craftReference={image?.presentation==='craft-reference'} locale={locale} variant="compact"/></div><div><PurchaseSelection productId={p.id} locale={locale}/><MarketPurchaseLink productId={p.id} locale={locale}/><p class="purchase-destination-note">{destinationNote}</p></div></section>}
  <div class="purchase-information">
-  <details class="purchase-details" data-product-details><summary>{t(locale,'Materials, size & fittings','素材・サイズ・金具について')}</summary><div class="purchase-details-body"><dl class="spec-list">{specs.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><h2>{t(locale,'Materials & finish notes','素材・仕上げの補足')}</h2><ul>{p.whatToCheck.map(item=><li>{item}</li>)}</ul></div></details>
+  <details class="purchase-details" data-product-details><summary id="piece-specs">{t(locale,'Materials, size & fittings','素材・サイズ・金具について')}</summary><div class="purchase-details-body"><dl class="spec-list">{specs.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><h2>{t(locale,'Materials & finish notes','素材・仕上げの補足')}</h2><ul>{p.whatToCheck.map(item=><li>{item}</li>)}</ul></div></details>
   <Sources sourceIds={allSourceIds} locale={locale} id="product-sources" className="purchase-details">
    <section class="information-checks" data-information-checks aria-label={t(locale,'Information checks','情報の確認日')}>
     <h2>{t(locale,'Information checks','情報の確認日')}</h2>
@@ -164,6 +169,12 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  {hasDestination&&!editorialOnly&&<aside class="product-sticky-cta" data-product-sticky-cta hidden aria-label={t(locale,'Japan reference price and official listing','日本向け参考価格と公式ページ')}><div>{purchaseEvidence.listingSelection?<PurchaseSelection productId={p.id} locale={locale} sticky/>:<span class="sticky-product-name">{p.title}</span>}<MarketPrice productId={p.id} locale={locale} variant="sticky"/><ProductImageNote craftReference={image?.presentation==='craft-reference'} locale={locale} variant="sticky"/></div><MarketPurchaseLink productId={p.id} locale={locale}/></aside>}
 </div>
 <script>
+ const specSheet=document.querySelector<HTMLDetailsElement>('[data-product-details]');
+ const showSpecs=()=>{if(specSheet)specSheet.open=true;};
+ document.querySelector('a[href="#piece-specs"]')?.addEventListener('click',showSpecs);
+ if(location.hash==='#piece-specs')showSpecs();
+ window.addEventListener('hashchange',()=>{if(location.hash==='#piece-specs')showSpecs();});
+
  const sticky=document.querySelector<HTMLElement>('[data-product-sticky-cta]');
  const primary=document.querySelector<HTMLElement>('[data-product-primary-cta]');
  const footer=document.querySelector<HTMLElement>('.site-footer');
@@ -190,6 +201,18 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  }
 </script>
 <style>
+ #piece-specs,#piece-offer{scroll-margin-top:8rem}
+ [data-piece-facts]{display:flex;flex-wrap:wrap;gap:0 1.1rem;border-top:1px solid var(--line)}
+ [data-piece-facts] a{font:600 .84rem/1.45 var(--sans);display:flex;min-height:44px;align-items:center;gap:.35rem;color:var(--forest)}
+ .purchase-intro .purchase-product-name{font-weight:600;font-size:1rem;color:var(--ink)}
+ @media(max-width:720px){
+  .purchase-breadcrumbs{padding-top:10px;margin-bottom:10px}
+  .purchase-intro h1{font-size:clamp(1.2rem,5.7vw,1.7rem);margin:0 0 .6rem}
+  .purchase-intro .purchase-product-name{margin:.25rem 0}
+  [data-piece-facts]{gap:0 .8rem}
+  [data-piece-facts] a{font-size:.8rem}
+ }
+
  .related-reasons{margin:0 0 .55rem;padding:.45rem .65rem;background:#eeeee5;border-left:2px solid var(--forest);font-size:.8rem;line-height:1.5;overflow-wrap:anywhere}
  .purchase-story{grid-template-columns:1fr;gap:26px}.purchase-story-with-art{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:40px;align-items:start}.purchase-story-with-art .prose{min-width:0}
  @media(max-width:720px){.purchase-story-with-art{grid-template-columns:1fr;gap:22px}}
