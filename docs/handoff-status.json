@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T12:05:52.521Z",
+  "updatedAt": "2026-12-29T22:51:49.439Z",
   "entryPoint": "START_HERE.md",
   "sisterTravelReview": {
     "branch": "codex/096-sister-travel-rebuild",
@@ -198,17 +198,17 @@
     "reviewBase": "57a7ca700d0b8f096464283ccbfdad7428e4d646"
   },
   "production": {
-    "version": "0.45.26",
-    "applicationCommit": "88596af8c57417289f8173a693578ac191da1609",
-    "githubPagesFileManifest": "docs/delivery-proofs/pages-88596af-sha256.json",
+    "version": "0.45.27",
+    "applicationCommit": "dc1b5fecf36e068a3fbe17764ed6ed5a2cda8e0b",
+    "githubPagesFileManifest": "docs/delivery-proofs/pages-dc1b5fe-sha256.json",
     "actions": {
-      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52516066212",
-      "id": 52516066212,
-      "conclusion": "success",
-      "observedAt": "2026-12-29T12:03:59.3868602Z",
+      "id": 52517775613,
       "status": "completed",
-      "headSha": "88596af8c57417289f8173a693578ac191da1609",
-      "deploymentCompletedAt": "2026-12-29T12:03:31Z"
+      "url": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52517775613",
+      "headSha": "dc1b5fecf36e068a3fbe17764ed6ed5a2cda8e0b",
+      "deploymentCompletedAt": "2026-12-29T12:14:10Z",
+      "conclusion": "success",
+      "observedAt": "2026-12-29T22:49:23.4473316Z"
     },
     "urls": {
       "ja": "https://rozawa619.github.io/japanese-craft-jewelry/ja/",
@@ -867,32 +867,32 @@
     },
     "report": "docs/deployment-results.json",
     "verification": "specs/106-visitor-comparison/validation.md",
-    "outputManifest": "docs/delivery-proofs/visitor-comparison-88596af-live.json",
+    "outputManifest": "docs/delivery-proofs/visitor-comparison-dc1b5fe-live.json",
     "outputManifestStatus": "Full GitHub Pages artifact inventory and targeted production browser journeys on both hosts.",
-    "previousFullOutputManifest": "docs/delivery-proofs/pages-fddb4e1-sha256.json",
+    "previousFullOutputManifest": "docs/delivery-proofs/pages-88596af-sha256.json",
     "buildArtifact": {
-      "id": 18141393683,
-      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/18141393683/zip",
-      "sizeInBytes": 172449807,
-      "digest": "sha256:6a0250ffa99af46201d08ba43354e1f2c9e54b3199b90eab771b62e1b6257199",
-      "headSha": "88596af8c57417289f8173a693578ac191da1609",
+      "id": 18142423338,
+      "digest": "sha256:6ac34f3812ae90158a071e40c46d58baf873f82d6da81d0d008b16af76541e8a",
+      "headSha": "dc1b5fecf36e068a3fbe17764ed6ed5a2cda8e0b",
+      "sizeInBytes": 172579698,
+      "archiveDownloadApi": "https://api.github.com/repos/rozawa619/japanese-craft-jewelry/actions/artifacts/18142423338/zip",
       "name": "github-pages"
     },
     "ci": {
-      "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52516066228",
-      "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52516066212",
-      "workflowFilesChanged": 0
+      "workflowFilesChanged": 0,
+      "customVerificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52517775444",
+      "pagesRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52517775613"
     },
     "customDomain": {
-      "method": "Exact-commit Cloudflare build and CI plus targeted dual-host production journeys.",
-      "workersBuildCheck": "https://github.com/rozawa619/japanese-craft-jewelry/runs/162473574011",
-      "applicationCommit": "88596af8c57417289f8173a693578ac191da1609",
-      "origin": "https://soracraftjewelry.com/",
-      "completedAt": "2026-12-29T12:02:12Z",
-      "deployment": null,
+      "workersBuildCheck": "https://github.com/rozawa619/japanese-craft-jewelry/runs/162479360632",
+      "applicationCommit": "dc1b5fecf36e068a3fbe17764ed6ed5a2cda8e0b",
       "workersBuildConclusion": "success",
-      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52516066228",
-      "workersCheckId": 162473574011
+      "verificationRun": "https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/52517775444",
+      "deployment": null,
+      "completedAt": "2026-12-29T12:13:01Z",
+      "method": "Exact-commit Cloudflare build and CI plus targeted dual-host production journeys.",
+      "workersCheckId": 162479360632,
+      "origin": "https://soracraftjewelry.com/"
     }
   },
   "snapshot": {
