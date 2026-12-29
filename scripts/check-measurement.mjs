@@ -16,6 +16,7 @@ const html = `<!doctype html><html lang="ja"><title>Test</title><body>
  <aside hidden data-ga-settings data-measurement-id="${id}" data-page="${url}">
  <details><summary>Options</summary><button data-choice="yes">Allow</button><button data-choice="no">Reject</button><p data-ga-status></p></details></aside>
  <section data-product-intro data-object-id="earring" data-object-prefecture="kyoto" data-object-craft="dyeing"></section>
+ <form id="object-filters"><input id="catalog-query" type="search"></form>
  <input id="sora-search-input"><a data-purchase-market="japan" data-market-link-id="shop" data-sponsored="false">Shop</a>
  <a data-purchase-market="international" data-market-link-id="partner" data-sponsored="true">Partner</a><script type="module" src="/measurement.mjs"></script></body></html>`;
 try {
@@ -36,13 +37,25 @@ try {
   page.setDefaultTimeout(5000);
   await page.goto(url+'?utm_source=tiktok&utm_medium=social&q=private#private');
   assert.equal(await page.locator('details').isVisible(),true);
+  assert.equal(await page.locator('[data-choice=no]').isVisible(),false);
+  await page.click('summary');
+  assert.equal(await page.locator('[data-choice=yes]').isVisible(),true);
+  assert.equal(requests.length,0);
   await page.click('[data-choice=no]');
+  const search=page.locator('#catalog-query');
+  const submit=()=>page.locator('#object-filters').evaluate(form=>form.dispatchEvent(new Event('submit',{bubbles:true})));
+  await search.fill('private');
+  await submit();
   assert.equal(requests.length,0);
   await page.click('summary');
   const sent=page.waitForResponse(r=>r.url().startsWith('https://www.googletagmanager.com/gtag/js'));
   await page.click('[data-choice=yes]');
   await sent;
-  await page.fill('input','private');
+  await search.fill('  ');
+  await submit();
+  await search.fill('private');
+  await submit();
+  await page.fill('#sora-search-input','private');
   await page.click('a[data-sponsored=false]');
   await page.click('a[data-sponsored=true]');
   await page.evaluate(()=>window.dispatchEvent(new Event('pageshow')));
@@ -66,7 +79,8 @@ try {
   assert.equal(config.send_page_view,false);
   assert.equal(config.page_location,url);
   assert.equal(config.campaign_source,'tiktok');
-  assert.deepEqual(entries.filter(([name])=>name==='event').map(row=>row[1]),['page_view','product_view','catalog_search','retailer_click','affiliate_click']);
+  assert.deepEqual(entries.filter(([name])=>name==='event').map(row=>row[1]),['page_view','product_view','catalog_search','catalog_search','retailer_click','affiliate_click']);
+  for (const event of entries.filter(row=>row[1]==='catalog_search')) assert.deepEqual(event[2],{site_language:'ja'});
   assert.equal(entries.find(row=>row[1]==='product_view')[2].product_id,'earring');
   const second=await ctx.newPage();
   await second.goto(url);
@@ -103,6 +117,9 @@ try {
         assert.equal(await settings.getAttribute('data-measurement-id'),productionId);
         assert.equal(await settings.getAttribute('data-page'),mobile.url());
         assert.equal(await settings.locator('[data-choice]').count(),2);
+        assert.equal(await settings.locator('details').getAttribute('open'),null);
+        await mobile.locator('[data-analytics-open]').click();
+        assert.equal(await settings.locator('[data-choice=no]').isVisible(),true);
       }
       assert.ok(await mobile.locator('footer a[href$="/'+lang+'/contact/"]').isVisible());
       assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,lang+route);

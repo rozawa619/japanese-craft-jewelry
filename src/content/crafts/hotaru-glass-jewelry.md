@@ -1,10 +1,10 @@
 ---
 title: "What Is Hotaru Glass? Okinawa’s Firefly Glass Jewelry"
-description: "Learn how hotaru glass beads catch the light, how to tell reflective beads from glow-in-the-dark versions, and what to check on Okinawa earrings."
+description: "Hotaru glass is a Japanese lampworked bead that reflects light off silver leaf. Only glow-in-the-dark versions keep shining in darkness. Compare three pieces from Okinawa."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-12-28"
-sourceIds: ["kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-offer","kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-maker","kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-craft","studio-waza-firefly-glass-types"]
+updatedAt: "2026-12-29"
+sourceIds: ["kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-offer","kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-maker","kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-craft","studio-waza-firefly-glass-types","kanoa-okinawa-blue-hotaru-shell-pearl-necklace-offer","kanoa-okinawa-pink-hotaru-glass-ring-offer"]
 craftId: "hotaru-glass-jewelry"
 ---
 
@@ -12,9 +12,11 @@ Kanoa describes hotaru glass as a type of lampworked bead. A maker rounds the so
 
 ## Does firefly glass glow in the dark?
 
-Studio WAZA distinguishes traditional silver-leaf beads that reflect incoming light from versions that use an additional glow-in-the-dark material. Ask the seller about the exact color and bead if you want an afterglow. Even within a jewelry series, the answer can differ by variant.
+Studio WAZA distinguishes reflective beads from those with an added glow material. **None of these three made-to-order Kanoa pieces glows in the dark.** For an afterglow, ask about the exact bead size and color before ordering.
 
-On [Kanoa’s blue clip-ons](../../objects/kanoa-okinawa-blue-hotaru-glass-clip-on-earrings/), a small bead hangs below the ear on a fine chain. Compare the full drop with earrings you already wear and choose the screw-back option if you need a clip-on. The blue can look different as the light moves across the bead.
+- [Blue earrings](../../objects/kanoa-okinawa-blue-hotaru-glass-clip-on-earrings/) have a 6 mm bead and hang about 50 mm below the fitting. Each weighs about 1.5 g. The seller lists pierced and clip-on versions together. For brass screw-back clips, look for option ⑦ ネジバネ式イヤリング.
+- [Blue necklace](../../objects/kanoa-okinawa-blue-hotaru-shell-pearl-necklace/) pairs a similar 6 mm bead with a shell pearl. It weighs about 2.5 g in total. Lay a favorite necklace flat and compare its length with the 38 cm tombac chain and 5.5 cm extender to estimate where the bead will sit.
+- [Pink ring](../../objects/kanoa-okinawa-pink-hotaru-glass-ring/) weighs about 2 g and has a brass band. Kanoa calls it free size but gives no numerical range. For a gift without a known ring size, the adjustable necklace may be easier to fit.
 
 For another way of using glass in Okinawan jewelry, see the [Ryukyu glass fragment pieces](../ryukyu-glass-fragment-jewelry/), which show patches of color in the fragments. The [Japanese glass jewelry guide](../../materials/glass/) also compares lampworked beads and cut glass.
 

@@ -3,7 +3,7 @@ title: "Privacy"
 description: "Our current use of browsing information, and your choices if Google advertising is introduced."
 locale: "en"
 publishStatus: "published"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-29"
 advertisingPolicyVersion: "2026-11-17-v14"
 sourceIds: ["legal-github-ip-v11", "legal-adsense-privacy-v11", "legal-google-eu-consent-v11", "legal-google-cmp-v11"]
 ---
@@ -18,7 +18,7 @@ The custom domain soracraftjewelry.com is delivered using Cloudflare Workers sta
 
 ## Website analytics
 
-**Google Analytics (GA4) is optional.** On soracraftjewelry.com we load the Google tag only after you choose “Allow analytics”. Open “Google Analytics cookie settings” near the bottom of the page to decline or withdraw at any time. GA4 is off on our former GitHub Pages site. Your choice is separate from maps, advertising and Cloudflare’s regional exclusions.
+**Google Analytics (GA4) is optional.** On soracraftjewelry.com we load the Google tag only after you choose “Allow analytics”. Open “Google Analytics cookie settings” near the top of the page or in the footer to decline or withdraw at any time. GA4 is off on our former GitHub Pages site. Your choice is separate from maps, advertising and Cloudflare’s regional exclusions.
 
 To help readers find pages and pieces, we send Google LLC the canonical page URL and title, site language, product ID, region and craft, use of search, retailer link clicks and selected social campaign labels. We omit search terms, arbitrary URL parameters and external destination URLs from event fields. A click does not confirm a purchase. Google uses your IP address to estimate your region and processes device, browser, language and cookie identifiers. We disable advertising uses.
 

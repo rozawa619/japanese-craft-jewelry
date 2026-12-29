@@ -78,7 +78,7 @@ export function initMeasurement(panel) {
     clearTimeout(timer);
     choice = read();
     panel.hidden = false;
-    details.open = !choice;
+    if (choice) details.open = false;
     const allow = choice?.choice === 'yes';
     status.textContent = !choice ? '' : allow ? (ja?'解析を許可しました。':'Analytics allowed.') :
       (ja?'解析を拒否しました。':'Analytics declined.');
@@ -105,9 +105,23 @@ export function initMeasurement(panel) {
         temporary = raw;
       }
       sync();
+      details.querySelector('summary').focus({preventScroll:true});
+    });
+  }
+  const opener = document.querySelector('[data-analytics-open]');
+  if (opener) {
+    opener.hidden = false;
+    opener.addEventListener('click', () => {
+      details.open = true;
+      details.querySelector('summary').focus({preventScroll:true});
     });
   }
   const maySend = () => active && read()?.choice === 'yes';
+  document.addEventListener('submit', event => {
+    if (event.target.id !== 'object-filters' || !maySend()) return;
+    // Count the action once. Never send the query, filters or result URLs.
+    if (event.target.querySelector('#catalog-query')?.value.trim()) tag('event','catalog_search',language);
+  });
   document.addEventListener('change', event => {
     if (event.target.id === 'sora-search-input' && event.target.value.trim() && maySend()) tag('event','catalog_search',language);
   });

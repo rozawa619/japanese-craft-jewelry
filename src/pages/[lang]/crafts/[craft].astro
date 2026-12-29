@@ -21,6 +21,7 @@ const title=similarTitle ? note.data.title+' — '+makerNames+t(locale,' jewelry
 const description=makers.some(m=>m.productionNote===note.data.description)
   ? note.data.description+t(locale,' Explore jewelry by '+makerNames+'.',' '+makerNames+'の作品を紹介します。')
   : note.data.description;
+const compareFirst=note.data.craftId==='hotaru-glass-jewelry';
 const counterpart=note.data.craftId==='tsugaru-nuri' ? 'tsugaru-lacquerware' : note.data.craftId==='tsugaru-lacquerware' ? 'tsugaru-nuri' : null;
 const compareLabel=counterpart==='tsugaru-lacquerware'
   ? t(locale,'Compare the mottles of kara-nuri with the small circles of nanako-nuri','唐塗の斑模様と七々子塗の小さな輪を見比べる')
@@ -32,11 +33,12 @@ const compareLabel=counterpart==='tsugaru-lacquerware'
       action={{href:'#collection-pieces',label:t(locale,'See the pieces','この技法の作品を見る')}}>
       {counterpart&&<a slot="actions" class="text-link" data-related-craft-link href={pagePath('crafts/'+counterpart+'/',locale)}>{compareLabel} <span aria-hidden="true">↗</span></a>}
     </CollectionPhotoIntro>
+    {compareFirst&&<div class="prose" data-craft-comparison><Content/></div>}
     <FeatureLinks features={featureCollections.filter(feature=>feature.relatedCraftIds.includes(note.data.craftId))} locale={locale}/>
     <div class="section-heading" id="collection-pieces" tabindex="-1"><h2>{t(locale,'Jewelry in this craft','この技法の作品')}</h2></div>
     <Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
     <PaginatedProductGrid items={items} locale={locale} id="collection-jewelry-grid" pageKey="page"/>
-    <details class="collection-context"><summary>{t(locale,'About the craft and materials','技法と素材について')}</summary><div class="prose"><Content/></div></details>
+    {!compareFirst&&<details class="collection-context"><summary>{t(locale,'About the craft and materials','技法と素材について')}</summary><div class="prose"><Content/></div></details>}
     <div class="related"><Sources sourceIds={note.data.sourceIds} locale={locale}/></div>
   </div>
 </Base>

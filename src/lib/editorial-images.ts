@@ -78,6 +78,18 @@ export function productImageCaption(image:EditorialImage,locale:Locale):string{
   return locale==='ja'?'AIイメージ':'AI image';
 }
 
+export function productImageCaution(image:EditorialImage,locale:Locale):string | undefined {
+  // Bind the warning to this drawing, never to a future replacement.
+  if(['ai-hakone-yosegi-clipon-styling-v9','ai-solo-hamamatsuya-clip-v14'].includes(image.assetId))
+    return locale==='ja'?'公式写真のネジ金具と丸環は省略されています。':'The screw clips and connecting rings in the official photo are omitted.';
+  if(image.assetId==='ai-solo-kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-v36')
+    return locale==='ja'?'青い玉の上の透明な飾りは省略されています。':'The clear accent above each blue bead is omitted.';
+  if(image.assetId==='ai-styling-jp-kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-v36')
+    return locale==='ja'?'ネジバネ式の金具は公式写真でご確認ください。':'See the official photos for the screw-back clip fitting.';
+  if(['ai-styling-jp-kanoa-okinawa-pink-hotaru-glass-ring-v46','ai-solo-kanoa-okinawa-pink-hotaru-glass-ring-v46'].includes(image.assetId))
+    return locale==='ja'?'揺れるガラスとリングのつなぎ方は公式写真へ。':'See the official photo for how the glass hangs from the band.';
+}
+
 export function socialEditorialImage(image:EditorialImage):EditorialImage{
   return image.presentation==='styling-context'?craftReference:image;
 }

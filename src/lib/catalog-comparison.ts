@@ -22,6 +22,7 @@ export function comparison() {
   let missing=0, otherUnit=0;
   const rows = (Object.keys(examples) as Category[]).map(type=>{
     const prices:number[]=[];
+    let upTo3000=0, soldOutWithin=0;
     const selected = products.filter(p=>p.productType.includes(type));
     for (const p of selected) {
       if (ids.has(p.id)) throw new Error('Check duplicate comparison ID: '+p.id);
@@ -31,11 +32,15 @@ export function comparison() {
       if (price.unit!=='one-item') { otherUnit++; continue; }
       dates.push(price.checkedAt);
       prices.push(price.amount);
+      if(price.amount<=3000)upTo3000++;
+      if(price.amount<=budget && p.availability==='out_of_stock')soldOutWithin++;
     }
-    return {type, sample:prices.length, total:selected.length, within:prices.filter(n=>n<=budget).length,
+    return {type, upTo3000, soldOutWithin, sample:prices.length, total:selected.length, within:prices.filter(n=>n<=budget).length,
       median:median(prices), exampleId:examples[type]};
   });
   dates.sort();
   return {rows,missing,otherUnit,all:products.length,selected:ids.size,sample:dates.length,
+    upTo3000:rows.reduce((sum,r)=>sum+r.upTo3000,0),
+    soldOutWithin:rows.reduce((sum,r)=>sum+r.soldOutWithin,0),
     within:rows.reduce((sum,r)=>sum+r.within,0),from:dates[0],to:dates.at(-1)};
 }
