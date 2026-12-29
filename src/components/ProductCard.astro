@@ -49,6 +49,9 @@ const attribution=maker.id.includes('unidentified')&&merchant
  .card-art-link :global(.editorial-image figcaption){font-size:10px;padding:6px 10px;line-height:1.5}
  .product-card .card-art-link h3{margin:.7rem 0 .25rem;font-size:clamp(1rem,2.25vw,1.45rem);line-height:1.35}
  .card-art-link h3 a{display:flex;justify-content:space-between;align-items:start;gap:8px;min-height:44px;text-decoration:none}
+ /* Keep the hit area and its containing block in the same stylesheet.
+    A missing shared stylesheet must never turn the last card into a page-wide link. */
+ .card-art-link{position:relative}
  .card-art-link h3 a::after{content:'';position:absolute;inset:0}
  .card-art-link h3 span{flex:none;padding-top:.2rem;color:var(--accent);font:1rem/1 var(--sans)}
  .card-art-link:hover h3 a,.card-art-link h3 a:focus-visible{text-decoration:underline;text-underline-offset:.16em}

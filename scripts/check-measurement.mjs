@@ -127,6 +127,22 @@ try {
       if (route==='privacy/') assert.equal(await mobile.locator('main a[href$="contact/"]').count(),1);
     }
   }
+  if(productionId){
+    let missing=0;
+    await mobile.route(/\/_astro\/Base\.[^/]+\.css$/,route=>{missing++;return route.abort();});
+    for(const lang of ['ja','en']){
+      await mobile.goto(origin+'/'+lang+'/objects/'+slug+'/');
+      const panel=mobile.locator('[data-ga-settings]');
+      await panel.waitFor({state:'visible'});
+      assert.ok(await mobile.locator('.card-art-link h3 a').count()>0);
+      await panel.locator('summary').click();
+      await panel.locator('[data-choice=no]').click();
+      assert.equal(await mobile.locator('script[src*="googletagmanager"]').count(),0);
+      assert.ok(await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    }
+    assert.equal(missing,2);
+    console.log('PASS product card links remain scoped without the shared stylesheet, JA/EN.');
+  }
   assert.deepEqual(unexpected,[]);
   console.log('PASS custom-domain build at 360px, JA/EN x 5, Contact, no off-site requests.');
 } finally { await browser.close(); }
