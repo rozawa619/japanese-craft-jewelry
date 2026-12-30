@@ -13,10 +13,15 @@ export function validChoice(raw, now) {
   return null;
 }
 
-export function campaign(search) {
+export function campaign(search, pathname = '') {
   const params = new URLSearchParams(search);
   const read = name => params.getAll('utm_' + name).length === 1 ? params.get('utm_' + name) : '';
   const source = read('source');
+  // Older profile links encoded the fragment inside the medium. Never forward that value.
+  if ((pathname === '/ja/sora/' || pathname === '/en/sora/') &&
+      source === 'instagram' && read('medium') === 'social#video-jewelry') {
+    return {campaign_source:'instagram', campaign_medium:'social'};
+  }
   if (!['instagram','tiktok','pinterest','threads'].includes(source) || read('medium') !== 'social') return {};
   const result = {campaign_source:source, campaign_medium:'social'};
   if (/^sora_20\d{2}(0[1-9]|1[0-2])$/.test(read('campaign'))) result.campaign_name = read('campaign');
@@ -59,7 +64,7 @@ export function initMeasurement(panel) {
       send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false,
       cookie_domain:'none', cookie_expires:lifetime/1000, cookie_update:false,
       page_location:page, page_referrer:'', page_title:document.title,
-      ...campaign(location.search)
+      ...campaign(location.search, location.pathname)
     };
     // The remote tag can initialize before the per-stream config is read.
     // Set privacy, campaign and page-view defaults before the js command.

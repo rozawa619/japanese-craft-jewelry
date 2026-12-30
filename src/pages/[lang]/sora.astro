@@ -23,6 +23,16 @@ const places=await contentFor('places',locale);
 const featured=products.find(product=>product.id===profileSelection.featuredProductId);
 const image=featured?productImageFor(featured.id):undefined;
 const videoJewelry=videoJewelryFor(products);
+const peer=locale==='ja'?'en':'ja';
+// Visual cues are product links. Video publication still requires the registry.
+const motifs=[
+ ['hatakeyama-sterling-shine-mini-earrings','Enamel & a cotton pearl','七宝とコットンパール'],
+ ['nakajima-tsuyayaka-red-urushi-ladybug-studs','Red lacquer ladybug','漆の赤いてんとう虫'],
+ ['tomigin-chokkomon-round-silver-pendant','Round silver pendant top','丸い銀のペンダントトップ'],
+].flatMap(([id,en,ja])=>{
+ const product=products.find(item=>item.id===id);
+ return product?[{product,label:t(locale,en,ja)}]:[];
+});
 const searchEntries=soraProductSearchEntries(products,catalog,catalogFor(locale==='ja'?'en':'ja'),visits);
 const regionsFor=(ids:readonly string[])=>ids.flatMap(id=>{
  const region=catalog.prefectures.find(prefecture=>prefecture.id===id);
@@ -57,9 +67,15 @@ const description=videoJewelry.length>0
   </section>}
 
   {videoJewelry.length>0&&<nav id="video-jewelry" class="profile-videos" aria-labelledby="sora-video-title">
-   <h2 id="sora-video-title">{t(locale,'Jewelry from the videos','動画で紹介したジュエリー')}</h2>
-   <p class="profile-search-intro">{t(locale,'Select a piece to view its details and find the maker or retailer. If you cannot find it here, search all listed jewelry.','気になった商品を選ぶと、詳細や取扱店をご覧いただけます。ここにない商品は、すべての掲載商品から探してみてください。')}</p>
-   <a class="profile-all-link" href="#find-jewelry" data-sora-search-from-videos>{t(locale,'Find another piece in the full selection','見つからない商品を検索する')} <span aria-hidden="true">↓</span></a>
+   <div class="video-heading">
+    <h2 id="sora-video-title">{t(locale,'Find a piece from a video','動画で見た作品を探す')}</h2>
+    <a data-sora-video-language href={pagePath('sora/',peer)+'#video-jewelry'} hreflang={peer} lang={peer}>{peer==='ja'?'日本語':'English'}</a>
+   </div>
+   {motifs.length>0&&<div class="motif-choices">
+    <p>{t(locale,'Remember the shape or color?','色や形を覚えていたら')}</p>
+    {motifs.map(({product,label})=><a data-sora-motif={product.id} href={pagePath('objects/'+product.slug+'/',locale)}>{label} <span aria-hidden="true">↗</span></a>)}
+   </div>}
+   <a class="profile-all-link" href="#find-jewelry" data-sora-search-from-videos>{t(locale,'Search all pieces by name or color','作品名や色で全商品を探す')} <span aria-hidden="true">↓</span></a>
    <ul class="profile-video-grid">
     {videoJewelry.map(({product,image})=><li>
      <a class:list={['profile-video-card',{'has-image':image}]} href={pagePath('objects/'+product.slug+'/',locale)} data-sora-video-product={product.id}>
@@ -77,7 +93,7 @@ const description=videoJewelry.length>0
 
   <section id="find-jewelry" class="profile-finder" aria-labelledby="sora-search-title" data-sora-search data-locale={locale}>
    <h2 id="sora-search-title">{t(locale,'Find another piece','気になったジュエリーを探す')}</h2>
-   <p class="profile-search-intro" id="sora-search-help">{t(locale,'Search in Japanese or English by product, maker, material, craft, region or verified shop location.','日英の商品名、工房名、素材、技法、産地、確認済み取扱店の所在地から探せます。')}</p>
+   <p class="profile-search-intro" id="sora-search-help">{t(locale,'Try “blue pansy” or “ladybird”. Search in English or Japanese by piece, maker, material, craft or place.','「青いパンジー」「てんとうむし」など、見た目の手がかりから。工房名・素材・技法・地域も日英で検索できます。')}</p>
    {quickRegions.length>0&&<nav class="profile-quick-regions" aria-label={t(locale,'Browse destinations','旅先から探す')}>
     <ul>{quickRegions.map(region=><li><a href={pagePath('places/'+region.slug+'/',locale)} data-sora-quick-region={region.id}>{region.name}</a></li>)}</ul>
    </nav>}
@@ -122,6 +138,13 @@ const description=videoJewelry.length>0
 
 <script>
 import {matchesSoraSearch,soraSearchTerms} from '../../lib/sora-product-search';
+// Restore only the known Instagram fragment. Never take a destination from the query.
+const referral=new URLSearchParams(location.search);
+if(!location.hash && document.getElementById('video-jewelry') &&
+ referral.getAll('utm_source').length===1 && referral.get('utm_source')==='instagram' &&
+ referral.getAll('utm_medium').length===1 && referral.get('utm_medium')==='social#video-jewelry'){
+ location.replace('#video-jewelry');
+}
 const finder=document.querySelector<HTMLElement>('[data-sora-search]');
 if(finder){
  const controls=finder.querySelector<HTMLElement>('[data-sora-search-controls]')!;
@@ -178,6 +201,14 @@ if(finder){
  .profile-portrait :global(figcaption){font-size:.8125rem}
  .profile-videos,.profile-regions,.profile-finder{margin-top:clamp(24px,4vw,42px)}
  .profile-videos,.profile-finder{scroll-margin-top:16px}
+ .video-heading{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+ .video-heading a,.motif-choices a{min-height:44px;display:inline-flex;align-items:center;color:var(--forest);font:600 .9375rem/1.4 var(--sans)}
+ .video-heading a{flex:none;text-underline-offset:.22em}
+ .motif-choices{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+ .motif-choices p{flex-basis:100%;margin:0 0 2px;color:var(--muted)}
+ .motif-choices a{justify-content:space-between;gap:10px;border:1px solid var(--line);padding:7px 12px;text-decoration:none}
+ .motif-choices a:hover,.motif-choices a:focus-visible{background:var(--green);text-decoration:underline}
+ @media(max-width:530px){.motif-choices a{width:100%}}
  .profile-videos h2,.profile-regions h2,.profile-finder h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.02em}
  .profile-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none}
  .profile-video-card{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:14px;height:100%;min-height:60px;padding:10px 12px;border:1px solid var(--line);text-decoration:none}

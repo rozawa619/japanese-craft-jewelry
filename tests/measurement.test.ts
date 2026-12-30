@@ -23,6 +23,21 @@ test('GA4 has a separate review gate. No ID, invalid ID, preview and hosted copi
     env.PUBLIC_SITE_URL+'/cdn-cgi/rum','https://www.google-analytics.com/g/collect','https://region1.google-analytics.com/g/collect']);
 });
 
+test('only the Instagram profile accepts its old encoded video fragment', () => {
+  const legacy = '?utm_source=instagram&utm_medium=social%23video-jewelry';
+  for (const path of ['/ja/sora/','/en/sora/']) {
+    assert.deepEqual(campaign(legacy+'&fbclid=private&utm_content=profile', path),
+      {campaign_source:'instagram',campaign_medium:'social'});
+    for (const v of [legacy+'x',legacy+'&utm_medium=social',legacy+'&utm_source=tiktok',
+      legacy.replace('instagram','tiktok'),legacy.replace('%23','%2523')]) {
+      assert.deepEqual(campaign(v,path), {});
+    }
+  }
+  for (const path of ['/ja/','/en/objects/','/en/sora/details','/sora/']) {
+    assert.deepEqual(campaign(legacy,path), {});
+  }
+});
+
 test('no inherited map or advertising consent, expired, corrupt or future choice', () => {
   const now = Date.now();
   const choice = (at:number) => JSON.stringify({choice:'yes',at,v:1});

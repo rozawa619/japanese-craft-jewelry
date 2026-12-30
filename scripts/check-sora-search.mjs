@@ -183,6 +183,23 @@ async function checkJourney(page, locale, row) {
   const rootUrl = new URL(base, origin).href;
   const soraVideoUrl = route(locale, 'sora/#video-jewelry');
   const finderUrl = route(locale, 'sora/#find-jewelry');
+  // The old profile link encoded its fragment as part of the medium.
+  const encoded = route(locale, 'sora/?utm_source=instagram&utm_medium=social%23video-jewelry');
+  await openPage(page, encoded + '#find-jewelry');
+  await expect(page.locator(searchControl)).toBeVisible();
+  assert.equal(page.url(), encoded + '#find-jewelry');
+  await openPage(page, encoded + '&utm_medium=social');
+  await expect(page.locator(searchControl)).toBeVisible();
+  assert.equal(new URL(page.url()).hash, '');
+  await openPage(page, encoded);
+  await page.waitForURL(encoded + '#video-jewelry');
+  await tap(page.locator('[data-sora-video-language]'));
+  const peer = locale === 'ja' ? 'en' : 'ja';
+  await page.waitForURL(route(peer,'sora/#video-jewelry'));
+  const motif = page.locator('[data-sora-motif="nakajima-tsuyayaka-red-urushi-ladybug-studs"]');
+  await tap(motif);
+  await page.waitForURL(route(peer, 'objects/nakajima-tsuyayaka-red-urushi-ladybug-studs/'));
+  await expect(page.locator('h1')).toBeVisible();
   await openPage(page, rootUrl);
   await tap(page.locator('.entry-video-links a[lang="' + locale + '"]'));
   await page.waitForURL(soraVideoUrl);

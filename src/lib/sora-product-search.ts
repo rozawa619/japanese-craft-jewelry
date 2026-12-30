@@ -22,7 +22,10 @@ const materialAliases = new Map<string,readonly string[]>([
  ['rhodochrosite',['ロードクロサイト','菱マンガン鉱']],
 ]);
 const productAliases = new Map<string,readonly string[]>([
- ['nakajima-pear-sakura-pendant',['さくら']],
+ ['nakajima-pear-sakura-pendant',['さくら','cherry blossom']],
+ ['morphosphere-ultramarine-pansy-pierced-earrings',['blue flower','青い花','青いパンジー']],
+ ['nakajima-tsuyayaka-red-urushi-ladybug-studs',['ladybird','てんとうむし','てんとう虫']],
+ ['hatakeyama-sterling-shine-mini-earrings',['pale green','pink','緑','ピンク','コットンパール']],
 ]);
 
 export function normalizeSoraSearch(value:string):string{

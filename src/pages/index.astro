@@ -31,19 +31,15 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
 </head>
 <body><ServiceSwitch locale="en"/><main data-language-entry>
  <a class="entry-brand" href={pagePath('', 'en')}>Japanese<br/>Craft Jewelry<span>.</span></a>
- <p class="eyebrow">CRAFT JEWELRY, FROM JAPAN</p>
- <h1>Find your next piece.<br/><span lang="ja">日本の工芸から、自分らしいひとつを。</span></h1>
- <p class="entry-intro">Selected earrings, clip-ons and necklaces.<br/><span lang="ja">素材やかたちから選ぶ、ピアス・イヤリング・ネックレス。</span></p>
- <a class="entry-travel" href="https://miorizora.pages.dev/ja/" rel="external noopener noreferrer" lang="ja">Miorizora Japan｜日本の旅行ガイド ↗</a>
- <nav class="entry-video-links" aria-label="SORA video jewelry / SORAの動画で紹介したジュエリー">
-  <p>Seen the SORA videos? <span lang="ja">SNSで気になったジュエリーはこちら。</span></p>
-  <div><a href={pagePath('sora/','en')+'#video-jewelry'} lang="en">Find jewelry from the videos →</a><a href={pagePath('sora/','ja')+'#video-jewelry'} lang="ja">動画で見た商品を探す →</a></div>
- </nav>
+ <h1>Explore Japan through jewelry.<br/><span lang="ja">工芸ジュエリーで日本を旅する。</span></h1>
  <div class="entry-languages" data-entry-languages>
-  <a href={pagePath('', 'en')} hreflang="en" lang="en" data-entry-language="en"><strong>English</strong><span>Explore the selection <span aria-hidden="true">↗</span></span></a>
-  <a href={pagePath('', 'ja')} hreflang="ja" lang="ja" data-entry-language="ja"><strong>日本語</strong><span>商品セレクトを見る <span aria-hidden="true">↗</span></span></a>
+  <a href={pagePath('', 'en')} hreflang="en" lang="en" data-entry-language="en"><strong>English</strong><span>Browse jewelry <span aria-hidden="true">↗</span></span></a>
+  <a href={pagePath('', 'ja')} hreflang="ja" lang="ja" data-entry-language="ja"><strong>日本語</strong><span>作品を探す <span aria-hidden="true">↗</span></span></a>
  </div>
- <p class="entry-note">Choose your language. <span lang="ja">言語を選んでご覧ください。</span></p>
+ <nav class="entry-video-links" aria-label="SORA video jewelry / SORAの動画で紹介したジュエリー">
+  <div><a href={pagePath('sora/','en')+'#video-jewelry'} lang="en">Find a piece from a video →</a><a href={pagePath('sora/','ja')+'#video-jewelry'} lang="ja">動画で見た作品を探す →</a></div>
+ </nav>
+ <a class="entry-travel" href="https://miorizora.pages.dev/ja/" rel="external noopener noreferrer" lang="ja">Miorizora Japan｜日本の旅行ガイド ↗</a>
 </main>
 <footer>
  <a href={pagePath('contact/','en')} lang="en">Contact SORA</a>
@@ -61,8 +57,9 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
  footer{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;padding:0 20px 24px;font:15px/1.6 Arial,sans-serif}
  footer a{display:inline-flex;align-items:center;min-height:44px;color:#20372b}
  footer a:focus-visible{outline:3px solid #a6442a;outline-offset:3px}
- :global(*){box-sizing:border-box} :global(body){margin:0;background:#f7f5ed;color:#20372b;font-family:Georgia,'Times New Roman',serif} main{width:min(900px,100%);margin:auto;padding:70px 28px} .entry-brand{font-size:32px;line-height:.95;text-decoration:none;color:inherit;display:inline-block;margin-bottom:65px}.entry-brand span{color:#9e412a}.eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:.18em}h1{font-weight:400;font-size:clamp(32px,5vw,58px);line-height:1.45;letter-spacing:.01em;margin:22px 0}h1 span{font-size:.65em}.entry-intro{line-height:1.9;font-size:16px;margin-bottom:35px}.entry-languages{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry-languages>a{display:flex;flex-direction:column;gap:32px;border:1px solid #9da598;color:inherit;text-decoration:none;padding:30px;background:#eeeee4}.entry-languages>a[data-preferred]{background:#293e32;color:#fff}.entry-languages strong{font-weight:400;font-size:30px}.entry-languages a>span{font:13px/1.8 Arial,sans-serif}.entry-languages a>span>span{float:right}.entry-languages a:hover{text-decoration:underline}.entry-languages a:focus-visible{outline:3px solid #a6442a;outline-offset:5px}.entry-note{font:12px/1.8 Arial,sans-serif;margin-top:25px;color:#4f5d52}@media(max-width:450px){main{padding:35px 22px}.entry-brand{font-size:29px;margin-bottom:40px}.entry-languages{grid-template-columns:1fr}.entry-languages>a{padding:22px;gap:18px}.entry-languages strong{font-size:25px}}
+ :global(*){box-sizing:border-box} :global(body){margin:0;background:#f7f5ed;color:#20372b;font-family:Georgia,'Times New Roman',serif} main{width:min(900px,100%);margin:auto;padding:70px 28px} .entry-brand{font-size:32px;line-height:.95;text-decoration:none;color:inherit;display:inline-block;margin-bottom:65px}.entry-brand span{color:#9e412a}h1{font-weight:400;font-size:clamp(32px,5vw,58px);line-height:1.45;letter-spacing:.01em;margin:22px 0}h1 span{font-size:.65em}.entry-languages{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry-languages>a{display:flex;flex-direction:column;gap:32px;border:1px solid #9da598;color:inherit;text-decoration:none;padding:30px;background:#eeeee4}.entry-languages>a[data-preferred]{background:#293e32;color:#fff}.entry-languages strong{font-weight:400;font-size:30px}.entry-languages a>span{font:13px/1.8 Arial,sans-serif}.entry-languages a>span>span{float:right}.entry-languages a:hover{text-decoration:underline}.entry-languages a:focus-visible{outline:3px solid #a6442a;outline-offset:5px}
 </style>
 <style>
- .entry-video-links{margin:0 0 24px;padding:12px 18px;border:1px solid #9da598;background:#eeeee4;font:15px/1.6 Arial,sans-serif}.entry-video-links p{margin:0}.entry-video-links>div{display:flex;flex-wrap:wrap;gap:0 20px}.entry-video-links a{display:inline-flex;align-items:center;min-height:44px;color:#20372b;font-weight:600}.entry-video-links a:focus-visible{outline:3px solid #a6442a;outline-offset:3px}
+ .entry-video-links{margin:22px 0 8px;border-block:1px solid #b4bdab;padding:8px 0;font:15px/1.6 Arial,sans-serif}.entry-video-links>div{display:flex;flex-wrap:wrap;gap:0 24px}.entry-video-links a{display:inline-flex;align-items:center;min-height:44px;color:#20372b;font-weight:600;text-underline-offset:.26em}.entry-video-links a:focus-visible{outline:3px solid #a6442a;outline-offset:3px}
+ @media(max-width:640px){main{padding:22px 18px}.entry-brand{font-size:24px;margin-bottom:8px}h1{font-size:clamp(27px,7.7vw,36px);line-height:1.28;margin:16px 0 22px}h1 span{font-size:.58em}.entry-languages{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.entry-languages>a{padding:14px 10px;gap:10px}.entry-languages strong{font-size:22px}.entry-languages a>span{font-size:12px}.entry-video-links{margin-top:16px}}
 </style>

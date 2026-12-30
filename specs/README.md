@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[107 海外の読者向けの作品検索と比較](107-overseas-discovery/requirements.md) · [設計](107-overseas-discovery/design.md) · [作業](107-overseas-discovery/tasks.md) · [検証](107-overseas-discovery/validation.md)
+
 [106 仕様と予算の比較・解析設定](106-visitor-comparison/requirements.md) · [設計](106-visitor-comparison/design.md) · [作業](106-visitor-comparison/tasks.md) · [検証](106-visitor-comparison/validation.md)
 
 [105 旅先での予算比較と作り手案内](105-catalog-comparison/requirements.md) · [設計](105-catalog-comparison/design.md) · [作業](105-catalog-comparison/tasks.md) · [検証](105-catalog-comparison/validation.md)

@@ -55,6 +55,13 @@ test('common alternate searches locate the intended published product in both lo
   ['昇苑 青','showen-edo-uchi-silk-bracelet'],
   ['しょうえん 青','showen-edo-uchi-silk-bracelet'],
   ['さくら ラインドット','nakajima-pear-sakura-pendant'],
+  ['cherry blossom pendant','nakajima-pear-sakura-pendant'],
+  ['blue pansy','morphosphere-ultramarine-pansy-pierced-earrings'],
+  ['青いパンジー','morphosphere-ultramarine-pansy-pierced-earrings'],
+  ['ladybird','nakajima-tsuyayaka-red-urushi-ladybug-studs'],
+  ['てんとうむし','nakajima-tsuyayaka-red-urushi-ladybug-studs'],
+  ['pink enamel','hatakeyama-sterling-shine-mini-earrings'],
+  ['緑 七宝','hatakeyama-sterling-shine-mini-earrings'],
  ];
  for(const locale of ['ja','en'] as const){
   const primary=catalogFor(locale);

@@ -4,6 +4,6 @@ locale: "en"
 publishStatus: "published"
 ---
 
-Wave-like lines and translucent gradations define the enamel pendant.
+Try tracing one of the silver lines in Tamura’s own photograph. It serves two purposes. It draws the crest of a wave and separates the areas that hold the enamel.
 
-A simple white shirt gives the enamel colors room to stand out.
+The maker fires this design about eight times, then polishes the surface to a gloss. Compare it with the Leaf pendant below. There, the eye moves from one patch of color to the next. Here it follows a single sweep.
