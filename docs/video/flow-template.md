@@ -125,3 +125,11 @@ One scene, one woman, one take. No extension, concatenation, repetition, camera 
 - 商品の厳密な意匠、色、光沢、形、サイズ、位置、個数、顔立ち、髪、衣装を最優先で維持する。手元の装身具は着用腕・指を安定させ、顔や自然な呼吸の微細な動きまで止めない。全身を静止させる指定を避け、長い否定指示ではなく短い肯定的な連続動作指示を使う。原本を勝手に加工・再生成しない。
 - Flow/Gemini両方の新作・再生成に適用。実プレビューに余白がある場合のみFrames、その他はIngredients。10秒非対応のモデルは実際の尺を明記し、静止画や延長・連結で10秒に水増ししない。
 - 検品は0秒、0.5秒、1秒、発話中、発話直後、7〜8秒、終了付近に加え、可能なら実動画全編の連続再生・隣接フレーム変化を確認。背景や画角の変化、長い静止に近い区間、ループ、不自然な動きが認められた場合は revision_needed。フレーム差は補助指標であり、圧縮ノイズや自然な静かな表情と真の静止を区別する。実際に検査できない項目は未確認。第9話の[修正例](episodes/fukuoka-iwaya-yame-hand-carved-pink-blue-urushi-ring-no10.md)を参照。改善効果は実生成で確認する。
+
+## 2026-12-30 追補：背景の初期欠落防止（Flow・Gemini共通）
+
+各プロンプトの構図指示に次の短い文を入れる。背景のあるサイト原本を優先し、9:16の開始プレビューに元の環境が見えていることを確認する。
+
+> From the very first frame, retain the original visible setting, background objects and lighting, with enough surrounding space to recognize the scene. Keep that same background visible throughout; no subject-only cutout, plain replacement backdrop or background appearing later.
+
+原本が無地の場合は背景を新造しない。過剰な寄り・ぼかしも避ける。0秒の原本照合を必須とし、背景欠落は revision_needed。実プレビューを見られない場合は明記する。
