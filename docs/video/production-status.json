@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "gifu-popolo-yukiiro-white-mino-square-tile-ring-straight",
-  "nextAction": "Check precise straight-square orientation, fine glaze/band detail, actual Japanese audio and continuous playback before editorial release; confirm actual post URL separately.",
+  "currentEpisodeId": "shiga-kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet",
+  "nextAction": "Check actual 9:16 start preview for crown, full hand/wrist, bracelet and original textured wall; generate only if fit and fidelity pass. Review clip and audio before release.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -3287,6 +3287,26 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "shiga-kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet",
+      "place": "Omihachiman, Shiga, Japan",
+      "productIds": [
+        "kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet"
+      ],
+      "status": "prompt_ready",
+      "summary": "Shiga episode 2 Kawasaki × Taneya reclaimed chestnut 10mm bead bracelet; exact official photos broadly agree; preview margin check required.",
+      "femaleImageAssetId": "ai-styling-jp-kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-v55",
+      "femaleImagePath": "public/images/styling-jp-kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet-v55.webp",
+      "femaleImageDimensions": "1122x1402",
+      "episodePath": "docs/video/episodes/shiga-kawasaki-omihachiman-la-collina-chestnut-10mm-bracelet.md",
+      "startFrameStatus": "Central crop retains face and hand/wrist; crown near upper edge, actual preview unverified. Ingredients only if comfortable margins and original wall visible.",
+      "currentPromptVersion": "v1-ready",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2026-12-30 JST. Latest main handoff, spec, template, production/SNS and image block registries reviewed. TOP10 first, already-started prefectures next; prior TO LABO square refusal retained, no retry. Inspected 35 previously unselected published source portraits across TOP10 and partially started regions; omitted obvious crop/shape mismatches. Existing Nara cobblestone episode has a Dec18 generated sample despite stale prompt_ready ledger; excluded duplicate. Shiga prior episode 1 Toano exists; this product is new. Canonical published JSON and exact original v55 1122x1402 blob 750143e0908a6d3cdd55ad9be190f14624909b33, no styling block, product/line absent in ledger and product absent in known SNS registry. Full historical visual/dialogue/live SNS audit incomplete. Official item https://shop.taneya.co.jp/fc050/fc050-03/01266.html, 01266, JPY2200 tax included, 10mm chestnut beads, inner circumference 16.2cm, diameter 5cm, reclaimed Hida Takayama chestnut from La Collina bus shelter built 2024, made by Kawasaki in Omihachiman. Official photos visually inspected: https://shop.taneya.co.jp/on/demandware.static/-/Sites-masterCatalog/default/dwe473c7f2/product/01266/01266_sub01.png and https://shop.taneya.co.jp/on/demandware.static/-/Sites-masterCatalog/default/dwa83516fb/product/01266/01266_sub02.png . Single row, round light natural wood, grain, wrist proportions and no metal charm broadly agree with original. Individual grain varies; hidden bead count, exact physical size and roundness not fully verifiable. Crown very tight (approx 5px), central 9:16 x167–955 retains face, hand/fingertips and bracelet, wrist and background wall; Ingredients recommended; actual start preview unverified, only generate if margins and visible textured wall match. Plain textured wall not actual travel scenery; no artificial scenery added. Actual product photo used for verification only, not as generation material. Direct purchase via official store, affiliate TSV direct only, no verified matching affiliate route. Official FAQ https://shop.taneya.co.jp/contents/?caid=guide-faq says domestic delivery only; proxy eligibility and import conditions unverified. No stock tracking. No image change, ad or generated video.",
+      "nextAction": "Check actual 9:16 start preview for crown, full hand/wrist, bracelet and original textured wall; generate only if fit and fidelity pass. Review clip and audio before release.",
+      "statusReason": "Prompt ready; actual preview and generated video not yet verified."
     }
   ],
   "observedLinks": [
@@ -4289,14 +4309,18 @@
     {
       "date": "2026-12-29",
       "summary": "Prepared Gifu episode 1 popolo Yukiiro; ten originals compared, maker photos and Creema candidate documented; no inventory tracking."
+    },
+    {
+      "date": "2026-12-30",
+      "summary": "Prepared Shiga episode 2 chestnut wood bead bracelet after TOP10 and started-region source review; official photos broadly agree, preview gate remains."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
   "seriesFocus": {
     "mode": "tourism-top10-first",
-    "prefectureId": "gifu",
-    "scope": "User requested site inbound visitor TOP10 prefectures before Yamagata on 2026-12-12. Begin highest-ranked unstarted Fukuoka (5), then Nara (7), Yamanashi (8), Aichi (10); recheck latest src/config/region-selection.ts and unused published product coverage on each new episode. Prioritize source fidelity/framing and documented affiliate routes within region. Preserve past statuses and do not treat started as complete. Nara 11/12 started; remaining Tenkawa sold out deferred, advance to Yamanashi. Yamanashi 9/12 started; three TO LABO exact variants deferred due to STORES sold out and Shopify ordering unverified, advance Aichi. Aichi 9/13 started; four remaining temporarily deferred for source fidelity correction. Recounted TOP10 and resumed Tokyo (rank 1), 10/15 published started before episode 11; revisit Aichi after correction. Tokyo 12/15 started; remaining three published temporarily deferred pending source fidelity review. Resume Osaka rank 2, 7/16 before episode 8; retain Tokyo/Aichi revisit. Osaka 13/16 started; remaining three deferred for fidelity/availability. Resume Chiba rank 3, 7/12 started before episode 8; revisit Osaka. Temporary expansion to Toyama after TOP10 preflight holds remained unresolved; prioritize return to TOP10 once source corrections/new suitable products are available. Toyama 1/14 started. Toyama 2/14 started; TOP10 corrections pending. Temporary Nagano selection; 1/16 started. Return to TOP10 after source corrections. Nagano 2/16 started; TOP10 corrections pending. Temporary Mie selection after Nagano holds; return to TOP10 after corrections. Mie 2/15 started; TOP10 corrections still pending. Temporary Wakayama selection; 1/13 started. Return to TOP10 when corrected sources available. Temporary Gifu selection; 1/13 started. Return to TOP10 after source corrections.",
-    "setAt": "2026-12-29"
+    "prefectureId": "shiga",
+    "scope": "User requested site inbound visitor TOP10 prefectures before Yamagata on 2026-12-12. Begin highest-ranked unstarted Fukuoka (5), then Nara (7), Yamanashi (8), Aichi (10); recheck latest src/config/region-selection.ts and unused published product coverage on each new episode. Prioritize source fidelity/framing and documented affiliate routes within region. Preserve past statuses and do not treat started as complete. Nara 11/12 started; remaining Tenkawa sold out deferred, advance to Yamanashi. Yamanashi 9/12 started; three TO LABO exact variants deferred due to STORES sold out and Shopify ordering unverified, advance Aichi. Aichi 9/13 started; four remaining temporarily deferred for source fidelity correction. Recounted TOP10 and resumed Tokyo (rank 1), 10/15 published started before episode 11; revisit Aichi after correction. Tokyo 12/15 started; remaining three published temporarily deferred pending source fidelity review. Resume Osaka rank 2, 7/16 before episode 8; retain Tokyo/Aichi revisit. Osaka 13/16 started; remaining three deferred for fidelity/availability. Resume Chiba rank 3, 7/12 started before episode 8; revisit Osaka. Temporary expansion to Toyama after TOP10 preflight holds remained unresolved; prioritize return to TOP10 once source corrections/new suitable products are available. Toyama 1/14 started. Toyama 2/14 started; TOP10 corrections pending. Temporary Nagano selection; 1/16 started. Return to TOP10 after source corrections. Nagano 2/16 started; TOP10 corrections pending. Temporary Mie selection after Nagano holds; return to TOP10 after corrections. Mie 2/15 started; TOP10 corrections still pending. Temporary Wakayama selection; 1/13 started. Return to TOP10 when corrected sources available. Temporary Gifu selection; 1/13 started. Return to TOP10 after source corrections. 2026-12-30: user requested completing TOP10 then already-started prefectures before new ones; temporary Shiga selection while remaining TOP10 sources held. Return on corrected originals.",
+    "setAt": "2026-12-30"
   },
   "nextPlannedEpisodeId": null,
   "imagePolicyDefault": "Show and use exact original image in src/data/editorial-images.json for site-published product; do not create any variant unless explicitly requested (2026-11-22 user directive).",
@@ -4326,5 +4350,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "wakayama-reve-minabe-matte-sterling-silver-ring-top-necklace"
+  "previousWorkCurrentEpisodeId": "gifu-popolo-yukiiro-white-mino-square-tile-ring-straight"
 }
