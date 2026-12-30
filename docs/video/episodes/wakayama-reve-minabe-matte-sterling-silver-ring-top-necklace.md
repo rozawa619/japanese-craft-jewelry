@@ -84,3 +84,54 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #銀細工 #WakayamaJapan #JapaneseJewelry #SilverJewelry
+
+## Instagramリール紹介文・別案（2026-12-30）
+
+Status: draft / postUrl: null
+
+### 検品結果
+2026-12-30 JST. Actual attachment 129290742_1798535225195510(1).mp4 opened; SHA256 67f62af8c014d11ae257e1d9197aa22efed638dc16ae2a0677beb221c52e2670 differs from earlier TikTok attachment hash. 10.00s, 512×910, 30fps, audio track present. Sampled 0/0.5/1/2/4/6/8/9.967s, matched actual v47 original and two freshly retrieved official seller photographs. Full crown, face and pendant fit, late smile/blinks and stable background. Broad silver cylinder matches; inner opening, chain links, size and finish fine detail unverified. No obvious major visual issue in samples. No continuous viewing or independent audio listening; planned line used. Official seller and maker pages fetched, reference price 14300 JPY, SV925, matte finish verified. Live site search not verified; product detail URL web fetch failed. Ordinary editorial, no confirmed affiliate link. Instagram draft only. Concurrent TikTok commit already set generated_unreviewed and both captions draft/null; preserve ledger and current episode unchanged.
+
+### コピー用本文
+
+Meet me in Minabe, Wakayama, Japan. 🤍
+
+“Where shall we go together next year?”
+
+A soft smile, a simple ivory shirt, and a little silver accent for our next adventure.
+
+Today’s look is inspired by REVE’s matte sterling silver ring-top necklace, from a jewelry studio in Minabe.
+
+A small, wide silver ring threaded onto a delicate chain. Its understated matte finish catches the light softly, adding a touch of elegance to everyday outfits.
+
+If we could travel anywhere in Japan together in 2027, where would you take me?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “REVE matte ring”.
+
+和歌山・みなべで待ち合わせ。🤍
+
+「来年は、二人でどこに行こうか？」
+
+柔らかな笑顔とアイボリーのシャツ。胸元には、さりげない銀色のアクセント。
+
+今日のアクセサリーは、和歌山県みなべ町のREVE「リングトップネックレス マット仕上げ」をモチーフに。
+
+シルバー925の小さな平打ちリングをチェーンに通したデザイン。光沢を抑えたマットな質感が、シンプルな装いに上品さを添えてくれます。
+
+2027年、二人で旅をするなら、どこに行きたい？
+
+プロフィールのリンクから「REVE リングトップ」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージは実商品のチェーンやリングの細部、質感と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery may differ from the actual necklace in chain details, ring shape and finish. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #WakayamaJapan #JapaneseJewelry #SilverJewelry
