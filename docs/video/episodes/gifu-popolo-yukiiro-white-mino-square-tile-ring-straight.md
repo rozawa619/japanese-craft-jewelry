@@ -96,3 +96,58 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #美濃焼 #GifuJapan #JapaneseJewelry #CeramicJewelry
+
+## Instagramリール紹介文・別案（2026-12-30）
+
+Status: draft / postUrl: null
+
+### 検品結果
+2026-12-30 JST. Actual separate Instagram attachment authenticated_video_32ea7a0223b1ceaf9e9aa257b28eebf323e65be371d7281acce342ac29201b07(1).mp4; SHA256 481cfe1a7a9b4e19db5bab4db63c55266120defd5eef6cd8393b257120f81022. ffprobe H264 512x910, 30fps, 300 frames, 10.000s; AAC stereo 48kHz present. OpenCV visual samples 0/0.5/1/2/4/6/8/9.967s; enlarged ring at 0/4/8s. GitHub v42 exact source blob d93b7528da7397c4ab9e31e27f8493e9f44a0ac2 visually matches tied dark hair, gray shirt, room/plant and chest-level hand. Full crown, eyes, mouth, ring and fingers visible at sampled times, cuff/wrist at lower edge; final fingers move slightly but no obvious anatomy or ring count change; natural late smile and stable scene. Official seller listing freshly read https://minne.com/items/40193021 confirms 1860 JPY, 10mm square Mino tile sourced from Tajimi kiln, hand assembly, plated brass, free size, straight/diamond options. Official photographs 1,2,4 viewed; photo 3 explicitly different green illustrative version, excluded. Broad white square, scale and gold-tone band match; clip tile looks more uniformly white than mottled official glaze; precise straight option orientation relative to finger, ring band construction and physical dimensions not fully verifiable. No major mismatch visible; no automatic regeneration recommended; final fine detail check. Do not claim assembly location Tajimi. Actual audio not listened to; pronunciation, repetition, echo, lip sync and continuous viewing unverified. Planned line from episode used. Site detail fetch unsuccessful, live search unverified. Ordinary editorial, no confirmed affiliate link; Instagram draft only; retain currentEpisodeId.
+
+### コピー用本文
+
+Meet me in Gifu, Japan. 🤍
+
+“Hey, this is actually made from a ceramic tile.”
+
+A soft smile, a light gray shirt, and a tiny square of snow-white ceramic.
+
+Today’s look is inspired by popolo’s Yukiiro ring, featuring a Mino ceramic tile sourced from a kiln in Tajimi, Gifu.
+
+The little 10 mm square is assembled by hand into a ring. Its delicate ceramic hues and gold-tone band bring a touch of Japanese craftsmanship to everyday fashion.
+
+A beautiful way to carry the culture of Japanese tiles into modern life.
+
+Would you wear a little piece of ceramic art on our next date?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “popolo Yukiiro”.
+
+岐阜で待ち合わせ。🤍
+
+「ねえ、これ、実はタイルなんだよ。」
+
+優しい笑顔とライトグレーのシャツ。指先には、雪のように白い小さな四角。
+
+今日のアクセサリーは、popolo（ぽぽろ）の「雪色 美濃焼タイル 小角リング」をモチーフに。
+
+岐阜県多治見市の窯元から仕入れた10mm角の美濃焼タイルを、手作業で指輪に仕立てた作品です。
+
+焼き物ならではの色合いと、細い金色のリング。昔ながらのタイル文化を、毎日の装いに取り入れられるのが素敵ですね。
+
+次のデートには、こんな陶器のアクセサリーを身に着けてみたい？
+
+プロフィールのリンクから「popolo 雪色」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージは実商品の釉薬の色むらや金具の細部、タイルの向きと異なる場合があります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery may differ in glaze variation, ring fittings and tile orientation. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #美濃焼 #GifuJapan #JapaneseJewelry #CeramicJewelry
