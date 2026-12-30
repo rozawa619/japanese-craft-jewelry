@@ -45,3 +45,54 @@ TikTok: ねえ、これ、実はタイルなんだよ。岐阜・多治見の美
 Instagram: Meet me in Gifu. Discover popolo's Yukiiro ring: a small white Mino ceramic tile from Tajimi, assembled into jewelry by hand. Would you wear a little piece of ceramic art? Find details via the profile link. 岐阜で待ち合わせ。popoloの「雪色」。多治見の美濃焼タイルを指先で楽しむ小さなリング。陶磁器のアクセサリー、着けてみたい？ プロフィールのリンクから作品詳細へ。AIで描いた旅のワンシーン｜AI-generated video. AI着用イメージは実物と異なる場合があります。 #SORA旅先で待ち合わせ #美濃焼 #Gifu #JapaneseJewelry #CeramicJewelry
 
 Append owner-approved bilingual gift-support text for normal posts, not PR. Confirm actual clip, search UI, UTM, disclosures and post URLs.
+
+## 2026-12-30 TikTok video QC / caption draft
+
+2026-12-30 JST: authenticated_video_32ea7a0223b1ceaf9e9aa257b28eebf323e65be371d7281acce342ac29201b07.mp4; SHA256 6da6dab780364d16c7de970b2eecf9bfc02a31f3f4bb41200ce37f780e54db66. ffprobe H264 512x910, 30fps, 300 frames, 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames; sampled 0/0.5/1/2.5/4/5.5/7/8.5/9.967s visually, cropped ring at 0/5.5/8.5s; not every frame visually inspected. Exact GitHub v42 source blob d93b7528da7397c4ab9e31e27f8493e9f44a0ac2 matches tied hair, face, grey shirt, plants, hand pose and single ring. Crown/eyes/mouth/fingertips and ring visible; wrist reaches bottom edge, no significant hand deformation or ring loss in sampled frames; last frame index finger slightly lifts. Background/framing stable; no conspicuous new dark spots. 7–8.5s natural tooth-showing smile, 9.967s softer smile. Product JSON blob 309ef9d3c4effbde9714613a3184316e91a3f765; official minne listing https://minne.com/items/40193021 retrieved, confirms 363-r, Mino ceramic tile 10x10mm, plated brass, free size, straight/diamond variants, direct sourcing from Tajimi kiln, handcrafted assembly; assembly location not confirmed. Three exact seller images visually compared (listing image 1/2/4): https://image.minne.com/minne/mobile_app_product/680x680cq85/9438ef4ebbcfb0cd3ea56e2f1092fc99b283bc0c.jpeg/productimages/200651574/w1600xh1600/a377d5847cd8779e4f3648127efe5dcb0b4556a3.jpg?1716600128= ; https://image.minne.com/minne/mobile_app_product/680x680cq85/9a634099deae26114b134495ec774d0794da8ed2.jpeg/productimages/200651571/w1600xh1600/452ae23a600aa11430f48806102e554c25a11a2b.jpg?1716600123= ; https://image.minne.com/minne/mobile_app_product/680x680cq85/f2c464d8eb5a8ce0009870788871bd9b213c0709.jpeg/productimages/200651626/w1600xh1600/248f33a9bc75013aa9958ad93dee7713234c08eb.jpg?1716600200= . White square and gold-tone band broadly match, AI tile appears more uniformly white than mottled glaze in seller photos, band appears fine, exact band construction/size and straight vs diamond relative to finger not independently conclusively verified due to angle/resolution; no major discrepancy observed. Mean absolute grayscale interframe pixel differences (0–255) 0–5s 1.701642, 5–10s 0.954009, 7–10s 0.855365, last second 0.884701, second/first 56.064%; natural smile/hand movement continues. Audio track confirmed but actual listening, pronunciation, repetition, echo, lip sync unverified; caption uses planned line from existing episode. SORA live detail fetch failed; keywords popolo 雪色 / popolo Yukiiro derived from canonical titles, live search/unicity unverified. No matching filename/hash in latest ledger and known publication registry; actual live SNS duplicate check incomplete. No affiliate link confirmed, ordinary editorial; no stock tracking. Visual regeneration not recommended, final audio and straight variant check pending; no actual publication verified.
+
+### TikTok紹介文（最新下書き・未公開）
+
+「ねえ、これ、実はタイルなんだよ。」🤍
+
+今日は岐阜で待ち合わせ。
+小さな指輪に、日本のものづくりの魅力が詰まっているんだよ。
+
+今日のアクセサリーは、popolo（ぽぽろ）の「雪色（ゆきいろ）」。
+
+岐阜県多治見市の窯元から仕入れた美濃焼タイルを、一つひとつ手作業でアクセサリーに。
+
+雪のような白いタイルと華奢な金色のリングが、シンプルなシャツにも優しくなじみます。
+
+昔から受け継がれてきた陶磁器の文化を、現代のおしゃれに取り入れるって素敵だよね。
+
+タイルのアクセサリー、着けてみたい？
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「popolo 雪色」で検索してね。
+
+“Hey, did you know this is actually made from a ceramic tile?” 🤍
+
+Meet me in Gifu, Japan.
+
+Today's jewelry is the Yukiiro ring by popolo, handcrafted using a small Mino ceramic tile sourced from a kiln in Tajimi.
+
+Its snow-white ceramic and delicate gold-tone band bring a touch of Japanese craftsmanship to an everyday outfit.
+
+A beautiful way to keep traditional ceramic culture alive through modern jewelry.
+
+Would you wear a little piece of Japanese ceramic art?
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “popolo Yukiiro”.
+
+※AI着用イメージではタイルの釉薬の濃淡や金具の細部が実商品と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+
+AI styling imagery may differ in glaze patterns and ring-band details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #美濃焼 #GifuJapan #JapaneseJewelry #CeramicJewelry
