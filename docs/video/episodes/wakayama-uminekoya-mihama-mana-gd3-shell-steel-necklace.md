@@ -58,3 +58,58 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 ## Next
 
 Confirm actual seller photographs, exact shell pattern and metal connector, audio and AI disclosure before release. No paid regeneration recommended based on sampled visuals alone. Instagram caption and actual post URL not verified. Keep existing currentEpisodeId.
+
+## Instagramリール紹介文（2026-12-30）
+
+Status: draft / postUrl: null. Release hold pending exact seller photo/audio verification.
+
+### 検品結果
+2026-12-30 JST Instagram review of separate actual attachment 431156697_1798543411514572(1).mp4, SHA256 453c13a093560c2d6e5a50d4cb45fe340a2ac069564f40b1c0d7c98d4eda1170 (different from parallel TikTok attachment). ffprobe 10.000s H264 512x910 30fps 300 frames; AAC 48kHz stereo 9.982s present. Visually sampled 0/0.5/1/2/4/6/8/9.967s. Exact original v46 blob 1a2201a1dcaf90ddb71d61e594adda62972ab8f1 retrieved and visually matches face, dark long wavy hair, charcoal V-neck, beige background, oval pale shell, diamond-shaped connector and fine gold-tone chain. Full crown, eyes, mouth, necklace visible, stable background and jewelry count, downward glance at 6s then bright smile; no obvious major distortion or added marks. Continuous viewing and actual audio listening, Japanese pronunciation, echo, repetition and lip sync unverified. Preflight docs/video/research/wakayama-uminekoya-mana-gd3-preflight-2026-12-29.md identifies planned dialogue 「ねえ、海の宝石みたいでしょ？」; planned line used, actual speech not verified. Official item text and maker accessories page retrieved today: JPY6500, polished great green turban shell nacre, individual color/luster differences, motif 42x50mm, surgical stainless chain 50+5cm. Exact seller photos failed to load (Wix main photo and thumbnail); cannot independently compare shell outline/pattern, connector, scale or exact chain. Maintain preflight release hold pending official photo verification and audio, no automatic regeneration based on sampled visuals. SORA detail web fetch failed; live search unverified. Non-PR, no confirmed affiliate link. Prior parallel TikTok registration preserved; currentEpisodeId unchanged; Instagram draft only.
+
+### コピー用本文
+
+Meet me in Mihama, Wakayama, Japan. 🤍
+
+“Hey, doesn’t it look like a jewel from the sea?”
+
+A bright smile, softly waved hair, and a little piece of the ocean close to the heart.
+
+Today’s look is inspired by the Mana GD-3 necklace by Uminekoya, a jewelry maker in Mihama.
+
+Each pendant is carved from the mother-of-pearl layer of a great green turban shell and polished to reveal its natural iridescence. No two pieces have quite the same colors or sheen.
+
+The luminous shell makes a beautiful statement against a simple charcoal V-neck.
+
+Would you wear a little piece of the ocean on our next date?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Uminekoya Mana GD-3”.
+
+和歌山・美浜で待ち合わせ。🤍
+
+「ねえ、海の宝石みたいでしょ？」
+
+ふんわりとした髪と明るい笑顔。胸元には、海の輝きを思わせるアクセサリー。
+
+今日のアクセサリーは、和歌山県美浜町の海猫屋「マナ GD-3 夜光貝ネックレス」をモチーフに。
+
+夜光貝の真珠層を一つひとつ削り出し、磨き上げた作品。光の角度によってオーロラのように表情が変わり、色合いや光沢にも個体差があります。
+
+シンプルなチャコール色のVネックに、大ぶりな貝の輝きが映えます。
+
+次のデートには、こんな海の宝石を身に着けてみたい？
+
+プロフィールのリンクから「海猫屋 マナ」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※天然素材のため色や光沢には個体差があります。AI着用イメージの貝の模様・輪郭・金具の細部は実商品と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+Natural shell colors and sheen vary. AI styling imagery may differ in shell pattern, outline and fittings. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #夜光貝 #WakayamaJapan #JapaneseJewelry #MotherOfPearl
