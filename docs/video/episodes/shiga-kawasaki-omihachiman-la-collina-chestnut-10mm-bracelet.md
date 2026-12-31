@@ -96,3 +96,58 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #近江八幡 #ShigaJapan #JapaneseJewelry #WoodJewelry
+
+## Instagramリール紹介文（2026-12-31・draft）
+
+### 検品結果
+2026-12-31 JST Instagram review of separate attachment 156425951_1798710138596136(1).mp4, SHA256 97b20885ad2cefe794757fd8557930525927bfaa2c12fe43d45e68c62e8453ac (different from TikTok file). ffprobe H264 512x910, 30fps, 300 frames, 10.000s; AAC 9.981667s present. OpenCV sampled 0/0.5/1/2/4/6/8/9.967s and visually inspected contact sheet. Exact site original v55 retrieved and visually matched face, long straight hair, olive-gray shirt, raised hand, pale wood bead bracelet and beige wall. Crown at extreme upper edge, little margin, side hair partly cropped, eyes, mouth, raised hand, wrist and visible bracelet remain in frame. Background/lighting stable in samples, natural late smile, no major hand deformation or added jewelry. Official listing and Taneya collaboration article freshly retrieved; 2200 JPY tax included, 10mm beads, inner circumference approx 16.2cm, Hida Takayama chestnut timber offcuts from La Collina bus shelter completed Apr2024, undyed wood, Kawasaki founded 1928. Official sub01 and sub02 photographs freshly retrieved and visually compared; single row pale round wood beads, approximate scale and absence of charm broadly agree. Exact bead count on hidden wrist side, roundness, grain, elastic and physical size not verifiable. No major mismatch; no regeneration recommended based on sampled visuals alone; crown margin caution. Full continuous playback and actual Japanese audio, pronunciation, echo, repetition/lip sync unverified; planned dialogue used. Live SORA search unverified; search terms from canonical titles. Ordinary editorial, not PR, no confirmed affiliate link or actual post. Preserve currentEpisodeId and TikTok records.
+
+### コピー用本文
+
+Meet me in Omihachiman, Shiga, Japan. 🤍
+
+“It’s made from chestnut wood, you know. Isn’t it lovely?”
+
+A warm smile, a relaxed outfit, and a little touch of nature around the wrist.
+
+Today’s look is inspired by Kawasaki × Taneya’s chestnut wood bead bracelet.
+
+The wood has a special story. Offcuts of chestnut timber from Hida Takayama, used to build a bus shelter near La Collina Omihachiman, were given a new life as beautiful wooden beads.
+
+Kawasaki has been crafting wooden beads in Omihachiman since 1928. The natural, undyed wood and its unique grain bring warmth to everyday fashion.
+
+Would you wear a little piece of Japan’s natural beauty?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Chestnut Wood Bead”.
+
+滋賀・近江八幡で待ち合わせ。🤍
+
+「これ、栗の木なんだって。素敵でしょ？」
+
+優しい笑顔とナチュラルな装い。手元には、木のぬくもりを感じるブレスレット。
+
+今日のアクセサリーは、カワサキ × たねやの「栗の木珠ブレスレット 10mm」をモチーフに。
+
+ラ コリーナ近江八幡前のバス停待合所を建てる際に出た、飛騨高山産の栗材の端材を活用した作品です。
+
+1928年創業のカワサキが受け継いできた木珠作りの技術によって、新しいアクセサリーに生まれ変わりました。
+
+着色していない自然な色合いと、一粒ずつ異なる木目が魅力です。
+
+あなたも、こんな木のぬくもりを感じるアクセサリーは好きですか？
+
+プロフィールのリンクから「栗の木珠」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※天然木のため色や木目には個体差があります。AI着用イメージは実商品の珠の形や木目の細部と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+Natural wood colors and grain vary. AI styling imagery may differ in bead shape and grain details. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #木珠 #ShigaJapan #JapaneseJewelry #WoodJewelry
