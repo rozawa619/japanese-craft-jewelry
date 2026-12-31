@@ -63,3 +63,54 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 ## Next
 
 Review background continuity, exact seller variant photo, audio and AI label before public release. Preserve existing Instagram record and current episode.
+
+## Instagramリール紹介文・別案（2026-12-31）
+
+2026-12-31 JST Instagram review: actual attachment 525133649_1798627747185387(1).mp4 SHA256 f3ed5e7967d681c8af94f87c1f19da133f7ee5039cdfdfdbfa878e07f9f1c52a; ffprobe 10.000s H264 512x910 30fps 300 frames, AAC 48kHz 9.981667s present. OpenCV visual samples at 0/0.5/1/2/4/6/8/9.967s. Exact v47 site image retrieved and visually compared; short dark bob, gray knit, single pale pearl and fine silver-tone chain broadly match. Full crown, eyes, mouth and necklace visible throughout samples; late smile and subtle expression changes. Important revision: background is plain beige at 0–2s, Japanese-style room with window/wood trim and flowers appears by 4s and persists. Violates fixed background; regenerate or correct source continuity, not release. Exact transition timing, continuous playback and actual audio/line/echo/lip-sync not independently verified. Planned dialogue from docs/video/research/uwajima-petit1-and-national-preflight-2026-12-30.md used. Product JSON selected pink group grade3, SV cut-ball, 8mm, 45cm, reference JPY18150 dated Dec2. General maker page https://uwajima-shinju.com/products/petit1 retrieved Dec31 and confirms Uwajima Akoya, direct-through design, 8mm, 45cm adjustable, multiple grades/colors/chain materials; general page displayed JPY83144 for unspecified selection, exact variant https://uwajima-shinju.com/products/petit1?variant=30257708728355 inaccessible, so current selected price not verified. Exact seller photos inaccessible including attempted official CDN and gallery links. Pearl scale, exact pink grade, chain threading/link and finish cannot be verified. SORA detail fetch failed; live search unverified. No confirmed affiliate link, ordinary editorial, no post. Maintain release HOLD from preflight plus background defect. No currentEpisodeId change.
+
+Meet me in Uwajima, Ehime, Japan. 🤍
+
+“Hey, we made another memory together today.”
+
+A gentle smile, a soft gray knit, and a single pearl resting close to the heart.
+
+Today’s look is inspired by Yamashita-Pearl’s Petit 1 necklace, featuring an Akoya pearl from Uwajima.
+
+A delicate chain passes directly through the pearl, allowing its natural luster and beautiful round shape to stand out.
+
+Simple, timeless elegance that brings a little Japanese craftsmanship into everyday life.
+
+What is your favorite memory from this year?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Yamashita-Pearl Petit 1”.
+
+愛媛・宇和島で待ち合わせ。🤍
+
+「ねえ、今日の思い出、ひとつ増えたね。」
+
+優しい笑顔とグレーのニット。
+胸元には、そっと輝く一粒の真珠。
+
+今日のアクセサリーは、山下真珠の「プチ1 宇和島産あこや真珠 1粒スルーネックレス」をモチーフに。
+
+宇和島産アコヤ真珠に直接チェーンを通した、シンプルで上品なデザイン。
+
+真珠本来の美しい光沢を楽しみながら、普段のコーディネートにも日本のものづくりの魅力を取り入れられる一品です。
+
+今年、あなたの心に一番残った思い出は何ですか？
+
+プロフィールのリンクから「山下真珠 プチ1」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージは実商品の真珠の色合い、光沢、大きさ、チェーンの細部と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery may differ in pearl color, luster, size and chain details. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #宇和島真珠 #EhimeJapan #JapaneseJewelry #AkoyaPearl
