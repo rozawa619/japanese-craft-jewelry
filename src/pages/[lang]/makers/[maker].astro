@@ -1,6 +1,7 @@
 ---
 import SisterTravel from '../../../components/SisterTravel.astro';
 import MakerVisitNotes from '../../../components/MakerVisitNotes.astro';
+import {makerChoices} from '../../../lib/maker-choices';
 import {travelArea} from '../../../lib/sister-travel';
 import {pagePath} from '../../../config/site';
 import Base from '../../../layouts/Base.astro';
@@ -13,12 +14,18 @@ import {locales,t} from '../../../lib/i18n';
 export function getStaticPaths(){return locales.flatMap(locale=>catalogFor(locale).makers.filter(m=>productsFor(locale).some(p=>p.makerId===m.id)).map(maker=>({params:{lang:locale,maker:maker.id},props:{maker,locale}})))}
 const {maker,locale}=Astro.props;const items=productsFor(locale).filter(p=>p.makerId===maker.id);
 const sharesName=catalogFor(locale).makers.some(m=>m.id!==maker.id && m.name===maker.name);
-const title=maker.id==='showen-kumihimo'?t(locale,'SHOWEN Kumihimo in Uji | Silk bracelets and shop access','昇苑くみひも｜宇治本店と正絹の二重巻きブレスレット')
+const choices=makerChoices(maker.id,locale);
+const compared=choices?.pieces.map(piece=>{
+  const product=productsFor(locale).find(p=>p.id===piece.id);
+  if(!product) throw new Error('Missing maker comparison product '+piece.id);
+  return {...piece,href:pagePath('objects/'+product.slug+'/',locale)};
+});
+const title=choices?.title ?? (maker.id==='showen-kumihimo'?t(locale,'SHOWEN Kumihimo in Uji | Silk bracelets and shop access','昇苑くみひも｜宇治本店と正絹の二重巻きブレスレット')
  : maker.id==='keiichi-kitayama'?t(locale,'Urushi Kobo Kitayama in Takamatsu | Lacquer fish pendant','漆工房 北山｜高松の北山圭一とお魚のペンダント')
- : (sharesName ? maker.name+' — '+items[0].title : maker.name)+t(locale,' | Maker guide','｜作り手の紹介');
-const description=maker.id==='showen-kumihimo'?t(locale,'Find SHOWEN’s shop in Uji and see how the blue silk bracelet fastens. Plan a separate braiding experience in Kyoto City.','宇治本店で探す昇苑くみひもの青いブレスレット。小田巻の留め方、サイズの比べ方、別会場である京都市内の組紐体験を案内します。')
+ : (sharesName ? maker.name+' — '+items[0].title : maker.name)+t(locale,' | Maker guide','｜作り手の紹介'));
+const description=choices?.description ?? (maker.id==='showen-kumihimo'?t(locale,'Find SHOWEN’s shop in Uji and see how the blue silk bracelet fastens. Plan a separate braiding experience in Kyoto City.','宇治本店で探す昇苑くみひもの青いブレスレット。小田巻の留め方、サイズの比べ方、別会場である京都市内の組紐体験を案内します。')
  :maker.id==='keiichi-kitayama'?t(locale,'Identify Keiichi Kitayama’s wooden fish pendant, check sizing with the seller and find the Takamatsu workshop’s lacquer classes.','香川県高松市の漆工房北山。木製ペンダントの選択肢でお魚を見分ける方法、販売元へのサイズの尋ね方、漆塗りや金継ぎの教室案内へ。')
- :maker.productionNote;
+ :maker.productionNote);
 const counterpart=maker.id==='ozaki-kogei' ? 'ozaki-kogei-ishii' : maker.id==='ozaki-kogei-ishii' ? 'ozaki-kogei' : null;
 const compareLabel=counterpart==='ozaki-kogei-ishii'
   ? t(locale,'Compare Rin, with silver-tone rings between indigo beads','藍の木玉に銀色の輪を合わせた「凛」と比べる')
@@ -27,9 +34,17 @@ const compareLabel=counterpart==='ozaki-kogei-ishii'
 <Base travelIds={travelArea("makers",maker.id)} title={title} description={description} locale={locale}>
   <div class="wrap page-bottom">
     <CollectionPhotoIntro {locale} title={maker.name} description={maker.productionNote} representative={items[0]}
-      action={{href:'#collection-pieces',label:t(locale,'See the pieces','掲載商品を見る')}}>
+      action={choices?{href:'#compare-pieces',label:t(locale,'Compare the two pieces','2作品を比べる')}:{href:'#collection-pieces',label:t(locale,'See the pieces','掲載商品を見る')}}>
       {counterpart&&<a slot="actions" class="text-link" data-related-craft-link href={pagePath('makers/'+counterpart+'/',locale)}>{compareLabel} <span aria-hidden="true">↗</span></a>}
     </CollectionPhotoIntro>
+    {choices&&<section class="maker-comparison" id="compare-pieces" data-maker-comparison tabindex="-1" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">{choices.heading}</h2>
+      <p>{choices.intro}</p>
+      <div>{compared?.map(piece=><a href={piece.href} data-maker-piece={piece.id}>
+        <strong>{piece.label} <span aria-hidden="true">→</span></strong>
+        <span>{piece.note}</span>
+      </a>)}</div>
+    </section>}
     <MakerVisitNotes makerId={maker.id} {locale}/>
     <div class="section-heading" id="collection-pieces" tabindex="-1"><h2>{t(locale,'Featured jewelry','掲載商品')}</h2></div>
     <Disclosure productIds={items.map(p=>p.id)} locale={locale} purchaseMarket="japan"/>
@@ -40,3 +55,12 @@ const compareLabel=counterpart==='ozaki-kogei-ishii'
  <div class="related"><Sources sourceIds={maker.sourceIds} locale={locale}/></div>
   </div>
 </Base>
+<style>
+ .maker-comparison{scroll-margin-top:2rem;max-width:60rem;margin-block:1.5rem 3rem}
+ .maker-comparison h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.35;text-wrap:balance}
+ .maker-comparison p{max-width:68ch;line-height:1.75}
+ .maker-comparison div{display:grid;gap:1rem 2rem;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+ .maker-comparison a{display:grid;align-content:start;gap:.45rem;border-top:1px solid var(--line);padding-block:1rem;line-height:1.65;text-decoration:none;overflow-wrap:anywhere}
+ .maker-comparison strong{text-decoration:underline;text-underline-offset:.22em}
+ .maker-comparison a:hover strong{ text-decoration-thickness:2px }
+</style>
