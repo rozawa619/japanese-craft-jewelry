@@ -5,7 +5,7 @@ import Base from '../../../layouts/Base.astro';
 import OfficialPreview from '../../../components/OfficialPreview.astro';
 import EditorialImage from '../../../components/EditorialImage.astro';
 import {wearingVideosFor} from '../../../lib/video-jewelry';
-import {productImageFor} from '../../../lib/editorial-images';
+import {productImageFor,productImageCaution} from '../../../lib/editorial-images';
 import {storyFor} from '../../../lib/product-stories';
 import Disclosure from '../../../components/Disclosure.astro';
 import MarketPrice from '../../../components/MarketPrice.astro';
@@ -69,6 +69,7 @@ const specs=[[t(locale,'Type','種類'),labels('productTypes',p.productType,loca
 const image=productImageFor(p.id);
 const wearingVideos=wearingVideosFor(p);
 const detailImage=productDetailImageFor(p.id);
+const detailCaution=detailImage&&productImageCaution(detailImage,locale);
 const search=productSearchMetadata(p,locale);
 const searchBreadcrumbs=site.url?[{name:t(locale,'The selection','商品セレクト'),url:new URL(href('objects/'),site.url).href},{name:p.title,url:new URL(href('objects/'+p.slug+'/'),site.url).href}]:undefined;
 const related=comparePieces(p,products);
@@ -101,9 +102,6 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
     <a href="#piece-offer">{!editorialOnly&&markets.japan?t(locale,'Price in Japan','国内参考価格'):t(locale,'Buying information','購入情報')} <span aria-hidden="true">↓</span></a>
     <a href="#piece-specs">{t(locale,'Materials, size & fittings','素材・サイズ・金具')} <span aria-hidden="true">↓</span></a>
    </div>
-  </header>
-  <div class="purchase-visual">
-   {image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}
    <nav class="piece-shortcuts" data-piece-shortcuts aria-label={t(locale,'Piece details and places to visit','作品と訪問先を詳しく見る')}>
     <a data-piece-detail-jump href="#why-this-piece">
      {detailImage&&<TypeChoiceImage image={detailImage} locale={locale} productId={p.id}/>}
@@ -113,6 +111,10 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
      <span>{hasVisitStores?t(locale,'Shops and directions','取扱店とアクセス'):t(locale,'Official and visit information','公式情報と訪問案内')}</span><span aria-hidden="true">↓</span>
     </a>
    </nav>
+   {detailCaution&&<p data-image-caution>{detailCaution}</p>}
+  </header>
+  <div class="purchase-visual">
+   {image?<EditorialImage image={image} locale={locale} priority videos={wearingVideos}/>:<OfficialPreview product={p} locale={locale}/>}
    {hasDestination&&<a class="official-visual-link" href={primaryUrl} target="_blank" rel="noopener noreferrer" data-official-visual-url>{t(locale,'View official product information','公式の商品情報を見る')} <span aria-hidden="true">↗</span><span class="sr-only">{t(locale,' (opens in a new tab)','（新しいタブで開く）')}</span></a>}
   </div>
   <div class="purchase-buy"><p class="purchase-standfirst">{story.standfirst}</p>
@@ -217,9 +219,20 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
  .purchase-story{grid-template-columns:1fr;gap:26px}.purchase-story-with-art{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:40px;align-items:start}.purchase-story-with-art .prose{min-width:0}
  @media(max-width:720px){.purchase-story-with-art{grid-template-columns:1fr;gap:22px}}
  .official-visual-link{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;font-size:11px;line-height:1.7;padding:13px 16px;border:1px solid var(--line);border-top:0;text-decoration:none}.official-visual-link:hover{background:#eeeee5}
- .piece-shortcuts{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-top:0}
- .piece-shortcuts a{--type-choice-image-size:clamp(54px,13vw,68px);display:flex;gap:.5rem;align-items:center;justify-content:space-between;min-width:0;min-height:44px;padding:.35rem .55rem;background:var(--paper);font-size:.82rem;line-height:1.4;overflow-wrap:anywhere;text-decoration:none}
- .piece-shortcuts :global(figcaption){white-space:nowrap;padding-inline:1px;font-size:9px}
+ .purchase-intro [data-image-caution]{font-size:.875rem}
+ .piece-shortcuts{margin:0 0 16px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+ .piece-shortcuts a{--type-choice-image-size:clamp(62px,10vw,100px);display:flex;gap:.5rem;align-items:center;justify-content:space-between;min-width:0;min-height:44px;padding:.35rem .55rem;background:var(--paper);font-size:.82rem;line-height:1.4;overflow-wrap:anywhere;text-decoration:none}
+ .piece-shortcuts :global(figcaption){padding-inline:1px;font-size:11px}
+ @media(max-width:430px){
+  .piece-shortcuts{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);margin-bottom:10px}
+  .piece-shortcuts a{gap:.35rem;padding:.375rem;font-size:.8rem}
+  .piece-shortcuts [data-piece-detail-jump]{justify-content:start}
+  .piece-shortcuts [data-piece-detail-jump] [aria-hidden]{margin-left:auto}
+ }
+ @media(max-width:360px){
+  .piece-shortcuts a{font-size:.75rem}
+  .piece-shortcuts [data-piece-detail-jump] [aria-hidden]{display:none}
+ }
  .piece-shortcuts a:hover{background:var(--green);text-decoration:underline}
  .piece-shortcuts a:focus-visible{z-index:1;outline-offset:-2px}
  .piece-shortcuts a [aria-hidden]{color:var(--forest)}

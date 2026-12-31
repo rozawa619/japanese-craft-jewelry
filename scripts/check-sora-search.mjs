@@ -185,6 +185,10 @@ async function checkJourney(page, locale, row) {
   const finderUrl = route(locale, 'sora/#find-jewelry');
   // The old profile link encoded its fragment as part of the medium.
   const encoded = route(locale, 'sora/?utm_source=instagram&utm_medium=social%23video-jewelry');
+  await openPage(page, route(locale, ''));
+  await tap(page.locator('.hero-search-link'));
+  await page.waitForURL(route(locale, 'objects/'));
+  await expect(page.locator('#catalog-query')).toBeInViewport({ ratio: 1 });
   await openPage(page, encoded + '#find-jewelry');
   await expect(page.locator(searchControl)).toBeVisible();
   assert.equal(page.url(), encoded + '#find-jewelry');
@@ -201,6 +205,10 @@ async function checkJourney(page, locale, row) {
   await page.waitForURL(route(peer, 'objects/nakajima-tsuyayaka-red-urushi-ladybug-studs/'));
   await expect(page.locator('h1')).toBeVisible();
   await openPage(page, rootUrl);
+  const entry = page.locator('[data-entry-image]');
+  await expect(entry.locator('figcaption')).toContainText('AI着用イメージ');
+  await expect(entry.locator('figcaption')).toContainText('AI styling image');
+  await entry.locator('img').evaluate(img => img.decode());
   await tap(page.locator('.entry-video-links a[lang="' + locale + '"]'));
   await page.waitForURL(soraVideoUrl);
   const video = page.locator('[data-sora-video-product]');
@@ -343,6 +351,22 @@ async function checkCatalogSearch(page, locale, row) {
   await expect(prefecture).toHaveValue('');
   await expect(page.locator('#result-count')).toContainText(String(publishedIds.length));
   assert.equal(new URL(page.url()).search, '');
+  await expect(resultsJump).toBeHidden();
+  await prefecture.selectOption('tokyo');
+  await expect(resultsJump).toBeVisible();
+  await tap(resultsJump);
+  await expect(visibleCards.first()).toBeInViewport();
+  await tap(visibleCards.first().locator('[data-card-detail]'));
+  await expect(page.locator('[data-piece-detail-jump]')).toBeInViewport();
+  const choices = page.locator('[data-choice-product]');
+  assert.ok(await choices.count() >= 2);
+  for (const choice of await choices.all()) {
+    const figure = choice.locator('figure[data-type-choice-product]');
+    await expect(figure).toHaveAttribute('data-type-choice-product', await choice.getAttribute('data-choice-product'));
+    await expect(figure.locator('figcaption')).toHaveText(/\S/u);
+    await figure.locator('img').scrollIntoViewIfNeeded();
+    await figure.locator('img').evaluate(img => img.decode());
+  }
   row.searchProduct = example.id;
   delete row.stage;
 }

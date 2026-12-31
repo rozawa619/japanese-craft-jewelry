@@ -4,6 +4,9 @@ import {selectionNoteFor} from '../lib/selection-notes';
 import {storyFor} from '../lib/product-stories';
 import {pagePath} from '../config/site';
 import {t,type Locale} from '../lib/i18n';
+import TypeChoiceImage from './TypeChoiceImage.astro';
+import {productThumbnailFor} from '../lib/product-detail-images';
+import {productImageCaution} from '../lib/editorial-images';
 import MarketPrice from './MarketPrice.astro';
 interface Props{productId:string;locale:Locale}
 const {productId,locale}=Astro.props;
@@ -14,9 +17,16 @@ const earJewelryTypes=new Set(['pierced-earrings','clip-on-earrings','ear-cuff']
 <section class="choice-details" data-choice-details aria-labelledby={'choice-title-'+productId}>
  <header><p class="eyebrow">{t(locale,'A FEW WAYS TO CHOOSE','選ぶ理由を、比べてみる。')}</p><h2 id={'choice-title-'+productId}>{t(locale,'Similar appeal. Different character.','迷ったら、この違いから。')}</h2><p class="choice-lead" data-choice-difference>{note.difference}</p></header>
  <div class="choice-comparison-heading"><h3>{t(locale,'This piece and a few alternatives.','この商品と、別の選択肢。')}</h3><p>{t(locale,'Start with what you want from a piece, then compare the material, size and Japan reference price.','まずは惹かれるポイントから。素材・大きさ・国内参考価格も並べて見られます。')}</p></div>
- <div class="choice-products">{items.map(product=>{const reason=selectionNoteFor(product.id,locale).chooseFor;return <article class="choice-product" data-choice-product={product.id} data-choice-current={product.id===productId||undefined}>
+ <div class="choice-products">{items.map(product=>{
+  const image=productThumbnailFor(product.id);
+  const caution=productImageCaution(image,locale);
+  const reason=selectionNoteFor(product.id,locale).chooseFor;return <article class="choice-product" data-choice-product={product.id} data-choice-current={product.id===productId||undefined}>
   <p class="choice-current">{product.id===productId?t(locale,'THIS PIECE','この商品'):labels('prefectures',product.prefectureIds,locale)||t(locale,'ANOTHER DIRECTION','別の選択肢')}</p>
-  <h4>{product.id===productId?product.title:<a href={pagePath('objects/'+product.slug+'/',locale)}>{product.title} <span aria-hidden="true">↗</span></a>}</h4>
+  <div class="choice-piece">
+   <TypeChoiceImage image={image} productId={product.id} locale={locale}/>
+   <h4>{product.id===productId?product.title:<a href={pagePath('objects/'+product.slug+'/',locale)}>{product.title} <span aria-hidden="true">↗</span></a>}</h4>
+  </div>
+  {caution&&<p data-image-caution>{caution}</p>}
   <p class="choice-hook" data-choice-hook>{storyFor(product.id,locale).headline}</p>
   <p class="choice-reason" data-choice-reason>{reason}</p>
   <dl>
@@ -32,6 +42,16 @@ const earJewelryTypes=new Set(['pierced-earrings','clip-on-earrings','ear-cuff']
 <style>
  .choice-details{border-top:1px solid var(--line);padding:48px 0 52px;margin-top:10px}.choice-details>header{max-width:760px}.choice-details h2{font-size:clamp(28px,3vw,40px);margin:13px 0 20px;line-height:1.3}.choice-lead{font-size:14px;line-height:1.9;margin:0 0 30px}.choice-comparison-heading h3{font:20px/1.5 var(--serif);letter-spacing:0;margin-bottom:10px}.choice-comparison-heading p{font-size:12px;line-height:1.8;color:var(--muted);margin-bottom:20px}.choice-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}.choice-product{display:flex;flex-direction:column;border:1px solid var(--line);padding:22px;min-width:0}.choice-product[data-choice-current]{border-color:var(--forest);background:#eeeee5}.choice-current{font-size:9px;letter-spacing:1px;color:var(--muted);margin-bottom:12px}.choice-product h4{font:18px/1.5 var(--serif);margin:0 0 15px}.choice-product h4 a{text-decoration-thickness:1px}.choice-reason{font-size:12px;line-height:1.9;margin:0 0 22px;overflow-wrap:anywhere}.choice-product dl{margin:auto 0 20px;padding-top:17px;border-top:1px solid var(--line);font-size:12px;line-height:1.8}.choice-product dl>div{margin-bottom:10px}.choice-product dt{font-size:10px;color:var(--muted)}.choice-product dd{margin:0;overflow-wrap:anywhere}.choice-stock{font-size:10px;color:var(--muted);margin-top:8px}
  @media(max-width:720px){.choice-details{padding:34px 0}.choice-products{grid-template-columns:1fr;gap:12px}.choice-product{padding:20px}.choice-product dl{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;margin-top:0}.choice-product dl>div:nth-child(n+3){grid-column:1/-1}.choice-lead{font-size:13px}.choice-reason{font-size:13px;margin-bottom:20px}}
+ .choice-piece{--type-choice-image-size:clamp(82px,10vw,126px);position:relative;display:flex;align-items:center;gap:14px;margin-bottom:16px}
+ .choice-piece h4{overflow-wrap:anywhere;margin:0}
+ .choice-piece h4 a::after{content:'';position:absolute;inset:0}
+ .choice-piece:has(a:focus-visible){outline:2px solid var(--forest);outline-offset:3px}
+ .choice-piece :global(figcaption){font-size:.75rem}
+ .choice-product [data-image-caution]{font-size:.875rem;margin:0 0 .75rem}
+ .choice-current,.choice-product dt{font-size:.75rem}
+ .choice-reason,.choice-product dl,.choice-comparison-heading p{font-size:.875rem}
+ @media(min-width:721px) and (max-width:1100px){.choice-piece{flex-direction:column;align-items:flex-start}}
+ @media(max-width:375px){.choice-product{padding:14px}.choice-piece{gap:.65rem}.choice-piece h4{font-size:1rem}}
 </style>
 <style>
  .choice-hook{font:20px/1.6 var(--serif);margin:0 0 11px;color:var(--forest);overflow-wrap:anywhere}

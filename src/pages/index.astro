@@ -1,9 +1,14 @@
 ---
+import {productImageFor} from '../lib/editorial-images';
+import {productsFor} from '../lib/catalog';
 import ServiceSwitch from '../components/ServiceSwitch.astro';
 import {pageSearchData} from '../lib/seo';
 import {serializeJsonLd} from '../lib/structured-data';
 import {pagePath,path,publicEntry} from '../config/site';
 import {adsenseVerificationId} from '../lib/adsense-site-verification';
+const featured=productsFor('en').find(p=>p.id==='senshu-pearl-swing-earrings');
+const image=featured&&productImageFor(featured.id);
+if(!image||image.presentation)throw new Error('Entry requires a visible styling illustration');
 const title='SORA Craft Jewelry | Japanese Craft Jewelry · 日本の工芸ジュエリー';
 const description='SORA Craft Jewelry is an independent guide to Japanese artisan jewelry, makers and where to buy their work. 日本各地の工芸ジュエリーと作り手、取扱店を紹介します。';
 const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env) : undefined;
@@ -30,8 +35,15 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
   <title>{title}</title>
 </head>
 <body><ServiceSwitch locale="en"/><main data-language-entry>
- <a class="entry-brand" href={pagePath('', 'en')}>Japanese<br/>Craft Jewelry<span>.</span></a>
+ <div class="entry-heading">
+  <a class="entry-brand" href={pagePath('', 'en')}>SORA <span>Craft Jewelry</span></a>
  <h1>Explore Japan through jewelry.<br/><span lang="ja">工芸ジュエリーで日本を旅する。</span></h1>
+ </div>
+ <figure data-entry-image={image.assetId}>
+  <img src={path(image.path)} alt={image.alt.en} width={image.width} height={image.height} fetchpriority="high" decoding="async"/>
+  <figcaption>AI styling image <span lang="ja">AI着用イメージ</span></figcaption>
+ </figure>
+ <div class="entry-options">
  <div class="entry-languages" data-entry-languages>
   <a href={pagePath('', 'en')} hreflang="en" lang="en" data-entry-language="en"><strong>English</strong><span>Browse jewelry <span aria-hidden="true">↗</span></span></a>
   <a href={pagePath('', 'ja')} hreflang="ja" lang="ja" data-entry-language="ja"><strong>日本語</strong><span>作品を探す <span aria-hidden="true">↗</span></span></a>
@@ -40,6 +52,7 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
   <div><a href={pagePath('sora/','en')+'#video-jewelry'} lang="en">Find a piece from a video →</a><a href={pagePath('sora/','ja')+'#video-jewelry'} lang="ja">動画で見た作品を探す →</a></div>
  </nav>
  <a class="entry-travel" href="https://miorizora.pages.dev/ja/" rel="external noopener noreferrer" lang="ja">Miorizora Japan｜日本の旅行ガイド ↗</a>
+ </div>
 </main>
 <footer>
  <a href={pagePath('contact/','en')} lang="en">Contact SORA</a>
@@ -53,13 +66,48 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
  document.querySelectorAll<HTMLAnchorElement>('[data-entry-language]').forEach(link=>{const target=new URL(link.href);target.search=location.search;target.hash=location.hash;link.href=target.href});
 </script>
 <style>
- .entry-travel{display:inline-flex;align-items:center;min-height:44px;color:#304b3c;font-size:14px}
- footer{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;padding:0 20px 24px;font:15px/1.6 Arial,sans-serif}
- footer a{display:inline-flex;align-items:center;min-height:44px;color:#20372b}
- footer a:focus-visible{outline:3px solid #a6442a;outline-offset:3px}
- :global(*){box-sizing:border-box} :global(body){margin:0;background:#f7f5ed;color:#20372b;font-family:Georgia,'Times New Roman',serif} main{width:min(900px,100%);margin:auto;padding:70px 28px} .entry-brand{font-size:32px;line-height:.95;text-decoration:none;color:inherit;display:inline-block;margin-bottom:65px}.entry-brand span{color:#9e412a}h1{font-weight:400;font-size:clamp(32px,5vw,58px);line-height:1.45;letter-spacing:.01em;margin:22px 0}h1 span{font-size:.65em}.entry-languages{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry-languages>a{display:flex;flex-direction:column;gap:32px;border:1px solid #9da598;color:inherit;text-decoration:none;padding:30px;background:#eeeee4}.entry-languages>a[data-preferred]{background:#293e32;color:#fff}.entry-languages strong{font-weight:400;font-size:30px}.entry-languages a>span{font:13px/1.8 Arial,sans-serif}.entry-languages a>span>span{float:right}.entry-languages a:hover{text-decoration:underline}.entry-languages a:focus-visible{outline:3px solid #a6442a;outline-offset:5px}
-</style>
-<style>
- .entry-video-links{margin:22px 0 8px;border-block:1px solid #b4bdab;padding:8px 0;font:15px/1.6 Arial,sans-serif}.entry-video-links>div{display:flex;flex-wrap:wrap;gap:0 24px}.entry-video-links a{display:inline-flex;align-items:center;min-height:44px;color:#20372b;font-weight:600;text-underline-offset:.26em}.entry-video-links a:focus-visible{outline:3px solid #a6442a;outline-offset:3px}
- @media(max-width:640px){main{padding:22px 18px}.entry-brand{font-size:24px;margin-bottom:8px}h1{font-size:clamp(27px,7.7vw,36px);line-height:1.28;margin:16px 0 22px}h1 span{font-size:.58em}.entry-languages{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.entry-languages>a{padding:14px 10px;gap:10px}.entry-languages strong{font-size:22px}.entry-languages a>span{font-size:12px}.entry-video-links{margin-top:16px}}
+ :global(*){box-sizing:border-box}
+ :global(body){margin:0;background:#f7f5ef;color:#20372b;font-family:Georgia,'Times New Roman',serif}
+ a{color:inherit;text-underline-offset:.26em}
+ a:focus-visible{outline:3px solid #a6442a;outline-offset:4px}
+ main{width:min(1320px,100%);margin:auto;padding:clamp(40px,10vh,106px) 5%;display:grid;grid-template-columns:1fr 1.1fr;grid-template-areas:"intro image" "links image";align-content:center;gap:30px 5%}
+ .entry-heading{grid-area:intro;align-self:end}
+ .entry-brand{font-size:24px;letter-spacing:.09em;text-decoration:none;display:inline-block}
+ .entry-brand span{font-size:.72em;letter-spacing:.015em;color:#984129}
+ h1{font-weight:400;font-size:clamp(36px,4.25vw,64px);line-height:1.1;margin:28px 0 0;text-wrap:balance;letter-spacing:-.02em}
+ h1 span{display:inline-block;font-size:.45em;line-height:1.45;letter-spacing:.025em}
+ figure{grid-area:image;align-self:center;margin:0;min-width:0}
+ img{display:block;width:100%;height:auto}
+ figcaption{display:flex;align-items:center;justify-content:space-between;gap:4px;color:#4c5c51;font:13px/1.6 'Segoe UI',Arial,sans-serif;padding:.5rem 0;border-bottom:1px solid #b4bdab}
+ .entry-options{grid-area:links}
+ .entry-languages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .entry-languages>a{display:flex;flex-direction:column;gap:16px;border:1px solid #88948a;text-decoration:none;padding:18px}
+ .entry-languages>a[data-preferred]{background:#293e32;border-color:#293e32;color:#fff}
+ .entry-languages strong{font-weight:400;font-size:26px}
+ .entry-languages a>span{font:14px/1.55 Arial,sans-serif}
+ .entry-languages a>span>span{float:right}
+ .entry-languages a:hover{text-decoration:underline}
+ .entry-video-links{margin:16px 0 0;border-block:1px solid #b4bdab;padding:4px 0;font:14px/1.5 Arial,sans-serif}
+ .entry-video-links>div,footer{display:flex;flex-wrap:wrap;gap:0 20px}
+ .entry-video-links a,.entry-travel,footer a{display:inline-flex;align-items:center;min-height:44px}
+ .entry-video-links a{font-weight:600}
+ .entry-travel{font-size:14px}
+ footer{justify-content:center;padding:0 20px 24px;font:15px/1.6 Arial,sans-serif}
+ @media(max-width:860px){
+  main{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "image" "links";gap:14px;width:min(540px,100%);padding:18px}
+  .entry-brand{font-size:19px}
+  h1{font-size:clamp(26px,7.5vw,36px);margin:10px 0 0}
+  h1 span{font-size:.58em}
+  figure{width:min(100%,43svh);justify-self:center}
+  figcaption{font-size:12px;padding:.2rem 0}
+  .entry-languages{gap:8px}
+  .entry-languages>a{padding:12px 10px;gap:6px}
+  .entry-languages strong{font-size:22px}
+  .entry-languages a>span{font-size:12px}
+  .entry-video-links{margin-top:12px}
+ }
+ @media(max-width:860px) and (max-height:590px){
+  main{grid-template-areas:"intro" "links" "image"}
+  figure{width:100%}
+ }
 </style>

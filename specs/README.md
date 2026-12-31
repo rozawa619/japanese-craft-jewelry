@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[109 作品の入口・検索と比較表示](109-sora-polish/requirements.md) · [設計](109-sora-polish/design.md) · [作業](109-sora-polish/tasks.md) · [検証](109-sora-polish/validation.md)
+
 [108 宮古島と高岡の作り手から選ぶ](108-maker-choices/requirements.md) · [設計](108-maker-choices/design.md) · [作業](108-maker-choices/tasks.md) · [検証](108-maker-choices/validation.md)
 
 [107 海外の読者向けの作品検索と比較](107-overseas-discovery/requirements.md) · [設計](107-overseas-discovery/design.md) · [作業](107-overseas-discovery/tasks.md) · [検証](107-overseas-discovery/validation.md)

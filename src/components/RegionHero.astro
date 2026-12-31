@@ -45,7 +45,9 @@ const uid='regional-hero';
 ---
 <section class="region-hero selection-hero wrap" data-region-hero data-hero-selected={first.id} data-hero-default={first.id} aria-labelledby={uid+'-title'}>
  <header class="hero-heading"><p class="eyebrow">{t(locale,'JAPANESE CRAFT, YOUR NEXT DISCOVERY','日本の工芸と、次の旅先。')}</p><h1 id={uid+'-title'}>{locale==='ja'?<><span class="title-phrase">日本の工芸<span class="title-word">ジュエリー</span>を、</span><span class="title-phrase">旅先から。</span></>:'Japanese craft jewelry, by destination.'}</h1><p class="hero-intro-text">{t(locale,'Choose a place on the map. Find a little piece of Japan to make your own.','地図から行き先を選んで、あなたらしいひとつを。')}</p>
-  <a class="button hero-trip-link" href="#travel-finder">{t(locale,'Search by destination','旅先から探す')}<span aria-hidden="true">↓</span></a>
+  <div class="hero-choices"><a class="button hero-trip-link" href="#travel-finder">{t(locale,'Search by destination','旅先から探す')}<span aria-hidden="true">↓</span></a>
+   <a class="hero-search-link" href={pagePath('objects/',locale)}>{t(locale,'Search jewelry','作品を検索')} <span aria-hidden="true">→</span></a>
+  </div>
  </header>
  <div class="hero-regional-layout">
   <div class="hero-model-panel" data-hero-model-panel>
@@ -123,7 +125,9 @@ const uid='regional-hero';
  .title-phrase{display:inline-block;max-width:100%}
  .title-word{white-space:nowrap}
  .hero-intro-text{font-size:14px;line-height:1.8;color:var(--muted);margin:0}
- .hero-trip-link{margin-top:10px;min-height:44px;gap:18px;padding:8px 14px}
+ .hero-choices{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;margin-top:10px}
+ .hero-search-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:.875rem;color:var(--forest);text-underline-offset:4px}
+ .hero-trip-link{min-height:44px;gap:18px;padding:8px 14px}
  .hero-regional-layout{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:36px;align-items:start}
  .hero-model-panel,.hero-map-panel{min-width:0}.hero-styling{background:#eeeee5;border:1px solid var(--line)}
  /* Let the original photo determine the frame height: no letterbox or crop. */

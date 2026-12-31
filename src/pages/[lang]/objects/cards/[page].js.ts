@@ -16,7 +16,7 @@ export const GET:APIRoute=async({props})=>{
  const {start,end}=pageWindow(products.length,props.page as number);
  const container=await AstroContainer.create();
  const cards=await Promise.all(products.slice(start,end).map((product,index)=>
-  container.renderToString(ProductCard,{props:{product,locale,index:start+index,showNumber:false},partial:true})
+  container.renderToString(ProductCard,{props:{product,locale,index:start+index,showNumber:false,uniformImageFrame:true},partial:true})
  ));
  return new Response(`export default ${JSON.stringify(cards.join(''))};\n`,{headers:{'Content-Type':'text/javascript; charset=utf-8'}});
 };
