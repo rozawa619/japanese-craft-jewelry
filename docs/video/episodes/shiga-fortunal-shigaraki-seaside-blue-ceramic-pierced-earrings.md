@@ -71,3 +71,55 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 #SORA旅先で待ち合わせ #信楽焼 #Shiga #JapaneseJewelry #CeramicJewelry
 
 下書きのみ、検索語は商品名由来で公開検索UI未確認、実動画検品後に確定。
+
+## 2026-12-31 TikTok動画検品・紹介文
+
+2026-12-31 JST. File 289236705_1798710311721665.mp4; SHA256 4e62344a36990f01d9ee35f8f94678c2f91e9087bbc1b9c203e644485543e29c. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded 300 frames; nine visual samples 0/0.5/1/2.5/4/5.5/7/8.5/9.967s, enlarged visible earring at 0/5.5/8.5/9.967s; not every frame individually viewed. Exact GitHub styling v53 blob 2450ae2eca972c56f76d1f9dacbe7c6b4419f999 matches brown shoulder-length hair, white blouse, face, angled pose and visible left-of-screen stud. Crown, face and visible ear fit; opposite ear and back fitting not visible. Beige wall stable in samples, far-left window-light pattern of original outside cropped view or not discernible; no major background morph, cuts, obvious dark marks, accessory loss or facial distortion observed. Natural tooth-showing smiles 5.5–8.5s; lips reopen near final frame, listen for repeat/extra speech before release. Grayscale mean absolute interframe differences (0–255), later frame timestamp: 0–5s 2.611546528, 5–10s 2.295004936, 7–10s 2.119555002, last second 1.400144732; latter/first 87.88%. Audio track exists but no actual listening, pronunciation, repetition, echo or lip-sync verification. Caption uses planned line in episode, not verified spoken line. Canonical product JSON blob 311c773524589a3f0b116332c05c3e6d035bf517; official https://fortunal.base.shop/items/35934348 retrieved, confirms ceramic, glass melted and solidified, handmade individual variations, approximately 15x15mm, standard gold-plated fittings. Four official gallery thumbnail images actually viewed via listing (174px): 3881a081cfffecc5c74bb6768ebea5ec.jpg, fe9d725e2496b72829d77ee0f9f7d5c8.jpg, f3631bd3ed9042bfa020993c3e50f512.jpg, 1a8853ebbe91ec8862170b9abfeb2b98.jpg at https://baseec-img-mng.akamaized.net/images/item/origin/ ; full-size URL requests failed. Visible rounded square, cream ceramic rim, blue/turquoise center and stud position broadly consistent; AI blue appears deeper and more saturated than some official examples; precise glaze texture, physical scale, thickness, far ear and rear fittings unverified. No visual-only reason to regenerate; final audio and AI label checks pending. Live SORA search/unicity not checked, terms derived from canonical bilingual titles. No exact file/hash in initial ledger or product in known SNS registry, exhaustive historical/live SNS duplicate and actual publication not verified. Ordinary editorial only, no confirmed affiliate link, no stock tracking.
+
+### TikTok紹介文（最新下書き・未公開）
+
+「ねえ、今度は海までドライブしない？」🤍
+
+今日は滋賀で待ち合わせ。
+
+耳元に小さな海を連れて、あなたと新しい景色を見に行きたいな。
+
+今日のアクセサリーは、ふぉーちゅなる（Fortunal）の信楽焼「海辺の景色」。
+
+日本の伝統工芸である信楽焼の陶器に、青いガラスを溶かして生まれた美しいグラデーション。
+
+焼き上がりによって一つひとつ異なる表情は、まるで光に照らされた海のよう。
+
+白いブラウスに、爽やかな青を添えて。
+
+あなたとドライブするなら、どこの海に行こうかな？🌊
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「ふぉーちゅなる 海辺の景色」で検索してね。
+
+“Hey, how about a drive to the seaside next time?” 🤍
+
+Meet me in Shiga, Japan.
+
+Today's jewelry is the Seaside Scenery earrings by Fortunal, crafted using traditional Shigaraki pottery.
+
+Blue glass melted onto ceramic creates a beautiful gradient reminiscent of the ocean. Each handmade piece has its own unique colors and textures.
+
+A little piece of the sea, paired with a simple white blouse.
+
+Which beautiful coastline would you love to explore together? 🌊
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Fortunal seaside”.
+
+※焼き上がりによって色や模様には個体差があります。AI着用イメージでは青色の濃淡やガラスの細部が実商品と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+
+Colors and patterns vary naturally during firing. AI styling imagery may differ in blue tones and glass details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #信楽焼 #ShigaJapan #JapaneseJewelry #CeramicJewelry
