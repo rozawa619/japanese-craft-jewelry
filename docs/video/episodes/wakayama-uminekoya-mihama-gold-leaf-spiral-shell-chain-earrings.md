@@ -62,3 +62,57 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 ## Next
 
 Confirm exact official photographs and shell arrangement, then listen to audio and confirm AI label. No paid regeneration from unchanged source until source fidelity established. Maintain current episode and any existing Instagram records.
+
+## Instagramリール紹介文（2026-12-31・draft）
+
+### 検品結果
+2026-12-31 JST Instagram review: actual attachment 891976203_1798712340906552(1).mp4 SHA256 e572c41020602ce3435c89b60bfd2dbd71368c57ab48d4b50692e12d54ea852e; ffprobe 10.000s H264 512x910 30fps 300 frames; AAC stereo 48kHz 9.981667s. OpenCV sampled 0/0.5/1/2/4/6/8/9.967s and visually inspected contact sheet. Exact site v47 original visually compared, matching short dark bob, beige collared blouse, textured pale wall and pair of cream/gold shell chain earrings. Crown, eyes, mouth and both earrings visible in samples; chain ends close to hair edges, fine hooks and ends partly difficult to distinguish at contact-sheet resolution. Stable background, no conspicuous additional accessories or major face deformation; smiles and downward glance late. Full continuous playback and actual speech, pronunciation, echo, repetition and lip sync not verified; planned dialogue from docs/video/research/2026-12-31-evening-started-region-preflight-uminekoya.md used. Official listing freshly retrieved https://www.uminekoya.jp/product-page/巻貝ピアス-ゴールドカラー confirms JPY3000 (tax category unspecified), natural spiral shell with pure gold leaf, nickel-plated brass, approx 64mm motif-to-chain. Both exact official Wix images and listing image links inaccessible; no claim of exact shell count, shape, gold-leaf distribution, hook or chain length match. Maintain preflight release HOLD until exact seller photo and actual audio checked; no automatic regeneration based only on samples. SORA product page fetch failed; live search unverified. Ordinary editorial, not PR; no confirmed affiliate link or post. Preserve currentEpisodeId.
+
+### コピー用本文
+
+Meet me in Mihama, Wakayama, Japan. 🤍
+
+“Let’s go on lots of adventures together next year, too.”
+
+A gentle smile, a beige blouse, and a little treasure inspired by the ocean.
+
+Today’s look is inspired by Uminekoya’s gold-leaf spiral-shell chain earrings.
+
+Natural seashells decorated with pure gold leaf, paired with delicate golden chains. The organic shapes and subtle differences between the shells make this design especially charming.
+
+A lovely touch of coastal elegance for our next adventure.
+
+Where shall we travel together in 2027?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Uminekoya spiral shell”.
+
+和歌山・美浜で待ち合わせ。🤍
+
+「来年も、二人でいっぱい出かけようね。」
+
+優しい笑顔とベージュのブラウス。
+耳元には、海からの小さな贈り物。
+
+今日のアクセサリーは、和歌山県美浜町の海猫屋「金箔の巻貝チェーンピアス」をモチーフに。
+
+天然の巻貝に純金箔を施した、海の素材を生かしたアクセサリーです。
+
+貝ならではの自然な形と、繊細な金色のチェーンが、シンプルな装いに華やかさを添えてくれます。
+
+2027年は、二人でどこに旅しようか？
+
+プロフィールのリンクから「海猫屋 巻貝」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※天然の貝には個体差があります。AI着用イメージは実商品の貝の形状、金箔の配置、チェーンや金具の細部と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+Natural shells vary in shape. AI styling imagery may differ in shell shape, gold-leaf placement, chain and fitting details. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #貝殻アクセサリー #WakayamaJapan #JapaneseJewelry #ShellJewelry
