@@ -2,6 +2,7 @@
 import {productImageFor} from '../lib/editorial-images';
 import {productsFor} from '../lib/catalog';
 import ServiceSwitch from '../components/ServiceSwitch.astro';
+import {travelRoot} from '../lib/sister-travel';
 import {pageSearchData} from '../lib/seo';
 import {serializeJsonLd} from '../lib/structured-data';
 import {pagePath,path,publicEntry} from '../config/site';
@@ -51,7 +52,7 @@ const verificationId = import.meta.env.PROD ? adsenseVerificationId(process.env)
  <nav class="entry-video-links" aria-label="SORA video jewelry / SORAの動画で紹介したジュエリー">
   <div><a href={pagePath('sora/','en')+'#video-jewelry'} lang="en">Find a piece from a video →</a><a href={pagePath('sora/','ja')+'#video-jewelry'} lang="ja">動画で見た作品を探す →</a></div>
  </nav>
- <a class="entry-travel" href="https://miorizora.pages.dev/ja/" rel="external noopener noreferrer" lang="ja">Miorizora Japan｜日本の旅行ガイド ↗</a>
+ <a class="entry-travel" href={travelRoot('ja')} rel="external noopener noreferrer" lang="ja">Miorizora Japan｜日本の旅行ガイド ↗</a>
  </div>
 </main>
 <footer>

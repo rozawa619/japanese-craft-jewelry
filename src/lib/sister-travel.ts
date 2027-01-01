@@ -4,7 +4,7 @@ import {prefectureRegions} from './prefecture-regions.ts';
 import type {Locale} from './i18n.ts';
 
 type Group = keyof typeof locations;
-const origin = 'https://miorizora.pages.dev';
+const origin = 'https://travel.soracraftjewelry.com';
 export function travelRoot(locale:Locale) {
   if (locale !== 'ja' && locale !== 'en') throw new RangeError('Unsupported locale');
   return origin + '/' + locale + '/';

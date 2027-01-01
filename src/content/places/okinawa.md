@@ -19,4 +19,4 @@ For a longer drop, [Kanoa’s blue hotaru glass clip-ons](../../objects/kanoa-ok
 
 Use the [Naha shop guide](#shops-and-pieces) to see where to ask about the Kanoa design. Show the product name, color and fastening so the shop can check the exact piece. The Hanagasa item page gives the listed seller separately.
 
-If you want to make a piece yourself, see the [bus and workshop guide for Ryukyu Glass Village in Itoman](https://miorizora.pages.dev/en/item/ryukyu-glass-experience). Itoman is a separate trip from shopping in Naha.
+If you want to make a piece yourself, see the [bus and workshop guide for Ryukyu Glass Village in Itoman](https://travel.soracraftjewelry.com/en/item/ryukyu-glass-experience). Itoman is a separate trip from shopping in Naha.

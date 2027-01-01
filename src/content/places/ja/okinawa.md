@@ -19,4 +19,4 @@ relatedMerchantIds: ["tete-by-okinawa"]
 
 カノア沖縄の商品は[那覇の店舗案内](#shops-and-pieces)から問い合わせ先を確認できます。店頭で見たい色・金具と商品名を伝えてみましょう。「花笠」の取扱先は商品詳細で確認できます。
 
-ガラスを自分で作ってみたい方は、那覇での買い物に加え、本島南部の[糸満・琉球ガラス村のバスと体験案内](https://miorizora.pages.dev/ja/item/ryukyu-glass-experience)も参考にしてください。
+ガラスを自分で作ってみたい方は、那覇での買い物に加え、本島南部の[糸満・琉球ガラス村のバスと体験案内](https://travel.soracraftjewelry.com/ja/item/ryukyu-glass-experience)も参考にしてください。

@@ -1,6 +1,6 @@
 // Read-only live navigation. Run after both sites have deployed.
 const fs=require('fs'),pw=require('@playwright/test'),assert=require('assert/strict');
-const ids=Object.keys(require('../src/config/travel-guides.json')),S='https://soracraftjewelry.com',M='https://miorizora.pages.dev';
+const ids=Object.keys(require('../src/config/travel-guides.json')),S='https://soracraftjewelry.com',M='https://travel.soracraftjewelry.com';
 assert.equal(ids.length,47);
 fs.mkdirSync('artifacts',{recursive:true});
 async function run(engine,width){

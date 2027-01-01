@@ -1,18 +1,27 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import guides from '../src/config/travel-guides.json' with {type:'json'};
 import locations from '../src/data/prefecture-map-locations.json' with {type:'json'};
 import {travelArea,travelRoot,selectedRegions,regionGuide} from '../src/lib/sister-travel.ts';
 
 test('Fixed sister paths without caller data',()=>{
-  assert.equal(travelRoot('en'),'https://miorizora.pages.dev/en/');
-  assert.equal(travelRoot('ja'),'https://miorizora.pages.dev/ja/');
+  assert.equal(travelRoot('en'),'https://travel.soracraftjewelry.com/en/');
+  assert.equal(travelRoot('ja'),'https://travel.soracraftjewelry.com/ja/');
   assert.throws(()=>travelRoot('../' as 'en'));
   for (const k of ['__proto__','constructor','unknown','kyoto?name=x','https://invalid.com/']) {
     assert.equal(regionGuide(k),undefined);
     assert.deepEqual(travelArea('stores',k),[]);
   }
   assert.deepEqual(selectedRegions(['kyoto','tokyo','kyoto','']).map(r=>r.id),['kyoto','tokyo']);
+});
+test('Okinawa workshop links use the current host and match the article language',()=>{
+  for (const locale of ['ja','en'] as const) {
+    const file = locale === 'ja' ? 'ja/okinawa.md' : 'okinawa.md';
+    const text = readFileSync(new URL('../src/content/places/' + file, import.meta.url),'utf8');
+    const links = [...text.matchAll(/\]\((https:\/\/[^)]+\/item\/ryukyu-glass-experience)\)/g)];
+    assert.deepEqual(links.map(match=>match[1]),[travelRoot(locale)+'item/ryukyu-glass-experience']);
+  }
 });
 test('Bilingual coverage and safe targets',()=>{
   assert.equal(Object.keys(guides).length,47);
