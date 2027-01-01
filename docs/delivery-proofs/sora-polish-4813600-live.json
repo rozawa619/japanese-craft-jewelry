@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "applicationCommit": "481360022f13bb66b4e51b640a52ad210b6b12a9",
+  "version": "0.45.30",
+  "checkedAt": "2027-01-01T01:32:27.049Z",
+  "pullRequest": 63,
+  "localValidation": {
+    "unitTests": 225,
+    "htmlPagesPerProfile": 2508,
+    "staticCatalogPages": 156,
+    "focusedBrowserCases": 4,
+    "searchViews": 40,
+    "searchJourneys": 12,
+    "sitewideBrowserChecks": 41
+  },
+  "production": {
+    "checkedAt": "2027-01-01T01:32:27.049Z",
+    "evidence": [
+      {
+        "host": "primary",
+        "locale": "en",
+        "engine": "chromium",
+        "width": 320,
+        "searchTop": 363,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "primary",
+        "locale": "ja",
+        "engine": "chromium",
+        "width": 320,
+        "searchTop": 367,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "primary",
+        "locale": "en",
+        "engine": "webkit",
+        "width": 390,
+        "searchTop": 368,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "primary",
+        "locale": "ja",
+        "engine": "webkit",
+        "width": 390,
+        "searchTop": 372,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "locale": "en",
+        "engine": "chromium",
+        "width": 320,
+        "searchTop": 318,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "locale": "ja",
+        "engine": "chromium",
+        "width": 320,
+        "searchTop": 322,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "locale": "en",
+        "engine": "webkit",
+        "width": 390,
+        "searchTop": 322,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "locale": "ja",
+        "engine": "webkit",
+        "width": 390,
+        "searchTop": 326,
+        "compared": [
+          "tamura-owari-enamel-wave-necklace",
+          "tamura-owari-enamel-leaf-purple-yellow-drop-necklace",
+          "kato-suke-round-navy-cloisonne-pendant"
+        ],
+        "result": "passed"
+      }
+    ],
+    "sitemaps": [
+      {
+        "host": "primary",
+        "urls": 2493,
+        "images": 2402
+      },
+      {
+        "host": "legacy",
+        "urls": 2492,
+        "images": 2402
+      }
+    ]
+  },
+  "imageDelivery": {
+    "applicationCommit": "481360022f13bb66b4e51b640a52ad210b6b12a9",
+    "startedAt": "2027-01-01T01:31:24.646Z",
+    "resources": 1332,
+    "hosts": [
+      {
+        "origin": "https://soracraftjewelry.com/",
+        "checked": 1332,
+        "identical": 1332,
+        "bytes": 127184835,
+        "failures": [],
+        "retries": 1
+      },
+      {
+        "origin": "https://rozawa619.github.io/japanese-craft-jewelry/",
+        "checked": 1332,
+        "identical": 1332,
+        "bytes": 127184835,
+        "failures": [],
+        "retries": 0
+      }
+    ],
+    "checkedAt": "2027-01-01T01:33:58.327Z"
+  }
+}
