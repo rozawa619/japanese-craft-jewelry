@@ -12,4 +12,8 @@
 
 ## 公開後
 
-未実施。両ホストで京都の動画紹介、岡山の作品と沖縄の体験案内を確認する。`node scripts/check-sister-roundtrips.cjs` で独自ドメインから47都道府県 × 2言語 × 3環境の往復を検査する。Chromiumの1,440pxと412px、WebKitの390pxで、実際のリンク操作と遷移先の正規URL、言語を照合する。
+2027年1月1日 JST。旅行サイトの新しい正規URLでの配信と動作を確認後、[PR #67](https://github.com/rozawa619/japanese-craft-jewelry/pull/67) の `4588e23d40a4f240990390213af72baef1547e51` を公開。[事前検査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/53124538524)、[独自ドメインの検査](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/53136231185)、[Cloudflare配信](https://github.com/rozawa619/japanese-craft-jewelry/runs/164543729769)、[GitHub Pages配信](https://github.com/rozawa619/japanese-craft-jewelry/actions/runs/53136231171) が成功。
+
+- [公開後の操作記録](../../docs/delivery-proofs/travel-domain-4588e23-live.json)に両ホストの入口、京都の動画紹介、沖縄の体験、岡山の作品からの28経路と動画欄の88リンクを記録。WebKit 390px、Chromium 1,440pxで、新ホストへの直リンク、言語、正規URL、画像を確認した。独自ドメインからの別検査16経路は、初回に英語の動画紹介ページで時間切れが1件あり、全経路を再検査して成功した。
+- `node scripts/check-sister-roundtrips.cjs` は Chromium 1,440px・412px と WebKit 390px で各94往復。47都道府県 × 2言語 × 3環境の全282往復で行き先の地域と言語が一致した。
+- [GitHub Pages配信成果物](../../docs/delivery-proofs/pages-4588e23-sha256.json)は4,021ファイル。前版との差分は旅行リンクのある2,494ページに限られ、20,336リンクのパスは一致。独自ドメインとGitHub Pagesのサイトマップは各2,493件、2,492件、画像参照はいずれも2,402件。検索掲載や流入への効果は別途確認する。
