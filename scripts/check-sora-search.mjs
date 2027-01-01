@@ -151,6 +151,16 @@ async function measure(page, row) {
   const input = page.locator(searchControl);
   await input.waitFor({ state: 'visible' });
   await page.waitForFunction(() => document.fonts.status === 'loaded', undefined, { timeout: 6000 });
+  const trips = await page.locator('.profile-video-grid [data-trip-area]').evaluateAll(links =>
+    links.map(a => {
+      const box = a.getBoundingClientRect();
+      const item = a.closest('li').getBoundingClientRect();
+      const card = a.closest('li').querySelector('[data-sora-video-product]').getBoundingClientRect();
+      return box.top >= card.bottom - 1 && box.bottom <= item.bottom + 1 &&
+        box.left >= item.left - 1 && box.right <= item.right + 1 && box.height >= 40;
+    }));
+  assert.ok(trips.length && trips.every(Boolean), 'Each travel link needs its own target below the video card');
+  row.videoTravelLinks = trips.length;
   const sizes = await input.evaluate(element => {
     const button = document.querySelector('[data-sora-search-clear]');
     const rect = node => {

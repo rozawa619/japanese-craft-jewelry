@@ -211,7 +211,9 @@ if(finder){
  @media(max-width:530px){.motif-choices a{width:100%}}
  .profile-videos h2,.profile-regions h2,.profile-finder h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.02em}
  .profile-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none}
- .profile-video-card{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:14px;height:100%;min-height:60px;padding:10px 12px;border:1px solid var(--line);text-decoration:none}
+ .profile-video-grid>li{display:flex;flex-direction:column;min-width:0}
+ .profile-video-grid :global(.inline-trip){display:flex;align-items:center;min-height:44px;padding:6px 12px}
+ .profile-video-card{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:14px;flex:1 0 auto;min-height:60px;padding:10px 12px;border:1px solid var(--line);text-decoration:none}
  .profile-video-card.has-image{grid-template-columns:clamp(92px,16vw,122px) minmax(0,1fr)}
  .profile-video-card:hover,.profile-video-card:focus-visible{background:var(--green)}
  .profile-video-card :global(figure){margin:0}
