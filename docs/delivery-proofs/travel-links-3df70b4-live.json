@@ -1,0 +1,95 @@
+{
+  "applicationCommit": "3df70b4638e2c02dac0d9b1b2ca4056c2b2fafe5",
+  "version": "0.45.31",
+  "checkedAt": "2027-01-01T02:32:30.348Z",
+  "pullRequest": 65,
+  "schemaVersion": 1,
+  "production": {
+    "evidence": [
+      {
+        "host": "primary",
+        "engine": "chromium",
+        "width": 1440,
+        "locale": "ja",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/ja/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "primary",
+        "engine": "chromium",
+        "width": 1440,
+        "locale": "en",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/en/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "primary",
+        "engine": "webkit",
+        "width": 390,
+        "locale": "ja",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/ja/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "primary",
+        "engine": "webkit",
+        "width": 390,
+        "locale": "en",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/en/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "chromium",
+        "width": 1440,
+        "locale": "ja",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/ja/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "chromium",
+        "width": 1440,
+        "locale": "en",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/en/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "webkit",
+        "width": 390,
+        "locale": "ja",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/ja/region/kyoto",
+        "result": "passed"
+      },
+      {
+        "host": "legacy",
+        "engine": "webkit",
+        "width": 390,
+        "locale": "en",
+        "targets": 11,
+        "destination": "https://miorizora.pages.dev/en/region/kyoto",
+        "result": "passed"
+      }
+    ],
+    "sitemaps": [
+      {
+        "host": "primary",
+        "urls": 2493,
+        "images": 2402
+      },
+      {
+        "host": "legacy",
+        "urls": 2492,
+        "images": 2402
+      }
+    ]
+  }
+}

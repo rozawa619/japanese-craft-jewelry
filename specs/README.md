@@ -1,6 +1,6 @@
 # SORAの仕様索引
 
-[110 旅行ガイドへの移動](110-travel-links/requirements.md) · [設計](110-travel-links/design.md) · [作業](110-travel-links/tasks.md) · [検証](110-travel-links/validation.md)
+[110 動画紹介欄の旅行リンクの重なり解消](110-travel-links/requirements.md) · [設計](110-travel-links/design.md) · [作業](110-travel-links/tasks.md) · [検証](110-travel-links/validation.md)
 
 [109 作品の入口・検索と比較表示](109-sora-polish/requirements.md) · [設計](109-sora-polish/design.md) · [作業](109-sora-polish/tasks.md) · [検証](109-sora-polish/validation.md)
 
