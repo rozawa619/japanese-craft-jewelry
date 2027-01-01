@@ -87,3 +87,49 @@ AI-generated styling video.
 
 #SORA旅先で待ち合わせ #東京 #銀糸 #フープピアス #JapaneseJewelry
 ```
+
+
+## 2027-01-01 東京重点・原本v66修正版 v2（条件付き）
+
+2027-01-01 JST; pre-write main 72e6f0a9a919e08fd2b850889ceb5b9cab7baf1f. User now prioritizes travel-heavy TOP10 without automatic regional expansion. Handoff, spec v1.18, Flow v2.9, canonical product/SNS/production/blocked registry reviewed. Compared six existing TOP4 portraits, including Tokyo Nakajima, SIRI SIRI, Nisshin, Hatakeyama, Chiba Sghr, Osaka Fujimura; SIRI SIRI, Hatakeyama and Fujimura have newer canonical source versions than their old episode records. Selected Tokyo rank 1 existing episode 6, no duplicate new product/episode. Existing source v23 and old artifact/caption history retained; canonical replacement candidate v66 (1536×1024), blob 48e1a0602ffa1fdb6bde48f8a2471c899048f53b; unblocked. Actual source reviewed: long brown wavy hair, charcoal sleeveless top, beige plain wall, bright smile; visible hoop at image right approximately x975–1075 y455–560. Center x480–1056 clips hoop outer edge; estimated right-shift crop x550–1126 keeps crown, eyes, mouth and full hoop with ~50px right margin. Actual preview unverified; Ingredients preferred, Frames only after actual preview passes. Plain original background retained; no invented travel setting. Official https://sirisiri.jp/products/arabesque-earrings-hoop-sv-mini confirms AR306, JPY29700 incl tax, 50×43mm, 3g/pair, gold-colored pure silver and rayon thread from Kyoto, hoop 14KGF, catch 10KYG and silicone; made in Japan, precise assembly location not asserted. Exact official photos visually reviewed https://sirisiri.jp/cdn/shop/products/ARABESQUE-Earrings-HOOP-SV-mini-earrings.jpg?v=1645679518 and https://sirisiri.jp/cdn/shop/products/1_0e289c17-fa05-45b8-af9d-888b74ace998.jpg?v=1768233135 plus same AR306 retailer wearing photo https://cdn.hapunaandco-store.jp/uploads/product/product_AR306_silver_202207151657888363155.jpg and detail https://cdn.hapunaandco-store.jp/uploads/product/product_AR306_silver_202207071657181419107.jpg. General circular open-center lace outline and warm metallic tone broadly consistent; v66 lower loops appear denser and more layered than official open scallops; exact loop count/attachment and relative dimensions not confirmed. Inspect actual preview against these photos; if material difference persists, hold and request source correction instead of paid generation. No full fidelity or publication approval. Official international guidance https://sirisiri.jp/pages/international-shipping names Tenso.com; exact item eligibility/destination/fees not confirmed. Prior affiliate TSV skipped due to rate limit, no verified commission or issued affiliate link. Ordinary editorial no inventory tracking. Previous dialogue deliberately reused for same-episode repair (not a new episode). No actual video, preview or audio checked this turn. No currentEpisodeId rollback.
+
+新原本: https://raw.githubusercontent.com/rozawa619/japanese-craft-jewelry/main/public/images/styling-jp-sirisiri-silver-thread-hoop-mini-v66.webp
+商品: https://soracraftjewelry.com/ja/objects/sirisiri-silver-thread-hoop-mini/
+セリフ: ねえ、今日のピアス、気づいた？ / Hey, did you notice my earrings today?
+0–1s eye contact; 1–4s one question; 4–6s silently listen; 6–10s warm smile, blinking and breathing.
+
+### Flow v2
+~~~text
+Animate the attached unchanged SORA v66 reference image into one continuous vertical 9:16 boyfriend-POV video, 10 seconds if supported. Fixed eye-level camera. From frame zero, frame slightly to the right so the crown, both eyes, mouth, visible ear and entire hoop have comfortable margins. Preserve her original long wavy brown hair, charcoal sleeveless top, facial features, natural skin and original beige setting and lighting. Keep the single visible champagne-toned silver-thread hoop exactly as shown, including its open center, delicate scalloped lace pattern, size and attachment. Keep the same head angle and hair away from the visible hoop. No mirrored composition. She makes warm eye contact and says exactly once in natural Japanese within five seconds:
+「ねえ、今日のピアス、気づいた？」
+Then she waits for your reply, smiles more brightly, blinks and breathes naturally until the final frame. Clean dry native Japanese voice and accurate lip sync. No repeated question or additional words, extra jewelry, new skin marks, camera movement, background replacement, music, ambient sound, captions, cuts, freeze or loops.
+~~~
+
+### Gemini v2
+~~~text
+Create one standalone vertical 9:16 fixed-camera boyfriend-POV clip from the attached unchanged SORA v66 image, 10 seconds if supported. Keep her whole head, face, visible ear and complete hoop in frame with room at the right edge. Retain the original woman, wavy hair, charcoal top, beige background and lighting from frame zero. Preserve the exact single visible openwork silver-thread hoop, scalloped pattern, size and placement. She smiles at you and says once in native Japanese:
+「ねえ、今日のピアス、気づいた？」
+Then she listens silently, smiles affectionately, blinks and breathes through the final frame. Clear dry voice and synchronized lips. No repeated question, extra jewelry, new skin marks, mirroring, head turn, zoom, background changes, captions, music, freeze or extension.
+~~~
+
+### 検品・生成条件
+実物と編み目の密度・形状を再確認し、重大な差があれば生成保留。開始0秒で全頭頂・顔・耳・フープ全体を確認し、右端余白を確保。0.5/1/発話中/発話後/7–8/終端も見切れ・背景・追加ピアス・黒点・音声の二重発話をチェック。旧動画のrevision_neededは維持。実生成後に原本IDと動画対応を記録。
+
+### 日英SNS更新下書き（動画検品後確定）
+TikTok: ねえ、今日のピアス、気づいた？🤍 東京で待ち合わせ。SIRI SIRIのARABESQUE Earrings HOOP SV mini。京都の銀糸を籐工芸職人が編み、耳元にレースのような透かしを描きます。どんな服に合わせたい？ soracraftjewelry.comで「HOOP SV mini」を検索。
+Meet me in Tokyo. SIRI SIRI's ARABESQUE hoops turn Kyoto-made silver thread into delicate lace-like jewelry. How would you style them? Find “HOOP SV mini” at soracraftjewelry.com.
+
+Instagram: Meet me in Tokyo. 🤍 SIRI SIRI's ARABESQUE hoops turn Kyoto-made silver thread into delicate lace-like jewelry. How would you style them? Find “HOOP SV mini” via our profile link.
+東京で待ち合わせ。SIRI SIRIのARABESQUE Earrings HOOP SV mini。京都製の銀糸を籐工芸職人が編んだ、レースのようなピアス。どんな服に合わせたい？ プロフィールのリンクから「HOOP SV mini」で検索。
+
+Both captions append:
+AIで描いた旅のワンシーン｜AI-generated video
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀糸 #Tokyo #JapaneseJewelry #HoopEarrings
+検索語はタイトル由来、公開検索UI未確認。下書きのみ。
