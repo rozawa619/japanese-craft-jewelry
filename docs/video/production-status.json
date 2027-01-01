@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "okayama-aoki-okayama-blue-pearl-karen-three-akoya-necklace",
-  "nextAction": "Verify actual 9:16 preview has head, necklace and original setting; compare cut-ball size and chain, then generate only if acceptable and review video/audio.",
+  "currentEpisodeId": "okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace",
+  "nextAction": "Verify live item page, actual 9:16 preview crown/necklace/background and fine fitting details before spending credits; review generated clip/audio before release.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -3483,6 +3483,34 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace",
+      "place": "Ihara, Okayama, Japan (dyeing Fukuyama, Hiroshima; coating Okayama City)",
+      "productIds": [
+        "aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace"
+      ],
+      "status": "prompt_ready",
+      "summary": "Okayama episode 2 Hakkin one indigo Akoya and two white gold balls, exact official photos broadly agree; crown margin, live item page and preview gates remain.",
+      "femaleImageAssetId": "ai-styling-jp-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace-v47",
+      "femaleImagePath": "public/images/styling-jp-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace-v47.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace.md",
+      "startFrameStatus": "Crown very tight (~5px); central crop face and necklace visible, actual Ingredients preview pending. Require comfortable margins and recognizable original lighting.",
+      "currentPromptVersion": "v1-ready-conditional",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2027-01-01 JST. Initial main 670ae83a90f0d405418d48d37fe8a527a51e73e3; pre-write 670ae83a90f0d405418d48d37fe8a527a51e73e3. Latest user instruction: outside TOP10, prioritize already-started prefectures and unfilmed published site products; existing generated repairs later. Handoff, production, SNS, spec 1.18/Flow 2.9, image block, affiliate TSV, deployment record reviewed. Seven unused Okayama portraits compared (acococha mushroom, Hakkin, Anon mimosa, Anon opal, Chikorika, Osafune, Stilla); Hakkin chosen because exact simple product structure confirmed; other six have clipped/tight crown and/or unresolved detailed product fidelity. Same maker as prior Karen but different exact listing and pearl count; new product and different woman. No new prefecture. No exhaustive all-started-region audit. Canonical published source v47 1536x1024 blob 7272a638560ce31c4da20fd516ff6c44ca6e0efe, not blocked. Product ID absent production and known SNS registry, planned line absent ledger at initial read; exhaustive historical dialogue/face/live SNS not verified. Published JSON and deployment record verified, direct live item URL and GitHub Pages mirror failed in web tool; actual live page not independently confirmed. Central 9:16 x480–1056 approximates face and necklace; crown has only ~5px margin in original and lateral hair tight; left window-light patch mostly outside crop. Ingredients conditional; must have full crown and comfortable margins, retain recognizable original background/light from frame zero; do not generate if actual preview fails, do not alter site original. Exact official item https://aokihifuku.base.shop/items/152862368: JPY39600, 7mm natural Akoya, two K18 white gold faceted cut balls, SV925 45cm chain, natural indigo dye in Fukuyama and transparent coating Okayama City. White gold not platinum. Exact official images viewed https://baseec-img-mng.akamaized.net/images/item/origin/8ad7b200519932934c057aee10376daa.png , https://baseec-img-mng.akamaized.net/images/item/origin/469bda97e7e639a42f3d9b9934aca62d.jpg , https://baseec-img-mng.akamaized.net/images/item/origin/bbf2efcd4341c184c3e16c6ec59a682d.jpg . Basic one blue pearl and two flanking small metal balls with silver chain match; original darker and smoother than seller sample; individual dye variations, exact chain links, faceting and scale not fully confirmed. No full fidelity or release approval. Official domestic listing Japan only; equivalent official international product page https://aokidenim.com/products/pure-indigo-blue-pearl-shirogane-%E7%99%BD%E9%87%91 at JPY39600, worldwide policy https://aokidenim.com/policies/shipping-policy; individual destination and checkout unverified. Affiliate TSV direct only, no commission confirmation. No inventory gate or advertising.",
+      "nextAction": "Verify live item page, actual 9:16 preview crown/necklace/background and fine fitting details before spending credits; review generated clip/audio before release.",
+      "statusReason": "Conditional prompt ready; live item page, preview, generation and release unverified.",
+      "tiktokCaption": {
+        "status": "draft",
+        "postUrl": null
+      },
+      "instagramCaption": {
+        "status": "draft",
+        "postUrl": null
+      }
     }
   ],
   "observedLinks": [
@@ -4501,6 +4529,10 @@
     {
       "date": "2027-01-01",
       "summary": "Prepared conditional Tokyo episode 6 revision using current v66 source; no new episode or currentEpisodeId rollback."
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "Prepare Okayama Hakkin under latest outside-TOP10 started-prefecture priority; existing records preserved."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -4538,5 +4570,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "shiga-fortunal-shigaraki-seaside-blue-ceramic-pierced-earrings"
+  "previousWorkCurrentEpisodeId": "okayama-aoki-okayama-blue-pearl-karen-three-akoya-necklace"
 }
