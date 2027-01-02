@@ -227,3 +227,11 @@ TOP10地域の全公開商品を優先して制作・検品し、その後は着
 
 ## 2027-01-01 ユーザー指示：TOP10以外の着手済み県を優先
 TOP10の制作可能な未動画化商品が不足しているため、当面はTOP10以外へ進む。既に制作着手している県のサイト掲載済み・使用可能な女性原本のある公開商品から未動画化を優先する。既生成品の修正は後回し。新県への拡大や未掲載商品の追加提案より着手済み県の充実を優先し、品質・重複・公開確認の基準は維持する。今回の指示は先行するTOP10限定方針より優先する。
+
+
+## 2027-01-02 最新引継ぎスナップショット（作業開始時に再取得必須）
+確認main: `32d57bfbdfb3e77ff25b849cea9f69ecf2b1a713`。制作記録 139件。状態別 {"unknown":1,"published":6,"generated_unreviewed":68,"prompt_ready":6,"revision_needed":58}。地域別（episode ID先頭で集計、公開商品カバー率ではない） {"hakone":3,"kamakura":2,"kanagawa":6,"kyoto":3,"tokyo":12,"chiba":10,"osaka":14,"hokkaido":9,"aomori":8,"akita":10,"fukuoka":11,"nara":11,"yamanashi":9,"aichi":9,"toyama":4,"nagano":2,"shiga":3,"mie":2,"wakayama":3,"gifu":2,"saga":1,"ehime":3,"okayama":2}。
+currentEpisodeId: `okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace` / generated_unreviewed。次の作業は Check actual Japanese audio, AI label and live item/search before ordinary editorial release; actual post URL separately verified.。currentEpisodeIdと直近に生成・検品した回、最後に調査した候補を混同しない。seriesFocusに古いTOP10優先設定が残っていても、2027-01-01の最新ユーザー指示（TOP10以外の既着手県・サイト掲載済み・未動画化優先、修正後回し）を適用する。
+直近調査： [愛媛 天成真珠5珠プラチナネックレス](research/2027-01-02-ehime-tensei-five-akoya-preflight.md) は研究記録のみ、正式episode未登録・生成保留（両端の金具、頭上余白、公開ページ確認）。原本v46。新しい根拠がなければ再提案しない。愛媛Enju E6、KB18、岐阜ネモフィラ、青森クローバー、大阪藤村等は並行チャットでepisode追加済みなので再制作を避ける。必ず最新個別記録を照合する。候補のresearchと正式episodeを区別する。prompt_readyでも過去生成記録がある場合は未動画化とみなさない。
+TikTok個別URL登録 14件（旧アカウント照合記録）、Instagram個別URL登録 0件。現行@ayanosesoraの全件照合・実投稿総数・成果は未確認。公開下書きを投稿済みと扱わない。通常紹介は在庫追跡不要、日英ギフト応援文を追加、広告案件は別管理。サイト収益化の停止とSNS個別広告を区別する。
+新チャットはまずこの引継ぎ書、最新制作台帳、個別episode、research、SNS台帳、正本商品JSONと表示制限を読む。新作提案は未動画化の掲載商品と使用可能なサイト原本、公式実物照合、9:16画角、日英セリフ、Flow/Gemini、検品項目を揃える。適格候補が見つからなければ正直に保留を報告し、未掲載品や不適合画像で穴埋めしない。並行作業の変更を保持し、保存直前・直後にmainを再確認する。
