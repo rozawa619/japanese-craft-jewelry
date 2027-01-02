@@ -64,3 +64,61 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 ## Next
 
 Review detailed official Aqua outline and gold center, actual audio and AI label before editorial release. No paid regeneration solely for minor differences. Keep existing Instagram records and current episode unchanged.
+
+## Instagramリール紹介文（2027-01-02・draft）
+
+### 検品結果
+2027-01-02 JST Instagram review of separate attachment 13452841_1798854452279998(1).mp4, 5155743 bytes, SHA256 e7dd3829467dd0fa52e06b1469856bde7d59b737d6d388bdb4392c0bce06cce7. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC 9.981667s. OpenCV visual samples 0/0.5/1/2/4/6/8/9.967s; contact sheet actually viewed. Exact site v46 styling visually compared: fringe, dark low updo, navy jacket, ivory top, plain beige wall and one five-petal flower brooch on left lapel match. Crown fully visible with generous top margin; face and brooch visible, stable background and natural late smile, blink at 0.5s, no obvious major facial distortion or additional jewelry in samples. Full continuous playback, actual audio/line/pronunciation/echo/repetition/lip sync unverified; planned line from docs/video/research/2027-01-02-gifu-nanayosha-nemophila-preflight.md used. Official https://nanayosha.theshop.jp/items/132451633 freshly read: JPY4400 incl tax, W23 H20 D3mm, 3g, ceramic, plated brass, fired gold decoration, design Kaori Nakano, handmade variations. Maker press release https://prtimes.com/main/html/rd/p/000000005.000157483.html confirms Tajimi and Aqua; two maker press photographs actually viewed: 157483-5-6d264dd7871fe999131a3ee3a12f9f2d-1200x1200.png and 157483-5-3097865a90ce63ce1f04c44e428b583e-1200x1200.png. Actual Aqua compact rounded continuous five-lobed silhouette, blue outer glaze and pale center, small gold dots. AI flower has deeper petal divisions, more uniformly pale blue petals and larger radiating gold detail; these are confirmed visual differences, not simply inferred handmade variations. Retain generated_unreviewed status from parallel TikTok review; do not release until detailed source fidelity assessment, consistent with original preflight HOLD. No automatic paid regeneration from unchanged source. Exact scale and pin unverified. Live SORA search not tested; proposed keywords from product title. Prior research identifies Rakuten product family but exact affiliate eligibility unconfirmed; ordinary editorial, no issued link, no actual post. Preserve currentEpisodeId and other records.
+
+### コピー用本文
+
+Meet me in Tajimi, Gifu, Japan. 🤍
+
+“When spring comes, let’s go see the flowers together.”
+
+A gentle smile, a navy jacket, and a little blue flower close to the heart. 🩵
+
+Today’s look is inspired by Nanayosha’s Nemophila Aqua ceramic brooch.
+
+Inspired by the delicate blue flowers that bloom in spring, this piece brings together the beauty of Mino ware, soft ceramic glazes and delicate fired gold decoration.
+
+Each handmade piece has its own subtle variations in color and texture.
+
+A little touch of spring that adds charm to an elegant outfit.
+
+Would you like to visit a beautiful flower field together this spring?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Nanayosha Nemophila”.
+
+岐阜・多治見で待ち合わせ。🤍
+
+「春になったら、一緒にお花を見に行こうね。」
+
+優しい笑顔とネイビーのジャケット。
+胸元には、ひと足早く咲いた春のお花。🩵
+
+今日のアクセサリーは、七窯社の「ネモフィラ ブローチ アクア」をモチーフに。
+
+春の大地を水色に彩るネモフィラを、美濃焼のアクセサリーに仕立てた作品です。
+
+やきものならではの釉薬の色合いと、焼き付けられた繊細な金彩が魅力。
+
+一つひとつ異なる表情も、手作りならではの美しさです。
+
+春になったら、二人でお花畑を見に行きませんか？
+
+プロフィールのリンクから「七窯社 ネモフィラ」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージは実商品の花びらの輪郭、釉薬の色の配置、中心の金彩の細部と異なります。実商品は作り手の公式写真をご確認ください。
+AI styling imagery differs from the actual brooch in petal contours, glaze color distribution and gold decoration details. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #美濃焼 #GifuJapan #JapaneseJewelry #CeramicJewelry
