@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace",
-  "nextAction": "Check actual Japanese audio, AI label and live item/search before ordinary editorial release; actual post URL separately verified.",
+  "currentEpisodeId": "okayama-sakata-kibitsu-punching-silver950-ring-17",
+  "nextAction": "Check actual vertical preview, ring plate fidelity and hand framing before generation; review audio and visual result.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -3651,6 +3651,26 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "okayama-sakata-kibitsu-punching-silver950-ring-17",
+      "place": "Kibitsu, Okayama, Japan",
+      "productIds": [
+        "sakata-kibitsu-punching-silver950-ring-17"
+      ],
+      "status": "prompt_ready",
+      "summary": "Sakata punching silver ring, 17; first-time conditional Flow/Gemini prompts; official exact photo broadly matches perforated band, fine hole/metal geometry and wrist framing pending.",
+      "femaleImageAssetId": "ai-styling-jp-sakata-kibitsu-punching-silver950-ring-17-v55",
+      "femaleImagePath": "public/images/styling-jp-sakata-kibitsu-punching-silver950-ring-17-v55.webp",
+      "femaleImageDimensions": "1122x1402",
+      "episodePath": "docs/video/episodes/okayama-sakata-kibitsu-punching-silver950-ring-17.md",
+      "startFrameStatus": "Crown margin present; central 9:16 fits face and ring, wrist at right edge; Ingredients preview required.",
+      "currentPromptVersion": "v1-ready-conditional",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2027-01-02 JST. Initial main 3a3049f4f78c109bec1bfd1759c7e75a4af187ec. Latest ledger 140 entries at initial check; Karen already generated. Chosen from previously started Okayama, no new prefecture. Product JSON c42574fb317db72889de19e3197444ddf77905c3, published; v55 source blob bc7d6f1d48af218ae3ce2ae32c2626735d6bc399, 1122x1402; image visually inspected. No matching product ID or asset in current ledger/known SNS or image hold list. Exact line in ledger: false (full historical episode dialogues and live SNS not audited). Current official https://sakatawork.base.shop/items/58534374 confirms JPY24000, silver950, 11mm wide, 2mm thick, individually drilled in sheet metal, cut edges retained. Exact gallery three images viewed (8876d651c239d3a89bad5e5a13d220e4.jpg, 60ff48881779d9ed62d9ca8e9bb8e144.jpg, 82e286b2773ca9a737bcf8567a262dc9.jpg). Broad agreement: wide ring with offset round openings and uneven edges. Original appears to have thinner webs/larger holes than the official solid drilled plate; exact hole pitch, count, metal thickness and edge geometry unresolved. Do not claim exact fidelity. Conditional HOLD on paid generation if noticeable lattice-versus-plate difference persists or actual preview cannot fit full head, fingers, hand and wrist with margins. Original crown approx 45–55px margin; centered 9:16 x167–955 fits eyes/mouth/ring/fingertips but wrist close to right edge; slight right shift sacrifices left hair margin, actual preview unverified. Original background beige wall, no new background. Other candidates reviewed: Gifu ginkgo exact official photos show irregular curled leaf with pale glaze, original flatter fan-like gold leaf; HOLD. Saga buf080 exact page/image inaccessible, Nagano Yumeya C138 text accessible but images unavailable; HOLD. Several other candidate portraits clipped crown or hand. No exhaustive audit. Live SORA detail fetch failed; no confirmed affiliate link, no stock gate, ordinary editorial.",
+      "nextAction": "Check actual vertical preview, ring plate fidelity and hand framing before generation; review audio and visual result.",
+      "statusReason": "Conditional prompt only; exact plate fidelity and actual preview pending. No generated clip."
     }
   ],
   "observedLinks": [
@@ -4677,6 +4697,10 @@
     {
       "date": "2027-01-02",
       "summary": "Register actual Ehime Tensei five-Akoya video and Instagram draft; retain preflight HOLD and current episode."
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "Prepare first-time Okayama Sakata punching ring conditional prompt; preserve prior episode histories."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -4714,5 +4738,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "okayama-aoki-okayama-blue-pearl-karen-three-akoya-necklace"
+  "previousWorkCurrentEpisodeId": "okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace"
 }
