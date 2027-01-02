@@ -30,3 +30,61 @@ After speaking, she waits for your reply, then brightens into a genuine, slightl
 
 ## 検品
 頭頂・両目・口・見える耳と真珠、7.0–7.5mmの相対サイズ、余計な金具や石の追加なし、原本背景、発話後の自然な動き、実音声とAI開示。実プレビュー不適合なら生成保留。動画・投稿未確認。
+
+## TikTok検品（2027-01-02 JST）
+
+2027-01-02 JST TikTok review. Initial production blob 76abd1c08b99ca386a973fd44ba6b68974c2bb54, 142 episodes, existing Mie OH-002 episode. Actual attachment authenticated_video_61aac9448a3c38e1268299272fa5dad8fdcae3cee3ccb4d354e7bfa529a1c66b.mp4, 5414084 bytes, SHA256 663d33bbb67d5542a23f23e57d3971e5c76946a6897ca9e76a7f4256a2749b5c. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames and visually inspected nine samples 0/0.5/1/2.5/4/5.5/7/8.5/9.967s, enlarged both ear regions at 0/2.5/5.5/8.5/9.967s; not all frames individually visually inspected. Exact source v23 GitHub blob eb4081dbfb7f761eef5f738c952d7f5b1a4ff465 retrieved and viewed: similar face, wavy dark hair, ivory collared blouse, warm taupe background; wider, more frontal video recomposition improves crown and face margins compared to cropped original. Unlike one visible ear in source, video shows both studs, one per ear, broadly appropriate to actual paired product though preflight preferred preserving single visible ear. No conspicuous halo/dangle/extra jewelry or stud disappearance in samples, background and lighting stable, hands outside frame. Opening closed-mouth smile, 1s speaking-like movement, blink/smile at 2.5s, speech-like mouth motion at 4s, tooth-showing smile at 5.5s, slight head tilt and warm smile at 7s, softer expression 8.5s and gentle smile through final frame. Mean grayscale absolute interframe differences 0–255, later-frame timestamp: 0–5s 1.5455930015; 5–10s 0.7920387620; 7–10s 0.6460174374; last second 0.7734020147; latter/first 51.24497596%, auxiliary only. Audio track present; listening, pronunciation, repetition, echo, lip sync unverified. Planned dialogue from episode used, not verified speech. Canonical published JSON c411259add1a3627ac41779c6c9004bef5e7a59c. Fresh exact official https://shop.mie-pearl.net/product/akoya-pearl-stud-earrings-oh-002 confirms OH-002, Ise-Shima Akoya 7.0–7.5mm round white-pink pearls, K18YG fittings, supplied by Mie Pearl Cultivating Industry Union. Three official 800x533 gallery photos actually viewed this review: https://shop.mie-pearl.net/wp-content/uploads/2026/10/1115105540_6554251cbdc84-800x533.jpg ; https://shop.mie-pearl.net/wp-content/uploads/2026/10/1115105554_6554252a4467a-800x533.jpg ; https://shop.mie-pearl.net/wp-content/uploads/2026/10/1115105602_6554253217e10-800x533.jpg . Also viewed 100x100 thumbnails; larger gallery used for comparison. Official round plain studs broadly match visible video pair; image pearl on screen right appears darker in hair shadow, exact hue, luster, relative diameter and hidden posts/catches not independently verified; no major confirmed design difference. No claim of wild natural pearls, exact assembly workshop or certification. No paid regeneration recommended solely for sampled visuals; actual audio, fine fitting/scale and AI label pending final editorial release. SORA live item fetch failed, search term OH-002 from canonical title and SKU, production search UI unverified. Initial hash and filename absent ledger; existing episode reused; known publication registry no product match; actual current SNS publication and exhaustive duplicate check unverified. Ordinary editorial, canonical affiliateUrl null, no confirmed commission, no stock tracking.
+
+## TikTok紹介文（最新下書き・未公開）
+
+今日は、あなたに会えるの楽しみにしてたんだ。🤍
+
+三重・伊勢志摩で待ち合わせ。
+
+大好きな人に会える日は、シンプルな装いにも少しだけ特別な輝きを。
+
+今日のアクセサリーは、三重県真珠養殖漁業協同組合の「アコヤ真珠 一粒パールピアス OH-002」。
+
+伊勢志摩の美しい海で育まれた、7.0〜7.5mmのアコヤ真珠。
+
+ほんのりピンクを帯びた上品な白い輝きと、K18イエローゴールドの金具を組み合わせた、飽きのこないデザインです。
+
+真珠そのものの美しさを引き立てる、シンプルな一粒。
+
+白いシャツに合わせて、今日は清楚で大人っぽい雰囲気に。
+
+あなたは、こんなシンプルなアクセサリーも好きですか？🤍
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「OH-002」で検索してね。
+
+I've been looking forward to seeing you today. 🤍
+
+Meet me in Ise-Shima, Mie, Japan.
+
+A little touch of elegance for a special day together.
+
+Today's jewelry is a pair of classic Akoya pearl stud earrings from the Mie Pearl Cultivating Industry Union.
+
+Grown in the waters of Ise-Shima, these 7.0–7.5 mm pearls feature a delicate white-pink luster and 18K yellow-gold fittings.
+
+Their timeless simplicity brings out the natural beauty of Japanese Akoya pearls.
+
+Paired with an ivory blouse, they create a soft and elegant date look.
+
+Do you love the understated beauty of pearl earrings?
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “OH-002”.
+
+※真珠の色合いや光沢には個体差があります。AI着用イメージは真珠の大きさや金具の細部が実商品と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+
+Pearl colors and luster naturally vary. AI styling imagery may differ in pearl size and fitting details. Please refer to the official product photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #伊勢志摩真珠 #MieJapan #JapaneseJewelry #AkoyaPearl
