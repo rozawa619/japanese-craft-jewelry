@@ -1,5 +1,7 @@
 # SORAの仕様索引
 
+[112 全作品の着用図と単体図](112-image-coverage/requirements.md) · [設計](112-image-coverage/design.md) · [作業](112-image-coverage/tasks.md) · [検証](112-image-coverage/validation.md)
+
 [111 Miorizora Japanの新ドメインへの切り替え](111-travel-domain/requirements.md) · [設計](111-travel-domain/design.md) · [作業](111-travel-domain/tasks.md) · [検証](111-travel-domain/validation.md)
 
 [110 動画紹介欄の旅行リンクの重なり解消](110-travel-links/requirements.md) · [設計](110-travel-links/design.md) · [作業](110-travel-links/tasks.md) · [検証](110-travel-links/validation.md)

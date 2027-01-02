@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {join} from 'node:path';
-import {productImageCaption,productImageFor,socialEditorialImage,visibleDetailFor} from '../src/lib/editorial-images.ts';
+import {productImageCaption,productImageCaution,productImageFor,socialEditorialImage,visibleDetailFor} from '../src/lib/editorial-images.ts';
 const read=path=>JSON.parse(fs.readFileSync(path,'utf8'));
 const {blocked}=read('src/data/product-image-display.json');
 const history=read('src/data/product-image-holds.json');
@@ -30,7 +30,17 @@ for(const p of products)for(const lang of ['ja','en']){
  const solo=visibleDetailFor(p.id);
  assert.ok(image,p.id+' missing a primary visual');
  if(process.env.PUBLIC_PUBLISH_MODE==='public'||og)assert.ok(og?.endsWith('/'+socialEditorialImage(image).path),p.id+' social image');
- if(history[p.id]?.length){
+ assert.ok(solo&&image.path!==solo.path,p.id+' missing paired illustrations');
+ for(const [role,visual] of [['editorial',image],['product-detail',solo]]){
+  const figure=html.match(new RegExp('<figure[^>]*data-'+role+'-asset="'+visual.assetId+'"[^>]*>([\\s\\S]*?)</figure>'))?.[1];
+  assert.ok(figure?.includes('/'+visual.path),p.id+' figure missing '+role);
+  if(visual.presentation){
+   const note=productImageCaution(visual,lang);
+   assert.ok(note&&figure.includes('data-image-caution')&&figure.includes(note.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')),p.id+' missing '+role+' note '+lang);
+   assert.ok(figure.includes(productImageCaption(visual,lang)),p.id+' missing illustration label');
+  }
+ }
+ if(history[p.id]?.length||solo.presentation){
   controlled++;
   assert.ok(html.includes(productImageCaption(image,lang)),p.id+' picture disclosure');
   assert.ok(html.includes('data-product-details')&&html.includes('data-official-visual-url'),p.id+' official product link');

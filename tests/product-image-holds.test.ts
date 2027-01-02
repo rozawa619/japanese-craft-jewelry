@@ -2,26 +2,38 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {productImageFor, registeredStylingFor, socialEditorialImage} from '../src/lib/editorial-images.ts';
+import {productImageFor, registeredStylingFor, socialEditorialImage,productImageCaution} from '../src/lib/editorial-images.ts';
+import notes from '../src/config/product-image-notes.json' with {type:'json'};
+import styling from '../src/data/editorial-images.json' with {type:'json'};
 import {productDetailImageFor, productThumbnailFor} from '../src/lib/product-detail-images.ts';
 import holds from '../src/data/product-image-holds.json' with {type:'json'};
 import detail from '../src/data/product-detail-images.json' with {type:'json'};
 import display from '../src/data/product-image-display.json' with {type:'json'};
 
-test('presentation uses the same piece or an explicit craft reference without changing original bindings',()=>{
+test('both illustrations are visible, with warnings bound to the specific product and role',()=>{
  const original=registeredStylingFor('maruyama-clip-c')!;
  assert.equal(original.path,registeredStylingFor('maruyama-pierced-c')!.path);
- assert.equal(productImageFor('maruyama-clip-c')?.path,productDetailImageFor('maruyama-clip-c')?.path);
+ assert.equal(productImageFor('maruyama-clip-c')?.path,original.path);
+ assert.ok(productImageFor('maruyama-clip-c')?.caution);
+ assert.equal(productImageFor('maruyama-pierced-c')?.caution,undefined);
  assert.equal(productImageFor('maruyama-pierced-c')?.path,original.path);
- assert.equal(productThumbnailFor('maruyama-clip-d').presentation,'craft-reference');
- assert.equal(productDetailImageFor('maruyama-clip-d'),undefined);
- assert.equal(productDetailImageFor('hamamatsuya-18k-pierced'),undefined);
- for(const [id,paths] of Object.entries(display.stylingContext)){
-  const image=productImageFor(id)!;
-  assert.equal(image.path,paths[0]);
-  assert.equal(image.presentation,'styling-context');
-  assert.equal(socialEditorialImage(image).presentation,'craft-reference');
+ assert.equal(productThumbnailFor('maruyama-clip-d').presentation,'detail-context');
+ assert.match(productDetailImageFor('hamamatsuya-18k-pierced')!.caution!.ja,/18K/);
+ assert.deepEqual(Object.keys(styling).sort(),Object.keys(detail).sort());
+ for(const [id,source] of Object.entries(styling)){
+  assert.equal(productImageFor(id)?.path,source.path,id);
+  assert.equal(productDetailImageFor(id)?.path,detail[id as keyof typeof detail].path,id);
  }
+ for(const [role,paths] of [['styling',display.stylingContext],['detail',display.detailContext]] as const){
+  for(const [id,files] of Object.entries(paths)){
+   const image=(role==='styling'?productImageFor(id):productDetailImageFor(id))!;
+   assert.deepEqual(files,[image.path]);
+   assert.equal(image.presentation,role+'-context');
+   for(const lang of ['ja','en'] as const)assert.ok(productImageCaution(image,lang)?.trim());
+   assert.equal(socialEditorialImage(image).presentation,'craft-reference');
+  }
+ }
+ assert.equal(Object.values(notes).flatMap(Object.keys).length,45);
 });
 
 test('every hold corresponds to an independently compared major or critical reference with preserved bytes',()=>{
@@ -48,22 +60,17 @@ test('every hold corresponds to an independently compared major or critical refe
    assert.ok(verdict==='CRITICAL'||verdict==='MAJOR',key);
    assert.ok(expected.officialPhotos.length && expected[role].reason && expected.features,key);
    assert.equal(createHash('sha256').update(readFileSync('public/'+path)).digest('hex'),sha,key);
-   const blocked=(display.blocked as Record<string,string[]>)[id]?.includes(path);
-   const context=(display.stylingContext as Record<string,string[]>)[id]?.includes(path);
-   assert.ok(Boolean(blocked)!==Boolean(context),key+' must have a separate display decision');
+   const paths=role==='B'?display.stylingContext:display.detailContext;
+   assert.ok((paths as Record<string,string[]>)[id]?.includes(path),key);
    const visible=role==='B'?productImageFor(id):productDetailImageFor(id);
-   if(blocked)assert.notEqual(visible?.path,path,key);
-   if(context){
-    assert.equal(role,'B');
-    assert.equal(verdict,'MAJOR');
-    assert.equal(visible?.presentation,'styling-context');
-    publishedExceptions.add(path);
-   }
+   assert.equal(visible?.path,path,key);
+   assert.equal(visible?.presentation,role==='B'?'styling-context':'detail-context');
+   publishedExceptions.add(key);
   }
  }
  assert.equal(seen.size,1245);
  assert.equal(Object.values(holds).flat().length,44);
- assert.equal(publishedExceptions.size,Object.values(display.stylingContext).flat().length);
+ assert.equal(publishedExceptions.size,44);
  assert.equal(records.products['hamamatsuya-clip'].B.publicationAction,'KEEP_PENDING_REPLACEMENT');
  assert.equal(records.products['hamamatsuya-clip'].C.publicationAction,'KEEP_PENDING_REPLACEMENT');
  assert.equal(records.candidates.length,81);

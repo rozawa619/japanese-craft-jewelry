@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="144" viewBox="0 0 1080 144">
+  <title>SORA · A thread of light over the mountains</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.3">
+      <stop stop-color="#123d42"/><stop offset=".68" stop-color="#285451"/><stop offset="1" stop-color="#476a60"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#bf9660"/><stop offset=".45" stop-color="#ffedbd"/><stop offset=".78" stop-color="#c5a367"/><stop offset="1" stop-color="#fff1c9"/>
+    </linearGradient>
+    <pattern id="weave" width="28" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0 28 48M28 0 0 48M14 0V48M0 24H28M0 0H28M0 0 14 8 28 0M0 48 14 40 28 48M0 16 14 24 0 32M28 16 14 24 28 32" stroke="#ffedbd" stroke-width=".75" fill="none"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1080V144H0z"/>
+  <path fill="#86978a" opacity=".5" d="m0 26 141 60 98-40 188 96 216-14 184-94 82 39 107-60 64 31V144H0z"/>
+  <path fill="#173e3a" d="m0 94 93-53 181 96 50-26 141 33h139l124-62 84 47 111-63 157 50v28H0z"/>
+  <path fill="url(#weave)" opacity=".36" d="m0 94 93-53 181 96 50-26 141 33H0zM604 144 728 82 812 129 923 66 1080 116V144z"/>
+  <g fill="none" stroke="url(#gold)">
+    <path stroke-width="2" d="M106-4Q540 153 974-4"/>
+    <path stroke-width="1.2" d="M172-4Q540 137 908-4"/>
+    <circle cx="540" cy="102" r="26" stroke-width="2"/>
+    <circle cx="540" cy="102" r="20"/>
+  </g>
+  <path fill="url(#gold)" d="m540 81 4 16 14-5-11 10 11 10-14-5-4 16-4-16-14 5 11-10-11-10 14 5z"/>
+  <circle cx="540" cy="102" r="4" fill="#faf1dd"/>
+</svg>

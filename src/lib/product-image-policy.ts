@@ -1,6 +1,6 @@
-/** The restored listing predates the standalone illustration series. */
-export function allowsStylingOnly(productId: string): boolean {
-  return productId === 'hamamatsuya-18k-pierced';
+/** All published pieces need both a styling and a standalone illustration. */
+export function allowsStylingOnly(_productId: string): boolean {
+  return false;
 }
 
 export function isSoloImagePath(path: string): boolean {

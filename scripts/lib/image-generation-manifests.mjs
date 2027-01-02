@@ -37,6 +37,7 @@ const soloManifests=[
  {path:'docs/image-generation-solo-v78.json',required:false},
  {path:'docs/image-generation-solo-v80.json',required:false},
  {path:'docs/image-generation-solo-v98.json',required:false},
+ {path:'docs/image-generation-solo-v112.json',required:false},
 ];
 export const trainedAlgorithmicMedia='http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia';
 

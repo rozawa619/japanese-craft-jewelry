@@ -6,6 +6,7 @@ import AdvertisingPrivacyStatus from '../../components/AdvertisingPrivacyStatus.
 import Sources from '../../components/Sources.astro';
 import MapPreferences from '../../components/MapPreferences.astro';
 import {contact} from '../../config/contact';
+import {path} from '../../config/site';
 import {contentFor,contentSlug} from '../../lib/content';
 import {locales,t} from '../../lib/i18n';
 export async function getStaticPaths(){const paths=[];for(const locale of locales){for(const page of await contentFor('policies',locale))paths.push({params:{lang:locale,policy:contentSlug(page)},props:{page,locale}})}return paths}
@@ -16,6 +17,7 @@ const {page,locale}=Astro.props;const {Content}=await render(page);const key=con
   <header class="page-heading">
    <p class="eyebrow">{t(locale,'THE WAY WE WORK','Japanese Craft Jewelryの運営方針')}</p>
    <h1>{page.data.title}</h1><p>{page.data.description}</p>
+   <img class="policy-art" src={path('sora-horizon.svg')} alt="" width="1080" height="144"/>
   </header>
   {key==='affiliate-disclosure'&&<Disclosure scope="site" locale={locale}/>}
   <article class="prose">
@@ -38,6 +40,7 @@ const {page,locale}=Astro.props;const {Content}=await render(page);const key=con
  </div>
 </Base>
 <style>
+ .policy-art{display:block;width:100%;height:auto;min-height:64px;object-fit:cover;margin-top:1.25rem}
  .contact-option{padding:0 1.25rem 1rem;border:1px solid var(--line);background:#eeeee4}
  .contact-option a{display:inline-block;min-height:44px;max-width:100%;overflow-wrap:anywhere;font-weight:600}
 </style>

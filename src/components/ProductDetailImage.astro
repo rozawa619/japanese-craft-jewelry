@@ -8,7 +8,7 @@ const{image,locale,officialUrl}=Astro.props;
 const caution=productImageCaution(image,locale);
 ---
 <div class="product-detail-art">
- <figure data-product-detail-asset={image.assetId}>
+ <figure data-product-detail-asset={image.assetId} data-image-presentation={image.presentation}>
   <img src={path(image.path)} width={image.width} height={image.height} alt={image.alt[locale]} loading="lazy" decoding="async"/>
   <figcaption>{productImageCaption(image,locale)}</figcaption>
   {caution&&<p data-image-caution>{caution}</p>}

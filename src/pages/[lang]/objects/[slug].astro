@@ -105,7 +105,7 @@ const destinationNote=t(locale,'Opens the official website in a new tab.','公�
    <nav class="piece-shortcuts" data-piece-shortcuts aria-label={t(locale,'Piece details and places to visit','作品と訪問先を詳しく見る')}>
     <a data-piece-detail-jump href="#why-this-piece">
      {detailImage&&<TypeChoiceImage image={detailImage} locale={locale} productId={p.id}/>}
-     <span>{detailImage?t(locale,'Close-up','作品の細部'):t(locale,'Details of the piece','作品の見どころ')}</span><span aria-hidden="true">↓</span>
+     <span>{detailImage?.presentation?t(locale,'Illustration notes','参考図の見方'):detailImage?t(locale,'Close-up','作品の細部'):t(locale,'Details of the piece','作品の見どころ')}</span><span aria-hidden="true">↓</span>
     </a>
     <a data-piece-visit-jump href={'#official-and-visit-'+p.id}>
      <span>{hasVisitStores?t(locale,'Shops and directions','取扱店とアクセス'):t(locale,'Official and visit information','公式情報と訪問案内')}</span><span aria-hidden="true">↓</span>

@@ -1,5 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import {pagePath} from '../config/site';
+import {pagePath,path} from '../config/site';
 ---
-<Base title="Page not found · ページが見つかりません" noindex><div class="wrap page-heading page-bottom"><p class="eyebrow">404 / PAGE NOT FOUND</p><h1>A different path.<br/><em lang="ja">別のページを探しましょう。</em></h1><p>The page may have moved. <span lang="ja">ページが移動したか、見つかりませんでした。</span></p><div class="error-language-links"><a class="button" href={pagePath('objects/','en')}>Explore the jewelry →</a><a class="button" href={pagePath('objects/','ja')} lang="ja">ジュエリーを見る →</a></div></div></Base>
+<Base title="Page not found · ページが見つかりません" noindex><div class="wrap page-heading page-bottom"><p class="eyebrow">404 / PAGE NOT FOUND</p><h1>A different path.<br/><em lang="ja">別のページを探しましょう。</em></h1><p>The page may have moved. <span lang="ja">ページが移動したか、見つかりませんでした。</span></p><div class="error-language-links"><a class="button" href={pagePath('objects/','en')}>Explore the jewelry →</a><a class="button" href={pagePath('objects/','ja')} lang="ja">ジュエリーを見る →</a></div>
+ <img src={path('sora-horizon.svg')} alt="" width="1080" height="144"/>
+</div></Base>
+<style>img{display:block;width:100%;max-width:1080px;height:auto;margin-top:2rem}</style>

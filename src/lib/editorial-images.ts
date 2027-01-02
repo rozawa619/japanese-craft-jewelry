@@ -1,6 +1,7 @@
 import registry from '../data/editorial-images.json' with {type:'json'};
 import detailRegistry from '../data/product-detail-images.json' with {type:'json'};
 import display from '../data/product-image-display.json' with {type:'json'};
+import notes from '../config/product-image-notes.json' with {type:'json'};
 import {allowsStylingOnly,isSoloImagePath} from './product-image-policy.ts';
 import type {Locale} from './i18n';
 
@@ -10,7 +11,8 @@ export interface EditorialImage {
   width: number;
   height: number;
   preserveRatio?: boolean;
-  presentation?: 'craft-reference'|'styling-context';
+  presentation?: 'craft-reference'|'styling-context'|'detail-context';
+  caution?: Record<Locale,string>;
   alt: Record<Locale,string>;
 }
 
@@ -74,12 +76,14 @@ function isListed(paths:Record<string,string[]>,productId:string,path:string):bo
 
 export function productImageCaption(image:EditorialImage,locale:Locale):string{
   if(image.presentation==='craft-reference')return locale==='ja'?'工芸の参考図柄（商品画像ではありません）':'Craft pattern reference (does not depict the piece)';
-  if(image.presentation==='styling-context')return locale==='ja'?'装いのAIイメージ（実物の形や色は公式情報へ）':'AI styling idea (see the seller for the actual shape and color)';
+  if(image.presentation==='styling-context')return locale==='ja'?'AI着用例・実物と差異あり':'AI styling · details differ';
+  if(image.presentation==='detail-context')return locale==='ja'?'AI参考図・仕様は公式へ':'AI sketch · check details';
   return locale==='ja'?'AIイメージ':'AI image';
 }
 
 export function productImageCaution(image:EditorialImage,locale:Locale):string | undefined {
   // Bind the warning to this drawing, never to a future replacement.
+  if(image.caution)return image.caution[locale];
   if(['ai-hakone-yosegi-clipon-styling-v9','ai-solo-hamamatsuya-clip-v14'].includes(image.assetId))
     return locale==='ja'?'公式写真のネジ金具と丸環は省略されています。':'The screw clips and connecting rings in the official photo are omitted.';
   if(image.assetId==='ai-solo-kanoa-okinawa-blue-hotaru-glass-clip-on-earrings-v36')
@@ -91,7 +95,19 @@ export function productImageCaution(image:EditorialImage,locale:Locale):string |
 }
 
 export function socialEditorialImage(image:EditorialImage):EditorialImage{
-  return image.presentation==='styling-context'?craftReference:image;
+  return image.presentation?craftReference:image;
+}
+
+// Product and role matter even when two variants share the same source bytes.
+function withContext(productId:string,image:EditorialImage,role:'styling'|'detail'):EditorialImage{
+  const paths=role==='styling'?display.stylingContext:display.detailContext;
+  if(!isListed(paths,productId,image.path))return image;
+  const caution=(notes as Record<string,Partial<Record<typeof role,Record<Locale,string>>>>)[productId]?.[role];
+  if(!caution?.ja||!caution.en)throw new Error('Missing bilingual illustration note: '+productId+' '+role);
+  const alt=role==='styling'
+    ?{ja:'装いのAIイメージ。実物と異なる部分があります。',en:'AI styling illustration. Some details differ from the piece.'}
+    :{ja:'作品をイメージしたAI参考図。仕様は公式資料でご確認ください。',en:'AI illustration of the piece. Check the official source for specifications.'};
+  return {...image,presentation:role==='styling'?'styling-context':'detail-context',alt,caution};
 }
 
 export function registeredDetailFor(productId:string):EditorialImage|undefined{
@@ -103,18 +119,12 @@ export function registeredDetailFor(productId:string):EditorialImage|undefined{
 
 export function visibleDetailFor(productId:string):EditorialImage|undefined{
   const image=registeredDetailFor(productId);
-  return image&&!isListed(display.blocked,productId,image.path)?image:undefined;
+  return image&&!isListed(display.blocked,productId,image.path)?withContext(productId,image,'detail'):undefined;
 }
 
 export function productImageFor(productId:string):EditorialImage|undefined {
   const image=registeredStylingFor(productId);
   if(!image)return undefined;
-  if(isListed(display.stylingContext,productId,image.path)){
-    return {...image,presentation:'styling-context',alt:{
-      ja:'服装と装着位置のAIイメージ。実物の仕様は公式情報をご確認ください。',
-      en:'AI styling example showing the outfit and placement. See the seller for the actual specifications.',
-    }};
-  }
-  if(!isListed(display.blocked,productId,image.path))return image;
+  if(!isListed(display.blocked,productId,image.path))return withContext(productId,image,'styling');
   return visibleDetailFor(productId)??craftReference;
 }
