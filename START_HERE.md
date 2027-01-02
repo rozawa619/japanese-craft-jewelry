@@ -1,5 +1,7 @@
 # SORAの開発を始める
 
+作品画像は[仕様112の表示結果](specs/112-image-coverage/validation.md)と[作品ごとの注意書き](src/config/product-image-notes.json)を確認してください。全623作品の着用図・単体図を表示しています。過去の比較結果と、現在どの図を表示しているかは区別します。
+
 [Miorizora Japan](https://travel.soracraftjewelry.com/ja/) へは新しい旅行用ホストを直接使います。日英の地域対応と公開後の確認は[仕様111](specs/111-travel-domain/validation.md)を参照してください。
 
 収益化・日英窓口・アクセス分析は[収益化チェックリスト](docs/monetization-checklist.md)が正本です。登録・申請・受取準備は[アフィリエイト管理台帳](docs/affiliate-management.md)で確認します。AdSense審査前の現在の状態は[仕様078の検証](specs/078-adsense-review-preflight/validation.md)と[運営者の操作順](docs/monetization-google.md)を確認し、本人待ちを飛ばして実行可能なIDへ進みます。商品追加、画像、動画は従来の入口を使います。
