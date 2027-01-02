@@ -128,3 +128,56 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #藍染 #OkayamaJapan #JapaneseJewelry #IndigoPearls
+
+## Instagramリール紹介文（2027-01-02・draft・添付(2)）
+
+2027-01-02 JST Instagram review, actual attachment authenticated_video_0a2eabd6762fcef471545705677e70e2b9750a5290e4898af403845a3f2aa8b1(2).mp4, 5546305 bytes, SHA256 9152464c9b15a8eee7fc2c0d1d8df6a90f2522d78b1af7bbca3a3fca912404bc. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300; contact sheet visually inspected at 0/0.5/1/2/4/6/8/9.967s, not continuous playback. Face, long dark hair, ivory V-neck, beige wall, three glossy indigo pearls and two outer metallic beads match previously viewed exact v46 original b35319596b69fae6a2dd686338c1775c4e3e416d. Crown visible with narrow margin; eyes, mouth and necklace visible; stable sampled background and light; no conspicuous new skin marks, extra jewelry or major deformation. Gaze shifts toward viewer, speech-like mouth motion at 2–4s, slight mouth opening at 6s, bright late smile. Mean grayscale adjacent-frame absolute differences first half 1.46981, latter half 1.00442, final 30 differences 0.81483; ratio ~68.3%, auxiliary only. Distinct file hash from earlier take; sampled appearance and metrics very similar, not established identical. Audio track present, actual speech, pronunciation, repetition, echo, lip sync unverified. Planned episode line used. Current official listing retrieved https://aokihifuku.base.shop/items/154136961, JPY77000, three ~7mm natural Akoya, two K18 white-gold cut beads, SV925 ~45cm chain, natural indigo 90–120 immersion/oxidation cycles in Fukuyama and clear coating in Okayama City. Current image URLs attempted but inaccessible; compare against prior same-day exact official gallery review recorded above (not fresh photo retrieval). Video has darker smoother pearl color and somewhat more prominent outer beads than prior official reference; basic structure broadly agrees; exact facets, chain links and scale unresolved. No automatic paid regeneration; final audio, fitting and AI label checks remain. Canonical product published; live SORA detail retrieval failed, live search unverified; search terms based on canonical title. No confirmed affiliate or exact international purchase route; ordinary editorial. No new episode; preserve prior TikTok and Instagram records, actual publication unverified. Pre-write main 7860b29b16e5a0a1103608e7afa14af41884d535.
+
+Meet me in Okayama, Japan. 💙
+
+“Hey, did you know these pearls are dyed with indigo?”
+
+A soft white blouse, a warm smile, and three little shades of Japanese blue.
+
+Today’s look is inspired by Aoki Hifuku’s BLUE PEARL “Karen” necklace.
+
+Artisans in Fukuyama, Hiroshima, dye natural Akoya pearls with Japanese indigo, repeating the dipping and oxidation process 90–120 times. A clear coating is then applied in Okayama.
+
+Two 18K white-gold cut beads frame the three pearls, adding a delicate sparkle to their deep blue tones.
+
+Which shade of indigo would you choose? 💙
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “BLUE PEARL Karen”.
+
+岡山で待ち合わせ。💙
+
+「ねえ、この真珠、藍で染めてあるんだよ。」
+
+白いブラウスに、優しい笑顔。
+胸元には、三つの藍の輝き。
+
+今日のアクセサリーは、青木被服のBLUE PEARL「華蓮（KAREN）」をモチーフに。
+
+広島県福山市の藍染職人が天然アコヤ真珠を藍に浸し、酸化させる工程を90〜120回繰り返します。その後、岡山県岡山市で透明コーティングを施して仕上げる作品です。
+
+三粒の真珠を挟むK18ホワイトゴールドのカットボールが、深い藍色を引き立てます。
+
+あなたは、どんな藍色が好きですか？💙
+
+プロフィールのリンクから「青木被服 華蓮」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージは公式写真と比べ、真珠の藍色がやや濃く均一で、両端の金具がやや大きく見えます。実商品は作り手の公式写真をご確認ください。
+Compared with the maker’s photographs, the AI styling imagery shows slightly darker, more uniform indigo tones and somewhat larger end beads. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #藍染 #OkayamaJapan #JapaneseJewelry #AkoyaPearl
+
+公開前：音声・金具の細部・AIラベル・サイト検索を確認。既存の公開保留条件を維持し、実投稿URLは未確認。
