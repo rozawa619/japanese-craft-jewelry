@@ -68,3 +68,59 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 ## Next
 
 Maintain release HOLD; compare exact official design reference and outer fittings, check audio, live SORA page/search and AI label. No automatic regeneration. Preserve currentEpisodeId and existing records.
+
+## TikTok検品（2027-01-02 JST）
+
+2027-01-02 JST TikTok review. Initial ledger blob 3765075774bd3f78354741def2b6f160cd826ae1, 139 episodes. Parallel Instagram work registered this same product before save; merge into existing episode 4, preserve Instagram record and currentEpisodeId. Actual attachment authenticated_video_19d9fe7503537a06728d67cdc6ceb3eddb306a1e229b5b3080f5d1ea6e5c5724.mp4, 4970353 bytes, SHA256 43a3dc88a5b999eddf09cfb40fac829445913fc1c02687d96ff1a06f09322a5d; distinct file hash from Instagram attachment, same product/portrait. ffprobe H264 512x910, 30fps, 300 frames, 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames; visually inspected 0/0.5/1/2.5/4/5.5/7/8.5/9.967s and enlarged necklace 0/5.5/8.5/9.967s, not all frames individually viewed. Exact v46 original retrieved and visually compared, blob 2d3afc8b0943e63bd3e8e5113be782e8184c64a4: face, updo, navy V-neck, textured grey wall, five pale pearls and internal spacers broadly consistent. Full crown and good top margin, eyes/mouth/necklace visible, stable wall and lighting, no obvious major distortions or accessory disappearance in sampled frames; hands outside frame. Head tilt and speech-like movement 2.5s, soft smile 4s, bright smile 5.5–7s, blink-like expression 8.5s, gentle final smile. Mean grayscale absolute interframe differences 0–5s 0.7836194335, 5–10s 0.4958649697, 7–10s 0.4073527406, last second 0.4001005180; latter/first 63.28%, auxiliary only. Audio track present; actual listening, pronunciation, repetition, echo, lip sync unverified; caption uses planned line from research, not verified audio. Canonical JSON blob aefc46ed39c4447558e9a421d69f022291a7516c. Exact official SKU TPD5P 7085454-PNC confirmed from https://tenseipearl.com/collections/recommended/products/pt-7-0-8-5-dnc and https://tenseipearl.com/en-my/collections/design-necklace-collection/products/k18wg-7-0-8-5-design-necklace-1 ; five Uwajima Akoya 7–8.5mm, white-pink, Pt, mirror-ball spacers and adjustable Venetian chain 45cm. Canonical variant URL retrieval failed; alternate exact listing works. Fresh official collection design image viewed in search at 512x512 https://tenseipearl.com/cdn/shop/products/k18wg-7085-441501_1000x.jpg?v=1622268861 ; matches prior preflight basename associated with exact English listing. Direct full-size photo fetch failed; maker explicitly states pearl images illustrative, not actual individual product photographs. Reference shows five graduated pearls, four internal spacers, two outer metal beads. Video crops show five pearls and four apparent internal spacers; outer beads not clearly visible, size gradation less pronounced. Exact chain links, facets, scale and metal unverified. Basic design broadly agrees; explicit prior HOLD remains until outer fittings reviewed, audio, AI label, live SORA item/search confirmed. No automatic paid regeneration of unchanged source. SORA detail fetch failed; search terms based on canonical title, live UI unverified. Initial production and known registry had no matching product/hash; current parallel Instagram record reused, no duplicate episode. Actual SNS posts and exhaustive live duplicate check unverified. Ordinary editorial, canonical affiliateUrl null, no confirmed commission, no stock tracking.
+
+## TikTok紹介文（最新下書き・未公開）
+
+ねえ、今日はどこまで歩いてみようか？🤍
+
+今日は愛媛・宇和島で待ち合わせ。
+
+あなたと一緒なら、何気ないお散歩も特別な思い出になりそう。
+
+今日のアクセサリーは、天成真珠（Tensei Pearl）の「アコヤ真珠5珠のプラチナネックレス」。
+
+宇和島の海で育まれた、ほんのりピンク色を帯びた5粒のアコヤ真珠。
+
+真珠の間には小さなミラーボールが配され、プラチナの輝きと真珠の優しい艶が美しく調和しています。
+
+養殖から加工まで手がける天成真珠ならではの、日本の真珠づくりの魅力。
+
+ネイビーの装いに、さりげない華やかさを添えて。
+
+こんな上品なデートコーデ、好きですか？🤍
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「天成真珠 5珠」で検索してね。
+
+Hey, where shall we walk to today? 🤍
+
+Meet me in Uwajima, Ehime, Japan.
+
+Even a simple walk feels special when I'm with you.
+
+Today's jewelry is a beautiful platinum necklace featuring five Akoya pearls by Tensei Pearl.
+
+Grown in the waters of Uwajima, these softly pink-toned pearls are separated by delicate, sparkling mirror-ball accents.
+
+The gentle luster of Japanese Akoya pearls complements the elegance of platinum and a simple navy outfit.
+
+Do you like this timeless and elegant style?
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Tensei five-Akoya”.
+
+※AI着用イメージでは、真珠の大きさや両端の金属パーツ、チェーンの細部が実際のデザインと異なる場合があります。作り手の公式掲載画像をご確認ください。
+
+AI styling imagery may differ in pearl sizes, outer metal accents and chain details. Please refer to the maker’s official product images.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #宇和島真珠 #EhimeJapan #JapaneseJewelry #AkoyaPearl
