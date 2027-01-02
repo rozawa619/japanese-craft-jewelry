@@ -574,3 +574,9 @@ Would you wear this on a casual date?
 AI-generated fictional model and styling concept. Please refer to the seller's listing for actual product details.
 
 #PR #トムとジェリー #TokyoFashion #TomAndJerry #OversizedHoodie
+
+## 2027-01-02 ZuttoNyan Mew-tivation T200・スポーティ女性2シーンの商品検品
+
+- 提供商品ページ・第三者の実物紹介動画スクリーンショットと、新規生成の顔アップ（gen_id 2beb26d4-bce6-4ea3-89fa-d2b075c7f265）および全身（gen_id a49ee226-5fe1-490b-ac23-eef0de300e79）を目視比較。T200のクリーム色外装、黒基板風内面、上部丸型表示、小丸ボタン、中央の丸型金属部、下部発光マーク、周囲の多色LED、2個セットを概ね再現。前版のクリーム色内面は改善。基板の細かな配置、ロゴ、外殻の厚み・奥行き、外面の印字、絶対寸法は未確認。
+- 参考情報 https://otokukobako.com/product/mew-tivation-rechargeable-hand-warmer-2-piece に3.65×2.9×9.7cm記載。ただしメーカー一次資料でなく個別寸法の適用範囲未確定。https://jp.mercari.com/item/m17375819569 には45/50/55/60℃設定の記載があるが取扱説明書未確認。生成画像の55℃表示は実物紹介写真に対応するものの、素手での高温使用を推奨しない。動画化前に手袋越しの保持や表示オフ等、安全な演出を推奨。発熱速度は提供画像内に2秒/3秒の混在あり断定しない。
+- 判定：外観は概ね良好、条件付き制作候補。安全演出・実寸・現物外面・広告利用許諾、PSE関連書類の真正性と対象範囲、商品リンクを要確認。広告公開最終合格ではない。T100との混同禁止。画像バイナリは保存しない。
