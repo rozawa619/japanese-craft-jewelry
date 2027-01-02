@@ -68,3 +68,59 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 #SORA旅先で待ち合わせ #藍染 #Okayama #JapaneseJewelry #IndigoPearls
 
 検索語は正本タイトル由来、公開検索UI未確認。下書きのみ。
+
+## 2027-01-02 TikTok動画検品・紹介文
+
+2027-01-02 JST. Uploaded authenticated_video_928455c034f8d7c271eae8d7b66230a3b713b91a49a8f287b2fd1fc79a01cde4.mp4; 5550978 bytes; SHA256 5d513d2f0d94b8442c5633fe73a6f940470a6d715e2ecd8995eee23e325e4707. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames; visually inspected 0/0.5/1/2.5/4/5.5/7/8.5/9.967s and enlarged necklace region at 0/5.5/8.5/9.967s; not every frame individually visually inspected. Original v47 blob 7272a638560ce31c4da20fd516ff6c44ca6e0efe matches short dark bob, face, ivory square-neck top, pale beige wall, one blue pearl and two small white metal balls on fine silver chain. Crown fits but very tight near upper edge; eyes/mouth and pendant all visible. Original left window-light patch largely outside crop; background and lighting stable in sampled clip. No significant face distortion, conspicuous new marks, extra jewelry or necklace disappearance observed at samples; hands outside frame. Bright opening smile, speaking-like motion 2.5–4s, smile 5.5s, blink/closed eyes at 7s, gentle smile 8.5s, bright final smile. Mean grayscale absolute interframe pixel differences (0–255; later-frame timestamp): 0–5s 1.629379702, 5–10s 1.125269288, 7–10s 1.142614302, last second 1.200041853; latter/first 69.06%, auxiliary only. Audio track present; actual listening, pronunciation, repeated speech, echo and lip sync unverified. Caption uses planned line from episode, not verified quotation. Canonical product JSON blob 98223154c2029b90ef99ef0ab79cf95620698046. Exact official listing https://aokihifuku.base.shop/items/152862368 retrieved; confirms one natural Akoya ~7mm, two K18 white-gold faceted cut balls (not platinum), SV925 ~45cm chain, 90–120 immersion/oxidation cycles in Fukuyama, Hiroshima, transparent coating in Okayama City. Three current exact gallery images viewed at 300px: https://baseec-img-mng.akamaized.net/images/item/origin/8ad7b200519932934c057aee10376daa.png , https://baseec-img-mng.akamaized.net/images/item/origin/469bda97e7e639a42f3d9b9934aca62d.jpg , https://baseec-img-mng.akamaized.net/images/item/origin/bbf2efcd4341c184c3e16c6ec59a682d.jpg (resize width 300). Video crops show one dark navy glossy sphere, two smaller white metal balls and fine chain consistently; official photos show brighter blue and more mottled texture, distinctly faceted metal balls, AI balls look smoother and pearl darker/more uniform. Structure broadly agrees, fine faceting, chain links, exact scale not independently verifiable. Natural dye variation acknowledged; no major visual mismatch requiring paid regeneration for ordinary editorial. SORA live detail fetch failed; search terms canonical titles, live search/unicity unverified. No matching filename/hash in initial ledger or known publication registry; exhaustive live SNS duplicate and actual publication unverified. Existing episode, no new record; ordinary editorial, prior direct link only, no confirmed affiliate link; no stock tracking. Audio, AI label and live site final checks pending.
+
+### TikTok紹介文（最新下書き・未公開）
+
+「ねえ、今日はもう少し一緒にいようよ。」🤍
+
+今日は岡山で待ち合わせ。
+
+あなたと過ごす時間に、深く美しい藍色を添えて。
+
+今日のアクセサリーは、青木被服の「BLUE PEARL 白金」。
+
+天然のアコヤ真珠に、日本の伝統的な本藍染を施した特別なネックレスです。
+
+広島県福山市の藍職人が、染色と酸化の工程を90〜120回繰り返し、岡山の職人が透明コーティングを施して仕上げます。
+
+一粒の美しい藍色の真珠と、その両側に輝くK18ホワイトゴールド。
+
+デニム文化を支えてきた技術が、こんなに素敵なジュエリーになるなんて驚きだよね。
+
+あなたは、どんな青が好きですか？💙
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「BLUE PEARL 白金」で検索してね。
+
+“Hey, let's spend a little more time together today.” 🤍
+
+Meet me in Okayama, Japan.
+
+Today's jewelry is BLUE PEARL Hakkin by Aoki Hifuku.
+
+A natural Akoya pearl is transformed through traditional Japanese indigo dyeing, with artisans in Fukuyama repeating the dyeing and oxidation process 90 to 120 times before a protective clear coating is applied in Okayama.
+
+Two delicate 18K white gold accents complement the beautiful indigo pearl.
+
+A remarkable fusion of Japanese denim craftsmanship and timeless jewelry.
+
+What's your favorite shade of blue? 💙
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “BLUE PEARL Hakkin”.
+
+※天然真珠と藍染の色合いには個体差があります。AI着用イメージでは藍色の濃淡やカットボールの細部が実商品と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+
+Natural pearls and indigo colors vary. AI styling imagery may differ in color tones and faceted bead details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #藍染 #OkayamaJapan #JapaneseJewelry #IndigoPearls
