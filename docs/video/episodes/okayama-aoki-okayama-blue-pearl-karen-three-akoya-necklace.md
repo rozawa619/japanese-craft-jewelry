@@ -70,3 +70,61 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 #SORA旅先で待ち合わせ #藍染 #Okayama #JapaneseJewelry #IndigoPearls
 
 検索語はタイトル由来、実サイト検索未確認。通常紹介下書きのみ、動画検品後確定。
+
+## TikTok検品（2027-01-02 JST）
+
+2027-01-02 JST TikTok review. Initial production blob f3567ff8cae526dfc05a1381ce8f7c2cbfef2eb2, 140 episodes; existing Okayama episode 1 prompt_ready and prior drafts. Actual attachment authenticated_video_0a2eabd6762fcef471545705677e70e2b9750a5290e4898af403845a3f2aa8b1.mp4, 5549079 bytes, SHA256 167588da2c1c81ac6b978a41f86dfd44d9677140f654cbca38794f1ff3594ca2. ffprobe H264 512x910, 30fps, 300 frames, 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded 300 frames; visually inspected 0/0.5/1/2.5/4/5.5/7/8.5/9.967s, enlarged necklace at 0/5.5/8.5/9.967s; not all frames visually reviewed. Exact original v46 retrieved and viewed, blob b35319596b69fae6a2dd686338c1775c4e3e416d; face, long dark hair, white V-neck, beige wall, necklace match. Crown visible with small but adequate margin, eyes/mouth/necklace visible, background and lighting stable in sampled frames, no obvious major distortion, new marks or loss of jewelry; hands outside frame. 0s off-camera gaze, 0.5–1s toward camera, 2.5–4s speech-like expression, 5.5s smile/mouth motion, 7s eyes closed with smile, 8.5s and final frame warm bright smile. Mean grayscale absolute interframe differences (0–255; later-frame timestamp) 0–5s 1.4693156125543918, 5–10s 1.0086537030677656, 7–10s 0.9186696571657508, last second 0.8216853394001832; latter/first 68.65%, auxiliary only. Audio track present; actual listening, pronunciation, repetition, echo and lip sync unverified. Caption uses planned line, not verified audio. Check mouth motion around 5.5s for speech duration/repetition. Canonical published JSON blob 5221ccc20857b757db4644c6717f0d751bd41b48. Current exact seller page https://aokihifuku.base.shop/items/154136961 retrieved; natural Akoya three ~7mm pearls, two K18 white-gold cut balls, SV925 chain ~45cm, natural indigo dyeing/oxidation 90–120 cycles in Fukuyama Hiroshima, transparent coating Okayama City, Made in Japan. Pearl cultivation origin unstated. Three fresh exact official gallery photos viewed at width 300px: https://baseec-img-mng.akamaized.net/images/item/origin/b2d442b4200092229709ca9b4438ecff.png and https://baseec-img-mng.akamaized.net/images/item/origin/0e84c93aebe3a6a866c40496efd7e8d4.png and https://baseec-img-mng.akamaized.net/images/item/origin/1f7161b8539238d6e78e485a57fbd380.png (resize width 300; direct full-size fetch failed). Three indigo pearls and two outer metal balls consistently visible in clip; pearl colors darker, smoother, less mottled than official samples; outer balls appear larger relative to pearls and smoother than fine faceted reference. Exact dimensions, facets and chain links unverified. Basic design broadly agrees; no paid regeneration recommended for ordinary editorial on sampled visuals alone. Fine fittings and actual audio pending before release. SORA live item retrieval failed; search terms based on canonical title, live search UI unverified. Hash/filename absent initial ledger; existing episode reused, known registry no product match; actual SNS posts/exhaustive duplication unverified. Ordinary editorial, affiliateUrl null, no confirmed commission, no stock tracking. AI label not verified.
+
+## TikTok紹介文（最新下書き・未公開）
+
+ねえ、この真珠、藍で染めてあるんだよ。💙
+
+今日は岡山で待ち合わせ。
+
+あなたに見せたかった、ちょっと特別なアクセサリー。
+
+青木被服（Aoki Hifuku）の BLUE PEARL「華蓮（Karen）」。
+
+天然のアコヤ真珠を、広島県福山市の藍染職人が90〜120回もの染色と酸化を繰り返して染め上げ、岡山の職人が透明コーティングを施した作品です。
+
+一粒ずつ異なる美しい藍色と、両側に添えられたK18ホワイトゴールドの輝き。
+
+瀬戸内の二つの職人技が織りなす、日本ならではのジュエリーです。
+
+白い服に深い藍色を合わせて、今日は少し大人っぽく。
+
+こんな真珠のネックレス、好きですか？🤍
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「華蓮」で検索してね。
+
+Hey, did you know these pearls are dyed with indigo? 💙
+
+Meet me in Okayama, Japan.
+
+Today, I wanted to show you something a little special.
+
+BLUE PEARL Karen by Aoki Hifuku features three natural Akoya pearls colored using traditional Japanese indigo dyeing.
+
+Artisans in Fukuyama, Hiroshima, repeat the dyeing and oxidation process 90–120 times, before the pearls receive a clear protective coating in Okayama.
+
+Each pearl has its own unique shade of indigo, beautifully complemented by two 18K white-gold accents.
+
+A touch of Japanese craftsmanship that brings elegance to a simple white outfit.
+
+Would you wear these beautiful indigo pearls?
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “BLUE PEARL Karen”.
+
+※天然の藍染めによる色合いには個体差があります。AI着用イメージは真珠の色や模様、両端の金属パーツの大きさ・細部などが実商品と異なる場合があります。実商品は作り手の公式写真をご確認ください。
+
+Natural indigo shades vary. AI styling imagery may differ from the actual pearls in color, texture and metal fitting details. Please refer to the maker’s official photographs.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #藍染 #OkayamaJapan #JapaneseJewelry #IndigoPearls
