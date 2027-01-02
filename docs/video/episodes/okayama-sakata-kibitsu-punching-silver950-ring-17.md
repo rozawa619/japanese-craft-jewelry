@@ -80,3 +80,57 @@ Your support helps us create new stories and share the beauty of Japan. 🤍
 #SORA旅先で待ち合わせ #銀細工 #OkayamaJapan #JapaneseJewelry #SilverRing
 
 公開前：原本の穴径・地金幅・板状の造形を修正し、公式写真と照合。音声・AI開示・サイト検索を確認。実投稿未確認。
+
+## TikTok検品（2027-01-02 JST）
+
+2027-01-02 JST TikTok review. Initial production blob f72f5ff0d04fc779dc12f3689f8112b00a0929a7, 141 episodes; current existing Sakata episode. Actual attachment authenticated_video_6cbaebc1387e69173f1be70e163df7469779008b8c08d865d7ac0a2eca412075(1).mp4, 5536941 bytes, SHA256 722ffb3d55ae5523cf226e80343bc149779ef4957b900b9a1b2bfe1ed2e12790. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300 frames; visually inspected 0/0.5/1/2.5/4/5.5/7/8.5/9.967s and enlarged ring crops at 0/5.5/8.5/9.967s, not every frame visually reviewed. Exact site original v55 blob bc7d6f1d48af218ae3ce2ae32c2626735d6bc399 retrieved and viewed; face, short wavy dark bob, forest-green top, beige wall and chest-level hand/ring pose match. Crown, eyes, mouth, ring and visible fingertips fit; forearm extends to bottom/right frame, exact full wrist/hidden thumb not independently confirmed. No conspicuous hand distortion or extra jewelry in samples; ring remains in same visible position; background and light stable. Direct gaze 0–0.5s, head tilt 1s, speaking-like mouth motion 2.5–4s, bright smile 5.5s, relaxed smile 7s, bright smile 8.5s, softer smile at final frame. Mean grayscale absolute interframe pixel differences (0–255, later-frame time) 0–5s 1.5074629570303857, 5–10s 0.7684864068223443, 7–10s 0.7211472403464592, last second 0.6141340430402933; latter/first 50.98%, auxiliary only. Audio track present; actual listening, pronunciation, repetition, echo and lip sync unverified. Planned line from episode used; not verified actual speech. Canonical JSON blob c42574fb317db72889de19e3197444ddf77905c3, published. Fresh official exact item https://sakatawork.base.shop/items/58534374 confirms Silver950, width 11mm thickness 2mm, individual holes drilled into sheet rather than cast, cut edge retained, Japanese handmade. Maker https://sakatanet.com/ confirms Kibitsu Okayama studio. Three exact current gallery photographs visually retrieved (display 1000x1000): https://baseec-img-mng.akamaized.net/images/item/origin/8876d651c239d3a89bad5e5a13d220e4.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90 ; https://baseec-img-mng.akamaized.net/images/item/origin/60ff48881779d9ed62d9ca8e9bb8e144.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90 ; https://baseec-img-mng.akamaized.net/images/item/origin/82e286b2773ca9a737bcf8567a262dc9.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90 . Official photos clearly show a substantial continuous silver sheet with staggered round drilled holes and scalloped edges; AI original and clip show larger relative holes, thin rounded metal webs resembling interconnected circular wire lattice, less continuous flat plate. This is a structural design difference, consistent with preflight warning; not merely finish variation. Exact hole count, width/thickness and scale unverified. Person and motion good, but revision_needed / release HOLD; do not pay to regenerate unchanged source. Review original correction only on explicit user request. Caption is internal draft, includes explicit difference disclosure, not release approval. Live SORA detail fetch failed, search terms title-derived; live search unverified. Product episode reused, initial hash absent ledger and product absent known publication registry; live SNS duplicates and posting unverified. Ordinary editorial, affiliateUrl null, no confirmed commission, no stock tracking, AI label unverified.
+
+## TikTok紹介文（最新下書き・公開保留）
+
+ねえ、今日の私、ちょっと大人っぽい？🤍
+
+今日は岡山・吉備津で待ち合わせ。
+
+いつもとは少し違う、大人っぽい装いであなたに会いたくて。
+
+今日のアクセサリーは、坂田制作室の「Punching Silver ring」。
+
+シルバー950の地金に、一つひとつ丸い穴をあけて仕上げた、個性的なリングです。
+
+銀の美しい輝きと、丸い透かし模様からのぞく肌。
+
+切り出した輪郭を生かしたデザインには、作り手のこだわりが詰まっています。
+
+深いグリーンの服に、シルバーの輝きを合わせて。
+
+たまには、こんな大人っぽい私も好き？🤍
+
+日本の工芸アクセサリーをもっと知りたい方は、soracraftjewelry.com を開いて「坂田制作室 パンチング」で検索してね。
+
+Hey, do I look a little more sophisticated today? 🤍
+
+Meet me in Kibitsu, Okayama, Japan.
+
+Today's look is inspired by the Punching Silver Ring from Sakata Seisakushitsu.
+
+Handcrafted from silver 950, this distinctive ring features individually drilled circular openings and beautifully scalloped edges.
+
+Its bold yet airy design brings a touch of elegance to a simple forest-green outfit.
+
+Do you like this more sophisticated date style?
+
+Explore Japanese craftsmanship at soracraftjewelry.com and search for “Sakata Punching Silver Ring”.
+
+※AI着用イメージでは、実商品より丸穴が大きく、穴の間の銀の部分が細く表現されています。実商品の形状や厚みは作り手の公式写真をご確認ください。
+
+The AI styling imagery shows larger openings and thinner silver sections than the actual ring. Please refer to the maker’s official photographs for its true design and thickness.
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #OkayamaJapan #JapaneseJewelry #SilverRing
