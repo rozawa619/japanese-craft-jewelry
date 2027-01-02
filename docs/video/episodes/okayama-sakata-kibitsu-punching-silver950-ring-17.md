@@ -26,3 +26,57 @@ She waits, then smiles more brightly with natural breathing and blinking until t
 
 ## 検品
 実開始画角、頭頂部と着用手・指先・手首、丸穴と地金幅・輪郭、指の本数、リング1個、背景固定、音声と後半動作、AI開示を確認。生成・公開未確認。商品差が明らかな場合は有料生成を保留。
+
+## Instagramリール紹介文（2027-01-02・draft／公開保留）
+
+2027-01-02 JST Instagram QC. Initial main 26bdbfe57769a3685975f3ad581b196c383e323c; pre-write 26bdbfe57769a3685975f3ad581b196c383e323c. Actual attachment authenticated_video_6cbaebc1387e69173f1be70e163df7469779008b8c08d865d7ac0a2eca412075.mp4, 5536941 bytes, SHA256 692c665486955a6c13c26b60918e90f1143ea99c82aadae2386b808edce3a773. ffprobe H264 512x910 30fps 300 frames 10.000s; AAC stereo 48kHz 9.981667s. OpenCV decoded all 300; visually inspected contact sheet at 0/0.5/1/2/4/6/8/9.967s and enlarged ring crops at 0/4/6/9.967s; not full continuous visual playback. Exact original v55 blob bc7d6f1d48af218ae3ce2ae32c2626735d6bc399 retrieved and viewed; short dark wavy hair, forest-green top, beige wall and perforated ring pose broadly match. Crown, eyes, mouth, ring and visible fingertips fit, wrist approaches lower/right edge; thumb not fully visible, full finger count unverified. No conspicuous added jewelry, new isolated skin marks or major distortion in samples. Background stable; speech-like mouth motion at 2–4s, smile/closed eyes at 6s, brighter smile at 8s and softer final expression. Grayscale adjacent-frame mean absolute differences first 5s 1.50746, latter 5s 0.76849, final second 0.61413; latter/first 50.98%, auxiliary only, no proof of absence of loops. Audio track exists; actual speech, pronunciation, echo, repetition and lip sync not verified; planned line used. Canonical published product JSON blob c42574fb317db72889de19e3197444ddf77905c3. Exact official listing https://sakatawork.base.shop/items/58534374 retrieved today, JPY24000, silver950, width11mm thickness2mm, individually drilled sheet metal (not cast), cut outline retained, handmade in Japan. Three exact official gallery thumbnails (174px) actually viewed: 8876d651c239d3a89bad5e5a13d220e4.jpg, 60ff48881779d9ed62d9ca8e9bb8e144.jpg, 82e286b2773ca9a737bcf8567a262dc9.jpg, including wearing photo. Official piece is substantial continuous perforated silver sheet, with smaller circular holes, broader flat metal between holes and scalloped edges; AI original and video show large openings, narrow rounded loop-like metal webs, a more wire-lattice-like visual structure, not merely unresolved microscopic details. Consistent across four enlarged crops. Significant design difference; revision_needed, editorial release HOLD, internal caption only. Correct source image before new generation; do not spend credits repeating same source. Exact physical width/thickness, ring size, individual hole count unverified. SORA live item and search fetch inaccessible; search terms canonical-title derived, uniqueness unverified. AffiliateUrl null, no confirmed commission or overseas purchase route. Ordinary editorial, no stock monitoring or ad activation. Reuse existing episode, retain currentEpisodeId, other episodes and prior caption states; actual SNS publication not confirmed.
+
+Meet me in Kibitsu, Okayama, Japan. 🤍
+
+“Hey, do I look a little more sophisticated today?”
+
+Soft waves, a forest-green outfit, and a little silver sparkle at my fingertips.
+
+Today’s look is inspired by the Punching Silver Ring by Sakata Seisakushitsu, a metalworking studio in Okayama.
+
+Rather than casting the ring, the maker creates each round opening individually in a sheet of Silver 950. The distinctive cut edges and geometric pattern give this wide silver band its character.
+
+A bold yet understated accent for a simple outfit.
+
+Would you choose a statement ring like this for our next date?
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “Sakata Punching Silver Ring”.
+
+岡山・吉備津で待ち合わせ。🤍
+
+「ねえ、今日の私、ちょっと大人っぽい？」
+
+ふんわりとしたショートヘアに、深いグリーンの装い。
+手元には、少し個性的な銀の輝き。
+
+今日のアクセサリーは、坂田制作室の「パンチングシルバーリング」をモチーフに。
+
+シルバー950の地金に、一つずつ丸い穴をあけて作られた幅広リング。
+鋳造ではなく、銀の地金を加工することで生まれるシャープな穴と、切り出した輪郭が特徴です。
+
+シンプルな服に合わせて、手元からちょっと大人っぽく。
+
+次のデートには、こんなリングを合わせてみるのも素敵かな？🤍
+
+プロフィールのリンクから「坂田制作室 パンチング」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージは実商品より丸穴が大きく、穴の間の銀の部分が細いため、輪をつないだような形状に見えます。実商品の地金の厚みや穴の配置とは異なります。作り手の公式写真をご確認ください。
+The AI styling imagery has larger-looking openings and thinner metal between them, creating a loop-like appearance that differs from the actual perforated silver band. Please refer to the maker’s official photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #銀細工 #OkayamaJapan #JapaneseJewelry #SilverRing
+
+公開前：原本の穴径・地金幅・板状の造形を修正し、公式写真と照合。音声・AI開示・サイト検索を確認。実投稿未確認。
