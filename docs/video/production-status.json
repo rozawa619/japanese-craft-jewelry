@@ -6,8 +6,8 @@
   "specPath": "docs/video/spec.md",
   "promptTemplatePath": "docs/video/flow-template.md",
   "instagramCaptionTemplatePath": "docs/video/instagram-caption-template.md",
-  "currentEpisodeId": "okayama-sakata-kibitsu-punching-silver950-ring-17",
-  "nextAction": "Check actual vertical preview, ring plate fidelity and hand framing before generation; review audio and visual result.",
+  "currentEpisodeId": "mie-akoya-oh002-stud-earrings",
+  "nextAction": "Check Ingredients preview with full head, face and stud; hold if clipped or inaccurate. Then verify actual video and audio.",
   "episodes": [
     {
       "id": "hakone-yosegi-60s-compilation",
@@ -3679,6 +3679,26 @@
         "status": "draft",
         "postUrl": null
       }
+    },
+    {
+      "id": "mie-akoya-oh002-stud-earrings",
+      "place": "Ise-Shima, Mie, Japan",
+      "productIds": [
+        "mie-akoya-oh002-stud-earrings"
+      ],
+      "status": "prompt_ready",
+      "summary": "Mie Akoya OH-002 single pearl studs; exact official photos broadly match visible pearl; source crown clipped, conditional Ingredients preview required.",
+      "femaleImageAssetId": "ai-styling-jp-mie-akoya-oh002-stud-earrings-v23",
+      "femaleImagePath": "public/images/styling-jp-mie-akoya-oh002-stud-earrings-v23.webp",
+      "femaleImageDimensions": "1536x1024",
+      "episodePath": "docs/video/episodes/mie-akoya-oh002-stud-earrings.md",
+      "startFrameStatus": "Source crown clipped and face off-center; Ingredients only if actual preview has comfortable margins and original setting.",
+      "currentPromptVersion": "v1-ready-conditional",
+      "artifactUrl": null,
+      "postUrl": null,
+      "verification": "2027-01-02 JST. Initial main 26bdbfe57769a3685975f3ad581b196c383e323c. 141 episodes at initial check. Published canonical JSON blob c411259add1a3627ac41779c6c9004bef5e7a59c; source v23 blob eb4081dbfb7f761eef5f738c952d7f5b1a4ff465, 1536x1024. No matching episode product/asset or known SNS registry or image hold at prewrite. Exact dialogue in ledger false; complete historical dialogue/face/live SNS not audited. Other candidates: Nanayosha small blue flower frame exact official gallery shows pale four-petal motif on blue tile, v47 depicts larger dark blue flower; Hirai three mini odamakis black gold seller photos show distinct gold/clear spacer fittings not clearly present in reference; hold. Saga buf080 and Toano exact photo inaccessible; other candidates have cropped crowns or uncertain fidelity. Exact official https://shop.mie-pearl.net/product/akoya-pearl-stud-earrings-oh-002 retrieved: JPY22000, round white-pink Akoya 7.0–7.5mm, K18YG posts. Three official gallery photos directly viewed: https://shop.mie-pearl.net/wp-content/uploads/2026/10/1115105540_6554251cbdc84-800x533.jpg ; https://shop.mie-pearl.net/wp-content/uploads/2026/10/1115105554_6554252a4467a-800x533.jpg ; https://shop.mie-pearl.net/wp-content/uploads/2026/10/1115105602_6554253217e10-800x533.jpg . One round pale pearl per ear, original visible stud broadly matches front design, small apparent metal rim/reflections and exact relative diameter not independently verified; post/hidden ear not visible. No exact fidelity claim. Original has cropped crown and face offset right; a central 9:16 crop cuts far side of face, so Frames not recommended. Ingredients only if actual opening preview can recompose same woman with full head, face, visible stud, stable original taupe background and light; otherwise HOLD paid generation. No source edits. SORA live product page fetch failed, published repository record used. Affiliate eligibility unverified, no stock gate, ordinary editorial.",
+      "nextAction": "Check Ingredients preview with full head, face and stud; hold if clipped or inaccurate. Then verify actual video and audio.",
+      "statusReason": "Conditional prompt only, actual preview and fine scale pending; generation and publication unverified."
     }
   ],
   "observedLinks": [
@@ -4709,6 +4729,10 @@
     {
       "date": "2027-01-02",
       "summary": "Prepare first-time Okayama Sakata punching ring conditional prompt; preserve prior episode histories."
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "Prepare first-time Mie Akoya OH-002 conditional prompt; preserve prior episode statuses."
     }
   ],
   "researchPath": "docs/video/research/flow-veo-prompting-2026-11-21.md",
@@ -4746,5 +4770,5 @@
     "firstSuggestedProductId": "itohen-kokura-ori-lilac-twisted-candy-earrings",
     "explanation": "Selected highest-ranked unstarted TOP10 prefecture in accordance with user priority; specific region chosen by assistant, not separately confirmed."
   },
-  "previousWorkCurrentEpisodeId": "okayama-aoki-okayama-blue-pearl-hakkin-white-gold-akoya-necklace"
+  "previousWorkCurrentEpisodeId": "okayama-sakata-kibitsu-punching-silver950-ring-17"
 }
