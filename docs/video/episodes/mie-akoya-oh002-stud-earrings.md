@@ -88,3 +88,58 @@ AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel &
 Your support helps us create new stories and share the beauty of Japan. 🤍
 
 #SORA旅先で待ち合わせ #伊勢志摩真珠 #MieJapan #JapaneseJewelry #AkoyaPearl
+
+## Instagramリール紹介文（2027-01-02・draft）
+
+2027-01-02 JST Instagram QC. Pre-write main 22fcc08ae14d08842ceed48398c24f38bee5a881. Attachment authenticated_video_61aac9448a3c38e1268299272fa5dad8fdcae3cee3ccb4d354e7bfa529a1c66b(1).mp4, 5406139 bytes, SHA256 31308d4cc557df9ea0c8e0388bba74b0e4227fc3d49ff057103c77f1c0993f5a. H264 512x910 30fps 300 frames 10s, AAC stereo 48kHz 9.981667s. Decoded 300 frames, visually inspected 0/0.5/1/2/4/6/8/9.967s and full-size opening frame, not continuous playback. Original v23 blob eb4081dbfb7f761eef5f738c952d7f5b1a4ff465 viewed; face, wavy hair, ivory shirt and beige background broadly match. Reframed to frontal view with full crown and both small studs partly visible; stable sampled background, no conspicuous added jewelry or major facial distortion. Mouth movement 1–4s, smile 6s, gentle smile 8–9.967s. Mean grayscale frame differences first half 1.54579, latter half 0.79375, final 30 differences 0.78376, auxiliary only. Audio exists but actual speech, pronunciation, repetition, echo and lip sync not verified; caption uses planned line. Official exact page https://shop.mie-pearl.net/product/akoya-pearl-stud-earrings-oh-002 and three gallery photographs (1115105540_6554251cbdc84, 1115105554_6554252a4467a, 1115105602_6554253217e10) viewed today; 22000 JPY tax inclusive, round white-pink Akoya 7–7.5mm, K18YG fittings. Basic plain round stud design agrees; precise scale, hue, post/catch and fine rim unverified, no major confirmed mismatch; no paid retry solely for sampled visuals. SORA live detail/search inaccessible, SKU search unverified, canonical published product used. Affiliate and overseas purchase unverified. Ordinary editorial, no stock monitoring. Actual publication unverified. Preserve current episode, concurrent TikTok draft and prior records.
+
+Meet me in Ise-Shima, Mie, Japan. 🤍
+
+“I’ve been looking forward to seeing you today.”
+
+A soft smile, an ivory blouse, and a little touch of elegance at her ears.
+
+Today’s look is inspired by the Akoya pearl stud earrings OH-002 from the Mie Pearl Cultivating Industry Union.
+
+The round, white-pink Akoya pearls, measuring 7.0–7.5 mm, are cultivated in the waters of Ise-Shima and paired with 18K yellow-gold fittings.
+
+A simple design that lets the beauty of each pearl speak for itself. Perfect for a relaxed date or a special occasion.
+
+Do you prefer delicate pearl studs or more eye-catching earrings? 🤍
+
+Discover Japanese craft jewelry via the link in my bio.
+Search for “OH-002”.
+
+三重・伊勢志摩で待ち合わせ。🤍
+
+「今日は、あなたに会えるの楽しみにしてたんだ。」
+
+柔らかな笑顔に、アイボリーのシャツ。
+耳元には、さりげなく輝く一粒の真珠。
+
+今日のアクセサリーは、三重県真珠養殖漁業協同組合の「アコヤ真珠 一粒パールピアス OH-002」をモチーフに。
+
+伊勢志摩の海で育まれた、7.0〜7.5mmのアコヤ真珠。淡いピンクを帯びた白い真珠に、K18イエローゴールドの金具を合わせた作品です。
+
+飾りすぎないデザインだからこそ、真珠そのものの美しさが引き立ちます。
+
+普段のデートにも、大切な日の装いにも。
+
+あなたは、一粒パールと華やかなピアス、どちらが好きですか？🤍
+
+プロフィールのリンクから「OH-002」で探してみてね。
+
+AIで描いた旅と架空の女性の着用イメージ｜AI-generated travel & fictional model imagery
+
+※AI着用イメージでは真珠の見かけの大きさや色合い、金具の細部が実商品と異なる場合があります。実商品は公式写真をご確認ください。
+The apparent pearl size, color and fitting details in the AI styling imagery may differ from the actual earrings. Please refer to the official product photographs.
+
+これからも、日本の美しい風景と工芸の魅力を届けていきます。
+あなたの応援が、新しい物語を紡ぐ力になります。
+ギフトでの応援も大歓迎です🤍
+
+Your support helps us create new stories and share the beauty of Japan. 🤍
+
+#SORA旅先で待ち合わせ #伊勢志摩真珠 #MieJapan #JapaneseJewelry #AkoyaPearl
+
+公開前：音声、金具・サイズ、AI開示、サイト検索を確認。実投稿未確認。
